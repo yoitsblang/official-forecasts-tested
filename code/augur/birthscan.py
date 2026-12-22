@@ -82,7 +82,31 @@ def fit(*names):
 
 def show(top=60):
     C = pd.concat([pd.read_parquet(p) for p in sorted(D.glob("cells_*.parquet"))]); C["ratio"] = C.happened / C.expected; H = C[(C.expected >= 2000) & (abs(C.ratio - 1) >= .15) & (abs(C.z) > 8)].sort_values("z", key=abs, ascending=False); print(len(C), "cells", len(H), "candidates"); H.to_csv(OUT / "births_candidates_all.csv", index=False)
-    pd.set_option("display.width", 220, "display.max_colwidth", 30); print(H.head(int(top)).round(3).to_string(index=False)); return H
+    pd.set_option("display.width", 220, "display.max_colwidth", 30); print(H.head(int(top)).round(3).to_string(index=False)) if int(top) else None; return H
+
+
+def pick(each=5):
+    """The list for the confirmation: no timetable facts (hour, weekday, place), nothing "not written down", one of two cells that hold the same babies, the strongest few of each outcome."""
+    C = show(0); C = C[~C.fact1.isin(["hour", "weekday", "place"]) & ~C.fact2.isin(["hour", "weekday", "place"]) & (C.is1 != "?") & (C.is2 != "?")]; L = []
+    for k, g in C.groupby("outcome"):
+        seen = set()
+        for r in g.sort_values("z", key=abs, ascending=False).itertuples():
+            if (r.births, r.happened) not in seen and len(seen) < int(each): seen.add((r.births, r.happened)); L.append({q: getattr(r, q) for q in ("outcome", "fact1", "is1", "fact2", "is2", "births", "happened", "expected", "z", "ratio")})
+    P = pd.DataFrame(L); assert len(P) <= 40; P.to_csv(OUT / "births_candidates.csv", index=False); print(P.round(3).to_string(index=False))
+
+
+def confirm():
+    """2021 to 2025, once: a fresh additive model, then only the committed cells."""
+    from math import erfc
+    P = pd.read_csv(OUT / "births_candidates.csv"); L = rows(range(2021, 2026)); print("births", sum(len(t) for t, _ in L), flush=True); R = []
+    for k, g in P.groupby("outcome"):
+        ok, yes = Y[k]; F = pd.concat([f[ok(t).values] for t, f in L], ignore_index=True); y = np.concatenate([yes(t[ok(t)]).values for t, _ in L]).astype(np.uint8)
+        if k == "boy": F = F.drop(columns="boy")
+        if k in ("pre37", "pre32", "light"): F = F.drop(columns=["first checkup", "food aid", "diabetes in pregnancy"])
+        q, _, n, worst = additive(F, y)
+        for r in g.itertuples(): i = (F[r.fact1] == LAB[r.fact1].index(r.is1)).values & (F[r.fact2] == LAB[r.fact2].index(r.is2)).values; e, o = float(q[i].sum()), int(y[i].sum()); z = (o - e) / max(float((q[i] * (1 - q[i])).sum()), 1e-9) ** .5; d0, d1 = r.ratio - 1, o / e - 1; R.append(dict(outcome=k, fact1=r.fact1, is1=r.is1, fact2=r.fact2, is2=r.is2, births=int(i.sum()), happened=o, expected=round(e), before=round(100 * d0, 1), now=round(100 * d1, 1), z=round(z, 1), rate=round(100 * o / i.sum(), 2), confirmed=bool(d0 * d1 > 0 and abs(d1) >= abs(d0) / 2 and erfc(abs(z) / 2 ** .5) < .05 / len(P)))); print(json.dumps(R[-1]), flush=True)
+        del F, y, q
+    R = pd.DataFrame(R); R.to_csv(OUT / "births_confirmed.csv", index=False); print("confirmed", int(R.confirmed.sum()), "of", len(R))
 
 
 if __name__ == "__main__":

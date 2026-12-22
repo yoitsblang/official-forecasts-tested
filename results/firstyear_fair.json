@@ -1,0 +1,86 @@
+{
+ "Hispanic": {
+  "babies": 3646026,
+  "deaths": 5267,
+  "per_1000": 1.44,
+  "usual_found": 0.419,
+  "ours_found": 0.549,
+  "usual_flags": 0.108,
+  "ours_flags": 0.088,
+  "usual_one_in": 179,
+  "ours_one_in": 112,
+  "said_per_1000": 1.61
+ },
+ "White, not Hispanic": {
+  "babies": 7034087,
+  "deaths": 10587,
+  "per_1000": 1.51,
+  "usual_found": 0.36,
+  "ours_found": 0.557,
+  "usual_flags": 0.095,
+  "ours_flags": 0.094,
+  "usual_one_in": 174,
+  "ours_one_in": 113,
+  "said_per_1000": 1.49
+ },
+ "Black, not Hispanic": {
+  "babies": 1896839,
+  "deaths": 7595,
+  "per_1000": 4.0,
+  "usual_found": 0.459,
+  "ours_found": 0.671,
+  "usual_flags": 0.167,
+  "ours_flags": 0.225,
+  "usual_one_in": 91,
+  "ours_one_in": 84,
+  "said_per_1000": 3.09
+ },
+ "American Indian or Alaska Native": {
+  "babies": 97044,
+  "deaths": 380,
+  "per_1000": 3.92,
+  "usual_found": 0.353,
+  "ours_found": 0.618,
+  "usual_flags": 0.13,
+  "ours_flags": 0.249,
+  "usual_one_in": 94,
+  "ours_one_in": 103,
+  "said_per_1000": 3.07
+ },
+ "Asian": {
+  "babies": 851722,
+  "deaths": 775,
+  "per_1000": 0.91,
+  "usual_found": 0.458,
+  "ours_found": 0.493,
+  "usual_flags": 0.113,
+  "ours_flags": 0.035,
+  "usual_one_in": 271,
+  "ours_one_in": 79,
+  "said_per_1000": 0.86
+ },
+ "Medicaid": {
+  "babies": 5711609,
+  "deaths": 16694,
+  "per_1000": 2.92,
+  "usual_found": 0.393,
+  "ours_found": 0.627,
+  "usual_flags": 0.13,
+  "ours_flags": 0.193,
+  "usual_one_in": 113,
+  "ours_one_in": 105,
+  "said_per_1000": 2.61
+ },
+ "private insurance": {
+  "babies": 7156143,
+  "deaths": 7313,
+  "per_1000": 1.02,
+  "usual_found": 0.427,
+  "ours_found": 0.505,
+  "usual_flags": 0.096,
+  "ours_flags": 0.047,
+  "usual_one_in": 221,
+  "ours_one_in": 91,
+  "said_per_1000": 1.05
+ }
+}

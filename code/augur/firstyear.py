@@ -90,5 +90,15 @@ def attack(keep=.09):
     u = np.sort(np.abs(b[1:]))[1]; pts = np.maximum(np.round(b[1:] / u), 0).astype(int); z = G @ pts; R["card"] = dict(points={n: int(q) for n, q in zip(names, pts)}, times={n: round(float(np.exp(q)), 2) for n, q in zip(names, b[1:])}, found=found(z), found_exact_weights=found(G @ b[1:]), table=[[int(i), round(float(v[z == i].sum())), int(a[z == i].sum()), round(1000 * float(a[z == i].sum() / v[z == i].sum()), 2)] for i in np.unique(z)]); print("card", json.dumps(R["card"]), flush=True); q = ~small; R["card, normal weight and on time"] = [[int(i), round(float(v[q & (z == i)].sum())), int(a[q & (z == i)].sum()), round(1000 * float(a[q & (z == i)].sum() / max(v[q & (z == i)].sum(), 1)), 2)] for i in np.unique(z[q])]; print(R["card, normal weight and on time"]); (OUT / "firstyear_attack.json").write_text(json.dumps(R, indent=1))
 
 
+def fair():
+    """After the verdict (H12): the same flags, looked at in each group of mothers. Race and ethnicity were not given to the model."""
+    S = pd.read_parquet(D / "firstyear_scored.parquet"); k = int(S.small.sum()); v = S.ours.values + np.random.default_rng(2).random(len(S)) * 1e-9; z = np.zeros(len(S), bool); z[np.argpartition(-v, k)[:k]] = True; G = []
+    for y in range(2021, 2025):
+        T = pd.read_parquet(D / f"b{y}.parquet", columns=["plur", "resid", "bw", "oe", "mrace", "mhisp", "pay"]); W = pd.read_parquet(D / f"died{y}.parquet"); d = np.zeros(len(T), np.int8); d[W.row.values] = np.where(W.age.values >= 28, 1, -1); ok = ((T.plur == 1) & T.resid.between(1, 3) & T.bw.between(227, 8165) & T.oe.between(17, 47)).values & (d >= 0); G.append(T.loc[ok, ["mrace", "mhisp", "pay"]])
+    G = pd.concat(G, ignore_index=True); assert len(G) == len(S); a, u = (S.d > 0).values, S.small.values; h = G.mhisp.between(1, 5).values; no = (G.mhisp == 0).values; R = {}
+    for n, m in {"Hispanic": h, "White, not Hispanic": no & (G.mrace == 1).values, "Black, not Hispanic": no & (G.mrace == 2).values, "American Indian or Alaska Native": no & (G.mrace == 3).values, "Asian": no & (G.mrace == 4).values, "Medicaid": (G.pay == 1).values, "private insurance": (G.pay == 2).values}.items(): R[n] = dict(babies=int(m.sum()), deaths=int((a & m).sum()), per_1000=round(1000 * float(a[m].mean()), 2), usual_found=round(float((a & u & m).sum() / (a & m).sum()), 3), ours_found=round(float((a & z & m).sum() / (a & m).sum()), 3), usual_flags=round(float(u[m].mean()), 3), ours_flags=round(float(z[m].mean()), 3), usual_one_in=round(float(1 / a[u & m].mean())), ours_one_in=round(float(1 / a[z & m].mean())), said_per_1000=round(1000 * float(S.ours.values[m].mean()), 2)); print(n, R[n], flush=True)
+    (OUT / "firstyear_fair.json").write_text(json.dumps(R, indent=1))
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])

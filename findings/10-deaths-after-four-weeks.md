@@ -42,7 +42,23 @@ Points were set on births of 2016 to 2020 and then used on births of 2021 to 202
 - **These are markers, not causes.** Being unmarried does not harm a baby. The facts stand for money, housing, sleep, smoke and access to care, which the certificate does not record.
 - **Nearly every flagged baby lives** (100 of 101), and four deaths in ten are still missed.
 - It is meant for planning, such as how many home visits a county should offer. It is not a tool to judge a parent or a baby, and it says nothing about any one child.
-- Race and ethnicity were left out on purpose. The model may still work better for some groups than for others; we have not checked.
+- Race and ethnicity were not given to the model. See the next table for how it does in each group.
+
+## Does it work for everybody?
+
+Looked at after the test, births of 2021 to 2024:
+
+| Mother | Deaths per 1,000 | Usual sign finds | Ours finds | Flagged by the usual sign | Flagged by ours | Risk our model states, per 1,000 |
+|---|---|---|---|---|---|---|
+| Hispanic | 1.4 | 42% | **55%** | 11% | 9% | 1.6 |
+| White, not Hispanic | 1.5 | 36% | **56%** | 10% | 9% | 1.5 |
+| Black, not Hispanic | 4.0 | 46% | **67%** | 17% | 22% | 3.1 |
+| American Indian or Alaska Native | 3.9 | 35% | **62%** | 13% | 25% | 3.1 |
+| Asian | 0.9 | 46% | **49%** | 11% | 4% | 0.9 |
+| Medicaid | 2.9 | 39% | **63%** | 13% | 19% | 2.6 |
+| private insurance | 1.0 | 43% | **50%** | 10% | 5% | 1.1 |
+
+It finds more deaths than the usual sign in every group. But it states too low a risk for babies of Black and of American Indian and Alaska Native mothers (3.1 per 1,000, where about 4 died), so something the certificate does not record probably matters there. It also flags more babies on Medicaid and fewer with private insurance than the usual sign does.
 
 ## How we tried to break it
 
@@ -52,4 +68,4 @@ Points were set on births of 2016 to 2020 and then used on births of 2021 to 202
 
 **What was known.** That these facts go with infant death has been known for decades. A [2023 study](https://www.sciencedirect.com/science/article/abs/pii/S0010482523008880) built models for infant death from the same kind of US files (we read only its summary). We have not found this comparison, for deaths after four weeks with the same number flagged, but our search was short. Not peer reviewed.
 
-Code: `code/augur/firstyear.py`. Numbers: `results/firstyear.json`, `results/firstyear_attack.json`. Rules: `plans/patterns.md`, H12.
+Code: `code/augur/firstyear.py`. Numbers: `results/firstyear.json`, `results/firstyear_attack.json`, `results/firstyear_fair.json`. Rules: `plans/patterns.md`, H12.
