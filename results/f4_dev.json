@@ -1,0 +1,146 @@
+{
+ "people": 167310,
+ "everything": {
+  "explained": 0.0177,
+  "range95": [
+   0.0164,
+   0.0192
+  ],
+  "miss_years": [
+   9.119,
+   9.026
+  ]
+ },
+ "only father": {
+  "explained": 0.0093,
+  "range95": [
+   0.0081,
+   0.0104
+  ],
+  "miss_years": [
+   9.119,
+   9.066
+  ]
+ },
+ "only mother": {
+  "explained": 0.0038,
+  "range95": [
+   0.003,
+   0.0046
+  ],
+  "miss_years": [
+   9.119,
+   9.096
+  ]
+ },
+ "only grandparents": {
+  "explained": 0.0042,
+  "range95": [
+   0.0033,
+   0.005
+  ],
+  "miss_years": [
+   9.119,
+   9.096
+  ]
+ },
+ "only brothers and sisters": {
+  "explained": 0.0049,
+  "range95": [
+   0.0041,
+   0.0058
+  ],
+  "miss_years": [
+   9.119,
+   9.091
+  ]
+ },
+ "only husband or wife": {
+  "explained": 0.0028,
+  "range95": [
+   0.0021,
+   0.0034
+  ],
+  "miss_years": [
+   9.119,
+   9.103
+  ]
+ },
+ "only parents' ages at birth": {
+  "explained": 0.0022,
+  "range95": [
+   0.0015,
+   0.0028
+  ],
+  "miss_years": [
+   9.119,
+   9.106
+  ]
+ },
+ "all but father": {
+  "explained": 0.0115,
+  "range95": [
+   0.0104,
+   0.0126
+  ],
+  "miss_years": [
+   9.119,
+   9.06
+  ]
+ },
+ "all but mother": {
+  "explained": 0.0161,
+  "range95": [
+   0.0147,
+   0.0174
+  ],
+  "miss_years": [
+   9.119,
+   9.035
+  ]
+ },
+ "all but grandparents": {
+  "explained": 0.0163,
+  "range95": [
+   0.015,
+   0.0176
+  ],
+  "miss_years": [
+   9.119,
+   9.034
+  ]
+ },
+ "all but brothers and sisters": {
+  "explained": 0.0157,
+  "range95": [
+   0.0145,
+   0.0171
+  ],
+  "miss_years": [
+   9.119,
+   9.035
+  ]
+ },
+ "all but husband or wife": {
+  "explained": 0.0164,
+  "range95": [
+   0.0151,
+   0.0178
+  ],
+  "miss_years": [
+   9.119,
+   9.032
+  ]
+ },
+ "all but parents' ages at birth": {
+  "explained": 0.0173,
+  "range95": [
+   0.016,
+   0.0188
+  ],
+  "miss_years": [
+   9.119,
+   9.028
+  ]
+ }
+}

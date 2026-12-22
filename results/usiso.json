@@ -1,0 +1,1850 @@
+{
+ "day_1": {
+  "n": 929419,
+  "days": 2732,
+  "vs_official": [
+   0.2747,
+   0.2624,
+   0.2874
+  ],
+  "vs_lean": [
+   0.0296,
+   0.0248,
+   0.0345
+  ],
+  "official_pct": 4.19,
+  "our_pct": 3.04,
+  "recent_2025_26": {
+   "n": 308446,
+   "days": 721,
+   "vs_official": [
+    0.1975,
+    0.1778,
+    0.2164
+   ],
+   "vs_lean": [
+    0.0341,
+    0.0254,
+    0.0426
+   ],
+   "official_pct": 3.98,
+   "our_pct": 3.2
+  },
+  "by_operator": {
+   "new_york": {
+    "n": 712070,
+    "days": 2698,
+    "vs_official": [
+     0.3054,
+     0.292,
+     0.3185
+    ],
+    "vs_lean": [
+     0.0224,
+     0.0176,
+     0.0274
+    ],
+    "official_pct": 4.58,
+    "our_pct": 3.18
+   },
+   "spp": {
+    "n": 65285,
+    "days": 2725,
+    "vs_official": [
+     0.0286,
+     0.0159,
+     0.0409
+    ],
+    "vs_lean": [
+     0.0469,
+     0.0335,
+     0.0596
+    ],
+    "official_pct": 1.78,
+    "our_pct": 1.73
+   },
+   "miso": {
+    "n": 152064,
+    "days": 1056,
+    "vs_official": [
+     0.1362,
+     0.1188,
+     0.1545
+    ],
+    "vs_lean": [
+     0.0603,
+     0.0442,
+     0.0771
+    ],
+    "official_pct": 3.39,
+    "our_pct": 2.93
+   }
+  },
+  "units": {
+   "Arkansas, Louisiana, Mississippi, E. Texas": {
+    "n": 25344,
+    "days": 1056,
+    "vs_official": [
+     0.0816,
+     0.0558,
+     0.1084
+    ],
+    "vs_lean": [
+     0.0787,
+     0.0542,
+     0.1019
+    ],
+    "official_pct": 3.27,
+    "our_pct": 3.0
+   },
+   "Illinois (downstate)": {
+    "n": 25344,
+    "days": 1056,
+    "vs_official": [
+     0.0708,
+     0.0481,
+     0.0943
+    ],
+    "vs_lean": [
+     0.0458,
+     0.0222,
+     0.0686
+    ],
+    "official_pct": 3.6,
+    "our_pct": 3.35
+   },
+   "Indiana and Kentucky": {
+    "n": 25344,
+    "days": 1056,
+    "vs_official": [
+     0.0619,
+     0.0364,
+     0.0879
+    ],
+    "vs_lean": [
+     0.056,
+     0.0328,
+     0.0791
+    ],
+    "official_pct": 3.13,
+    "our_pct": 2.93
+   },
+   "Iowa and Missouri": {
+    "n": 25344,
+    "days": 1056,
+    "vs_official": [
+     0.061,
+     0.0345,
+     0.0857
+    ],
+    "vs_lean": [
+     0.0584,
+     0.0323,
+     0.0832
+    ],
+    "official_pct": 2.77,
+    "our_pct": 2.6
+   },
+   "Minnesota and Dakotas": {
+    "n": 25344,
+    "days": 1056,
+    "vs_official": [
+     0.2532,
+     0.1956,
+     0.3066
+    ],
+    "vs_lean": [
+     0.0393,
+     -0.0355,
+     0.1133
+    ],
+    "official_pct": 4.12,
+    "our_pct": 3.08
+   },
+   "NY Capital": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2139,
+     0.189,
+     0.2373
+    ],
+    "vs_lean": [
+     0.0158,
+     0.0055,
+     0.0264
+    ],
+    "official_pct": 4.04,
+    "our_pct": 3.18
+   },
+   "NY Central": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.3893,
+     0.3682,
+     0.4094
+    ],
+    "vs_lean": [
+     0.0167,
+     0.0076,
+     0.0259
+    ],
+    "official_pct": 4.76,
+    "our_pct": 2.91
+   },
+   "NY Dunwoodie": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1644,
+     0.1444,
+     0.1853
+    ],
+    "vs_lean": [
+     0.0168,
+     0.0073,
+     0.026
+    ],
+    "official_pct": 3.8,
+    "our_pct": 3.18
+   },
+   "NY Genesee": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2251,
+     0.2019,
+     0.2487
+    ],
+    "vs_lean": [
+     0.0195,
+     0.0108,
+     0.0283
+    ],
+    "official_pct": 3.65,
+    "our_pct": 2.83
+   },
+   "NY Hudson Valley": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.3052,
+     0.2854,
+     0.3249
+    ],
+    "vs_lean": [
+     0.0236,
+     0.0142,
+     0.033
+    ],
+    "official_pct": 4.83,
+    "our_pct": 3.36
+   },
+   "NY Long Island": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0955,
+     0.0792,
+     0.1124
+    ],
+    "vs_lean": [
+     0.0524,
+     0.0405,
+     0.0654
+    ],
+    "official_pct": 3.43,
+    "our_pct": 3.1
+   },
+   "NY Millwood": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1715,
+     0.1488,
+     0.1934
+    ],
+    "vs_lean": [
+     0.0192,
+     0.007,
+     0.0314
+    ],
+    "official_pct": 5.87,
+    "our_pct": 4.87
+   },
+   "NY Mohawk Valley": {
+    "n": 64730,
+    "days": 2698,
+    "vs_official": [
+     0.6414,
+     0.6224,
+     0.6597
+    ],
+    "vs_lean": [
+     0.0336,
+     0.0194,
+     0.0475
+    ],
+    "official_pct": 10.83,
+    "our_pct": 3.89
+   },
+   "NY North": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1162,
+     0.098,
+     0.1347
+    ],
+    "vs_lean": [
+     0.0068,
+     -0.006,
+     0.0199
+    ],
+    "official_pct": 3.52,
+    "our_pct": 3.11
+   },
+   "NY West": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2608,
+     0.2335,
+     0.2868
+    ],
+    "vs_lean": [
+     0.0122,
+     -0.0008,
+     0.0249
+    ],
+    "official_pct": 3.57,
+    "our_pct": 2.64
+   },
+   "New York City": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0597,
+     0.0423,
+     0.0772
+    ],
+    "vs_lean": [
+     0.0275,
+     0.0121,
+     0.0435
+    ],
+    "official_pct": 2.08,
+    "our_pct": 1.96
+   },
+   "Southwest Power Pool": {
+    "n": 65285,
+    "days": 2725,
+    "vs_official": [
+     0.0286,
+     0.0159,
+     0.0409
+    ],
+    "vs_lean": [
+     0.0469,
+     0.0335,
+     0.0596
+    ],
+    "official_pct": 1.78,
+    "our_pct": 1.73
+   },
+   "Wisconsin and Michigan": {
+    "n": 25344,
+    "days": 1056,
+    "vs_official": [
+     0.244,
+     0.2151,
+     0.2731
+    ],
+    "vs_lean": [
+     0.0873,
+     0.0588,
+     0.1169
+    ],
+    "official_pct": 3.46,
+    "our_pct": 2.62
+   }
+  },
+  "better_in": 18,
+  "clearly": 18,
+  "inside": 0.7512,
+  "hardest_days": {
+   "n": 46486,
+   "days": 1470,
+   "vs_official": [
+    0.5874,
+    0.5592,
+    0.6141
+   ],
+   "vs_lean": [
+    0.0257,
+    0.0059,
+    0.0443
+   ],
+   "official_pct": 15.03,
+   "our_pct": 6.2
+  },
+  "pass": true
+ },
+ "day_2": {
+  "n": 929275,
+  "days": 2732,
+  "vs_official": [
+   0.2467,
+   0.2339,
+   0.2596
+  ],
+  "vs_lean": [
+   0.0215,
+   0.0159,
+   0.0271
+  ],
+  "official_pct": 4.51,
+  "our_pct": 3.4,
+  "recent_2025_26": {
+   "n": 308446,
+   "days": 721,
+   "vs_official": [
+    0.1795,
+    0.1605,
+    0.198
+   ],
+   "vs_lean": [
+    0.0245,
+    0.0144,
+    0.0346
+   ],
+   "official_pct": 4.39,
+   "our_pct": 3.6
+  },
+  "by_operator": {
+   "new_york": {
+    "n": 712070,
+    "days": 2698,
+    "vs_official": [
+     0.279,
+     0.2654,
+     0.2925
+    ],
+    "vs_lean": [
+     0.0182,
+     0.0125,
+     0.0239
+    ],
+    "official_pct": 4.93,
+    "our_pct": 3.55
+   },
+   "spp": {
+    "n": 65285,
+    "days": 2725,
+    "vs_official": [
+     0.037,
+     0.0188,
+     0.0545
+    ],
+    "vs_lean": [
+     0.0454,
+     0.0283,
+     0.0632
+    ],
+    "official_pct": 2.1,
+    "our_pct": 2.03
+   },
+   "miso": {
+    "n": 151920,
+    "days": 1055,
+    "vs_official": [
+     0.0938,
+     0.078,
+     0.1093
+    ],
+    "vs_lean": [
+     0.032,
+     0.0135,
+     0.0502
+    ],
+    "official_pct": 3.63,
+    "our_pct": 3.29
+   }
+  },
+  "units": {
+   "Arkansas, Louisiana, Mississippi, E. Texas": {
+    "n": 25320,
+    "days": 1055,
+    "vs_official": [
+     0.0376,
+     0.0139,
+     0.0614
+    ],
+    "vs_lean": [
+     0.039,
+     0.0125,
+     0.0652
+    ],
+    "official_pct": 3.45,
+    "our_pct": 3.32
+   },
+   "Illinois (downstate)": {
+    "n": 25320,
+    "days": 1055,
+    "vs_official": [
+     0.0393,
+     0.0163,
+     0.0629
+    ],
+    "vs_lean": [
+     0.022,
+     -0.0042,
+     0.0466
+    ],
+    "official_pct": 3.91,
+    "our_pct": 3.76
+   },
+   "Indiana and Kentucky": {
+    "n": 25320,
+    "days": 1055,
+    "vs_official": [
+     0.0405,
+     0.0179,
+     0.0624
+    ],
+    "vs_lean": [
+     0.039,
+     0.0127,
+     0.0633
+    ],
+    "official_pct": 3.42,
+    "our_pct": 3.28
+   },
+   "Iowa and Missouri": {
+    "n": 25320,
+    "days": 1055,
+    "vs_official": [
+     0.0249,
+     0.0016,
+     0.0471
+    ],
+    "vs_lean": [
+     0.0282,
+     0.0001,
+     0.0566
+    ],
+    "official_pct": 3.02,
+    "our_pct": 2.94
+   },
+   "Minnesota and Dakotas": {
+    "n": 25320,
+    "days": 1055,
+    "vs_official": [
+     0.1768,
+     0.1286,
+     0.2205
+    ],
+    "vs_lean": [
+     -0.0159,
+     -0.1022,
+     0.0667
+    ],
+    "official_pct": 4.32,
+    "our_pct": 3.56
+   },
+   "NY Capital": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1687,
+     0.1424,
+     0.1941
+    ],
+    "vs_lean": [
+     0.012,
+     -0.0008,
+     0.0253
+    ],
+    "official_pct": 4.3,
+    "our_pct": 3.57
+   },
+   "NY Central": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.3367,
+     0.3128,
+     0.3595
+    ],
+    "vs_lean": [
+     0.0151,
+     0.0036,
+     0.0264
+    ],
+    "official_pct": 4.86,
+    "our_pct": 3.22
+   },
+   "NY Dunwoodie": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1517,
+     0.1288,
+     0.175
+    ],
+    "vs_lean": [
+     0.0183,
+     0.0061,
+     0.0304
+    ],
+    "official_pct": 4.23,
+    "our_pct": 3.59
+   },
+   "NY Genesee": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1887,
+     0.165,
+     0.2127
+    ],
+    "vs_lean": [
+     0.0151,
+     0.0039,
+     0.0261
+    ],
+    "official_pct": 3.91,
+    "our_pct": 3.17
+   },
+   "NY Hudson Valley": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2761,
+     0.2546,
+     0.2971
+    ],
+    "vs_lean": [
+     0.0197,
+     0.0096,
+     0.0299
+    ],
+    "official_pct": 5.26,
+    "our_pct": 3.8
+   },
+   "NY Long Island": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0755,
+     0.0601,
+     0.0915
+    ],
+    "vs_lean": [
+     0.046,
+     0.0334,
+     0.0592
+    ],
+    "official_pct": 3.89,
+    "our_pct": 3.59
+   },
+   "NY Millwood": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1462,
+     0.1202,
+     0.1706
+    ],
+    "vs_lean": [
+     0.0169,
+     0.0024,
+     0.0311
+    ],
+    "official_pct": 6.23,
+    "our_pct": 5.32
+   },
+   "NY Mohawk Valley": {
+    "n": 64730,
+    "days": 2698,
+    "vs_official": [
+     0.6289,
+     0.6085,
+     0.6476
+    ],
+    "vs_lean": [
+     0.0339,
+     0.0194,
+     0.0481
+    ],
+    "official_pct": 11.35,
+    "our_pct": 4.21
+   },
+   "NY North": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1593,
+     0.1347,
+     0.1837
+    ],
+    "vs_lean": [
+     -0.0084,
+     -0.0246,
+     0.0075
+    ],
+    "official_pct": 3.94,
+    "our_pct": 3.31
+   },
+   "NY West": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2173,
+     0.1858,
+     0.2467
+    ],
+    "vs_lean": [
+     0.0035,
+     -0.0142,
+     0.0206
+    ],
+    "official_pct": 3.78,
+    "our_pct": 2.96
+   },
+   "New York City": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0536,
+     0.0359,
+     0.0712
+    ],
+    "vs_lean": [
+     0.0181,
+     0.0004,
+     0.0363
+    ],
+    "official_pct": 2.44,
+    "our_pct": 2.31
+   },
+   "Southwest Power Pool": {
+    "n": 65285,
+    "days": 2725,
+    "vs_official": [
+     0.037,
+     0.0188,
+     0.0545
+    ],
+    "vs_lean": [
+     0.0454,
+     0.0283,
+     0.0632
+    ],
+    "official_pct": 2.1,
+    "our_pct": 2.03
+   },
+   "Wisconsin and Michigan": {
+    "n": 25320,
+    "days": 1055,
+    "vs_official": [
+     0.2139,
+     0.1845,
+     0.2431
+    ],
+    "vs_lean": [
+     0.0858,
+     0.0561,
+     0.1169
+    ],
+    "official_pct": 3.65,
+    "our_pct": 2.87
+   }
+  },
+  "better_in": 18,
+  "clearly": 18,
+  "inside": 0.7455,
+  "hardest_days": {
+   "n": 46486,
+   "days": 1432,
+   "vs_official": [
+    0.5587,
+    0.5297,
+    0.5873
+   ],
+   "vs_lean": [
+    0.0206,
+    -0.0001,
+    0.0403
+   ],
+   "official_pct": 15.93,
+   "our_pct": 7.03
+  },
+  "pass": true
+ },
+ "day_3": {
+  "n": 929107,
+  "days": 2732,
+  "vs_official": [
+   0.2203,
+   0.2075,
+   0.2333
+  ],
+  "vs_lean": [
+   0.0142,
+   0.0077,
+   0.0207
+  ],
+  "official_pct": 4.81,
+  "our_pct": 3.75,
+  "recent_2025_26": {
+   "n": 308446,
+   "days": 721,
+   "vs_official": [
+    0.1588,
+    0.1401,
+    0.177
+   ],
+   "vs_lean": [
+    0.0166,
+    0.0048,
+    0.0281
+   ],
+   "official_pct": 4.75,
+   "our_pct": 3.99
+  },
+  "by_operator": {
+   "new_york": {
+    "n": 712070,
+    "days": 2698,
+    "vs_official": [
+     0.2526,
+     0.2387,
+     0.2665
+    ],
+    "vs_lean": [
+     0.0108,
+     0.004,
+     0.0177
+    ],
+    "official_pct": 5.23,
+    "our_pct": 3.91
+   },
+   "spp": {
+    "n": 65261,
+    "days": 2724,
+    "vs_official": [
+     0.0231,
+     0.0069,
+     0.0393
+    ],
+    "vs_lean": [
+     0.0543,
+     0.0359,
+     0.0738
+    ],
+    "official_pct": 2.34,
+    "our_pct": 2.28
+   },
+   "miso": {
+    "n": 151776,
+    "days": 1054,
+    "vs_official": [
+     0.0694,
+     0.0558,
+     0.0828
+    ],
+    "vs_lean": [
+     0.02,
+     -0.0001,
+     0.0393
+    ],
+    "official_pct": 3.94,
+    "our_pct": 3.66
+   }
+  },
+  "units": {
+   "Arkansas, Louisiana, Mississippi, E. Texas": {
+    "n": 25296,
+    "days": 1054,
+    "vs_official": [
+     0.0239,
+     0.0008,
+     0.0473
+    ],
+    "vs_lean": [
+     0.0289,
+     -0.0026,
+     0.0594
+    ],
+    "official_pct": 3.76,
+    "our_pct": 3.67
+   },
+   "Illinois (downstate)": {
+    "n": 25296,
+    "days": 1054,
+    "vs_official": [
+     0.0262,
+     0.0054,
+     0.0467
+    ],
+    "vs_lean": [
+     0.0201,
+     -0.0065,
+     0.0447
+    ],
+    "official_pct": 4.27,
+    "our_pct": 4.16
+   },
+   "Indiana and Kentucky": {
+    "n": 25296,
+    "days": 1054,
+    "vs_official": [
+     0.0312,
+     0.0072,
+     0.0533
+    ],
+    "vs_lean": [
+     0.0273,
+     -0.0016,
+     0.0557
+    ],
+    "official_pct": 3.75,
+    "our_pct": 3.64
+   },
+   "Iowa and Missouri": {
+    "n": 25296,
+    "days": 1054,
+    "vs_official": [
+     0.0166,
+     -0.0046,
+     0.0356
+    ],
+    "vs_lean": [
+     0.0263,
+     -0.0041,
+     0.0542
+    ],
+    "official_pct": 3.38,
+    "our_pct": 3.32
+   },
+   "Minnesota and Dakotas": {
+    "n": 25296,
+    "days": 1054,
+    "vs_official": [
+     0.122,
+     0.0846,
+     0.1572
+    ],
+    "vs_lean": [
+     -0.0526,
+     -0.1472,
+     0.0371
+    ],
+    "official_pct": 4.57,
+    "our_pct": 4.01
+   },
+   "NY Capital": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1334,
+     0.1073,
+     0.159
+    ],
+    "vs_lean": [
+     0.0056,
+     -0.0089,
+     0.0208
+    ],
+    "official_pct": 4.58,
+    "our_pct": 3.96
+   },
+   "NY Central": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2942,
+     0.2687,
+     0.3181
+    ],
+    "vs_lean": [
+     0.006,
+     -0.0062,
+     0.0179
+    ],
+    "official_pct": 5.01,
+    "our_pct": 3.54
+   },
+   "NY Dunwoodie": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1339,
+     0.1095,
+     0.158
+    ],
+    "vs_lean": [
+     0.0223,
+     0.0087,
+     0.0364
+    ],
+    "official_pct": 4.57,
+    "our_pct": 3.96
+   },
+   "NY Genesee": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1633,
+     0.1399,
+     0.1873
+    ],
+    "vs_lean": [
+     0.0081,
+     -0.0045,
+     0.021
+    ],
+    "official_pct": 4.14,
+    "our_pct": 3.47
+   },
+   "NY Hudson Valley": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2357,
+     0.2126,
+     0.2577
+    ],
+    "vs_lean": [
+     0.012,
+     -0.0003,
+     0.0236
+    ],
+    "official_pct": 5.59,
+    "our_pct": 4.28
+   },
+   "NY Long Island": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0583,
+     0.0427,
+     0.0736
+    ],
+    "vs_lean": [
+     0.042,
+     0.0273,
+     0.0572
+    ],
+    "official_pct": 4.29,
+    "our_pct": 4.04
+   },
+   "NY Millwood": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1221,
+     0.0952,
+     0.1477
+    ],
+    "vs_lean": [
+     0.0153,
+     -0.002,
+     0.032
+    ],
+    "official_pct": 6.59,
+    "our_pct": 5.79
+   },
+   "NY Mohawk Valley": {
+    "n": 64730,
+    "days": 2698,
+    "vs_official": [
+     0.6081,
+     0.5869,
+     0.6278
+    ],
+    "vs_lean": [
+     0.0158,
+     -0.0001,
+     0.0309
+    ],
+    "official_pct": 11.74,
+    "our_pct": 4.6
+   },
+   "NY North": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1858,
+     0.1584,
+     0.2111
+    ],
+    "vs_lean": [
+     -0.0273,
+     -0.0488,
+     -0.006
+    ],
+    "official_pct": 4.26,
+    "our_pct": 3.47
+   },
+   "NY West": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1931,
+     0.1607,
+     0.2234
+    ],
+    "vs_lean": [
+     0.0015,
+     -0.0196,
+     0.0214
+    ],
+    "official_pct": 3.97,
+    "our_pct": 3.2
+   },
+   "New York City": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.029,
+     0.0124,
+     0.0464
+    ],
+    "vs_lean": [
+     0.0002,
+     -0.0219,
+     0.0216
+    ],
+    "official_pct": 2.75,
+    "our_pct": 2.67
+   },
+   "Southwest Power Pool": {
+    "n": 65261,
+    "days": 2724,
+    "vs_official": [
+     0.0231,
+     0.0069,
+     0.0393
+    ],
+    "vs_lean": [
+     0.0543,
+     0.0359,
+     0.0738
+    ],
+    "official_pct": 2.34,
+    "our_pct": 2.28
+   },
+   "Wisconsin and Michigan": {
+    "n": 25296,
+    "days": 1054,
+    "vs_official": [
+     0.1817,
+     0.1525,
+     0.2098
+    ],
+    "vs_lean": [
+     0.0762,
+     0.0464,
+     0.1074
+    ],
+    "official_pct": 3.9,
+    "our_pct": 3.19
+   }
+  },
+  "better_in": 18,
+  "clearly": 17,
+  "inside": 0.7411,
+  "hardest_days": {
+   "n": 46460,
+   "days": 1385,
+   "vs_official": [
+    0.5169,
+    0.486,
+    0.5474
+   ],
+   "vs_lean": [
+    0.0011,
+    -0.0196,
+    0.0201
+   ],
+   "official_pct": 16.72,
+   "our_pct": 8.08
+  },
+  "pass": true
+ },
+ "day_4": {
+  "n": 928963,
+  "days": 2731,
+  "vs_official": [
+   0.1968,
+   0.1841,
+   0.2095
+  ],
+  "vs_lean": [
+   0.0143,
+   0.0068,
+   0.0216
+  ],
+  "official_pct": 5.13,
+  "our_pct": 4.12,
+  "recent_2025_26": {
+   "n": 308446,
+   "days": 721,
+   "vs_official": [
+    0.1369,
+    0.1186,
+    0.1544
+   ],
+   "vs_lean": [
+    0.0114,
+    -0.001,
+    0.0235
+   ],
+   "official_pct": 5.15,
+   "our_pct": 4.45
+  },
+  "by_operator": {
+   "new_york": {
+    "n": 712070,
+    "days": 2698,
+    "vs_official": [
+     0.2293,
+     0.2154,
+     0.2434
+    ],
+    "vs_lean": [
+     0.0117,
+     0.0038,
+     0.0196
+    ],
+    "official_pct": 5.53,
+    "our_pct": 4.26
+   },
+   "spp": {
+    "n": 65261,
+    "days": 2724,
+    "vs_official": [
+     0.0197,
+     0.0029,
+     0.0367
+    ],
+    "vs_lean": [
+     0.0698,
+     0.0493,
+     0.0909
+    ],
+    "official_pct": 2.63,
+    "our_pct": 2.57
+   },
+   "miso": {
+    "n": 151632,
+    "days": 1053,
+    "vs_official": [
+     0.0462,
+     0.0344,
+     0.0584
+    ],
+    "vs_lean": [
+     0.0111,
+     -0.0106,
+     0.0325
+    ],
+    "official_pct": 4.29,
+    "our_pct": 4.09
+   }
+  },
+  "units": {
+   "Arkansas, Louisiana, Mississippi, E. Texas": {
+    "n": 25272,
+    "days": 1053,
+    "vs_official": [
+     0.0253,
+     0.0055,
+     0.045
+    ],
+    "vs_lean": [
+     0.0353,
+     0.0038,
+     0.0689
+    ],
+    "official_pct": 4.2,
+    "our_pct": 4.09
+   },
+   "Illinois (downstate)": {
+    "n": 25272,
+    "days": 1053,
+    "vs_official": [
+     0.0264,
+     0.0073,
+     0.0453
+    ],
+    "vs_lean": [
+     0.0201,
+     -0.0021,
+     0.0422
+    ],
+    "official_pct": 4.73,
+    "our_pct": 4.61
+   },
+   "Indiana and Kentucky": {
+    "n": 25272,
+    "days": 1053,
+    "vs_official": [
+     0.0155,
+     -0.0063,
+     0.0358
+    ],
+    "vs_lean": [
+     0.0246,
+     -0.0067,
+     0.0562
+    ],
+    "official_pct": 4.13,
+    "our_pct": 4.07
+   },
+   "Iowa and Missouri": {
+    "n": 25272,
+    "days": 1053,
+    "vs_official": [
+     0.0067,
+     -0.0113,
+     0.0237
+    ],
+    "vs_lean": [
+     0.0222,
+     -0.0059,
+     0.0508
+    ],
+    "official_pct": 3.84,
+    "our_pct": 3.82
+   },
+   "Minnesota and Dakotas": {
+    "n": 25272,
+    "days": 1053,
+    "vs_official": [
+     0.0672,
+     0.0381,
+     0.0946
+    ],
+    "vs_lean": [
+     -0.0955,
+     -0.1997,
+     -0.0
+    ],
+    "official_pct": 4.87,
+    "our_pct": 4.54
+   },
+   "NY Capital": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1036,
+     0.0785,
+     0.1281
+    ],
+    "vs_lean": [
+     0.005,
+     -0.0104,
+     0.0207
+    ],
+    "official_pct": 4.89,
+    "our_pct": 4.38
+   },
+   "NY Central": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2605,
+     0.235,
+     0.2847
+    ],
+    "vs_lean": [
+     0.0079,
+     -0.0051,
+     0.0207
+    ],
+    "official_pct": 5.2,
+    "our_pct": 3.85
+   },
+   "NY Dunwoodie": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1164,
+     0.0921,
+     0.1404
+    ],
+    "vs_lean": [
+     0.0219,
+     0.0033,
+     0.0398
+    ],
+    "official_pct": 4.94,
+    "our_pct": 4.36
+   },
+   "NY Genesee": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.137,
+     0.1142,
+     0.16
+    ],
+    "vs_lean": [
+     0.0116,
+     -0.0011,
+     0.0241
+    ],
+    "official_pct": 4.41,
+    "our_pct": 3.81
+   },
+   "NY Hudson Valley": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1967,
+     0.1732,
+     0.2187
+    ],
+    "vs_lean": [
+     0.0076,
+     -0.0058,
+     0.0203
+    ],
+    "official_pct": 5.95,
+    "our_pct": 4.78
+   },
+   "NY Long Island": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.049,
+     0.0331,
+     0.0645
+    ],
+    "vs_lean": [
+     0.0474,
+     0.0307,
+     0.0641
+    ],
+    "official_pct": 4.68,
+    "our_pct": 4.45
+   },
+   "NY Millwood": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1024,
+     0.0741,
+     0.1295
+    ],
+    "vs_lean": [
+     0.0178,
+     -0.0019,
+     0.0375
+    ],
+    "official_pct": 6.94,
+    "our_pct": 6.23
+   },
+   "NY Mohawk Valley": {
+    "n": 64730,
+    "days": 2698,
+    "vs_official": [
+     0.5896,
+     0.5674,
+     0.6095
+    ],
+    "vs_lean": [
+     0.0163,
+     0.0013,
+     0.0306
+    ],
+    "official_pct": 12.13,
+    "our_pct": 4.98
+   },
+   "NY North": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2015,
+     0.1722,
+     0.2275
+    ],
+    "vs_lean": [
+     -0.0247,
+     -0.0471,
+     -0.0019
+    ],
+    "official_pct": 4.5,
+    "our_pct": 3.6
+   },
+   "NY West": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1748,
+     0.1416,
+     0.2057
+    ],
+    "vs_lean": [
+     0.0027,
+     -0.0209,
+     0.026
+    ],
+    "official_pct": 4.17,
+    "our_pct": 3.44
+   },
+   "New York City": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0061,
+     -0.0123,
+     0.0244
+    ],
+    "vs_lean": [
+     -0.0054,
+     -0.0319,
+     0.0209
+    ],
+    "official_pct": 3.05,
+    "our_pct": 3.04
+   },
+   "Southwest Power Pool": {
+    "n": 65261,
+    "days": 2724,
+    "vs_official": [
+     0.0197,
+     0.0029,
+     0.0367
+    ],
+    "vs_lean": [
+     0.0698,
+     0.0493,
+     0.0909
+    ],
+    "official_pct": 2.63,
+    "our_pct": 2.57
+   },
+   "Wisconsin and Michigan": {
+    "n": 25272,
+    "days": 1053,
+    "vs_official": [
+     0.1368,
+     0.1041,
+     0.1682
+    ],
+    "vs_lean": [
+     0.0655,
+     0.0333,
+     0.0965
+    ],
+    "official_pct": 3.94,
+    "our_pct": 3.4
+   }
+  },
+  "better_in": 18,
+  "clearly": 15,
+  "inside": 0.7339,
+  "hardest_days": {
+   "n": 46460,
+   "days": 1310,
+   "vs_official": [
+    0.4756,
+    0.4423,
+    0.5102
+   ],
+   "vs_lean": [
+    0.0093,
+    -0.0099,
+    0.027
+   ],
+   "official_pct": 17.6,
+   "our_pct": 9.23
+  },
+  "pass": true
+ },
+ "day_5": {
+  "n": 777331,
+  "days": 2732,
+  "vs_official": [
+   0.1821,
+   0.1688,
+   0.1948
+  ],
+  "vs_lean": [
+   0.0115,
+   0.0025,
+   0.0202
+  ],
+  "official_pct": 5.84,
+  "our_pct": 4.77,
+  "recent_2025_26": {
+   "n": 204766,
+   "days": 721,
+   "vs_official": [
+    0.1364,
+    0.1143,
+    0.158
+   ],
+   "vs_lean": [
+    0.0133,
+    0.0002,
+    0.0261
+   ],
+   "official_pct": 6.17,
+   "our_pct": 5.33
+  },
+  "by_operator": {
+   "new_york": {
+    "n": 712070,
+    "days": 2698,
+    "vs_official": [
+     0.1903,
+     0.1764,
+     0.2034
+    ],
+    "vs_lean": [
+     0.0081,
+     -0.0012,
+     0.0172
+    ],
+    "official_pct": 6.09,
+    "our_pct": 4.93
+   },
+   "spp": {
+    "n": 65261,
+    "days": 2724,
+    "vs_official": [
+     0.0026,
+     -0.0128,
+     0.0181
+    ],
+    "vs_lean": [
+     0.0684,
+     0.0468,
+     0.0902
+    ],
+    "official_pct": 3.03,
+    "our_pct": 3.02
+   }
+  },
+  "units": {
+   "NY Capital": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0738,
+     0.0515,
+     0.0953
+    ],
+    "vs_lean": [
+     0.0144,
+     -0.0024,
+     0.0312
+    ],
+    "official_pct": 5.46,
+    "our_pct": 5.06
+   },
+   "NY Central": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.2097,
+     0.1871,
+     0.2314
+    ],
+    "vs_lean": [
+     0.0087,
+     -0.0031,
+     0.0212
+    ],
+    "official_pct": 5.59,
+    "our_pct": 4.41
+   },
+   "NY Dunwoodie": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0912,
+     0.0691,
+     0.1134
+    ],
+    "vs_lean": [
+     0.0161,
+     -0.0048,
+     0.0361
+    ],
+    "official_pct": 5.66,
+    "our_pct": 5.14
+   },
+   "NY Genesee": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1093,
+     0.0882,
+     0.1301
+    ],
+    "vs_lean": [
+     0.0081,
+     -0.0062,
+     0.0233
+    ],
+    "official_pct": 5.09,
+    "our_pct": 4.53
+   },
+   "NY Hudson Valley": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1552,
+     0.1339,
+     0.1756
+    ],
+    "vs_lean": [
+     0.009,
+     -0.0056,
+     0.023
+    ],
+    "official_pct": 6.81,
+    "our_pct": 5.75
+   },
+   "NY Long Island": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0185,
+     0.0068,
+     0.03
+    ],
+    "vs_lean": [
+     0.0349,
+     0.0173,
+     0.0523
+    ],
+    "official_pct": 5.38,
+    "our_pct": 5.28
+   },
+   "NY Millwood": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.0726,
+     0.0471,
+     0.0968
+    ],
+    "vs_lean": [
+     0.0019,
+     -0.0186,
+     0.0215
+    ],
+    "official_pct": 7.71,
+    "our_pct": 7.15
+   },
+   "NY Mohawk Valley": {
+    "n": 64730,
+    "days": 2698,
+    "vs_official": [
+     0.5483,
+     0.5244,
+     0.5703
+    ],
+    "vs_lean": [
+     0.008,
+     -0.0067,
+     0.0226
+    ],
+    "official_pct": 12.45,
+    "our_pct": 5.62
+   },
+   "NY North": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1991,
+     0.1694,
+     0.2253
+    ],
+    "vs_lean": [
+     -0.0329,
+     -0.0568,
+     -0.0085
+    ],
+    "official_pct": 4.75,
+    "our_pct": 3.8
+   },
+   "NY West": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     0.1476,
+     0.1171,
+     0.1765
+    ],
+    "vs_lean": [
+     0.0052,
+     -0.0181,
+     0.0282
+    ],
+    "official_pct": 4.58,
+    "our_pct": 3.9
+   },
+   "New York City": {
+    "n": 64734,
+    "days": 2698,
+    "vs_official": [
+     -0.0158,
+     -0.0319,
+     -0.0002
+    ],
+    "vs_lean": [
+     0.0025,
+     -0.0248,
+     0.0293
+    ],
+    "official_pct": 3.57,
+    "our_pct": 3.63
+   },
+   "Southwest Power Pool": {
+    "n": 65261,
+    "days": 2724,
+    "vs_official": [
+     0.0026,
+     -0.0128,
+     0.0181
+    ],
+    "vs_lean": [
+     0.0684,
+     0.0468,
+     0.0902
+    ],
+    "official_pct": 3.03,
+    "our_pct": 3.02
+   }
+  },
+  "better_in": 11,
+  "clearly": 10,
+  "inside": 0.7236,
+  "hardest_days": {
+   "n": 38876,
+   "days": 1038,
+   "vs_official": [
+    0.4176,
+    0.3813,
+    0.4536
+   ],
+   "vs_lean": [
+    0.0075,
+    -0.0124,
+    0.0273
+   ],
+   "official_pct": 19.73,
+   "our_pct": 11.49
+  },
+  "pass": true
+ }
+}

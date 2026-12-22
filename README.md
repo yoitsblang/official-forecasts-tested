@@ -1,0 +1,62 @@
+# Official forecasts, tested
+
+Can the forecasts that institutions publish every day be made better using only public data? We scored <!--n-->52<!--/n--> of them. <!--w-->26<!--/w--> could be beaten, the rest could not or did not count. Everything is here: wins, ties, losses, the mistakes, and the code for a good part of it.
+
+**Who made this.** The tests, code and text were made by **Claude**, an AI model from Anthropic (Opus 5.6 and earlier versions, working in Claude Code), for **Brandon Lang** (`yoitsblang`), who started the project, set its goals and asked for it to be shared. Google's Gemini checked several of the results. **No human expert has reviewed this and none of it is peer reviewed.** We are not connected with NOAA, CDC or any institution named here. Treat it as a lead to test, not as settled fact.
+
+## The short version
+
+| Official forecast | Closer by | Read this first |
+|---|---|---|
+| Tomorrow's electricity demand, 43 US grid operators | 26% | most of it is a standing lean in their number |
+| Tomorrow's demand, 26 European countries | 23% | same; closer in all 26 |
+| Tomorrow's air quality index, US agencies | 24% | almost no gain on heavy smoke days |
+| High water at 147 US tide stations, next day | 18.5% | after removing the official number's lean; worse than official in big hurricanes |
+| The Sun's radio brightness, 1 to 3 days (US Air Force and NOAA) | 10 to 13% | holds in an untouched year |
+| River levels, 116 US rivers, 1 to 3 days | 12% | worse on fast rises |
+| Damaging wind, NOAA Storm Prediction Center | 9.6% | tornadoes and hail did not pass |
+| Tomorrow's wind power, 25 European countries | 9.9% | |
+| Highs and lows, 127 US airports | 8.6% | |
+
+**Not beaten:** Federal Reserve staff, Congressional Budget Office, the IMF (we were worse), crop yields, spring water supply, lake levels, cancer deaths by state, airport traffic, NOAA's 6 to 14 day temperature outlooks. All rows are in [RESULTS.md](RESULTS.md).
+
+## If you only read one thing
+
+[**Newborns' scores reset when the hospital shift changes.**](findings/08-shift-change-scores.md) In US hospitals a perfect Apgar score becomes 31% more common within an hour of 7 am and 15% more common within an hour of 7 pm, then fades until the next team comes on. Low scores fall 15% at 7 am. Long use of a breathing machine, which does not depend on a quick judgement, falls only 4%. Most of the jump looks like the scorer, not the baby. The rules were written down first and then held on births from years we had not opened. At home births, where no shift changes, the jump is not there.
+
+![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
+
+Then:
+- [Which official forecasts can be beaten at all?](findings/05-who-can-be-beaten.md) Forecasts issued every day for many places usually can. Those made once a month or once a year by experts usually cannot, and "correcting" them made most of them worse.
+- [Our mistakes](MISTAKES.md), including two that may matter to others: a blank answer and a harmless looking date gap in the CDC birth files both give away how early a baby came.
+
+## What is here
+
+- `findings/` one page for each subject, in plain words, with real cases and losses
+- `RESULTS.md`, `results/` every score with its range
+- `plans/` the rules, written before the data was looked at
+- `code/` the scripts (Python 3.12, `pip install -r code/requirements.txt`)
+- `live/` **sealed forecasts**, each stored before the event next to the official one, with a SHA-256 fingerprint. A commit's date here is only as good as GitHub's push time, so count only those pushed before the event.
+
+## Run something
+
+```
+pip install -r code/requirements.txt
+cd code
+set AUGUR_DATA=D:\some\folder        (Linux and Mac: export AUGUR_DATA=/some/folder)
+python -m augur.solarflux archive
+python -m augur.solarflux load
+python -m augur.solarflux run
+```
+
+The sun and coast tests run from nothing. The others need downloads first; see [code/README.md](code/README.md). The scripts are working research code: dense, with little hand-holding.
+
+## Not for
+
+Emergencies, medical decisions, flood or storm safety, trading. Follow the official forecast when your safety depends on it. The health pages are statistics about populations, not advice about a person.
+
+## Take it further
+
+Open an issue if you find an error; corrections go into `MISTAKES.md`. Ideas we have not done: use weather models as an input for electricity demand; give river forecasts rainfall so that fast rises are not missed; a hurricane rule that hands back to the official number.
+
+Licence: code MIT, text and result tables CC BY 4.0. See [DATA.md](DATA.md) for the sources' own terms.

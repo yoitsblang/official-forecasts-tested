@@ -1,0 +1,368 @@
+{
+ "1": {
+  "n": 183730,
+  "stations": 147,
+  "miss_ft": {
+   "ours": 0.138,
+   "official": 0.335,
+   "less its lean": 0.169,
+   "less yesterday": 0.177
+  },
+  "closer": {
+   "official": [
+    0.4897,
+    0.4655,
+    0.51
+   ],
+   "less its lean": [
+    0.1849,
+    0.1613,
+    0.2066
+   ],
+   "less yesterday": [
+    0.1949,
+    0.1737,
+    0.2132
+   ]
+  },
+  "within_half_foot": {
+   "ours": 0.9798,
+   "official": 0.7777,
+   "less its lean": 0.9608
+  },
+  "stations closer": {
+   "official": 1.0,
+   "less its lean": 1.0,
+   "less yesterday": 0.966
+  },
+  "pass": true,
+  "water over the minor flood level": {
+   "n": 6079,
+   "miss_ft": {
+    "ours": 0.204,
+    "official": 0.477,
+    "less its lean": 0.237
+   },
+   "seen_coming": {
+    "ours": 0.705,
+    "official": 0.519,
+    "less its lean": 0.697
+   }
+  },
+  "false alarms a thousand days": {
+   "ours": 5.37,
+   "official": 7.48,
+   "less its lean": 10.56
+  },
+  "years": {
+   "2023": 0.759,
+   "2024": 0.5592,
+   "2025": 0.4132,
+   "2026": 0.4211
+  }
+ },
+ "2": {
+  "n": 183555,
+  "stations": 147,
+  "miss_ft": {
+   "ours": 0.159,
+   "official": 0.347,
+   "less its lean": 0.184,
+   "less yesterday": 0.194
+  },
+  "closer": {
+   "official": [
+    0.4379,
+    0.413,
+    0.4589
+   ],
+   "less its lean": [
+    0.1391,
+    0.117,
+    0.1601
+   ],
+   "less yesterday": [
+    0.1624,
+    0.143,
+    0.1793
+   ]
+  },
+  "within_half_foot": {
+   "ours": 0.9686,
+   "official": 0.7708,
+   "less its lean": 0.9517
+  },
+  "stations closer": {
+   "official": 1.0,
+   "less its lean": 0.986,
+   "less yesterday": 0.939
+  },
+  "pass": true,
+  "water over the minor flood level": {
+   "n": 6083,
+   "miss_ft": {
+    "ours": 0.245,
+    "official": 0.5,
+    "less its lean": 0.266
+   },
+   "seen_coming": {
+    "ours": 0.672,
+    "official": 0.503,
+    "less its lean": 0.684
+   }
+  },
+  "false alarms a thousand days": {
+   "ours": 7.01,
+   "official": 8.39,
+   "less its lean": 12.32
+  },
+  "years": {
+   "2023": 0.7309,
+   "2024": 0.5089,
+   "2025": 0.3602,
+   "2026": 0.3621
+  }
+ },
+ "3": {
+  "n": 183383,
+  "stations": 147,
+  "miss_ft": {
+   "ours": 0.181,
+   "official": 0.358,
+   "less its lean": 0.199,
+   "less yesterday": 0.211
+  },
+  "closer": {
+   "official": [
+    0.3861,
+    0.3616,
+    0.4084
+   ],
+   "less its lean": [
+    0.0946,
+    0.0731,
+    0.1125
+   ],
+   "less yesterday": [
+    0.1261,
+    0.1084,
+    0.1411
+   ]
+  },
+  "within_half_foot": {
+   "ours": 0.9539,
+   "official": 0.7619,
+   "less its lean": 0.9395
+  },
+  "stations closer": {
+   "official": 0.993,
+   "less its lean": 0.973,
+   "less yesterday": 0.891
+  },
+  "pass": true,
+  "water over the minor flood level": {
+   "n": 6080,
+   "miss_ft": {
+    "ours": 0.295,
+    "official": 0.526,
+    "less its lean": 0.296
+   },
+   "seen_coming": {
+    "ours": 0.604,
+    "official": 0.492,
+    "less its lean": 0.666
+   }
+  },
+  "false alarms a thousand days": {
+   "ours": 7.62,
+   "official": 8.96,
+   "less its lean": 14.0
+  },
+  "years": {
+   "2023": 0.7091,
+   "2024": 0.4473,
+   "2025": 0.3003,
+   "2026": 0.3205
+  }
+ },
+ "best floods, 2 days ahead": [
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2026-11-02",
+   -1.1,
+   1.16,
+   3.87,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2026-11-01",
+   -1.24,
+   0.98,
+   3.87,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2025-10-07",
+   1.02,
+   3.14,
+   3.66,
+   3.65
+  ],
+  [
+   "Pilots Station East, S.W. Pass, LA",
+   "2026-11-01",
+   1.37,
+   3.42,
+   3.46,
+   2.85
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2024-11-09",
+   1.47,
+   3.47,
+   3.99,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2025-10-04",
+   1.67,
+   3.67,
+   3.86,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2025-10-03",
+   1.28,
+   3.27,
+   3.69,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2026-06-16",
+   1.89,
+   3.87,
+   4.54,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2024-11-15",
+   1.75,
+   3.67,
+   3.67,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2024-11-08",
+   1.83,
+   3.74,
+   3.99,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2024-11-07",
+   1.68,
+   3.59,
+   3.68,
+   3.65
+  ],
+  [
+   "Pilots Station East, S.W. Pass, LA",
+   "2026-10-09",
+   1.41,
+   3.29,
+   3.4,
+   2.85
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2026-10-09",
+   1.82,
+   3.69,
+   3.81,
+   3.65
+  ],
+  [
+   "Texas Point, Sabine Pass, TX",
+   "2024-09-09",
+   1.65,
+   3.51,
+   3.67,
+   3.65
+  ]
+ ],
+ "worst floods, 2 days ahead": [
+  [
+   "Cedar Key, FL",
+   "2024-09-25",
+   12.39,
+   11.32,
+   13.07,
+   5.59
+  ],
+  [
+   "Bay Waveland Yacht Club, MS",
+   "2024-09-10",
+   5.96,
+   4.93,
+   6.24,
+   3.5
+  ],
+  [
+   "Cedar Key, FL",
+   "2024-09-26",
+   9.78,
+   8.76,
+   12.29,
+   5.59
+  ],
+  [
+   "Port Manatee, FL",
+   "2024-09-26",
+   6.26,
+   5.29,
+   6.99,
+   3.9
+  ],
+  [
+   "St. Petersburg, FL",
+   "2024-09-26",
+   7.14,
+   6.17,
+   7.88,
+   3.99
+  ],
+  [
+   "Morgans Point, Barbours Cut, TX",
+   "2024-07-07",
+   5.09,
+   4.13,
+   6.76,
+   3.09
+  ],
+  [
+   "Old Port Tampa, FL",
+   "2024-09-26",
+   7.91,
+   6.96,
+   8.82,
+   4.22
+  ],
+  [
+   "Chesapeake City, MD",
+   "2024-04-11",
+   5.49,
+   6.39,
+   5.37,
+   5.0
+  ]
+ ]
+}

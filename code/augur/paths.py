@@ -1,0 +1,6 @@
+"""Where the downloaded data goes: set AUGUR_DATA, or it is ./data."""
+import os
+from pathlib import Path
+
+DATA = Path(os.environ.get("AUGUR_DATA", "data")).resolve(); DATA.mkdir(parents=True, exist_ok=True)
+[(Path(__file__).resolve().parents[1] / d).mkdir(parents=True, exist_ok=True) for d in ("research/patterns", "ledger")]      # where results and sealed forecasts go

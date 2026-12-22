@@ -1,0 +1,19 @@
+# Where the data comes from
+
+No raw data is stored here. Each script fetches its own from the public source.
+
+| Source | Used for |
+|---|---|
+| NOAA Space Weather Prediction Center, [report archive](https://www.swpc.noaa.gov) | Sun's radio brightness, flares |
+| NOAA [STOFS-2D-Global](https://registry.opendata.aws/noaa-gestofs/) and [CO-OPS](https://tidesandcurrents.noaa.gov) tide gauges | coastal high water |
+| US National Weather Service text products through the [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu) | rivers, temperatures, thunder, gusts, rain |
+| NOAA Storm Prediction Center | wind, hail, tornadoes |
+| EPA AirNow files | air quality |
+| [PUDL](https://catalyst.coop/pudl/) (Catalyst Cooperative, CC BY 4.0), US Energy Information Administration | US electricity |
+| [Open Power System Data](https://open-power-system-data.org), [Energy-Charts](https://www.energy-charts.info) (Fraunhofer ISE) | European electricity |
+| New York ISO, Southwest Power Pool, MISO, ONS (Brazil), AEMO (Australia) | multi-day demand, sun, wind |
+| CDC/NCHS [natality files](https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm), [NHANES](https://www.cdc.gov/nchs/nhanes/) | births, waist rule |
+| CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
+| [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
+
+Check each source's own terms before you reuse its data. CDC files may be used for statistics only; never try to identify anyone.

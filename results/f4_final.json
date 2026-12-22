@@ -1,0 +1,165 @@
+{
+ "people": 166261,
+ "families": 112232,
+ "everything": {
+  "explained": 0.0192,
+  "range95": [
+   0.0179,
+   0.0206
+  ],
+  "miss_years": [
+   9.121,
+   9.024
+  ]
+ },
+ "only father": {
+  "explained": 0.0102,
+  "range95": [
+   0.0092,
+   0.0113
+  ],
+  "miss_years": [
+   9.121,
+   9.066
+  ]
+ },
+ "only mother": {
+  "explained": 0.0052,
+  "range95": [
+   0.0044,
+   0.006
+  ],
+  "miss_years": [
+   9.121,
+   9.093
+  ]
+ },
+ "only grandparents": {
+  "explained": 0.0055,
+  "range95": [
+   0.0047,
+   0.0063
+  ],
+  "miss_years": [
+   9.121,
+   9.091
+  ]
+ },
+ "only brothers and sisters": {
+  "explained": 0.006,
+  "range95": [
+   0.0052,
+   0.0068
+  ],
+  "miss_years": [
+   9.121,
+   9.09
+  ]
+ },
+ "only husband or wife": {
+  "explained": 0.0043,
+  "range95": [
+   0.0037,
+   0.005
+  ],
+  "miss_years": [
+   9.121,
+   9.099
+  ]
+ },
+ "only parents' ages at birth": {
+  "explained": 0.0034,
+  "range95": [
+   0.0027,
+   0.004
+  ],
+  "miss_years": [
+   9.121,
+   9.103
+  ]
+ },
+ "parents": {
+  "both died before 60": {
+   "n": 5266,
+   "extra_years": -1.84,
+   "se": 0.15
+  },
+  "both died at 80 or later or alive past 80": {
+   "n": 1731,
+   "extra_years": 2.71,
+   "se": 0.27
+  },
+  "father died before 60": {
+   "n": 35139,
+   "extra_years": -1.31,
+   "se": 0.06
+  },
+  "father 80 or later": {
+   "n": 22570,
+   "extra_years": 1.57,
+   "se": 0.07
+  },
+  "mother died before 60": {
+   "n": 18844,
+   "extra_years": -0.88,
+   "se": 0.08
+  },
+  "mother 80 or later": {
+   "n": 8248,
+   "extra_years": 1.39,
+   "se": 0.12
+  }
+ },
+ "tenths": [
+  {
+   "said": -2.61,
+   "was": -2.83,
+   "n": 16627
+  },
+  {
+   "said": -1.52,
+   "was": -1.69,
+   "n": 16626
+  },
+  {
+   "said": -0.99,
+   "was": -1.1,
+   "n": 16626
+  },
+  {
+   "said": -0.57,
+   "was": -0.61,
+   "n": 16626
+  },
+  {
+   "said": -0.21,
+   "was": -0.39,
+   "n": 16626
+  },
+  {
+   "said": 0.16,
+   "was": -0.03,
+   "n": 16626
+  },
+  {
+   "said": 0.51,
+   "was": 0.5,
+   "n": 16626
+  },
+  {
+   "said": 0.94,
+   "was": 0.85,
+   "n": 16634
+  },
+  {
+   "said": 1.53,
+   "was": 1.35,
+   "n": 16618
+  },
+  {
+   "said": 2.74,
+   "was": 2.63,
+   "n": 16626
+  }
+ ]
+}
