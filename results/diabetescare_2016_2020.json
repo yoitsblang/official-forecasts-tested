@@ -1,0 +1,702 @@
+{
+ "big": {
+  "groups": 6026,
+  "births": 14321430,
+  "share_used": 0.901,
+  "private, no diabetes %": [
+   12.83,
+   12.751,
+   12.906
+  ],
+  "private, diabetes %": [
+   17.04,
+   16.853,
+   17.266
+  ],
+  "Medicaid, no diabetes %": [
+   11.561,
+   11.466,
+   11.681
+  ],
+  "Medicaid, diabetes %": [
+   17.782,
+   17.593,
+   18.0
+  ],
+  "private: times": [
+   1.328,
+   1.318,
+   1.343
+  ],
+  "Medicaid: times": [
+   1.538,
+   1.519,
+   1.554
+  ],
+  "times against times": [
+   1.158,
+   1.14,
+   1.169
+  ],
+  "private: points": [
+   4.21,
+   4.061,
+   4.407
+  ],
+  "Medicaid: points": [
+   6.22,
+   6.042,
+   6.409
+  ]
+ },
+ "big, crude": {
+  "groups": 12,
+  "births": 15896338,
+  "share_used": 1.0,
+  "private, no diabetes %": [
+   11.331,
+   11.286,
+   18.616
+  ],
+  "private, diabetes %": [
+   15.72,
+   15.581,
+   22.416
+  ],
+  "Medicaid, no diabetes %": [
+   8.28,
+   8.237,
+   15.855
+  ],
+  "Medicaid, diabetes %": [
+   19.092,
+   18.984,
+   25.619
+  ],
+  "private: times": [
+   1.387,
+   1.209,
+   1.407
+  ],
+  "Medicaid: times": [
+   2.306,
+   1.624,
+   2.331
+  ],
+  "times against times": [
+   1.662,
+   1.343,
+   1.675
+  ],
+  "private: points": [
+   4.388,
+   3.886,
+   4.613
+  ],
+  "Medicaid: points": [
+   10.812,
+   9.929,
+   10.972
+  ]
+ },
+ "small": {
+  "groups": 6026,
+  "births": 14321430,
+  "share_used": 0.901,
+  "private, no diabetes %": [
+   7.992,
+   7.962,
+   8.027
+  ],
+  "private, diabetes %": [
+   7.085,
+   7.003,
+   7.194
+  ],
+  "Medicaid, no diabetes %": [
+   9.404,
+   9.343,
+   9.453
+  ],
+  "Medicaid, diabetes %": [
+   7.548,
+   7.438,
+   7.709
+  ],
+  "private: times": [
+   0.887,
+   0.877,
+   0.899
+  ],
+  "Medicaid: times": [
+   0.803,
+   0.79,
+   0.819
+  ],
+  "times against times": [
+   0.905,
+   0.883,
+   0.928
+  ],
+  "private: points": [
+   -0.907,
+   -0.983,
+   -0.812
+  ],
+  "Medicaid: points": [
+   -1.856,
+   -1.986,
+   -1.703
+  ]
+ },
+ "over 4,000 g": {
+  "groups": 6026,
+  "births": 14321430,
+  "share_used": 0.901,
+  "private, no diabetes %": [
+   9.462,
+   9.353,
+   9.583
+  ],
+  "private, diabetes %": [
+   9.98,
+   9.809,
+   10.199
+  ],
+  "Medicaid, no diabetes %": [
+   8.553,
+   8.446,
+   8.683
+  ],
+  "Medicaid, diabetes %": [
+   10.335,
+   10.122,
+   10.537
+  ],
+  "private: times": [
+   1.055,
+   1.042,
+   1.073
+  ],
+  "Medicaid: times": [
+   1.208,
+   1.184,
+   1.226
+  ],
+  "times against times": [
+   1.146,
+   1.125,
+   1.164
+  ],
+  "private: points": [
+   0.518,
+   0.401,
+   0.698
+  ],
+  "Medicaid: points": [
+   1.782,
+   1.572,
+   1.94
+  ]
+ },
+ "normal body mass": {
+  "groups": 1335,
+  "births": 6096698,
+  "share_used": 0.908,
+  "private, no diabetes %": [
+   7.921,
+   7.854,
+   7.986
+  ],
+  "private, diabetes %": [
+   9.428,
+   9.244,
+   9.663
+  ],
+  "Medicaid, no diabetes %": [
+   7.182,
+   7.091,
+   7.3
+  ],
+  "Medicaid, diabetes %": [
+   9.881,
+   9.568,
+   10.255
+  ],
+  "private: times": [
+   1.19,
+   1.169,
+   1.22
+  ],
+  "Medicaid: times": [
+   1.376,
+   1.323,
+   1.42
+  ],
+  "times against times": [
+   1.156,
+   1.103,
+   1.2
+  ],
+  "private: points": [
+   1.506,
+   1.343,
+   1.735
+  ],
+  "Medicaid: points": [
+   2.698,
+   2.339,
+   3.018
+  ]
+ },
+ "body mass 30 and over": {
+  "groups": 2995,
+  "births": 4051955,
+  "share_used": 0.908,
+  "private, no diabetes %": [
+   16.214,
+   16.099,
+   16.327
+  ],
+  "private, diabetes %": [
+   22.536,
+   22.251,
+   22.838
+  ],
+  "Medicaid, no diabetes %": [
+   14.692,
+   14.575,
+   14.86
+  ],
+  "Medicaid, diabetes %": [
+   23.622,
+   23.328,
+   23.993
+  ],
+  "private: times": [
+   1.39,
+   1.372,
+   1.406
+  ],
+  "Medicaid: times": [
+   1.608,
+   1.584,
+   1.629
+  ],
+  "times against times": [
+   1.157,
+   1.134,
+   1.176
+  ],
+  "private: points": [
+   6.322,
+   6.028,
+   6.613
+  ],
+  "Medicaid: points": [
+   8.929,
+   8.636,
+   9.25
+  ]
+ },
+ "white": {
+  "groups": 1539,
+  "births": 8257449,
+  "share_used": 0.979,
+  "private, no diabetes %": [
+   15.261,
+   15.174,
+   15.376
+  ],
+  "private, diabetes %": [
+   18.333,
+   18.08,
+   18.564
+  ],
+  "Medicaid, no diabetes %": [
+   13.525,
+   13.397,
+   13.711
+  ],
+  "Medicaid, diabetes %": [
+   18.981,
+   18.736,
+   19.195
+  ],
+  "private: times": [
+   1.201,
+   1.189,
+   1.212
+  ],
+  "Medicaid: times": [
+   1.403,
+   1.379,
+   1.424
+  ],
+  "times against times": [
+   1.168,
+   1.145,
+   1.187
+  ],
+  "private: points": [
+   3.072,
+   2.877,
+   3.24
+  ],
+  "Medicaid: points": [
+   5.456,
+   5.146,
+   5.721
+  ]
+ },
+ "Black": {
+  "groups": 952,
+  "births": 2015274,
+  "share_used": 0.872,
+  "private, no diabetes %": [
+   8.31,
+   8.228,
+   8.399
+  ],
+  "private, diabetes %": [
+   17.635,
+   17.057,
+   18.205
+  ],
+  "Medicaid, no diabetes %": [
+   7.406,
+   7.338,
+   7.514
+  ],
+  "Medicaid, diabetes %": [
+   17.822,
+   17.502,
+   18.18
+  ],
+  "private: times": [
+   2.122,
+   2.044,
+   2.197
+  ],
+  "Medicaid: times": [
+   2.406,
+   2.366,
+   2.444
+  ],
+  "times against times": [
+   1.134,
+   1.091,
+   1.175
+  ],
+  "private: points": [
+   9.324,
+   8.711,
+   9.913
+  ],
+  "Medicaid: points": [
+   10.416,
+   10.125,
+   10.726
+  ]
+ },
+ "Asian": {
+  "groups": 670,
+  "births": 912508,
+  "share_used": 0.903,
+  "private, no diabetes %": [
+   6.541,
+   6.476,
+   6.617
+  ],
+  "private, diabetes %": [
+   7.352,
+   7.158,
+   7.59
+  ],
+  "Medicaid, no diabetes %": [
+   6.476,
+   6.293,
+   6.706
+  ],
+  "Medicaid, diabetes %": [
+   7.995,
+   7.642,
+   8.454
+  ],
+  "private: times": [
+   1.124,
+   1.097,
+   1.156
+  ],
+  "Medicaid: times": [
+   1.234,
+   1.167,
+   1.317
+  ],
+  "times against times": [
+   1.098,
+   1.042,
+   1.175
+  ],
+  "private: points": [
+   0.811,
+   0.641,
+   1.025
+  ],
+  "Medicaid: points": [
+   1.518,
+   1.11,
+   2.026
+  ]
+ },
+ "Mexican": {
+  "groups": 934,
+  "births": 1867940,
+  "share_used": 0.902,
+  "private, no diabetes %": [
+   13.37,
+   13.242,
+   13.527
+  ],
+  "private, diabetes %": [
+   18.81,
+   18.359,
+   19.31
+  ],
+  "Medicaid, no diabetes %": [
+   12.486,
+   12.373,
+   12.596
+  ],
+  "Medicaid, diabetes %": [
+   20.528,
+   20.176,
+   21.024
+  ],
+  "private: times": [
+   1.407,
+   1.376,
+   1.457
+  ],
+  "Medicaid: times": [
+   1.644,
+   1.619,
+   1.676
+  ],
+  "times against times": [
+   1.169,
+   1.122,
+   1.195
+  ],
+  "private: points": [
+   5.439,
+   5.026,
+   6.061
+  ],
+  "Medicaid: points": [
+   8.042,
+   7.717,
+   8.483
+  ]
+ },
+ "born in US": {
+  "groups": 3452,
+  "births": 11482068,
+  "share_used": 0.914,
+  "private, no diabetes %": [
+   13.861,
+   13.782,
+   13.961
+  ],
+  "private, diabetes %": [
+   18.397,
+   18.227,
+   18.608
+  ],
+  "Medicaid, no diabetes %": [
+   12.288,
+   12.195,
+   12.424
+  ],
+  "Medicaid, diabetes %": [
+   19.259,
+   19.067,
+   19.461
+  ],
+  "private: times": [
+   1.327,
+   1.318,
+   1.339
+  ],
+  "Medicaid: times": [
+   1.567,
+   1.547,
+   1.583
+  ],
+  "times against times": [
+   1.181,
+   1.161,
+   1.193
+  ],
+  "private: points": [
+   4.536,
+   4.407,
+   4.716
+  ],
+  "Medicaid: points": [
+   6.971,
+   6.724,
+   7.141
+  ]
+ },
+ "born abroad": {
+  "groups": 2574,
+  "births": 2839362,
+  "share_used": 0.852,
+  "private, no diabetes %": [
+   10.374,
+   10.27,
+   10.459
+  ],
+  "private, diabetes %": [
+   13.81,
+   13.509,
+   14.115
+  ],
+  "Medicaid, no diabetes %": [
+   9.831,
+   9.696,
+   9.988
+  ],
+  "Medicaid, diabetes %": [
+   14.265,
+   13.979,
+   14.686
+  ],
+  "private: times": [
+   1.331,
+   1.3,
+   1.355
+  ],
+  "Medicaid: times": [
+   1.451,
+   1.419,
+   1.49
+  ],
+  "times against times": [
+   1.09,
+   1.063,
+   1.12
+  ],
+  "private: points": [
+   3.436,
+   3.125,
+   3.693
+  ],
+  "Medicaid: points": [
+   4.434,
+   4.134,
+   4.834
+  ]
+ },
+ "college degree": {
+  "groups": 1583,
+  "births": 4864930,
+  "share_used": 0.913,
+  "private, no diabetes %": [
+   12.738,
+   12.645,
+   12.831
+  ],
+  "private, diabetes %": [
+   13.743,
+   13.522,
+   13.935
+  ],
+  "Medicaid, no diabetes %": [
+   11.756,
+   11.582,
+   11.993
+  ],
+  "Medicaid, diabetes %": [
+   14.55,
+   14.15,
+   15.013
+  ],
+  "private: times": [
+   1.079,
+   1.065,
+   1.094
+  ],
+  "Medicaid: times": [
+   1.238,
+   1.203,
+   1.268
+  ],
+  "times against times": [
+   1.147,
+   1.113,
+   1.184
+  ],
+  "private: points": [
+   1.005,
+   0.824,
+   1.198
+  ],
+  "Medicaid: points": [
+   2.794,
+   2.393,
+   3.149
+  ]
+ },
+ "high school or less": {
+  "groups": 2527,
+  "births": 5104121,
+  "share_used": 0.849,
+  "private, no diabetes %": [
+   12.258,
+   12.152,
+   12.341
+  ],
+  "private, diabetes %": [
+   18.561,
+   18.341,
+   19.04
+  ],
+  "Medicaid, no diabetes %": [
+   10.967,
+   10.899,
+   11.047
+  ],
+  "Medicaid, diabetes %": [
+   19.116,
+   18.916,
+   19.405
+  ],
+  "private: times": [
+   1.514,
+   1.496,
+   1.551
+  ],
+  "Medicaid: times": [
+   1.743,
+   1.729,
+   1.765
+  ],
+  "times against times": [
+   1.151,
+   1.124,
+   1.167
+  ],
+  "private: points": [
+   6.303,
+   6.093,
+   6.765
+  ],
+  "Medicaid: points": [
+   8.149,
+   7.981,
+   8.388
+  ]
+ }
+}

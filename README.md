@@ -28,6 +28,8 @@ Can the forecasts that institutions publish every day be made better using only 
 
 Then:
 - [Which babies die after their first four weeks?](findings/10-deaths-after-four-weeks.md) Flagging the same number of babies, the usual sign (small or early) finds 40% of these deaths, a card of eleven yes or no questions 49%, our model 59%. Scored on 14 million births it had not seen.
+- [Diabetes in pregnancy harms some far more than others.](findings/11-diabetes-and-schooling.md) With a master's degree and private insurance it hardly changes the odds of a big baby; without a high school diploma and on Medicaid it nearly doubles them. Tested once on 15 million newer births.
+- [Every pair of facts on the birth certificate](findings/12-pairs-of-facts.md): 122,083 combinations searched, 31 written down, 31 held on newer births. Most are known; the zeros are there too.
 - [Which official forecasts can be beaten at all?](findings/05-who-can-be-beaten.md) Forecasts issued every day for many places usually can. Those made once a month or once a year by experts usually cannot, and "correcting" them made most of them worse.
 - [Our mistakes](MISTAKES.md), including two that may matter to others: a blank answer and a harmless looking date gap in the CDC birth files both give away how early a baby came.
 
