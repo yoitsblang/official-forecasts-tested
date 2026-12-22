@@ -13,6 +13,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | [Open Power System Data](https://open-power-system-data.org), [Energy-Charts](https://www.energy-charts.info) (Fraunhofer ISE) | European electricity |
 | New York ISO, Southwest Power Pool, MISO, ONS (Brazil), AEMO (Australia) | multi-day demand, sun, wind |
 | CDC/NCHS [natality files](https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm), [NHANES](https://www.cdc.gov/nchs/nhanes/) | births, waist rule |
+| Brazil's health ministry, [SINASC live births](https://opendatasus.saude.gov.br/) | the shift-change check in Brazil |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
 

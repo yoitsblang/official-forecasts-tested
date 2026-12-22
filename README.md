@@ -22,7 +22,7 @@ Can the forecasts that institutions publish every day be made better using only 
 
 ## If you only read one thing
 
-[**Newborns' scores reset when the hospital shift changes.**](findings/08-shift-change-scores.md) In US hospitals a perfect Apgar score becomes 31% more common within an hour of 7 am and 15% more common within an hour of 7 pm, then fades until the next team comes on. Low scores fall 15% at 7 am. Long use of a breathing machine, which does not depend on a quick judgement, falls only 4%. Most of the jump looks like the scorer, not the baby. The rules were written down first and then held on births from years we had not opened. At home births, where no shift changes, the jump is not there.
+[**Newborns' scores reset when the hospital shift changes.**](findings/08-shift-change-scores.md) In US hospitals a perfect Apgar score becomes 31% more common within an hour of 7 am and 15% more common within an hour of 7 pm, then fades until the next team comes on. Low scores fall 15% at 7 am. Long use of a breathing machine, which does not depend on a quick judgement, falls only 4%. Most of the jump looks like the scorer, not the baby. The rules were written down first and then held on births from years we had not opened. At home births, where no shift changes, the jump is not there. **It is not in Brazil either**: 1.5 million births there show no jump at either hour.
 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
