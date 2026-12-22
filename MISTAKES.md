@@ -13,3 +13,6 @@ Kept because they are the most reusable part. Each one first looked like a disco
 9. **An easy win that was a lean.** Much of what looks like skill against official numbers is a constant offset. We now always print the score against the official number with its last 28 days' lean removed.
 
 The pattern: the larger and quicker the win, the more likely it is one of these.
+
+## "We found no earlier report", after too short a search (2026-12-22)
+The page on diabetes in pregnancy and schooling went up with that sentence. A longer search the same day found a Swedish study of 938,798 pregnancies with the same pattern, three months older than ours. New rule: nothing is added here as a finding until a proper search, with several phrasings and the nearest papers opened, comes back empty.
