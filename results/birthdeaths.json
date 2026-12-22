@@ -1,0 +1,30 @@
+{
+ "seven": {
+  "births": [
+   534019,
+   564753
+  ],
+  "deaths": [
+   2635,
+   2677
+  ],
+  "promise": [
+   -1.64,
+   -2.68,
+   -0.6
+  ],
+  "actual": [
+   -2.09,
+   -5.97,
+   2.32
+  ],
+  "broken": [
+   -0.45,
+   -4.13,
+   3.59
+  ]
+ },
+ "D1": false,
+ "D2": false,
+ "verdict": "nothing: the promise is under 3%"
+}

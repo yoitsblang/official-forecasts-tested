@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [Which babies die after their first four weeks?](findings/10-deaths-after-four-weeks.md) Flagging the same number of babies, the usual sign (small or early) finds 40% of these deaths, a card of eleven yes or no questions 49%, our model 59%. Scored on 14 million births it had not seen.
 - [Which official forecasts can be beaten at all?](findings/05-who-can-be-beaten.md) Forecasts issued every day for many places usually can. Those made once a month or once a year by experts usually cannot, and "correcting" them made most of them worse.
 - [Our mistakes](MISTAKES.md), including two that may matter to others: a blank answer and a harmless looking date gap in the CDC birth files both give away how early a baby came.
 

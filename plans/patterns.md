@@ -129,3 +129,30 @@ Discovery and confirmation halves are split by family (a hash of the father's or
 **H10 result, one look (15:45 UTC; 1,490,643 births, 4,630 hospitals): NOT IN BRAZIL.** Tens 46.3% of babies; at 7:00 -0.8% (-2.2 to 0.8), at 19:00 +1.6% (0.0 to 3.2); the two largest moves are at 11:00 and 0:00. R1, R2 and R3 all fail (day -6.5%, but night +6.6%).
 
 After the verdict, not part of it: inside each hospital -0.7 points at 7:00 (-1.2 to -0.1) and +0.8 at 19:00 (0.2 to 1.4), small and opposite; one-minute scores the same; low scores nothing; caesareans +3.1 points at 7:00, which is a jump in planned ones. At 7:00 14 of 434 hospitals move by more than 3 standard errors (10 down, 4 up), more than at any other hour: a few hospitals may have it, in both directions. A guess to test, not a result.
+
+## H11. The scorer or the baby? Ask the death records (registered 2026-12-22 15:48 UTC; the linked files are on disk, only their names, sizes and layout guide seen; no death counted by hour or by score)
+- **Idea:** at 7:00 low scores fall by 15%. If the babies really are better off, deaths must fall by what the better scores promise. If only the scoring changes, deaths stay as they were, and babies WITH THE SAME SCORE die more often just after 7:00 than just before.
+- **Data:** CDC linked birth and infant death files, births of 2016 to 2024 (the cohort files with a sequence number: a number means that the baby died before its first birthday). Same births as H7 and H8: hospital, one baby, birth canal, not induced, valid hour and score. Hours: 7:15 to 8:14 against 5:45 to 6:44.
+- **Expected deaths:** E1 from weeks and weight at birth only; E2 from weeks, weight and the five-minute score. Both fitted on the births of all other hours.
+- **Three numbers, after against before:** promise = E2 against E1 (what the scores say changed); actual = deaths against E1; broken promise = deaths against E2. Ranges by resampling the 108 months, 1,000 times.
+- **Rules:** D1, broken promise above zero and its range excludes zero. D2, the range of the actual change includes zero and the actual change is nearer to zero than to the promise. **"The scorer"** if D1 and D2. **"The baby"** if the actual change is below zero, its range excludes zero, and D1 fails. Otherwise "cannot tell". If the promise is smaller than 3%, the test says nothing.
+- **Honest guess before the look:** about 2,000 deaths in each hour, so the ranges will be about 6 points to each side; 40% scorer, 10% baby, 50% cannot tell.
+- After the verdict, not part of it: induced births, term births, deaths in the first 28 days, and the same three numbers at the other 23 hours.
+
+**H11 result, one look (15:53 UTC; 13,906,373 births, 66,286 deaths): the test says NOTHING, as its own rule puts it.** The better scores at 7:00 promise only 1.6% fewer deaths (0.6 to 2.7), because the low scores that vanish are mild ones in babies of normal weight. Actual change -2.1% (-6.0 to 2.3); with the same score, weight and weeks -0.4% (-4.1 to 3.6). Neither scorer nor baby is shown. A fault was repaired between two runs (E1 was fitted too loosely for the smallest babies: promise -1.2 and actual -1.6 before); the third number and the verdict did not change. None of the after-checks were run.
+
+## H12. Deaths after the first four weeks (registered 2026-12-22 15:56 UTC, before any age or cause of death was read; amends the third line of H2)
+- **Change to H2 and why:** H2 said "death in the first year". Deaths in the first hours change how the certificate itself is filled in (we were caught twice this morning by such blanks). So the forecast is for babies alive at 28 days who die before their first birthday. By then the paper is done. Not used: the box "infant alive when this was written", hour, day and month, race and ethnicity.
+- **Data:** one-baby births to US residents with weight and weeks written down. Learn: births of 2016 to 2020. Score: births of 2021 to 2024, opened once. Deaths from the linked files, age from the death section.
+- **The usual sign:** under 2,500 g or before 37 weeks. Everyone else flags the same number of babies.
+- **Rivals:** weight and weeks used smoothly (death rate of each cell in the learning years); all facts simply added up; ours (all facts, free to combine).
+- **Rules:** P1, ours finds more of the deaths than the usual sign, range of the difference above zero, in all four years. P2, also more than weight and weeks used smoothly. PASS if both. P3 (reported): more than the facts added up; if not, the simple sum is the finding, not our model.
+- **Leak check, printed and read before the result:** every level of every fact with a death rate over ten times the average.
+- **Also reported:** babies of normal weight born on time (the usual sign says nothing about them), and sudden unexpected deaths (R95, R99, W75), the ones that safe sleep advice is for.
+- **Honest guess:** the usual sign finds 35 to 40% of these deaths, ours about half. Most will still be missed, and nearly all flagged babies live. Population statistics; not a tool to judge a parent or a baby.
+
+**H12 note (16:01 UTC, before the run):** in the 2017 file only 12% of the deaths carry a number that leads to an age, so 2017 is left out of the learning years (2016, 2018, 2019, 2020 stay). All other years: 100%.
+
+**H12 result, one look (16:09 UTC; 14,037,110 births of 2021 to 2024, 25,933 deaths from day 28 to the first birthday; 1,544,652 flagged by each): PASS, P1, P2 and P3.** Usual sign 10,467 (40.4%), weight and weeks smooth 10,534, facts added up 14,717 (56.8%), ours 15,263 (58.9%): 4,796 more than the usual sign (4,630 to 4,963), better in all four years. Sudden unexpected deaths 25.8% against 45.3%. Normal weight and on time: 15,466 deaths, the top tenth has 47.6% of them (5.9 against 0.14 per 1,000 in the lowest tenth). The leak check listed only real illness.
+
+After the verdict: without the boxes about the hospital stay 56.1%, without social facts 55.2%, complete records 57.2% against 38.9%; a card of eleven yes or no facts 48.6%.

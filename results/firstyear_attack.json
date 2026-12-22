@@ -1,0 +1,364 @@
+{
+ "everything": {
+  "facts": 60,
+  "found": 0.5847,
+  "usual_sign": 0.4036
+ },
+ "share of the gain": {
+  "weight": 0.245,
+  "box nicu": 0.161,
+  "score": 0.07,
+  "box vent6": 0.048,
+  "box itran": 0.041,
+  "weeks": 0.035,
+  "visits": 0.033,
+  "months since last": 0.03,
+  "box heart": 0.028,
+  "mother school": 0.028,
+  "smoking": 0.027,
+  "married": 0.021,
+  "exact father age": 0.02,
+  "father school": 0.02,
+  "born in US": 0.018,
+  "payer": 0.017,
+  "box chrom": 0.015,
+  "smoking late": 0.014
+ },
+ "complete records": {
+  "babies": 11341918,
+  "share": 0.808,
+  "found": 0.5717,
+  "usual_sign": 0.3891
+ },
+ "without the boxes about the hospital stay": {
+  "facts": 51,
+  "found": 0.5608,
+  "usual_sign": 0.4036
+ },
+ "without social facts": {
+  "facts": 45,
+  "found": 0.5519,
+  "usual_sign": 0.4036
+ },
+ "only weight, weeks, score, defects and the stay": {
+  "facts": 22,
+  "found": 0.4863,
+  "usual_sign": 0.4036
+ },
+ "card": {
+  "points": {
+   "under 1,500 g or before 32 weeks": 5,
+   "under 2,500 g or before 37 weeks": 4,
+   "a birth defect ticked": 9,
+   "smoked in pregnancy": 3,
+   "mother under 25": 1,
+   "third child or later": 1,
+   "next pregnancy within 18 months": 1,
+   "not breastfed when leaving hospital": 1,
+   "school: high school or less": 1,
+   "not married": 1,
+   "no checkup in the first three months": 1
+  },
+  "times": {
+   "under 1,500 g or before 32 weeks": 5.07,
+   "under 2,500 g or before 37 weeks": 2.96,
+   "a birth defect ticked": 13.85,
+   "smoked in pregnancy": 2.12,
+   "mother under 25": 1.47,
+   "third child or later": 1.4,
+   "next pregnancy within 18 months": 1.46,
+   "not breastfed when leaving hospital": 1.34,
+   "school: high school or less": 1.2,
+   "not married": 1.51,
+   "no checkup in the first three months": 1.35
+  },
+  "found": 0.4858,
+  "found_exact_weights": 0.4917,
+  "table": [
+   [
+    0,
+    3013873,
+    951,
+    0.32
+   ],
+   [
+    1,
+    3129733,
+    1777,
+    0.57
+   ],
+   [
+    2,
+    2556280,
+    2436,
+    0.95
+   ],
+   [
+    3,
+    1907720,
+    3287,
+    1.72
+   ],
+   [
+    4,
+    1356318,
+    3129,
+    2.31
+   ],
+   [
+    5,
+    717246,
+    2357,
+    3.29
+   ],
+   [
+    6,
+    461905,
+    1938,
+    4.2
+   ],
+   [
+    7,
+    333005,
+    1738,
+    5.22
+   ],
+   [
+    8,
+    192756,
+    1312,
+    6.81
+   ],
+   [
+    9,
+    116862,
+    951,
+    8.14
+   ],
+   [
+    10,
+    74559,
+    803,
+    10.77
+   ],
+   [
+    11,
+    55650,
+    750,
+    13.48
+   ],
+   [
+    12,
+    46120,
+    920,
+    19.95
+   ],
+   [
+    13,
+    31215,
+    926,
+    29.67
+   ],
+   [
+    14,
+    18923,
+    801,
+    42.33
+   ],
+   [
+    15,
+    13678,
+    711,
+    51.98
+   ],
+   [
+    16,
+    9550,
+    528,
+    55.29
+   ],
+   [
+    17,
+    4267,
+    267,
+    62.57
+   ],
+   [
+    18,
+    1810,
+    121,
+    66.85
+   ],
+   [
+    19,
+    798,
+    42,
+    52.66
+   ],
+   [
+    20,
+    489,
+    56,
+    114.44
+   ],
+   [
+    21,
+    392,
+    59,
+    150.38
+   ],
+   [
+    22,
+    189,
+    33,
+    175.01
+   ],
+   [
+    23,
+    85,
+    18,
+    212.6
+   ],
+   [
+    24,
+    92,
+    14,
+    152.54
+   ],
+   [
+    25,
+    40,
+    7,
+    173.55
+   ],
+   [
+    26,
+    12,
+    1,
+    82.57
+   ]
+  ]
+ },
+ "card, normal weight and on time": [
+  [
+   0,
+   3013873,
+   951,
+   0.32
+  ],
+  [
+   1,
+   3129733,
+   1777,
+   0.57
+  ],
+  [
+   2,
+   2556280,
+   2436,
+   0.95
+  ],
+  [
+   3,
+   1907720,
+   3287,
+   1.72
+  ],
+  [
+   4,
+   1089508,
+   2786,
+   2.56
+  ],
+  [
+   5,
+   426810,
+   1632,
+   3.82
+  ],
+  [
+   6,
+   188070,
+   948,
+   5.04
+  ],
+  [
+   7,
+   98657,
+   568,
+   5.76
+  ],
+  [
+   8,
+   42880,
+   280,
+   6.53
+  ],
+  [
+   9,
+   20008,
+   152,
+   7.6
+  ],
+  [
+   10,
+   9458,
+   147,
+   15.54
+  ],
+  [
+   11,
+   6421,
+   143,
+   22.27
+  ],
+  [
+   12,
+   4766,
+   133,
+   27.9
+  ],
+  [
+   13,
+   3442,
+   120,
+   34.86
+  ],
+  [
+   14,
+   1418,
+   51,
+   35.97
+  ],
+  [
+   15,
+   569,
+   25,
+   43.9
+  ],
+  [
+   16,
+   390,
+   23,
+   59.02
+  ],
+  [
+   17,
+   184,
+   6,
+   32.65
+  ],
+  [
+   18,
+   101,
+   1,
+   9.9
+  ],
+  [
+   19,
+   33,
+   0,
+   0.0
+  ]
+ ]
+}
