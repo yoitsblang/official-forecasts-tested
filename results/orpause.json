@@ -1,0 +1,540 @@
+{
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "births": 5444455,
+ "hospitals": 7142,
+ "social security (IMSS)": {
+  "births": 1175621,
+  "hospitals": 311,
+  "caesareans_left": {
+   "morning": [
+    0.311,
+    0.276,
+    0.35
+   ],
+   "afternoon": [
+    0.251,
+    0.229,
+    0.277
+   ],
+   "evening": [
+    0.177,
+    0.161,
+    0.194
+   ]
+  },
+  "natural_births_left": {
+   "morning": [
+    1.032,
+    0.993,
+    1.071
+   ],
+   "afternoon": [
+    0.936,
+    0.913,
+    0.96
+   ],
+   "evening": [
+    0.873,
+    0.847,
+    0.902
+   ]
+  },
+  "triage_morning": {
+   "all_left": [
+    0.311,
+    0.276,
+    0.35
+   ],
+   "in_trouble_left": [
+    0.701,
+    0.568,
+    0.907
+   ],
+   "ratio": [
+    2.254,
+    1.794,
+    3.005
+   ],
+   "counts": [
+    3282,
+    10559,
+    110,
+    157
+   ]
+  },
+  "triage_all": {
+   "all_left": [
+    0.226,
+    0.21,
+    0.243
+   ],
+   "in_trouble_left": [
+    0.409,
+    0.368,
+    0.458
+   ],
+   "ratio": [
+    1.815,
+    1.591,
+    2.081
+   ],
+   "counts": [
+    18221,
+    80745,
+    398,
+    972
+   ]
+  }
+ },
+ "health ministry (SSA)": {
+  "births": 1743102,
+  "hospitals": 2094,
+  "caesareans_left": {
+   "morning": [
+    0.552,
+    0.514,
+    0.593
+   ],
+   "afternoon": [
+    0.496,
+    0.462,
+    0.527
+   ],
+   "evening": [
+    0.343,
+    0.314,
+    0.372
+   ]
+  },
+  "natural_births_left": {
+   "morning": [
+    1.065,
+    1.045,
+    1.087
+   ],
+   "afternoon": [
+    0.904,
+    0.888,
+    0.921
+   ],
+   "evening": [
+    0.987,
+    0.967,
+    1.01
+   ]
+  },
+  "triage_morning": {
+   "all_left": [
+    0.552,
+    0.514,
+    0.593
+   ],
+   "in_trouble_left": [
+    1.073,
+    0.812,
+    1.381
+   ],
+   "ratio": [
+    1.945,
+    1.499,
+    2.517
+   ],
+   "counts": [
+    5541,
+    10044,
+    147,
+    137
+   ]
+  },
+  "triage_all": {
+   "all_left": [
+    0.442,
+    0.416,
+    0.466
+   ],
+   "in_trouble_left": [
+    0.555,
+    0.501,
+    0.609
+   ],
+   "ratio": [
+    1.254,
+    1.128,
+    1.383
+   ],
+   "counts": [
+    41478,
+    93747,
+    634,
+    1143
+   ]
+  }
+ },
+ "IMSS-Bienestar": {
+  "births": 281245,
+  "hospitals": 288,
+  "caesareans_left": {
+   "morning": [
+    1.035,
+    0.94,
+    1.163
+   ],
+   "afternoon": [
+    0.831,
+    0.772,
+    0.892
+   ],
+   "evening": [
+    1.11,
+    0.996,
+    1.237
+   ]
+  },
+  "natural_births_left": {
+   "morning": [
+    1.054,
+    1.01,
+    1.102
+   ],
+   "afternoon": [
+    0.898,
+    0.842,
+    0.944
+   ],
+   "evening": [
+    0.987,
+    0.953,
+    1.022
+   ]
+  },
+  "triage_morning": {
+   "all_left": [
+    1.035,
+    0.94,
+    1.163
+   ],
+   "in_trouble_left": [
+    1.529,
+    0.933,
+    2.616
+   ],
+   "ratio": [
+    1.478,
+    0.883,
+    2.478
+   ],
+   "counts": [
+    1371,
+    1325,
+    26,
+    17
+   ]
+  },
+  "triage_all": {
+   "all_left": [
+    0.956,
+    0.896,
+    1.017
+   ],
+   "in_trouble_left": [
+    1.116,
+    0.882,
+    1.402
+   ],
+   "ratio": [
+    1.168,
+    0.93,
+    1.469
+   ],
+   "counts": [
+    12096,
+    12654,
+    125,
+    112
+   ]
+  }
+ },
+ "private": {
+  "births": 1455298,
+  "hospitals": 2949,
+  "caesareans_left": {
+   "morning": [
+    6.185,
+    5.771,
+    6.661
+   ],
+   "afternoon": [
+    0.972,
+    0.916,
+    1.029
+   ],
+   "evening": [
+    1.135,
+    1.078,
+    1.197
+   ]
+  },
+  "natural_births_left": {
+   "morning": [
+    1.213,
+    1.163,
+    1.265
+   ],
+   "afternoon": [
+    1.041,
+    1.01,
+    1.073
+   ],
+   "evening": [
+    1.018,
+    0.985,
+    1.049
+   ]
+  },
+  "triage_morning": {
+   "all_left": [
+    6.185,
+    5.771,
+    6.661
+   ],
+   "in_trouble_left": [
+    3.886,
+    3.0,
+    5.242
+   ],
+   "ratio": [
+    0.628,
+    0.49,
+    0.838
+   ],
+   "counts": [
+    93349,
+    15093,
+    342,
+    88
+   ]
+  },
+  "triage_all": {
+   "all_left": [
+    1.666,
+    1.583,
+    1.756
+   ],
+   "in_trouble_left": [
+    1.494,
+    1.328,
+    1.671
+   ],
+   "ratio": [
+    0.897,
+    0.799,
+    1.006
+   ],
+   "counts": [
+    204435,
+    122715,
+    907,
+    607
+   ]
+  }
+ },
+ "P1 by year": {
+  "2022": {
+   "morning": 0.332,
+   "afternoon": 0.265,
+   "evening": 0.186
+  },
+  "2023": {
+   "morning": 0.305,
+   "afternoon": 0.255,
+   "evening": 0.175
+  },
+  "2024": {
+   "morning": 0.297,
+   "afternoon": 0.245,
+   "evening": 0.167
+  },
+  "2025": {
+   "morning": 0.309,
+   "afternoon": 0.238,
+   "evening": 0.182
+  }
+ },
+ "P2 natural births, score under 7, systems that stop": {
+  "ratio": [
+   1.011,
+   0.957,
+   1.07
+  ],
+  "births_pause": 399983,
+  "births_beside": 417436,
+  "trouble_pause": 3055,
+  "trouble_beside": 3176,
+  "per_thousand": [
+   7.64,
+   7.61
+  ]
+ },
+ "P2 the same, systems that do not stop": {
+  "ratio": [
+   0.969,
+   0.883,
+   1.09
+  ],
+  "births_pause": 94199,
+  "births_beside": 93184,
+  "trouble_pause": 814,
+  "trouble_beside": 855,
+  "per_thousand": [
+   8.64,
+   9.18
+  ]
+ },
+ "P3 natural births, died within 7 days, systems that stop": {
+  "ratio": [
+   0.89,
+   0.801,
+   0.991
+  ],
+  "births_pause": 399983,
+  "births_beside": 417436,
+  "trouble_pause": 620,
+  "trouble_beside": 728,
+  "per_thousand": [
+   1.55,
+   1.74
+  ]
+ },
+ "natural births, score under 4": {
+  "ratio": [
+   1.01,
+   0.926,
+   1.081
+  ],
+  "births_pause": 399983,
+  "births_beside": 417436,
+  "trouble_pause": 1403,
+  "trouble_beside": 1473,
+  "per_thousand": [
+   3.51,
+   3.53
+  ]
+ },
+ "natural births, score under 9": {
+  "ratio": [
+   0.996,
+   0.982,
+   1.009
+  ],
+  "births_pause": 399983,
+  "births_beside": 417436,
+  "trouble_pause": 39246,
+  "trouble_beside": 40907,
+  "per_thousand": [
+   98.12,
+   98.0
+  ]
+ },
+ "natural births at term, score under 7": {
+  "ratio": [
+   1.025,
+   0.958,
+   1.092
+  ],
+  "births_pause": 376891,
+  "births_beside": 392930,
+  "trouble_pause": 2011,
+  "trouble_beside": 2065,
+  "per_thousand": [
+   5.34,
+   5.26
+  ]
+ },
+ "natural births, IMSS alone, score under 7": {
+  "ratio": [
+   0.977,
+   0.89,
+   1.059
+  ],
+  "births_pause": 142012,
+  "births_beside": 151953,
+  "trouble_pause": 1051,
+  "trouble_beside": 1157,
+  "per_thousand": [
+   7.4,
+   7.61
+  ]
+ },
+ "natural births, how many before 37 weeks (should not move)": {
+  "ratio": [
+   0.988,
+   0.972,
+   1.006
+  ],
+  "births_pause": 399983,
+  "births_beside": 417436,
+  "trouble_pause": 23092,
+  "trouble_beside": 24506,
+  "per_thousand": [
+   57.73,
+   58.71
+  ]
+ },
+ "H16 IMSS natural births, nine or ten": {
+  "points_by_hour": [
+   0.05,
+   0.46,
+   -0.12,
+   0.58,
+   -0.19,
+   0.24,
+   0.46,
+   -0.64,
+   -0.56,
+   -0.11,
+   -0.07,
+   -0.43,
+   0.15,
+   0.09,
+   0.04,
+   -0.26,
+   0.41,
+   -0.18,
+   -0.07,
+   -0.11,
+   0.22,
+   0.54,
+   -0.24,
+   -0.15
+  ],
+  "eight": [
+   -0.56,
+   -1.12,
+   0.03
+  ],
+  "twenty": [
+   0.22,
+   -0.43,
+   0.86
+  ],
+  "largest": [
+   7,
+   3,
+   8
+  ]
+ },
+ "rules": {
+  "P1": true,
+  "P2_harm": false,
+  "P2_no_harm_over_10_percent": true,
+  "P3_harm": false,
+  "P3_no_harm_over_10_percent": true,
+  "P4": true,
+  "H16": false
+ }
+}

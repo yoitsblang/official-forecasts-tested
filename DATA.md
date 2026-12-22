@@ -15,6 +15,9 @@ No raw data is stored here. Each script fetches its own from the public source.
 | CDC/NCHS [natality files](https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm), [NHANES](https://www.cdc.gov/nchs/nhanes/) | births, waist rule |
 | CDC/NCHS [linked birth and infant death files](https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm) | deaths after four weeks |
 | Brazil's health ministry, [SINASC live births](https://www.gov.br/saude/pt-br/acesso-a-informacao/sic/dados-em-transparencia-ativa/svsa/natalidade) | the shift-change check in Brazil |
+| Brazil's health ministry, [SINASC and SIM](https://opendatasus.saude.gov.br) (births and deaths) | hospital record habits (dropped) |
+| Mexico's health ministry, [open data on births and deaths](http://www.dgis.salud.gob.mx/contenidos/basesdedatos/Datos_Abiertos_gobmx.html) (SINAC, DEFUN) | operating rooms at shift change |
+| Mexico's statistics office INEGI, [fetal deaths](https://www.inegi.org.mx/programas/edf/) | the same |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
 

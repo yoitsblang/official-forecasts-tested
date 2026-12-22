@@ -1,0 +1,256 @@
+{
+ "years": [
+  2020,
+  2021
+ ],
+ "hospitals": 2368,
+ "births": 5100632,
+ "deaths": 30501,
+ "deaths_should_live": 3654,
+ "deaths_malformations": 8465,
+ "spread_of_habit": 0.171,
+ "T1 all newborn deaths but malformations, per 10 points": [
+  1.0462,
+  1.0304,
+  1.0623
+ ],
+ "T2 each year": {
+  "2020": [
+   1.0444,
+   1.0254,
+   1.0638
+  ],
+  "2021": [
+   1.0439,
+   1.0235,
+   1.0647
+  ]
+ },
+ "T3 same town": [
+  341,
+  1175,
+  23015,
+  1.046,
+  1.0151,
+  1.0779
+ ],
+ "T4 malformation deaths": [
+  0.9766,
+  0.9339,
+  1.0212
+ ],
+ "T5 babies who should live": [
+  1.0637,
+  1.0279,
+  1.1008
+ ],
+ "same hospital over these years": [
+  1.0474,
+  0.9936,
+  1.1041
+ ],
+ "tenths": [
+  {
+   "tenth": 1,
+   "rounded": 0.211,
+   "hospitals": 181,
+   "births": 507993,
+   "deaths": 2461,
+   "expected_mix": 2891.3,
+   "ratio_all_rivals": 1.0
+  },
+  {
+   "tenth": 2,
+   "rounded": 0.235,
+   "hospitals": 225,
+   "births": 510699,
+   "deaths": 3236,
+   "expected_mix": 3430.8,
+   "ratio_all_rivals": 1.04
+  },
+  {
+   "tenth": 3,
+   "rounded": 0.251,
+   "hospitals": 254,
+   "births": 508287,
+   "deaths": 3355,
+   "expected_mix": 3536.4,
+   "ratio_all_rivals": 1.034
+  },
+  {
+   "tenth": 4,
+   "rounded": 0.268,
+   "hospitals": 259,
+   "births": 508809,
+   "deaths": 3322,
+   "expected_mix": 3392.0,
+   "ratio_all_rivals": 1.072
+  },
+  {
+   "tenth": 5,
+   "rounded": 0.294,
+   "hospitals": 336,
+   "births": 510724,
+   "deaths": 3385,
+   "expected_mix": 3447.1,
+   "ratio_all_rivals": 1.083
+  },
+  {
+   "tenth": 6,
+   "rounded": 0.328,
+   "hospitals": 387,
+   "births": 513304,
+   "deaths": 3173,
+   "expected_mix": 3121.3,
+   "ratio_all_rivals": 1.158
+  },
+  {
+   "tenth": 7,
+   "rounded": 0.369,
+   "hospitals": 379,
+   "births": 505751,
+   "deaths": 3525,
+   "expected_mix": 3562.7,
+   "ratio_all_rivals": 1.14
+  },
+  {
+   "tenth": 8,
+   "rounded": 0.417,
+   "hospitals": 423,
+   "births": 514051,
+   "deaths": 3059,
+   "expected_mix": 2812.4,
+   "ratio_all_rivals": 1.196
+  },
+  {
+   "tenth": 9,
+   "rounded": 0.492,
+   "hospitals": 472,
+   "births": 510112,
+   "deaths": 2561,
+   "expected_mix": 2259.4,
+   "ratio_all_rivals": 1.227
+  },
+  {
+   "tenth": 10,
+   "rounded": 0.678,
+   "hospitals": 612,
+   "births": 510902,
+   "deaths": 2424,
+   "expected_mix": 2047.6,
+   "ratio_all_rivals": 1.276
+  }
+ ],
+ "tenths should live": [
+  {
+   "tenth": 1,
+   "rounded": 0.211,
+   "hospitals": 181,
+   "births": 507993,
+   "deaths": 190,
+   "expected_mix": 231.2,
+   "ratio_all_rivals": 1.0
+  },
+  {
+   "tenth": 2,
+   "rounded": 0.235,
+   "hospitals": 225,
+   "births": 510699,
+   "deaths": 218,
+   "expected_mix": 267.5,
+   "ratio_all_rivals": 0.885
+  },
+  {
+   "tenth": 3,
+   "rounded": 0.251,
+   "hospitals": 254,
+   "births": 508287,
+   "deaths": 218,
+   "expected_mix": 288.8,
+   "ratio_all_rivals": 0.841
+  },
+  {
+   "tenth": 4,
+   "rounded": 0.268,
+   "hospitals": 259,
+   "births": 508809,
+   "deaths": 264,
+   "expected_mix": 307.9,
+   "ratio_all_rivals": 0.921
+  },
+  {
+   "tenth": 5,
+   "rounded": 0.294,
+   "hospitals": 336,
+   "births": 510724,
+   "deaths": 291,
+   "expected_mix": 346.5,
+   "ratio_all_rivals": 0.926
+  },
+  {
+   "tenth": 6,
+   "rounded": 0.328,
+   "hospitals": 387,
+   "births": 513304,
+   "deaths": 399,
+   "expected_mix": 385.8,
+   "ratio_all_rivals": 1.142
+  },
+  {
+   "tenth": 7,
+   "rounded": 0.369,
+   "hospitals": 379,
+   "births": 505751,
+   "deaths": 366,
+   "expected_mix": 408.4,
+   "ratio_all_rivals": 1.007
+  },
+  {
+   "tenth": 8,
+   "rounded": 0.417,
+   "hospitals": 423,
+   "births": 514051,
+   "deaths": 461,
+   "expected_mix": 431.1,
+   "ratio_all_rivals": 1.098
+  },
+  {
+   "tenth": 9,
+   "rounded": 0.492,
+   "hospitals": 472,
+   "births": 510112,
+   "deaths": 572,
+   "expected_mix": 483.4,
+   "ratio_all_rivals": 1.147
+  },
+  {
+   "tenth": 10,
+   "rounded": 0.678,
+   "hospitals": 612,
+   "births": 510902,
+   "deaths": 675,
+   "expected_mix": 503.4,
+   "ratio_all_rivals": 1.306
+  }
+ ],
+ "beside it: r100, one spread": [
+  1.0186,
+  0.9915,
+  1.0465
+ ],
+ "beside it: hour0, one spread": [
+  1.0777,
+  1.0486,
+  1.1076
+ ],
+ "beside it: blank, one spread": [
+  0.9929,
+  0.9765,
+  1.0095
+ ],
+ "beside it: same, one spread": [
+  1.0238,
+  1.0052,
+  1.0428
+ ]
+}

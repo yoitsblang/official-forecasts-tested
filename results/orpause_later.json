@@ -1,0 +1,290 @@
+{
+ "0 minutes later, all births": {
+  "during_labour": [
+   1.232,
+   1.176,
+   1.292
+  ],
+  "before_labour": [
+   1.235,
+   1.21,
+   1.262
+  ],
+  "during_against_before": [
+   0.997,
+   0.951,
+   1.046
+  ],
+  "live": 0.696,
+  "counts": [
+   2793,
+   3260,
+   21021,
+   24460
+  ]
+ },
+ "0 minutes later, born naturally": {
+  "during_labour": [
+   0.992,
+   0.937,
+   1.052
+  ],
+  "before_labour": [
+   1.046,
+   1.023,
+   1.07
+  ],
+  "during_against_before": [
+   0.948,
+   0.893,
+   1.007
+  ],
+  "live": 0.958,
+  "counts": [
+   1933,
+   2034,
+   15925,
+   15886
+  ]
+ },
+ "0 minutes later, 28 weeks and more": {
+  "during_labour": [
+   1.252,
+   1.167,
+   1.345
+  ],
+  "before_labour": [
+   1.207,
+   1.18,
+   1.236
+  ],
+  "during_against_before": [
+   1.037,
+   0.967,
+   1.118
+  ],
+  "live": 0.696,
+  "counts": [
+   1408,
+   1617,
+   16171,
+   19258
+  ]
+ },
+ "0 minutes later, 37 weeks and more": {
+  "during_labour": [
+   1.21,
+   1.105,
+   1.32
+  ],
+  "before_labour": [
+   1.155,
+   1.116,
+   1.198
+  ],
+  "during_against_before": [
+   1.047,
+   0.955,
+   1.149
+  ],
+  "live": 0.705,
+  "counts": [
+   696,
+   816,
+   7131,
+   8752
+  ]
+ },
+ "60 minutes later, all births": {
+  "during_labour": [
+   0.945,
+   0.894,
+   0.996
+  ],
+  "before_labour": [
+   0.934,
+   0.917,
+   0.955
+  ],
+  "during_against_before": [
+   1.012,
+   0.959,
+   1.069
+  ],
+  "live": 1.068,
+  "counts": [
+   3080,
+   3053,
+   23419,
+   23484
+  ]
+ },
+ "60 minutes later, born naturally": {
+  "during_labour": [
+   1.025,
+   0.967,
+   1.093
+  ],
+  "before_labour": [
+   0.975,
+   0.954,
+   0.996
+  ],
+  "during_against_before": [
+   1.051,
+   0.989,
+   1.126
+  ],
+  "live": 1.043,
+  "counts": [
+   2052,
+   1920,
+   16358,
+   16086
+  ]
+ },
+ "60 minutes later, 28 weeks and more": {
+  "during_labour": [
+   0.911,
+   0.847,
+   0.976
+  ],
+  "before_labour": [
+   0.932,
+   0.909,
+   0.953
+  ],
+  "during_against_before": [
+   0.977,
+   0.911,
+   1.041
+  ],
+  "live": 1.068,
+  "counts": [
+   1518,
+   1561,
+   18337,
+   18418
+  ]
+ },
+ "60 minutes later, 37 weeks and more": {
+  "during_labour": [
+   1.004,
+   0.918,
+   1.109
+  ],
+  "before_labour": [
+   0.956,
+   0.924,
+   0.989
+  ],
+  "during_against_before": [
+   1.05,
+   0.952,
+   1.162
+  ],
+  "live": 1.072,
+  "counts": [
+   790,
+   734,
+   8354,
+   8152
+  ]
+ },
+ "120 minutes later, all births": {
+  "during_labour": [
+   0.876,
+   0.836,
+   0.918
+  ],
+  "before_labour": [
+   0.894,
+   0.877,
+   0.911
+  ],
+  "during_against_before": [
+   0.979,
+   0.935,
+   1.026
+  ],
+  "live": 1.227,
+  "counts": [
+   3340,
+   3108,
+   25882,
+   23582
+  ]
+ },
+ "120 minutes later, born naturally": {
+  "during_labour": [
+   0.988,
+   0.935,
+   1.039
+  ],
+  "before_labour": [
+   1.004,
+   0.98,
+   1.027
+  ],
+  "during_against_before": [
+   0.985,
+   0.928,
+   1.04
+  ],
+  "live": 1.0,
+  "counts": [
+   2039,
+   2062,
+   16519,
+   16451
+  ]
+ },
+ "120 minutes later, 28 weeks and more": {
+  "during_labour": [
+   0.867,
+   0.809,
+   0.93
+  ],
+  "before_labour": [
+   0.907,
+   0.888,
+   0.926
+  ],
+  "during_against_before": [
+   0.956,
+   0.889,
+   1.031
+  ],
+  "live": 1.227,
+  "counts": [
+   1671,
+   1570,
+   20584,
+   18487
+  ]
+ },
+ "120 minutes later, 37 weeks and more": {
+  "during_labour": [
+   0.876,
+   0.8,
+   0.951
+  ],
+  "before_labour": [
+   0.929,
+   0.901,
+   0.958
+  ],
+  "during_against_before": [
+   0.942,
+   0.855,
+   1.038
+  ],
+  "live": 1.218,
+  "counts": [
+   828,
+   776,
+   9375,
+   8281
+  ]
+ }
+}

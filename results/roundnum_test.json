@@ -1,0 +1,281 @@
+{
+ "years": [
+  2022,
+  2023,
+  2024
+ ],
+ "hospitals": 2331,
+ "births": 7063015,
+ "deaths": 42443,
+ "deaths_should_live": 4388,
+ "deaths_malformations": 12484,
+ "spread_of_habit": 0.145,
+ "T1 all newborn deaths but malformations, per 10 points": [
+  1.0226,
+  1.0087,
+  1.0366
+ ],
+ "T2 each year": {
+  "2022": [
+   1.0172,
+   0.9969,
+   1.0379
+  ],
+  "2023": [
+   1.0378,
+   1.0122,
+   1.0641
+  ],
+  "2024": [
+   1.0019,
+   0.9735,
+   1.0311
+  ]
+ },
+ "T3 same town": [
+  325,
+  1133,
+  31626,
+  1.0267,
+  0.9943,
+  1.0602
+ ],
+ "T4 malformation deaths": [
+  0.9887,
+  0.9369,
+  1.0435
+ ],
+ "T5 babies who should live": [
+  1.0378,
+  1.0061,
+  1.0706
+ ],
+ "same hospital over these years": [
+  1.0246,
+  0.9837,
+  1.0672
+ ],
+ "tenths": [
+  {
+   "tenth": 1,
+   "rounded": 0.204,
+   "hospitals": 276,
+   "births": 701114,
+   "deaths": 3582,
+   "expected_mix": 4049.9,
+   "ratio_all_rivals": 1.0
+  },
+  {
+   "tenth": 2,
+   "rounded": 0.219,
+   "hospitals": 285,
+   "births": 705793,
+   "deaths": 4414,
+   "expected_mix": 4645.9,
+   "ratio_all_rivals": 1.006
+  },
+  {
+   "tenth": 3,
+   "rounded": 0.23,
+   "hospitals": 302,
+   "births": 711339,
+   "deaths": 4539,
+   "expected_mix": 4564.3,
+   "ratio_all_rivals": 1.036
+  },
+  {
+   "tenth": 4,
+   "rounded": 0.243,
+   "hospitals": 364,
+   "births": 701659,
+   "deaths": 4730,
+   "expected_mix": 4781.3,
+   "ratio_all_rivals": 1.02
+  },
+  {
+   "tenth": 5,
+   "rounded": 0.258,
+   "hospitals": 415,
+   "births": 704503,
+   "deaths": 4705,
+   "expected_mix": 4749.9,
+   "ratio_all_rivals": 1.033
+  },
+  {
+   "tenth": 6,
+   "rounded": 0.278,
+   "hospitals": 463,
+   "births": 710283,
+   "deaths": 4406,
+   "expected_mix": 4477.3,
+   "ratio_all_rivals": 1.025
+  },
+  {
+   "tenth": 7,
+   "rounded": 0.305,
+   "hospitals": 498,
+   "births": 701338,
+   "deaths": 4546,
+   "expected_mix": 4430.3,
+   "ratio_all_rivals": 1.049
+  },
+  {
+   "tenth": 8,
+   "rounded": 0.344,
+   "hospitals": 565,
+   "births": 713844,
+   "deaths": 4581,
+   "expected_mix": 4539.1,
+   "ratio_all_rivals": 1.05
+  },
+  {
+   "tenth": 9,
+   "rounded": 0.407,
+   "hospitals": 600,
+   "births": 704741,
+   "deaths": 3649,
+   "expected_mix": 3328.0,
+   "ratio_all_rivals": 1.083
+  },
+  {
+   "tenth": 10,
+   "rounded": 0.573,
+   "hospitals": 672,
+   "births": 708401,
+   "deaths": 3291,
+   "expected_mix": 2877.0,
+   "ratio_all_rivals": 1.091
+  }
+ ],
+ "tenths should live": [
+  {
+   "tenth": 1,
+   "rounded": 0.204,
+   "hospitals": 276,
+   "births": 701114,
+   "deaths": 242,
+   "expected_mix": 283.5,
+   "ratio_all_rivals": 1.0
+  },
+  {
+   "tenth": 2,
+   "rounded": 0.219,
+   "hospitals": 285,
+   "births": 705793,
+   "deaths": 302,
+   "expected_mix": 337.0,
+   "ratio_all_rivals": 1.005
+  },
+  {
+   "tenth": 3,
+   "rounded": 0.23,
+   "hospitals": 302,
+   "births": 711339,
+   "deaths": 344,
+   "expected_mix": 347.4,
+   "ratio_all_rivals": 1.048
+  },
+  {
+   "tenth": 4,
+   "rounded": 0.243,
+   "hospitals": 364,
+   "births": 701659,
+   "deaths": 363,
+   "expected_mix": 382.1,
+   "ratio_all_rivals": 1.049
+  },
+  {
+   "tenth": 5,
+   "rounded": 0.258,
+   "hospitals": 415,
+   "births": 704503,
+   "deaths": 365,
+   "expected_mix": 398.8,
+   "ratio_all_rivals": 1.021
+  },
+  {
+   "tenth": 6,
+   "rounded": 0.278,
+   "hospitals": 463,
+   "births": 710283,
+   "deaths": 419,
+   "expected_mix": 477.5,
+   "ratio_all_rivals": 0.96
+  },
+  {
+   "tenth": 7,
+   "rounded": 0.305,
+   "hospitals": 498,
+   "births": 701338,
+   "deaths": 434,
+   "expected_mix": 468.2,
+   "ratio_all_rivals": 0.997
+  },
+  {
+   "tenth": 8,
+   "rounded": 0.344,
+   "hospitals": 565,
+   "births": 713844,
+   "deaths": 532,
+   "expected_mix": 518.9,
+   "ratio_all_rivals": 1.07
+  },
+  {
+   "tenth": 9,
+   "rounded": 0.407,
+   "hospitals": 600,
+   "births": 704741,
+   "deaths": 636,
+   "expected_mix": 553.1,
+   "ratio_all_rivals": 1.091
+  },
+  {
+   "tenth": 10,
+   "rounded": 0.573,
+   "hospitals": 672,
+   "births": 708401,
+   "deaths": 751,
+   "expected_mix": 621.5,
+   "ratio_all_rivals": 1.113
+  }
+ ],
+ "beside it: r100, one spread": [
+  1.0203,
+  1.0035,
+  1.0374
+ ],
+ "beside it: hour0, one spread": [
+  1.0385,
+  1.018,
+  1.0594
+ ],
+ "beside it: blank, one spread": [
+  0.9865,
+  0.9766,
+  0.9965
+ ],
+ "beside it: same, one spread": [
+  1.003,
+  0.9901,
+  1.0161
+ ],
+ "T6 same hospital, 2016 to 2024": [
+  1.027,
+  1.0113,
+  1.043
+ ],
+ "T7 better forecast of next year's deaths, frozen on 2016 to 2019": [
+  32.3,
+  13.7,
+  51.0
+ ],
+ "T7 share of the unexplained": 0.52,
+ "rules": {
+  "T1": true,
+  "T2": true,
+  "T3": false,
+  "T4": true,
+  "T7": true
+ },
+ "verdict": "main point only"
+}

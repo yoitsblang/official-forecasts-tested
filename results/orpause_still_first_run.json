@@ -1,0 +1,115 @@
+{
+ "years": [
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "fetal_deaths": 317148,
+ "hour_known": 0.9889,
+ "natural live births, pause against beside": 0.9582,
+ "S1 died during labour, systems that stop": {
+  "ratio": [
+   0.894,
+   0.854,
+   0.938
+  ],
+  "pause": 2759,
+  "beside": 3219
+ },
+ "S2 placebo: died before labour": {
+  "ratio": [
+   0.897,
+   0.879,
+   0.914
+  ],
+  "pause": 20796,
+  "beside": 24203
+ },
+ "during labour, 28 weeks and more": {
+  "ratio": [
+   0.906,
+   0.841,
+   0.975
+  ],
+  "pause": 1383,
+  "beside": 1593
+ },
+ "during labour, 37 weeks and more": {
+  "ratio": [
+   0.875,
+   0.801,
+   0.956
+  ],
+  "pause": 675,
+  "beside": 805
+ },
+ "during labour, an hour later": {
+  "ratio": [
+   1.047,
+   0.998,
+   1.103
+  ],
+  "pause": 3032,
+  "beside": 3021
+ },
+ "during labour, IMSS alone": {
+  "ratio": [
+   0.817,
+   0.748,
+   0.895
+  ],
+  "pause": 810,
+  "beside": 1035
+ },
+ "during labour, delivered naturally": {
+  "ratio": [
+   0.994,
+   0.939,
+   1.055
+  ],
+  "pause": 1908,
+  "beside": 2003
+ },
+ "during labour, private hospitals": {
+  "ratio": [
+   1.1,
+   0.973,
+   1.239
+  ],
+  "pause": 574,
+  "beside": 516
+ },
+ "during labour, 2012 to 2019": {
+  "ratio": [
+   0.919,
+   0.861,
+   0.983
+  ],
+  "pause": 1593,
+  "beside": 1810
+ },
+ "during labour, 2020 to 2025": {
+  "ratio": [
+   0.864,
+   0.799,
+   0.936
+  ],
+  "pause": 1166,
+  "beside": 1409
+ },
+ "rules": {
+  "harm": false,
+  "no_harm_over_10_percent": true
+ }
+}

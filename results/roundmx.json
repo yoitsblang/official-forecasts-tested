@@ -1,0 +1,127 @@
+{
+ "hospitals": 2115,
+ "births": 3476096,
+ "deaths": 13606,
+ "deaths_should_live": 1150,
+ "deaths_malformations": 3672,
+ "spread_of_habit": 0.113,
+ "M1 all newborn deaths but malformations, per 10 points": [
+  0.9854,
+  0.9512,
+  1.0209
+ ],
+ "M2 malformation deaths": [
+  1.0211,
+  0.9535,
+  1.0935
+ ],
+ "M3 each year": {
+  "2023": [
+   0.9955,
+   0.9443,
+   1.0494
+  ],
+  "2024": [
+   1.0225,
+   0.9667,
+   1.0815
+  ],
+  "2025": [
+   0.9826,
+   0.919,
+   1.0505
+  ]
+ },
+ "same town, Mexico": [
+  310,
+  1680,
+  11951,
+  1.0018,
+  0.9458,
+  1.0612
+ ],
+ "M4 same town, Brazil's test and Mexico together": [
+  1.0207,
+  0.9925,
+  1.0498
+ ],
+ "babies who should live": [
+  1.0046,
+  0.9345,
+  1.0799
+ ],
+ "same hospital over the years": [
+  0.9967,
+  0.9028,
+  1.1005
+ ],
+ "without institution": [
+  0.9769,
+  0.9463,
+  1.0085
+ ],
+ "mix only": [
+  0.984,
+  0.9541,
+  1.0149
+ ],
+ "beside it: weight ends in 00, one spread": [
+  1.0147,
+  0.9807,
+  1.0498
+ ],
+ "fifths": [
+  {
+   "fifth": 1,
+   "rounded": 0.219,
+   "hospitals": 482,
+   "births": 690019,
+   "deaths": 3036,
+   "expected_mix": 3023.3,
+   "ratio_all_rivals": 1.0
+  },
+  {
+   "fifth": 2,
+   "rounded": 0.245,
+   "hospitals": 482,
+   "births": 699907,
+   "deaths": 2886,
+   "expected_mix": 2943.5,
+   "ratio_all_rivals": 0.983
+  },
+  {
+   "fifth": 3,
+   "rounded": 0.268,
+   "hospitals": 601,
+   "births": 694624,
+   "deaths": 2810,
+   "expected_mix": 2767.4,
+   "ratio_all_rivals": 0.981
+  },
+  {
+   "fifth": 4,
+   "rounded": 0.303,
+   "hospitals": 784,
+   "births": 694872,
+   "deaths": 2725,
+   "expected_mix": 2707.5,
+   "ratio_all_rivals": 0.942
+  },
+  {
+   "fifth": 5,
+   "rounded": 0.42,
+   "hospitals": 901,
+   "births": 696674,
+   "deaths": 2149,
+   "expected_mix": 2164.3,
+   "ratio_all_rivals": 0.984
+  }
+ ],
+ "rules": {
+  "M1": false,
+  "M2": true,
+  "M3": false,
+  "M4": false
+ },
+ "verdict": "not in Mexico"
+}
