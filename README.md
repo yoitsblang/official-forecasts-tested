@@ -59,4 +59,4 @@ Emergencies, medical decisions, flood or storm safety, trading. Follow the offic
 
 Open an issue if you find an error; corrections go into `MISTAKES.md`. Ideas we have not done: use weather models as an input for electricity demand; give river forecasts rainfall so that fast rises are not missed; a hurricane rule that hands back to the official number.
 
-Licence: code MIT, text and result tables CC BY 4.0. See [DATA.md](DATA.md) for the sources' own terms.
+Licence: code [MIT](LICENSE), text and result tables [CC BY 4.0](LICENSE-TEXT.md). See [DATA.md](DATA.md) for the sources' own terms.
