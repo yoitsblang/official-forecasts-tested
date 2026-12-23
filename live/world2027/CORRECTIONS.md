@@ -146,5 +146,6 @@ We took every call where our number was far from what others expect and looked u
 | The FDA approves psilocybin for depression | 60% | 80% | The FDA accepted the application on December 23 and says it plans to act before its deadline of July 4. |
 | Magic mushroom medicine is approved | 78% | 90% | The FDA accepted the first application on December 23 and says it plans to act before its deadline of July 4. |
 | Two Starships dock in orbit | 52% | 65% | NASA's plan of October puts the first fuel transfer between two docked ships in early 2027. |
+| Someone cracks the math behind internet security | 2% | 4% | We wrote that nothing public suggests anyone is close. On December 2 three US agencies said AI companies had shown them findings that weaken some kinds of encryption, with no immediate, wide danger and no details. The kind this call is about was not named. |
 | A category 5 Atlantic hurricane | 46% | 55% | The long record says 46%, but 8 of the 10 seasons from 2016 to 2025 had one. |
 | AI works alone for a month's worth of work | 70% | 82% | An older test of the same trend, of ours, says 81%. |
