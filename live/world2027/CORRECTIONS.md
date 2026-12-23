@@ -126,3 +126,25 @@ For 11 other leaders the second version moves the number by five points or more:
 | Nyam-Osoryn Uchral is out in Mongolia | 12% | 17% |
 | Christopher Luxon is out in New Zealand | 25% | 18% |
 | Kais Saied is out in Tunisia | 22% | 15% |
+
+## Third look, the same day: news we had not read
+
+We took every call where our number was far from what others expect and looked up the last two months of news. We also compared the list with all our older calls that are still open. Some calls had missed what had already happened. Others had two answers of ours to one question.
+
+| Call | Stored | Now | What we missed |
+|---|---|---|---|
+| Jensen Huang leaves as Nvidia's boss | 12% | 32% | We wrote that he had given no sign of leaving. He resigned on November 12, 2026 and was brought back on November 23. An older model of ours counts that and says 32%. |
+| MDMA therapy is approved | 20% | 33% | We wrote that a new large trial takes time. The company reportedly sent its application back in August 2026 without one. The FDA has not said that it accepted it. |
+| AI scores 80% on Humanity's Last Exam | 55% | 90% | The best published score without tools is already 73 to 74%, and one official scoreboard is still at 55%. We had looked at the lower one. |
+| The House passes a bill for Dreamers | 62% | 88% | We counted two earlier bills that passed the House. There were three: 2010, 2019 and 2021. The next majority has it on its list for the first 100 days. |
+| More than 5,000 measles cases in the US | 60% | 95% | 9,210 cases by December 17, and 1,382 of them were added in one week. At that pace 5,000 takes about a month. |
+| More than 10,000 measles cases in 2026 | 82% | 95% | 9,210 by December 17, with two weeks of the year and the late reports still to come. |
+| The House impeaches Pete Hegseth by the end of June | 36% | 50% | On November 10 the House stopped it by only 211 to 204, with 11 Democrats absent. Democrats run the House from January 3. The secretary may also leave before a vote. |
+| Congress overrides a veto | 30% | 50% | Our own count should have given more: 3 of the last 4 years with both chambers against the president had an override. On December 17 there was one, 415 to 5 and 98 to 1. |
+| The debt limit is raised | 66% | 80% | The Senate's Republican leader said on November 19 that the limit probably has to be raised in 2027. |
+| A national law for paying college athletes | 27% | 80% | The Senate accepted the House's changes on December 20, after we stored the call. If the bill is signed before January 1, our call still fails. |
+| The FDA approves psilocybin for depression | 60% | 80% | The FDA accepted the application on December 23 and says it plans to act before its deadline of July 4. |
+| Magic mushroom medicine is approved | 78% | 90% | The FDA accepted the first application on December 23 and says it plans to act before its deadline of July 4. |
+| Two Starships dock in orbit | 52% | 65% | NASA's plan of October puts the first fuel transfer between two docked ships in early 2027. |
+| A category 5 Atlantic hurricane | 46% | 55% | The long record says 46%, but 8 of the 10 seasons from 2016 to 2025 had one. |
+| AI works alone for a month's worth of work | 70% | 82% | An older test of the same trend, of ours, says 81%. |
