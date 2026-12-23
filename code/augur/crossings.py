@@ -175,6 +175,122 @@ def summary():
     (OUT / "summary.json").write_text(json.dumps(O, indent=1), encoding="utf-8"); print(json.dumps(O, indent=0)[:5000])
 
 
+def gates():
+    """would the money go further? crossings without gates, as many as really got gates that year, picked by the tool, by the repaired formula and by ours"""
+    c = pd.read_parquet(R / "closed.parquet"); c = c[c.y >= 2020]; f = pd.read_parquet(R / "fresh.parquet", columns=["id", "wdcode"]); nxt = pd.concat([c[["id", "y", "wdcode"]], f.assign(y=2026)]); nxt["y"] -= 1; c = c.merge(nxt.rename(columns={"wdcode": "wnext"}), on=["id", "y"], how="left"); c["tool"], c["repaired"] = c.live / 5, c.fix / 5; q = c[c.wdcode.between(1, 7) & c.fra_ok].reset_index(drop=True); q["got"] = q.wnext.isin([8, 9]); q["eff"] = np.where(q.wdcode <= 4, .83, .69); N = q.groupby("y").got.sum().to_dict(); O = {"got gates": {str(k): int(v) for k, v in N.items()}, "crossings without gates": int(len(q)), "crashes there": int(q.hit.sum())}; W = ("tool", "repaired", "ours"); rg = np.random.default_rng(4)
+    def pick(d, who, n, own=False, w=None):
+        v = d[who] * (d.eff if w else 1); d = d.assign(v=v).sort_values("v", ascending=False)
+        if own: k = d.groupby(["y", "st"]).cumcount(); m = d.groupby(["y", "st"]).got.transform("sum"); return d[k < m]
+        return d[d.groupby("y").cumcount() < d.y.map(n)]
+    def out(d, n, **k):
+        L = {w: pick(d, w, n, **k) for w in W}; e = {w: (l.hit * (l.eff if k.get("w") else 1)).groupby(l.cty).sum() for w, l in L.items()}; ix = sorted(set().union(*[set(v.index) for v in e.values()])); A = np.c_[[e[w].reindex(ix).fillna(0).values for w in W]].T; B = rg.multinomial(len(ix), np.ones(len(ix)) / len(ix), 1000) @ A; r = lambda a, b: [round(float(A[:, a].sum() / A[:, b].sum() - 1), 3), *[round(float(x), 3) for x in np.percentile(B[:, a] / np.maximum(B[:, b], 1) - 1, [2.5, 97.5])]]
+        return dict(picked=int(len(L["ours"])), crashes={w: round(float(A[:, i].sum()), 1) for i, w in enumerate(W)}, dead={w: int(l.killed.sum()) for w, l in L.items()}, expected={w: round(float(l[w].sum()), 1) for w, l in L.items()}, ours_over_tool=r(2, 0), repaired_over_tool=r(1, 0), no_crash_in_five_years={w: round(float((l.n5 == 0).mean()), 3) for w, l in L.items()}, by_year={w: l.groupby("y").hit.sum().astype(int).to_dict() for w, l in L.items()})
+    O["one year ahead"] = out(q, N); g = q[q.got]; O["really got gates"] = dict(n=int(len(g)), ours_expected=round(float(g.ours.sum()), 1), tool_expected=round(float(g.tool.sum()), 1), ours_expected_on_its_own_list=O["one year ahead"]["expected"]["ours"], none_in_five_years=round(float((g.n5 == 0).mean()), 3), signs_only=round(float((g.wdcode <= 4).mean()), 3))
+    O["effect sizes"] = out(q, N, w=True); O["each state its own"] = out(q, N, own=True)
+    for n in (200, 500, 1000, 2000): O[f"top {n}"] = out(q, {y: n for y in N})
+    d = pd.read_parquet(R / "closed5.parquet"); d["tool"], d["repaired"] = d.live / 5, d.fix / 5; d = d[d.wdcode.between(1, 7) & d.fra_ok].copy(); d["got"], d["eff"] = False, np.where(d.wdcode <= 4, .83, .69)
+    for n in (N[2021], 500, 1000): O[f"five years ahead, {int(n)}"] = out(d, {2021: n})
+    (OUT / "gates.json").write_text(json.dumps(O, indent=1, default=int), encoding="utf-8")
+    for k, v in O.items(): print(k, {a: b for a, b in v.items() if a != "by_year"} if isinstance(v, dict) else v)
+    print(O["one year ahead"]["by_year"])
+
+
+def where():
+    """do new gates go where the danger is? every state keeps its own number of new gates a year, each crossing is picked once"""
+    a = pd.read_parquet(R / "closed.parquet"); f = pd.read_parquet(R / "fresh.parquet", columns=["id", "wdcode"]); nxt = pd.concat([a[["id", "y", "wdcode"]], f.assign(y=2026)]); nxt["y"] -= 1; a = a.merge(nxt.rename(columns={"wdcode": "wnext"}), on=["id", "y"], how="left"); a["tool"] = a.live / 5; q = a[(a.y >= 2020) & a.wdcode.between(1, 7) & a.fra_ok].reset_index(drop=True); q["got"] = q.wnext.isin([8, 9]); q.loc[q.got & q[q.got].duplicated("id").reindex(q.index, fill_value=False), "got"] = False; C = pd.read_parquet(R / "crashes.parquet"); rg = np.random.default_rng(6); end = pd.Timestamp("2026-10-01")
+    def pick(who):
+        used, out = set(), []
+        for y in range(2020, 2026):
+            d = q[(q.y == y) & ~q.id.isin(used)].sort_values(who, ascending=False); n = q[(q.y == y) & q.got].groupby("st").size(); d = d[d.groupby("st").cumcount() < d.st.map(n).fillna(0)]; used |= set(d.id); out.append(d)
+        return pd.concat(out)
+    g = q[q.got]; L = {"ours": pick("ours"), "tool": pick("tool"), "traffic": pick("expo_") if "expo_" in q else pick("traits")}; O = dict(got=dict(n=int(len(g)), crossings=int(g.id.nunique()), expected=round(float(g.ours.sum()), 1), tool_expected=round(float(g.tool.sum()), 1), none_in_five_years=round(float((g.n5 == 0).mean()), 3), signs_only=round(float((g.wdcode <= 4).mean()), 3)), average_ungated=round(float(q.ours.mean() * len(g)), 1))
+    def ratio(l, b):
+        A = pd.concat([l.groupby("cty").hit.sum(), b.groupby("cty").ours.sum()], axis=1).fillna(0).values; B = rg.multinomial(len(A), np.ones(len(A)) / len(A), 2000) @ A; r = B[:, 0] / np.maximum(B[:, 1], .1); return [round(float(A[:, 0].sum() / A[:, 1].sum()), 2), *[round(float(x), 2) for x in np.percentile(r, [2.5, 97.5])]]
+    for k, l in L.items():
+        m = C.merge(l[["id", "y"]], on="id"); later = int(((m.day >= pd.to_datetime(m.y.astype(int).astype(str) + "-01-01")) & (m.day < end)).sum()); O[k] = dict(n=int(len(l)), crossings=int(l.id.nunique()), happened=int(l.hit.sum()), expected=round(float(l.ours.sum()), 1), times=ratio(l, g), dead=int(l.killed.sum()), crashes_from_pick_to_sep_2026=later, none_in_five_years=round(float((l.n5 == 0).mean()), 3), also_really_got_gates=int(l.id.isin(g.id).sum()))
+    T = pd.read_parquet(R / "versions.parquet", columns=["id", "rev", "end", "dev", "wdcode"]); T = T[T.wdcode.isin([8, 9]) & (T.dev > 1950)].sort_values("rev").drop_duplicates("id"); z = g.merge(T[["id", "dev"]], on="id"); z = z[(z.y - z.dev).between(0, 1)]; O["dated"] = dict(n=int(len(z)), expected=round(float(z.ours.sum()), 1), per_crossing_times=round(float(L["ours"].hit.mean() / z.ours.mean()), 2))
+    for back in (1, 2): b = g[["id", "y"]].assign(y=g.y - back).merge(a, on=["id", "y"]); b = b[b.wdcode.between(1, 7) & b.fra_ok & b.ours.notna()]; O[f"{back} years before"] = dict(n=int(len(b)), happened=int(b.hit.sum()), expected=round(float(b.ours.sum()), 1), ratio=round(float(b.hit.sum() / b.ours.sum()), 2))
+    O["both years before"] = round((O["1 years before"]["happened"] + O["2 years before"]["happened"]) / (O["1 years before"]["expected"] + O["2 years before"]["expected"]), 2)
+    s = pd.concat([g.groupby("st").size().rename("n"), g.groupby("st").ours.sum().rename("got"), L["ours"].groupby("st").hit.sum().rename("could"), L["ours"].groupby("st").ours.sum().rename("could_expected")], axis=1).fillna(0); s["times"] = s.could_expected / s.got; O["states"] = {str(int(k)): [int(v.n), round(v.got, 1), int(v.could), round(v.could_expected, 1), round(v.times, 1)] for k, v in s.sort_values("n", ascending=False).iterrows()}; O["states where the picked list was riskier"] = [int((s.times > 1.0001).sum()), int(len(s))]
+    (OUT / "where.json").write_text(json.dumps(O, indent=1), encoding="utf-8"); [print(k, v) for k, v in O.items()]
+
+
+def gradedec(D, printed=True, days=1500):
+    """crashes in five years by the agency's cost-benefit software (GradeDec manual of 2022, table 1): printed = as the manual has it (cars a day times trains a day; the variance of the count), else both repaired"""
+    ok = D.fra_ok.values if "fra_ok" in D else np.ones(len(D), bool); tr, a, sp = D.daythru.fillna(0) + D.nghtthru.fillna(0) + D.totalswt.fillna(0), D.aadt, D.maxttspd.fillna(0).clip(0, 99); lx = lambda x: np.log1p((float(np.median(x[ok])) - 1) / float(np.median(x[ok])) * x); w = D.wdcode.values
+    urb = np.where(D.hwyclasscd >= 0, D.hwyclasscd == 1, np.isin(D.develtypid, [12, 13, 14, 15, 18])).astype(float); b = lambda c: D[c].values > 0; s = np.select([b("s_cr") | (b("s_conc") & b("s_rub")), b("s_at") | b("s_conc") | b("s_rub") | (b("s_asph") & b("s_timber")), b("s_asph"), b("s_timber")], [4, 3, 2, 1], 1); e = lx(a * tr * (1 if printed else days)); d3, d4 = (e >= 14.54) & (e < 18.96), (e >= 18.96) & (e < 20.31)
+    mu = np.exp(-8.01314 + .16952 * e - .09801 * d3 + .13392 * d4 - .2283 * np.isin(w, [5, 6, 7]) - .81117 * np.isin(w, [8, 9]) + .38484 * urb + .1352 * s + .67161 * lx(sp) + .11483 * lx(a)); p0 = 1 / (1 + np.exp(-(1.24505 - 1.05711 * lx(tr)))); n = mu * (1 - p0); wt = 1 / ((2 if printed else 1) + mu * (p0 + 1.2932)); return (wt * n + (1 - wt) * D.n5).values
+
+
+def money(days=1500, out="money.json"):
+    """does the slip change which gates are worth their money? Iowa's published method, four sets of numbers, and what happened"""
+    a = pd.read_parquet(R / "closed.parquet", columns="id y cty hit killed fra_ok ours fix live n5 wdcode".split()); x = pd.read_parquet(R / "rows_1.parquet", columns="id y daythru nghtthru totalswt aadt maxttspd hwyclasscd develtypid s_timber s_asph s_conc s_rub s_at s_cr maintrk sidingtrk yardtrk industrytrk".split(), filters=[("y", ">=", 2020)]); a = a[a.y >= 2020].merge(x, on=["id", "y"]); a["software"] = np.nan
+    a["repaired2"] = np.nan
+    for y, d in a.groupby("y"): a.loc[d.index, "software"], a.loc[d.index, "repaired2"] = gradedec(d) / 5, gradedec(d, False, days) / 5
+    a["tool"], a["repaired"] = a.live / 5, a.repaired2; q = a[a.wdcode.between(1, 7) & a.fra_ok].reset_index(drop=True); C = pd.read_parquet(R / "crashes.parquet"); ids = set(q.id); c = C[(C.day >= "2015-01-01") & (C.day < "2020-01-01") & C.id.isin(ids)]; cost1 = float(c.dead.mean() * 4.5e6 + c.hurt.mean() * .65e6 + .035e6); T = q[["maintrk", "sidingtrk", "yardtrk", "industrytrk"]].fillna(0).sum(axis=1).values > 1; busy = (q.daythru.fillna(0) + q.nghtthru.fillna(0) + q.totalswt.fillna(0)).values > 10; sign = q.wdcode.values <= 4
+    eff = np.where(sign, np.select([~busy & ~T, ~busy & T], [.90, .85], .80), np.where(q.n5 > 0, np.select([~busy & ~T, busy & T], [.65, .45], .50), np.where(busy & T, .45, .40))); K = np.where(T, 280e3, 230e3) + np.where(sign, 137.5e3, 0); q["per"], q["cost"] = cost1 * eff * 25, K; W = ("software", "tool", "repaired", "ours"); rg = np.random.default_rng(8); O = dict(cost_of_a_crash=round(cost1), deaths_per_crash=round(float(c.dead.mean()), 3), injuries_per_crash=round(float(c.hurt.mean()), 3), crossing_years=int(len(q)))
+    for w in W: q["v_" + w] = q[w] * q.per / q.cost
+    q["real"] = q.hit * q.per
+    def grp(d):
+        k = d.groupby("cty")[["real", "cost"]].sum().values; B = rg.multinomial(len(k), np.ones(len(k)) / len(k), 2000) @ k; return dict(crossing_years=int(len(d)), a_year=int(round(len(d) / 6)), crashes=int(d.hit.sum()), dead=int(d.killed.sum()), really=round(float(d.real.sum() / d.cost.sum()), 2), range=[round(float(v), 2) for v in np.percentile(B[:, 0] / B[:, 1], [2.5, 97.5])], **{w: round(float((d[w] * d.per).sum() / d.cost.sum()), 2) for w in W}, none_in_five_years=round(float((d.n5 == 0).mean()), 3))
+    for t in ("software", "tool"):
+        for r in ("repaired", "ours"): O[f"A {t} says no, {r} says yes"], O[f"B {t} says yes, {r} says no"] = grp(q[(q["v_" + t] < 1) & (q["v_" + r] >= 1)]), grp(q[(q["v_" + t] >= 1) & (q["v_" + r] < 1)])
+    for w in W: d = q[q["v_" + w] >= 1]; O[f"{w} says yes"] = grp(d)
+    O["expected over happened"] = {w: {("none", "one", "two or more")[k]: round(float(q[w][m].sum() / q.hit[m].sum()), 2) for k, m in enumerate((q.n5 == 0, q.n5 == 1, q.n5 > 1))} for w in W}; O["share of all real benefit at crossings with none"] = round(float(q.real[q.n5 == 0].sum() / q.real.sum()), 3); O["share of quiet crossings called worth it"] = {w: round(float((q["v_" + w][q.n5 == 0] >= 1).mean()), 4) for w in W}; O["share of one-crash crossings called worth it"] = {w: round(float((q["v_" + w][q.n5 == 1] >= 1).mean()), 4) for w in W}
+    (OUT / out).write_text(json.dumps(O, indent=1), encoding="utf-8"); [print(k, v) for k, v in O.items()]
+
+
+LIVE86 = (.4506, .4984, .5838)  # solved on the tool's own numbers for Delaware, 2026-12-23
+
+
+def old86(D, adj=(.5086, .3106, .4846)):
+    """crashes a year by the formula of the 1980s (GradeDec manual, equation 5 of its old part; constants of 2013), with the crossing's last five years"""
+    w = D.wdcode.values; g, l = np.isin(w, [8, 9]), np.isin(w, [5, 6, 7]); f = lambda c: D[c].fillna(0).values.astype(float); tr = f("daythru") + f("nghtthru") + f("totalswt"); e, d, mt, hl = (D.aadt.fillna(0).values.astype(float) * tr + .2) / .2, (f("daythru") + .2) / .2, f("maintrk"), np.maximum(f("traficln"), 1); pick = lambda a, b, c: np.where(g, c, np.where(l, b, a))
+    a = pick(.0006938 * e ** .37 * d ** .1781 * np.exp(.0077 * f("maxttspd").clip(0, 99)) * np.exp(-.5966 * (f("hwypved") == 2)), .0003351 * e ** .4106 * d ** .1131 * np.exp(.1917 * mt + .1826 * (hl - 1)), .0005745 * e ** .2942 * d ** .1781 * np.exp(.1512 * mt + .1420 * (hl - 1))); t0 = 1 / (.05 + a); return pick(*adj) * (t0 * a + D.n5.values) / (t0 + 5)
+
+
+def replaced():
+    """was the replacement of 2020 a step back? the formula of the 1980s, the tool as it runs, and the report's formula with both slips repaired, against the next year's crashes"""
+    T, C = pd.read_parquet(R / "versions.parquet"), pd.read_parquet(R / "crashes.parquet"); chk = {}
+    for day, a, b in (("2019-01-01", "2014-01-01", "2019-01-01"), ("2026-12-23", "2021-01-01", "2026-01-01")):
+        d = pd.Timestamp(day); D = asof(T[(T.end > d) & (T.rev <= d)], day).reset_index(drop=True); D["n5"] = D.id.map(C[(C.day >= a) & (C.day < b)].groupby("id").size()).fillna(0).astype(float); ok = official(D, D.n5.values)[2]; v = old86(D, LIVE86)
+        if day < "2020": k = ok & (D.n5.values > 0); chk["share at crossings with crashes, report .302"] = round(float(5 * v[k].sum() / D.n5.values[k].sum()), 3)
+        else: f = pd.to_numeric(D.cty, errors="coerce").fillna(0).values // 1000; k = (D.aadt > 0).values & np.isin(f, [10, 39, 48, 6]); chk["four states a year, page 377"] = round(float(v[k].sum()), 1); chk["crossings there, page 20197"] = int(k.sum())
+    print(chk); assert abs(chk["four states a year, page 377"] / 377 - 1) < .03; del T
+    a = pd.read_parquet(R / "closed.parquet", columns="id y cty hit killed fra_ok ours fix live n5 wdcode aadt".split()); x = pd.read_parquet(R / "rows_1.parquet", columns="id y daythru nghtthru totalswt maxttspd maintrk traficln hwypved".split(), filters=[("y", ">=", 2020)]); a = a[(a.y >= 2020) & a.fra_ok].merge(x, on=["id", "y"]).reset_index(drop=True); a["old"], a["old2013"], a["new"], a["repaired"] = old86(a, LIVE86), old86(a), a.live / 5, a.fix / 5; W = ["old", "old2013", "new", "repaired", "ours"]
+    O = dict(check=chk, crossing_years=int(len(a)), crashes=int(a.hit.sum()), dead=int(a.killed.sum())); g = pd.factorize(a.cty)[0]; n = g.max() + 1; rg = np.random.default_rng(12); B = rg.multinomial(n, np.full(n, 1 / n), 2000).astype(float); S = lambda v: np.bincount(g, weights=np.asarray(v, float), minlength=n); q = lambda v: [round(float(z), 3) for z in np.percentile(v, [2.5, 97.5])]
+    for nm, m in (("none", a.n5 == 0), ("one", a.n5 == 1), ("two", a.n5 == 2), ("three or more", a.n5 > 2), ("all", a.n5 > -1)):
+        O[f"counts, {nm}"] = dict(crossing_years=int(m.sum()), happened=int(a.hit[m].sum()), **{w: round(float(a[w][m].sum())) for w in W}); h = B @ S(a.hit * m); O[f"expected over happened, {nm}"] = {w: [round(float(a[w][m].sum() / a.hit[m].sum()), 3), *q((B @ S(a[w] * m)) / h)] for w in W}
+    L = {w: S(2 * (np.where(a.hit > 0, a.hit * np.log(np.maximum(a.hit, 1) / a[w]), 0) - (a.hit - a[w]))) for w in W}; O["deviance"] = {w: round(float(L[w].sum()), 1) for w in W}; O["deviance, first minus second"] = {f"{u} - {v}": [round(float((L[u] - L[v]).sum()), 1), *q(B @ (L[u] - L[v]))] for u, v in (("old", "new"), ("old2013", "new"), ("old", "repaired"), ("old2013", "repaired"), ("new", "repaired"), ("old", "ours"))}
+    O["lead"] = {f"{u} against {v}, {k}, top {s}": boot(a, u, v, k, s) for u, v in (("new", "old"), ("repaired", "old"), ("ours", "old")) for k, s in (("hit", .01), ("hit", .05), ("killed", .01), ("killed", .1))}
+    (OUT / "replaced.json").write_text(json.dumps(O, indent=1), encoding="utf-8"); [print(k, v) for k, v in O.items() if k != "lead"]; [print(k, {z: v[z] for z in ("a", "b", "more", "more_range")}) for k, v in O["lead"].items()]
+
+
+def replaced26():
+    """old formula against new on January to September 2026, a year the old one had not been held against"""
+    F, C = pd.read_parquet(R / "fresh.parquet"), pd.read_parquet(R / "crashes.parquet"); F = F[F.fra_ok].copy(); F["h"] = F.id.map(C[(C.day >= "2026-01-01") & (C.day < "2026-10-01")].groupby("id").size()).fillna(0); z = 273 / 365; H = F.h.values
+    V = dict(old2013=old86(F) * z, old=old86(F, LIVE86) * z, new=F.live.values / 5 * z, repaired=F.fix.values / 5 * z, ours=F.ours.values * z); O = {f"counts, {nm}": dict(happened=int(H[m].sum()), **{k: round(float(v[m].sum())) for k, v in V.items()}) for nm, m in (("none", F.n5.values == 0), ("one", F.n5.values == 1), ("two", F.n5.values == 2), ("three or more", F.n5.values > 2), ("all", F.n5.values > -1))}
+    g = pd.factorize(F.cty)[0]; n = g.max() + 1; L = {k: np.bincount(g, weights=2 * (np.where(H > 0, H * np.log(np.maximum(H, 1) / v), 0) - (H - v)), minlength=n) for k, v in V.items()}; B = np.random.default_rng(5).multinomial(n, np.full(n, 1 / n), 2000)
+    O["deviance"] = {k: round(float(v.sum())) for k, v in L.items()}; O["deviance, first minus second"] = {f"{a} - {b}": [round(float((L[a] - L[b]).sum())), *[round(float(q)) for q in np.percentile(B @ (L[a] - L[b]), [2.5, 97.5])]] for a, b in (("old2013", "new"), ("old", "new"), ("repaired", "old2013"), ("ours", "old2013"))}; (OUT / "replaced_2026.json").write_text(json.dumps(O, indent=1), encoding="utf-8"); [print(k, v) for k, v in O.items()]
+
+
+def tool(D, n):
+    """the public tool's own numbers, a year: the software manual's formula with ONE day of cars times trains, its time-of-day factor 1.35, the medians of 2019 and the variance of the count; n: crashes in the five calendar years before"""
+    f = lambda c: D[c].fillna(0).values.astype(float); b = lambda c: D[c].values > 0; lx = lambda x, m: np.log1p((m - 1) / m * x); tr, a, w = f("daythru") + f("nghtthru") + f("totalswt"), f("aadt"), D.wdcode.values
+    urb = np.where(D.hwyclasscd >= 0, D.hwyclasscd == 1, np.isin(D.develtypid, [12, 13, 14, 15, 18])).astype(float); s = np.select([b("s_cr") | (b("s_conc") & b("s_rub")), b("s_at") | b("s_conc") | b("s_rub") | (b("s_asph") & b("s_timber")), b("s_asph"), b("s_timber")], [4, 3, 2, 1], 1)
+    mu = np.exp(-8.01314 + .16952 * lx(a * tr * 1.35, 2700) - .2283 * np.isin(w, [5, 6, 7]) - .81117 * np.isin(w, [8, 9]) + .38484 * urb + .1352 * s + .67161 * lx(f("maxttspd").clip(0, 99), 35) + .11483 * lx(a, 462)); p0 = 1 / (1 + np.exp(-(1.24505 - 1.05711 * lx(tr, 6)))); W = 1 / (2 + mu * (p0 + 1.2932)); return (W * mu * (1 - p0) + (1 - W) * n) / 5
+
+
+def exact():
+    """our copy against the tool's printed numbers in four states; and the agency's check on the same years against the next five"""
+    def at(day): d = pd.Timestamp(day); return asof(pd.read_parquet(R / "versions.parquet", filters=[("end", ">", d), ("rev", "<=", d)]), day).reset_index(drop=True)
+    O, Q, now = {}, [], at("2026-12-23")
+    for f, D in (("delaware", now), ("maryland", now), ("ohio", now), ("massachusetts_2025", at("2025-08-15"))):
+        G = pd.DataFrame([l.strip().split("|")[:3] for l in open(OUT / f"gxaps_{f}.txt") if l.strip()], columns=["v", "id", "y"]); G["v"], G["n"] = G.v.astype(float), G.y.str.split().map(lambda v: sum(map(int, v))); d = D.merge(G, on="id"); d = d[(d.aadt > 0) & (d.daythru.fillna(0) + d.nghtthru.fillna(0) + d.totalswt.fillna(0) > 0)]; r = tool(d, d.n.values) / d.v.values; Q.append(r); O[f] = dict(crossings=int(len(r)), middle=round(float(np.median(r)), 4), within_half_percent=int((abs(r - 1) < .005).sum()), within_2_percent=int((abs(r - 1) < .02).sum()))
+    r = np.concatenate(Q); O["all"] = dict(crossings=int(len(r)), middle=round(float(np.median(r)), 4), within_half_percent=int((abs(r - 1) < .005).sum()), within_2_percent=int((abs(r - 1) < .02).sum())); C = pd.read_parquet(R / "crashes.parquet"); D = at("2019-01-01"); c = lambda a, b: D.id.map(C[(C.day >= a) & (C.day < b)].groupby("id").size()).fillna(0).values.astype(float); n, x = c("2014-01-01", "2019-01-01"), c("2019-01-01", "2024-01-01"); D["n5"] = n; _, rep, ok, fix = official(D, n); k = ok & (n > 0)
+    O["the agency's check"] = dict(crossings=int(k.sum()), same_years=int(n[k].sum()), next_five=int(x[k].sum()), **{w: [round(float(v[k].sum() / n[k].sum()), 3), round(float(v[k].sum() / x[k].sum()), 3)] for w, v in dict(repeat_the_count=n, old=5 * old86(D, LIVE86), new_as_in_the_report=rep, new_repaired=fix, tool=5 * tool(D, n)).items()}); (OUT / "exact.json").write_text(json.dumps(O, indent=1), encoding="utf-8"); [print(a, b) for a, b in O.items()]
+
+
 if __name__ == "__main__":
     k = sys.argv[1]
     if k == "build": build()
@@ -185,3 +301,9 @@ if __name__ == "__main__":
     if k == "fresh": fresh()
     if k == "seal": seal()
     if k == "summary": summary()
+    if k == "gates": gates()
+    if k == "where": where()
+    if k == "money": money()
+    if k == "replaced": replaced()
+    if k == "replaced26": replaced26()
+    if k == "exact": exact()

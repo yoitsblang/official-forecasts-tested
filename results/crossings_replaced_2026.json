@@ -1,0 +1,71 @@
+{
+ "counts, none": {
+  "happened": 813,
+  "old2013": 721,
+  "old": 831,
+  "new": 157,
+  "repaired": 790,
+  "ours": 856
+ },
+ "counts, one": {
+  "happened": 270,
+  "old2013": 211,
+  "old": 245,
+  "new": 455,
+  "repaired": 262,
+  "ours": 272
+ },
+ "counts, two": {
+  "happened": 84,
+  "old2013": 64,
+  "old": 76,
+  "new": 141,
+  "repaired": 85,
+  "ours": 106
+ },
+ "counts, three or more": {
+  "happened": 105,
+  "old2013": 51,
+  "old": 62,
+  "new": 110,
+  "repaired": 72,
+  "ours": 118
+ },
+ "counts, all": {
+  "happened": 1272,
+  "old2013": 1047,
+  "old": 1213,
+  "new": 863,
+  "repaired": 1209,
+  "ours": 1353
+ },
+ "deviance": {
+  "old2013": 9640,
+  "old": 9635,
+  "new": 11004,
+  "repaired": 9503,
+  "ours": 9083
+ },
+ "deviance, first minus second": {
+  "old2013 - new": [
+   -1364,
+   -1585,
+   -1150
+  ],
+  "old - new": [
+   -1369,
+   -1605,
+   -1146
+  ],
+  "repaired - old2013": [
+   -137,
+   -195,
+   -82
+  ],
+  "ours - old2013": [
+   -557,
+   -686,
+   -434
+  ]
+ }
+}

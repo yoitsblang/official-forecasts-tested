@@ -1,0 +1,57 @@
+{
+ "delaware": {
+  "crossings": 58,
+  "middle": 1.0,
+  "within_half_percent": 56,
+  "within_2_percent": 56
+ },
+ "maryland": {
+  "crossings": 45,
+  "middle": 1.0,
+  "within_half_percent": 45,
+  "within_2_percent": 45
+ },
+ "ohio": {
+  "crossings": 55,
+  "middle": 1.0,
+  "within_half_percent": 54,
+  "within_2_percent": 55
+ },
+ "massachusetts_2025": {
+  "crossings": 106,
+  "middle": 1.0001,
+  "within_half_percent": 105,
+  "within_2_percent": 105
+ },
+ "all": {
+  "crossings": 264,
+  "middle": 1.0,
+  "within_half_percent": 260,
+  "within_2_percent": 261
+ },
+ "the agency's check": {
+  "crossings": 7016,
+  "same_years": 8565,
+  "next_five": 2532,
+  "repeat_the_count": [
+   1.0,
+   3.383
+  ],
+  "old": [
+   0.3,
+   1.015
+  ],
+  "new_as_in_the_report": [
+   0.622,
+   2.106
+  ],
+  "new_repaired": [
+   0.323,
+   1.093
+  ],
+  "tool": [
+   0.543,
+   1.838
+  ]
+ }
+}

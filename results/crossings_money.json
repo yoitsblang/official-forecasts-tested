@@ -1,0 +1,233 @@
+{
+ "cost_of_a_crash": 731216,
+ "deaths_per_crash": 0.087,
+ "injuries_per_crash": 0.467,
+ "crossing_years": 311697,
+ "A software says no, repaired says yes": {
+  "crossing_years": 6487,
+  "a_year": 1081,
+  "crashes": 186,
+  "dead": 22,
+  "really": 1.05,
+  "range": [
+   0.86,
+   1.28
+  ],
+  "software": 0.29,
+  "tool": 0.33,
+  "repaired": 1.36,
+  "ours": 1.27,
+  "none_in_five_years": 1.0
+ },
+ "B software says yes, repaired says no": {
+  "crossing_years": 1457,
+  "a_year": 243,
+  "crashes": 30,
+  "dead": 5,
+  "really": 0.87,
+  "range": [
+   0.57,
+   1.18
+  ],
+  "software": 4.36,
+  "tool": 4.36,
+  "repaired": 0.75,
+  "ours": 0.84,
+  "none_in_five_years": 0.0
+ },
+ "A software says no, ours says yes": {
+  "crossing_years": 15711,
+  "a_year": 2618,
+  "crashes": 693,
+  "dead": 86,
+  "really": 1.68,
+  "range": [
+   1.54,
+   1.82
+  ],
+  "software": 0.16,
+  "tool": 0.18,
+  "repaired": 0.82,
+  "ours": 1.48,
+  "none_in_five_years": 1.0
+ },
+ "B software says yes, ours says no": {
+  "crossing_years": 2636,
+  "a_year": 439,
+  "crashes": 36,
+  "dead": 4,
+  "really": 0.58,
+  "range": [
+   0.4,
+   0.77
+  ],
+  "software": 4.42,
+  "tool": 4.42,
+  "repaired": 1.07,
+  "ours": 0.72,
+  "none_in_five_years": 0.0
+ },
+ "A tool says no, repaired says yes": {
+  "crossing_years": 6455,
+  "a_year": 1076,
+  "crashes": 186,
+  "dead": 22,
+  "really": 1.06,
+  "range": [
+   0.87,
+   1.27
+  ],
+  "software": 0.29,
+  "tool": 0.32,
+  "repaired": 1.35,
+  "ours": 1.27,
+  "none_in_five_years": 1.0
+ },
+ "B tool says yes, repaired says no": {
+  "crossing_years": 1457,
+  "a_year": 243,
+  "crashes": 30,
+  "dead": 5,
+  "really": 0.87,
+  "range": [
+   0.57,
+   1.21
+  ],
+  "software": 4.36,
+  "tool": 4.36,
+  "repaired": 0.75,
+  "ours": 0.84,
+  "none_in_five_years": 0.0
+ },
+ "A tool says no, ours says yes": {
+  "crossing_years": 15681,
+  "a_year": 2614,
+  "crashes": 693,
+  "dead": 86,
+  "really": 1.69,
+  "range": [
+   1.54,
+   1.83
+  ],
+  "software": 0.16,
+  "tool": 0.18,
+  "repaired": 0.81,
+  "ours": 1.48,
+  "none_in_five_years": 1.0
+ },
+ "B tool says yes, ours says no": {
+  "crossing_years": 2638,
+  "a_year": 440,
+  "crashes": 36,
+  "dead": 4,
+  "really": 0.58,
+  "range": [
+   0.4,
+   0.78
+  ],
+  "software": 4.41,
+  "tool": 4.42,
+  "repaired": 1.07,
+  "ours": 0.72,
+  "none_in_five_years": 0.001
+ },
+ "software says yes": {
+  "crossing_years": 15487,
+  "a_year": 2581,
+  "crashes": 1025,
+  "dead": 100,
+  "really": 2.69,
+  "range": [
+   2.41,
+   2.99
+  ],
+  "software": 5.28,
+  "tool": 5.3,
+  "repaired": 2.34,
+  "ours": 2.67,
+  "none_in_five_years": 0.001
+ },
+ "tool says yes": {
+  "crossing_years": 15519,
+  "a_year": 2586,
+  "crashes": 1025,
+  "dead": 100,
+  "really": 2.68,
+  "range": [
+   2.4,
+   2.99
+  ],
+  "software": 5.27,
+  "tool": 5.29,
+  "repaired": 2.34,
+  "ours": 2.67,
+  "none_in_five_years": 0.003
+ },
+ "repaired says yes": {
+  "crossing_years": 20517,
+  "a_year": 3420,
+  "crashes": 1181,
+  "dead": 117,
+  "really": 2.3,
+  "range": [
+   2.06,
+   2.57
+  ],
+  "software": 3.75,
+  "tool": 3.78,
+  "repaired": 2.15,
+  "ours": 2.37,
+  "none_in_five_years": 0.317
+ },
+ "ours says yes": {
+  "crossing_years": 28562,
+  "a_year": 4760,
+  "crashes": 1682,
+  "dead": 182,
+  "really": 2.33,
+  "range": [
+   2.15,
+   2.52
+  ],
+  "software": 2.48,
+  "tool": 2.5,
+  "repaired": 1.61,
+  "ours": 2.19,
+  "none_in_five_years": 0.551
+ },
+ "expected over happened": {
+  "software": {
+   "none": 0.16,
+   "one": 2.16,
+   "two or more": 1.37
+  },
+  "tool": {
+   "none": 0.17,
+   "one": 2.17,
+   "two or more": 1.38
+  },
+  "repaired": {
+   "none": 0.91,
+   "one": 0.96,
+   "two or more": 0.69
+  },
+  "ours": {
+   "none": 0.89,
+   "one": 0.97,
+   "two or more": 1.03
+  }
+ },
+ "share of all real benefit at crossings with none": 0.732,
+ "share of quiet crossings called worth it": {
+  "software": 0.0001,
+  "tool": 0.0002,
+  "repaired": 0.022,
+  "ours": 0.0531
+ },
+ "share of one-crash crossings called worth it": {
+  "software": 1.0,
+  "tool": 1.0,
+  "repaired": 0.8939,
+  "ours": 0.8061
+ }
+}

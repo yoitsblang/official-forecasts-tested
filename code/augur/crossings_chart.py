@@ -27,4 +27,20 @@ def draw(outs=("public_repo/findings/img/rail-crossings.png",)):
     for o in outs: fig.savefig(R / o, facecolor="white"); print(o)
 
 
-if __name__ == "__main__": draw()
+def draw_old(outs=("public_repo/findings/img/rail-old-new.png",)):
+    """the formula of the 1980s, its replacement, and what happened"""
+    import matplotlib; matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    J = json.loads((R / "research/crossings/replaced.json").read_text()); INK, SOFT, GRID, TEAL, RED = "#191919", "#666666", "#e6e6e6", "#008a6e", "#c2410c"; plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Segoe UI", "Arial", "DejaVu Sans"]})
+    fig, a = plt.subplots(figsize=(10.5, 5.2), dpi=150); y = 0
+    for k, t in (("none", "Crossings without a crash in five years"), ("one", "Crossings with exactly one")):
+        d = J[f"counts, {k}"]; a.text(0, -y + .62, t, fontsize=12, color=INK, fontweight="bold")
+        for w, c, n in (("old", TEAL, "Formula of the 1980s expected"), ("new", RED, "Its replacement, in use now"), ("happened", INK, "Happened")): a.barh(-y, d[w], height=.62, color=c); a.text(d[w] + 70, -y, f"{d[w]:,}", va="center", fontsize=11.5, color=INK); a.text(-90, -y, n, va="center", ha="right", fontsize=11.5, color=INK); y += 1
+        y += 1.1
+    a.set_xlim(0, 7900); a.set_ylim(-y + 1.3, 1.1); a.set_yticks([]); a.set_xticks([0, 2000, 4000, 6000], ["0", "2,000", "4,000", "6,000"]); a.set_title("Crashes at US rail crossings in the next year, expected and real", loc="left", fontsize=13.5, color=INK, fontweight="bold", pad=24); a.text(0, 1.03, "predicted each January 1 from 2020 to 2025, six years together", transform=a.transAxes, fontsize=11, color=SOFT)
+    a.set_facecolor("white"); a.tick_params(colors=SOFT, length=0, labelsize=10.5, pad=6); a.grid(axis="x", color=GRID, lw=.8); a.set_axisbelow(True); [s.set_visible(False) for s in a.spines.values()]
+    fig.text(.02, .012, "Public crossings, FRA inventory as it stood each January 1 and Form 57 crash reports. Both formulas: our copies, checked on the public tool's own numbers.", fontsize=9, color=SOFT); fig.tight_layout(rect=(0, .05, 1, 1))
+    for o in outs: fig.savefig(R / o, facecolor="white"); print(o)
+
+
+if __name__ == "__main__": draw(); draw_old()

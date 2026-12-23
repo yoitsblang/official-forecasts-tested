@@ -39,3 +39,8 @@ One of our stored calls said that about the head of Nvidia. He had resigned on N
 
 ## "As printed" was not as printed (2026-12-23)
 For the rail-crossing study we rebuilt a government formula and called it "the formula as printed". A second analyst read the same page and found that one equation has a bracket in the wrong place. We had silently repaired it while typing it in. The repaired version is the right one to test, because only it fits the report's own tables and the live tool, but we had not said so. Two of our six claims also failed as written: we had promised 20% more crashes found, it was 16%, and we had promised a clear gain from the repair alone in a place where there is none. **When you copy a formula, write down every place where you had to choose.**
+
+## The right number under the wrong name, and a stop that did not stop (2026-12-23)
+We had found that a government tool behaves "as if traffic were divided by 365", and it fitted 158 of its numbers. It was the wrong explanation. We had held the tool against the coefficients of 2020, but it runs on later ones, and with those the pattern is something else: one day of traffic in a formula made for five years. Two different errors had added up to a number we thought we recognized. **A constant that looks familiar is a hint, not a proof. The proof was a sum the formula had to add up to.**
+
+In the next test our plan said: if the copy of the old formula misses its entry check, stop. It missed by 15%, and the script ran on, because we had put the check and the test into one program. We then found the reason, on numbers that had nothing to do with the result, and the outcome did not change. But we had seen it too early. **A check that must stop a test now stops the program.**
