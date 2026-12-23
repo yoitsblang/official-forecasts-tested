@@ -103,15 +103,20 @@ def fit():
 def refresh():
     """Bulletins and official records since the stored files; the stored files are never touched."""
     import time, requests
-    LV.mkdir(parents=True, exist_ok=True); H = {"User-Agent": "ResearchClient/1.0"}; now = pd.Timestamp.now("UTC").tz_localize(None); st = sorted({p.name.split("_")[0] for f in ("nbs", "nbs2") for p in (D / f).glob("*_2026.csv")}); n = 0
+    LV.mkdir(parents=True, exist_ok=True); H = {"User-Agent": "ResearchClient/1.0"}; now = pd.Timestamp.now("UTC").tz_localize(None); st = sorted({p.name.split("_")[0] for f in ("nbs", "nbs2") for p in (D / f).glob("*_2026.csv")}); n = bad = 0
     for a in st:
         p = LV / f"{a}_x.csv"
         if p.exists() and time.time() - p.stat().st_mtime < 7200: continue
         for k in range(3):
-            r = requests.get("https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py", params=dict(station="K" + a, model="NBS", sts=f"{now - pd.Timedelta(days=12):%Y-%m-%d}T00:00Z", ets=f"{now + pd.Timedelta(days=1):%Y-%m-%d}T00:00Z", format="csv"), headers=H, timeout=90)
+            try: r = requests.get("https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py", params=dict(station="K" + a, model="NBS", sts=f"{now - pd.Timedelta(days=12):%Y-%m-%d}T00:00Z", ets=f"{now + pd.Timedelta(days=1):%Y-%m-%d}T00:00Z", format="csv"), headers=H, timeout=(15, 90))
+            except requests.RequestException:      # the server drops connections when it is busy: wait, and leave it alone after four in a row
+                bad += 1
+                if bad >= 4: raise SystemExit(f"the weather site keeps dropping connections: {n} of {len(st)} bulletins fetched")
+                time.sleep(60); continue
+            bad = 0
             if r.status_code == 200 and r.text.count("\n") > 50: p.write_text(r.text); n += 1; break
             time.sleep(10 * (k + 1))
-        time.sleep(2)
+        time.sleep(4)
     (D / "live/tmpf_all").mkdir(exist_ok=True); s, e = now - pd.Timedelta(days=12), now + pd.Timedelta(days=1); g = 0
     for k in range(0, len(st), 16):
         q = [("station", a) for a in st[k:k + 16]] + [("data", "tmpf"), ("year1", s.year), ("month1", s.month), ("day1", s.day), ("year2", e.year), ("month2", e.month), ("day2", e.day), ("tz", "Etc/UTC"), ("format", "onlycomma"), ("latlon", "no"), ("missing", "M"), ("trace", "T"), ("direct", "no"), ("report_type", 3)]; r = requests.get("https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py", params=q, headers=H, timeout=180)

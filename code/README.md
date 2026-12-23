@@ -30,6 +30,7 @@ python -m augur.coast call
 | `families.py` | Wikidata exports as tab-separated files |
 | `eurogrid.py`, `usgrid.py` | Open Power System Data; PUDL's EIA-930 table |
 | `usiso.py`, `uswind.py` | public files of New York ISO, Southwest Power Pool, MISO |
+| `outagedata.py`, `outagewx.py`, `outagetab.py`, `outage.py`, `outagecmp.py`, `outagelive.py` | in this order. The first two fetch outage records (about 11 GB) and storm model fields (many hours). Also needed and not fetched here: county outlines, centres of population and housing units (Census), the grid of the storm model, the storm outlook archive and the storm reports behind the storm squares. `outagelive.py` needs the trained models |
 | `ustemp.py` | National Blend station bulletins from the Iowa archive |
 
 Module names and references such as "Part AJ" point to working notes that are not public.

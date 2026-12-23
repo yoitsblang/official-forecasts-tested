@@ -7,3 +7,6 @@ lightgbm
 joblib
 requests
 openpyxl
+eccodes
+shapely
+pyshp

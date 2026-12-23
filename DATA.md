@@ -18,6 +18,9 @@ No raw data is stored here. Each script fetches its own from the public source.
 | Brazil's health ministry, [SINASC and SIM](https://opendatasus.saude.gov.br) (births and deaths) | hospital record habits (dropped) |
 | Mexico's health ministry, [open data on births and deaths](http://www.dgis.salud.gob.mx/contenidos/basesdedatos/Datos_Abiertos_gobmx.html) (SINAC, DEFUN) | operating rooms at shift change |
 | Mexico's statistics office INEGI, [fetal deaths](https://www.inegi.org.mx/programas/edf/) | the same |
+| Oak Ridge National Laboratory, [EAGLE-I power outage records](https://doi.org/10.6084/m9.figshare.24237376) | power outages by county |
+| NOAA's 3 km storm model, [HRRR archive](https://registry.opendata.aws/noaa-hrrr-pds/) | the same |
+| US Census Bureau, housing units, county outlines, centres of population | the same |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
 
