@@ -152,7 +152,7 @@ We took every call where our number was far from what others expect and looked u
 
 ## Fourth look, the same day: reasons that state a fact
 
-This time we took the bigger calls nobody else has a number for, picked the 36 questions of fact behind their reasons, and looked each one up. Twelve calls needed a change.
+This time we went through the bigger calls that the third look had left out, picked the 36 questions of fact behind their reasons, and looked each one up. Twelve calls needed a change.
 
 | Call | Stored | Now | What we missed |
 |---|---|---|---|
