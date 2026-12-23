@@ -149,3 +149,22 @@ We took every call where our number was far from what others expect and looked u
 | Someone cracks the math behind internet security | 2% | 4% | We wrote that nothing public suggests anyone is close. On December 2 three US agencies said AI companies had shown them findings that weaken some kinds of encryption, with no immediate, wide danger and no details. The kind this call is about was not named. |
 | A category 5 Atlantic hurricane | 46% | 55% | The long record says 46%, but 8 of the 10 seasons from 2016 to 2025 had one. |
 | AI works alone for a month's worth of work | 70% | 82% | An older test of the same trend, of ours, says 81%. |
+
+## Fourth look, the same day: reasons that state a fact
+
+This time we took the bigger calls nobody else has a number for, picked the 36 questions of fact behind their reasons, and looked each one up. Twelve calls needed a change.
+
+| Call | Stored | Now | What we missed |
+|---|---|---|---|
+| AI solves a famous open math problem | 72% | 95% | Our reason was out of date. In November 2026 a proof of the Riemann hypothesis, open since 1859, was made with an AI model (Claude, the same family that writes this) and checked by computer. The people who run the checker say it is right; no journal has reviewed it yet. |
+| A second state pauses new data centers | 50% | 95% | Oregon did it on October 9, 2026: no new air or water permits for data centers in the whole state until July 1, 2027. That fits our wording, so it was true when we stored it. A yes here should not count for us. |
+| Robotaxis run in 25 US cities | 55% | 40% | Robotaxis are open to everybody in about 13 areas, with two more by waiting list. It would take ten new ones in a year. |
+| The CDC drops another routine childhood shot | 50% | 35% | A court has blocked last January's cuts to the list since March 2026, and the appeal is open. |
+| A new drug to quit smoking | 60% | 60% | The number stays, the reason was missing something: the FDA said no in June 2026, over how the drug is made and its label. |
+| A vaccine for this Ebola is shown to work | 42% | 50% | A trial in Congo tests three vaccines at once; its first look at the results is planned for early 2027. |
+| Marijuana is officially moved to a lower drug class | 36% | 30% | On December 18 the judge at the drug agency advised against it. The head of the agency can decide otherwise. |
+| Ship traffic returns to the Strait of Hormuz | 37% | 28% | The truce of June has run out, and in mid-December only about 12 big ships a day got through. |
+| Spain changes its prime minister | 88% | 96% | The election is over. His party and the third party, which said on December 22 that it will back him, have a majority of the seats. |
+| Germany elects its first female president | 90% | 96% | Both governing parties and the Greens stand behind her. |
+| Haiti finally votes | 24% | 29% | On October 28 the vote was moved from December 13, 2026 to July 18, 2027. We had an older state. |
+| Palestinians hold a national election | 12% | 17% | A decree has set the vote for September 11, 2027. |
