@@ -1,0 +1,230 @@
+{
+ "closed 2020 to 2025": {
+  "1000": {
+   "ours": 0.11,
+   "table": 0.064,
+   "rating": 0.038,
+   "ours minus official": [
+    0.024,
+    0.124
+   ]
+  },
+  "5000": {
+   "ours": 0.313,
+   "table": 0.23,
+   "rating": 0.2,
+   "ours minus official": [
+    0.061,
+    0.177
+   ]
+  },
+  "20000": {
+   "ours": 0.565,
+   "table": 0.481,
+   "rating": 0.468,
+   "ours minus official": [
+    0.051,
+    0.151
+   ]
+  },
+  "as many as poor": {
+   "ours": 0.714,
+   "table": 0.61,
+   "rating": 0.593,
+   "poor label": 0.593,
+   "ours minus official": [
+    0.077,
+    0.168
+   ]
+  },
+  "closed": 5848,
+  "expected": 5579,
+  "riskiest 1000": {
+   "said": 0.132,
+   "closed": 0.107,
+   "rating": 0.037
+  }
+ },
+ "not labelled poor, 2020 to 2025": {
+  "1000": {
+   "ours": 0.08,
+   "table": 0.021,
+   "rating": 0.013,
+   "ours minus official": [
+    0.028,
+    0.119
+   ]
+  },
+  "5000": {
+   "ours": 0.208,
+   "table": 0.084,
+   "rating": 0.073,
+   "ours minus official": [
+    0.079,
+    0.201
+   ]
+  },
+  "20000": {
+   "ours": 0.421,
+   "table": 0.268,
+   "rating": 0.272,
+   "ours minus official": [
+    0.099,
+    0.202
+   ]
+  },
+  "as many as poor": {
+   "ours": 0.0,
+   "table": 0.0,
+   "rating": 0.0,
+   "poor label": 0.0,
+   "ours minus official": [
+    0.0,
+    0.0
+   ]
+  },
+  "closed": 2382,
+  "expected": 2240,
+  "riskiest 1000": {
+   "said": 0.035,
+   "closed": 0.032,
+   "rating": 0.005
+  }
+ },
+ "closed 2026, new record format": {
+  "1000": {
+   "ours": 0.092,
+   "table": 0.056,
+   "rating": 0.076,
+   "ours minus official": [
+    -0.076,
+    0.095
+   ]
+  },
+  "5000": {
+   "ours": 0.253,
+   "table": 0.21,
+   "rating": 0.244,
+   "ours minus official": [
+    -0.068,
+    0.074
+   ]
+  },
+  "20000": {
+   "ours": 0.539,
+   "table": 0.476,
+   "rating": 0.475,
+   "ours minus official": [
+    -0.015,
+    0.129
+   ]
+  },
+  "as many as poor": {
+   "ours": 0.675,
+   "table": 0.608,
+   "rating": 0.595,
+   "poor label": 0.595,
+   "ours minus official": [
+    -0.0,
+    0.153
+   ]
+  },
+  "closed": 1039,
+  "expected": 962,
+  "riskiest 1000": {
+   "said": 0.15,
+   "closed": 0.096,
+   "rating": 0.079
+  }
+ },
+ "by year": {
+  "2020": [
+   1206,
+   947,
+   0.343,
+   0.216
+  ],
+  "2021": [
+   975,
+   943,
+   0.346,
+   0.2
+  ],
+  "2022": [
+   888,
+   960,
+   0.306,
+   0.175
+  ],
+  "2023": [
+   902,
+   939,
+   0.31,
+   0.211
+  ],
+  "2024": [
+   898,
+   901,
+   0.301,
+   0.218
+  ],
+  "2025": [
+   979,
+   890,
+   0.26,
+   0.177
+  ],
+  "2026": [
+   1039,
+   962,
+   0.253,
+   0.244
+  ]
+ },
+ "closed within five years, from 2019 and 2020": {
+  "1000": {
+   "ours": 0.071,
+   "table": 0.04,
+   "rating": 0.023,
+   "ours minus official": [
+    0.015,
+    0.09
+   ]
+  },
+  "5000": {
+   "ours": 0.235,
+   "table": 0.174,
+   "rating": 0.148,
+   "ours minus official": [
+    0.054,
+    0.117
+   ]
+  },
+  "20000": {
+   "ours": 0.489,
+   "table": 0.417,
+   "rating": 0.393,
+   "ours minus official": [
+    0.053,
+    0.137
+   ]
+  },
+  "as many as poor": {
+   "ours": 0.658,
+   "table": 0.556,
+   "rating": 0.538,
+   "poor label": 0.538,
+   "ours minus official": [
+    0.077,
+    0.164
+   ]
+  },
+  "closed": 9342,
+  "expected": 8593,
+  "riskiest 1000": {
+   "said": 0.37,
+   "closed": 0.333,
+   "rating": 0.107
+  }
+ }
+}

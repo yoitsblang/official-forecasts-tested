@@ -1,0 +1,140 @@
+{
+ "record one year older, closed 2020 to 2025": {
+  "1000": {
+   "ours": 0.097,
+   "table": 0.028,
+   "rating": 0.028,
+   "ours minus official": [
+    0.026,
+    0.125
+   ]
+  },
+  "5000": {
+   "ours": 0.286,
+   "table": 0.195,
+   "rating": 0.195,
+   "ours minus official": [
+    0.049,
+    0.136
+   ]
+  },
+  "20000": {
+   "ours": 0.544,
+   "table": 0.455,
+   "rating": 0.455,
+   "ours minus official": [
+    0.05,
+    0.133
+   ]
+  },
+  "as many as poor": {
+   "ours": 0.683,
+   "table": 0.558,
+   "rating": 0.558,
+   "poor label": 0.558,
+   "ours minus official": [
+    0.079,
+    0.175
+   ]
+  },
+  "closed": 5777,
+  "expected": 5345,
+  "riskiest 1000": {
+   "said": 0.12,
+   "closed": 0.093,
+   "rating": 0.026
+  }
+ },
+ "same, not labelled poor": {
+  "1000": {
+   "ours": 0.074,
+   "table": 0.016,
+   "rating": 0.016,
+   "ours minus official": [
+    0.027,
+    0.097
+   ]
+  },
+  "5000": {
+   "ours": 0.203,
+   "table": 0.075,
+   "rating": 0.075,
+   "ours minus official": [
+    0.074,
+    0.186
+   ]
+  },
+  "20000": {
+   "ours": 0.4,
+   "table": 0.272,
+   "rating": 0.272,
+   "ours minus official": [
+    0.075,
+    0.183
+   ]
+  },
+  "as many as poor": {
+   "ours": 0.0,
+   "table": 0.0,
+   "rating": 0.0,
+   "poor label": 0.0,
+   "ours minus official": [
+    0.0,
+    0.0
+   ]
+  },
+  "closed": 2551,
+  "expected": 2325,
+  "riskiest 1000": {
+   "said": 0.031,
+   "closed": 0.032,
+   "rating": 0.007
+  }
+ },
+ "same, 2026": {
+  "1000": {
+   "ours": 0.083,
+   "table": 0.067,
+   "rating": 0.067,
+   "ours minus official": [
+    -0.069,
+    0.09
+   ]
+  },
+  "5000": {
+   "ours": 0.261,
+   "table": 0.215,
+   "rating": 0.215,
+   "ours minus official": [
+    -0.02,
+    0.098
+   ]
+  },
+  "20000": {
+   "ours": 0.517,
+   "table": 0.464,
+   "rating": 0.464,
+   "ours minus official": [
+    -0.022,
+    0.113
+   ]
+  },
+  "as many as poor": {
+   "ours": 0.646,
+   "table": 0.565,
+   "rating": 0.565,
+   "poor label": 0.565,
+   "ours minus official": [
+    0.008,
+    0.149
+   ]
+  },
+  "closed": 1006,
+  "expected": 857,
+  "riskiest 1000": {
+   "said": 0.114,
+   "closed": 0.084,
+   "rating": 0.067
+  }
+ }
+}

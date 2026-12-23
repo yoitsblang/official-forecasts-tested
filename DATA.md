@@ -25,6 +25,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | US Department of Education, IPEDS, through the Urban Institute's [Education Data Portal](https://educationdata.urban.org) (ODC-By 1.0) | the same |
 | US Centers for Medicare & Medicaid Services, [nursing home files](https://data.cms.gov/provider-data/topics/nursing-homes) (stars, citations; older copies from the Internet Archive) and [daily nurse staffing](https://data.cms.gov/quality-of-care/payroll-based-journal-daily-nurse-staffing) | nursing homes |
 | US Department of Transportation, [crossing inventory, current and old records](https://data.transportation.gov/d/8uv2-y4is) and [crossing crash reports (Form 57)](https://data.transportation.gov/d/7wn6-i5b9); numbers read by hand from the public tool [GXAPS](https://safetydata.fra.dot.gov/gxaps-app/) | rail crossings |
+| [BridgeSpan 1.1.0](https://zenodo.org/records/24915907) by Talukder and Sajib (CC BY 4.0), a yearly copy of the National Bridge Inventory 1992 to 2026, checked against the [official records](https://data.transportation.gov/d/pced-83j4) of 2024 and 2025; score formula from the [coding guide of 1988](https://rosap.ntl.bts.gov/view/dot/54178/dot_54178_DS1.pdf) | bridge closings |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
 
