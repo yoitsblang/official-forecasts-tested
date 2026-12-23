@@ -1,0 +1,299 @@
+{
+ "by past crashes": {
+  "0": {
+   "tool": [
+    0.192,
+    0.184,
+    0.2
+   ],
+   "repaired": [
+    0.97,
+    0.931,
+    1.012
+   ],
+   "ours": [
+    0.957,
+    0.932,
+    0.983
+   ],
+   "crossing_years": 566725,
+   "crashes": 6837,
+   "a_year": {
+    "tool": 0.00232,
+    "repaired": 0.0117,
+    "ours": 0.01154,
+    "hit": 0.01206
+   }
+  },
+  "1": {
+   "tool": [
+    1.845,
+    1.715,
+    1.986
+   ],
+   "repaired": [
+    1.052,
+    0.993,
+    1.115
+   ],
+   "ours": [
+    1.002,
+    0.954,
+    1.051
+   ],
+   "crossing_years": 33548,
+   "crashes": 1979,
+   "a_year": {
+    "tool": 0.10883,
+    "repaired": 0.06204,
+    "ours": 0.05911,
+    "hit": 0.05899
+   }
+  },
+  "2": {
+   "tool": [
+    1.558,
+    1.402,
+    1.742
+   ],
+   "repaired": [
+    0.959,
+    0.875,
+    1.052
+   ],
+   "ours": [
+    1.06,
+    0.974,
+    1.158
+   ],
+   "crossing_years": 4778,
+   "crashes": 670,
+   "a_year": {
+    "tool": 0.21854,
+    "repaired": 0.13445,
+    "ours": 0.14863,
+    "hit": 0.14023
+   }
+  },
+  "3 or more": {
+   "tool": [
+    1.079,
+    0.947,
+    1.244
+   ],
+   "repaired": [
+    0.702,
+    0.621,
+    0.806
+   ],
+   "ours": [
+    1.051,
+    0.975,
+    1.15
+   ],
+   "crossing_years": 1759,
+   "crashes": 676,
+   "a_year": {
+    "tool": 0.41469,
+    "repaired": 0.26985,
+    "ours": 0.40398,
+    "hit": 0.38431
+   }
+  },
+  "all": {
+   "tool": [
+    0.663,
+    0.649,
+    0.679
+   ],
+   "repaired": [
+    0.967,
+    0.93,
+    1.007
+   ],
+   "ours": [
+    0.979,
+    0.957,
+    1.002
+   ],
+   "crossing_years": 606810,
+   "crashes": 10162,
+   "a_year": {
+    "tool": 0.0111,
+    "repaired": 0.0162,
+    "ours": 0.01639,
+    "hit": 0.01675
+   }
+  }
+ },
+ "lists": {
+  "quiet, 1,000 ours calls worst each January": {
+   "tool": 67.9,
+   "repaired": 278.3,
+   "ours": 645.0,
+   "hit": 639.0,
+   "years": {
+    "2020": {
+     "tool": 11.5,
+     "repaired": 47.0,
+     "ours": 106.3,
+     "hit": 90.0
+    },
+    "2021": {
+     "tool": 11.300000190734863,
+     "repaired": 46.4,
+     "ours": 101.8,
+     "hit": 100.0
+    },
+    "2022": {
+     "tool": 11.300000190734863,
+     "repaired": 46.3,
+     "ours": 100.7,
+     "hit": 106.0
+    },
+    "2023": {
+     "tool": 11.5,
+     "repaired": 47.0,
+     "ours": 103.9,
+     "hit": 110.0
+    },
+    "2024": {
+     "tool": 11.300000190734863,
+     "repaired": 46.3,
+     "ours": 114.6,
+     "hit": 118.0
+    },
+    "2025": {
+     "tool": 11.0,
+     "repaired": 45.2,
+     "ours": 117.8,
+     "hit": 115.0
+    }
+   }
+  },
+  "one crash, 1,000 ours calls safest each January": {
+   "tool": 618.4,
+   "repaired": 160.4,
+   "ours": 102.8,
+   "hit": 90.0,
+   "years": {
+    "2020": {
+     "tool": 103.0,
+     "repaired": 26.2,
+     "ours": 17.0,
+     "hit": 15.0
+    },
+    "2021": {
+     "tool": 103.0,
+     "repaired": 26.5,
+     "ours": 16.1,
+     "hit": 14.0
+    },
+    "2022": {
+     "tool": 103.0999984741211,
+     "repaired": 26.9,
+     "ours": 16.3,
+     "hit": 13.0
+    },
+    "2023": {
+     "tool": 103.0999984741211,
+     "repaired": 27.0,
+     "ours": 16.7,
+     "hit": 12.0
+    },
+    "2024": {
+     "tool": 103.0999984741211,
+     "repaired": 26.9,
+     "ours": 18.1,
+     "hit": 15.0
+    },
+    "2025": {
+     "tool": 103.0999984741211,
+     "repaired": 26.8,
+     "ours": 18.6,
+     "hit": 21.0
+    }
+   }
+  }
+ },
+ "tool": {
+  "maryland": {
+   "numbers": 45,
+   "same_crash_counts": 1.0,
+   "typical_and_worst_error": {
+    "both slips": [
+     0.0047,
+     0.041
+    ],
+    "weight only": [
+     0.1938,
+     2.0084
+    ],
+    "365 only": [
+     0.8565,
+     1.0205
+    ],
+    "neither": [
+     0.606,
+     4.5311
+    ]
+   }
+  },
+  "ohio": {
+   "numbers": 55,
+   "same_crash_counts": 1.0,
+   "typical_and_worst_error": {
+    "both slips": [
+     0.0058,
+     0.0148
+    ],
+    "weight only": [
+     0.1917,
+     0.2744
+    ],
+    "365 only": [
+     0.7001,
+     0.9045
+    ],
+    "neither": [
+     0.2485,
+     0.7317
+    ]
+   }
+  },
+  "delaware": {
+   "numbers": 58,
+   "same_crash_counts": 1.0,
+   "typical_and_worst_error": {
+    "both slips": [
+     0.0167,
+     0.04
+    ],
+    "weight only": [
+     1.7647,
+     1.9706
+    ],
+    "365 only": [
+     0.8785,
+     1.0044
+    ],
+    "neither": [
+     3.9109,
+     4.5004
+    ]
+   }
+  },
+  "its own page, 2026-12-23": {
+   "Maryland": {
+    "expected": 5.6,
+    "seen": 11.8
+   },
+   "Delaware, Ohio, Texas, California": {
+    "expected": 269.8,
+    "old_formula": 376.5,
+    "seen": 426.2
+   }
+  }
+ },
+ "share of crashes at crossings with none in five years": 0.673
+}

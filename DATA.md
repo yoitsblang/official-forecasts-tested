@@ -24,6 +24,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | US Department of Education, Federal Student Aid: [loans and grants by school and quarter](https://studentaid.gov/data-center/student/title-iv), cash monitoring lists, closed-school list (archived copy of 1 April 2025) | college closures |
 | US Department of Education, IPEDS, through the Urban Institute's [Education Data Portal](https://educationdata.urban.org) (ODC-By 1.0) | the same |
 | US Centers for Medicare & Medicaid Services, [nursing home files](https://data.cms.gov/provider-data/topics/nursing-homes) (stars, citations; older copies from the Internet Archive) and [daily nurse staffing](https://data.cms.gov/quality-of-care/payroll-based-journal-daily-nurse-staffing) | nursing homes |
+| US Department of Transportation, [crossing inventory, current and old records](https://data.transportation.gov/d/8uv2-y4is) and [crossing crash reports (Form 57)](https://data.transportation.gov/d/7wn6-i5b9); numbers read by hand from the public tool [GXAPS](https://safetydata.fra.dot.gov/gxaps-app/) | rail crossings |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
 

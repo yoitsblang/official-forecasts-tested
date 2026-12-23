@@ -1,0 +1,461 @@
+{
+ "years": [
+  2021
+ ],
+ "pooled": {
+  "ours": {
+   "top1": 1246.0,
+   "top5": 3014.0,
+   "top10": 4266.0,
+   "k1000": 1231.0,
+   "crashes": 8759,
+   "dead1": 215.0,
+   "dead10": 779.0,
+   "dead": 1285,
+   "info": 0.77738
+  },
+  "fix": {
+   "top1": 1125.0,
+   "top5": 2610.0,
+   "top10": 3775.0,
+   "k1000": 1111.0,
+   "crashes": 8759,
+   "dead1": 216.0,
+   "dead10": 736.0,
+   "dead": 1285,
+   "info": 0.60966
+  },
+  "fra": {
+   "top1": 1070.0,
+   "top5": 2489.0,
+   "top10": 3667.0,
+   "k1000": 1067.0,
+   "crashes": 8759,
+   "dead1": 159.0,
+   "dead10": 693.0,
+   "dead": 1285,
+   "info": 0.39621
+  },
+  "live": {
+   "top1": 1070.0,
+   "top5": 2488.0,
+   "top10": 3669.0,
+   "k1000": 1067.0,
+   "crashes": 8759,
+   "dead1": 159.0,
+   "dead10": 694.0,
+   "dead": 1285,
+   "info": 0.01976
+  },
+  "count": {
+   "top1": 1072.0,
+   "top5": 2499.0,
+   "top10": 3671.0,
+   "k1000": 1065.0,
+   "crashes": 8759,
+   "dead1": 162.0,
+   "dead10": 695.0,
+   "dead": 1285,
+   "info": -3.67004
+  },
+  "traits": {
+   "top1": 625.0,
+   "top5": 2136.0,
+   "top10": 3299.0,
+   "k1000": 610.0,
+   "crashes": 8759,
+   "dead1": 183.0,
+   "dead10": 704.0,
+   "dead": 1285,
+   "info": 0.45803
+  }
+ },
+ "by_year": [
+  {
+   "y": 2021,
+   "who": "ours",
+   "n": 102138,
+   "crashes": 8759,
+   "top1": 1246.0,
+   "top5": 3014.0,
+   "top10": 4266.0,
+   "k1000": 1231.0,
+   "dead1": 215.0,
+   "dead10": 779.0,
+   "dead": 1285,
+   "info": 0.77738
+  },
+  {
+   "y": 2021,
+   "who": "fix",
+   "n": 102138,
+   "crashes": 8759,
+   "top1": 1125.0,
+   "top5": 2610.0,
+   "top10": 3775.0,
+   "k1000": 1111.0,
+   "dead1": 216.0,
+   "dead10": 736.0,
+   "dead": 1285,
+   "info": 0.60966
+  },
+  {
+   "y": 2021,
+   "who": "fra",
+   "n": 102138,
+   "crashes": 8759,
+   "top1": 1070.0,
+   "top5": 2489.0,
+   "top10": 3667.0,
+   "k1000": 1067.0,
+   "dead1": 159.0,
+   "dead10": 693.0,
+   "dead": 1285,
+   "info": 0.39621
+  },
+  {
+   "y": 2021,
+   "who": "live",
+   "n": 102138,
+   "crashes": 8759,
+   "top1": 1070.0,
+   "top5": 2488.0,
+   "top10": 3669.0,
+   "k1000": 1067.0,
+   "dead1": 159.0,
+   "dead10": 694.0,
+   "dead": 1285,
+   "info": 0.01976
+  },
+  {
+   "y": 2021,
+   "who": "count",
+   "n": 102138,
+   "crashes": 8759,
+   "top1": 1072.0,
+   "top5": 2499.0,
+   "top10": 3671.0,
+   "k1000": 1065.0,
+   "dead1": 162.0,
+   "dead10": 695.0,
+   "dead": 1285,
+   "info": -3.67004
+  },
+  {
+   "y": 2021,
+   "who": "traits",
+   "n": 102138,
+   "crashes": 8759,
+   "top1": 625.0,
+   "top5": 2136.0,
+   "top10": 3299.0,
+   "k1000": 610.0,
+   "dead1": 183.0,
+   "dead10": 704.0,
+   "dead": 1285,
+   "info": 0.45803
+  }
+ ],
+ "against": {
+  "ours against live, hit, top 0.01": {
+   "a": 1246,
+   "b": 1070,
+   "all": 8759,
+   "more": 0.1645,
+   "more_range": [
+    0.0715,
+    0.2574
+   ],
+   "share_gain": 0.0201,
+   "share_gain_range": [
+    0.0082,
+    0.0322
+   ]
+  },
+  "ours against live, hit, top 0.05": {
+   "a": 3014,
+   "b": 2488,
+   "all": 8759,
+   "more": 0.2114,
+   "more_range": [
+    0.1544,
+    0.2642
+   ],
+   "share_gain": 0.0601,
+   "share_gain_range": [
+    0.0433,
+    0.0772
+   ]
+  },
+  "ours against live, hit, top 0.1": {
+   "a": 4266,
+   "b": 3669,
+   "all": 8759,
+   "more": 0.1627,
+   "more_range": [
+    0.1245,
+    0.1975
+   ],
+   "share_gain": 0.0682,
+   "share_gain_range": [
+    0.0527,
+    0.082
+   ]
+  },
+  "ours against live, killed, top 0.1": {
+   "a": 779,
+   "b": 694,
+   "all": 1285,
+   "more": 0.1225,
+   "more_range": [
+    0.0648,
+    0.1844
+   ],
+   "share_gain": 0.0661,
+   "share_gain_range": [
+    0.0357,
+    0.0947
+   ]
+  },
+  "fix against live, hit, top 0.01": {
+   "a": 1125,
+   "b": 1070,
+   "all": 8759,
+   "more": 0.0514,
+   "more_range": [
+    -0.047,
+    0.145
+   ],
+   "share_gain": 0.0063,
+   "share_gain_range": [
+    -0.0059,
+    0.0171
+   ]
+  },
+  "fix against live, hit, top 0.05": {
+   "a": 2610,
+   "b": 2488,
+   "all": 8759,
+   "more": 0.049,
+   "more_range": [
+    0.0068,
+    0.0947
+   ],
+   "share_gain": 0.0139,
+   "share_gain_range": [
+    0.002,
+    0.0272
+   ]
+  },
+  "fix against live, hit, top 0.1": {
+   "a": 3775,
+   "b": 3669,
+   "all": 8759,
+   "more": 0.0289,
+   "more_range": [
+    0.0136,
+    0.0447
+   ],
+   "share_gain": 0.0121,
+   "share_gain_range": [
+    0.0058,
+    0.0187
+   ]
+  },
+  "fix against live, killed, top 0.1": {
+   "a": 736,
+   "b": 694,
+   "all": 1285,
+   "more": 0.0605,
+   "more_range": [
+    0.0339,
+    0.0924
+   ],
+   "share_gain": 0.0327,
+   "share_gain_range": [
+    0.0188,
+    0.0477
+   ]
+  },
+  "ours against fra, hit, top 0.01": {
+   "a": 1246,
+   "b": 1070,
+   "all": 8759,
+   "more": 0.1645,
+   "more_range": [
+    0.0715,
+    0.2574
+   ],
+   "share_gain": 0.0201,
+   "share_gain_range": [
+    0.0082,
+    0.0322
+   ]
+  },
+  "ours against fra, hit, top 0.05": {
+   "a": 3014,
+   "b": 2489,
+   "all": 8759,
+   "more": 0.2109,
+   "more_range": [
+    0.1543,
+    0.2642
+   ],
+   "share_gain": 0.0599,
+   "share_gain_range": [
+    0.0432,
+    0.0772
+   ]
+  },
+  "ours against fra, hit, top 0.1": {
+   "a": 4266,
+   "b": 3667,
+   "all": 8759,
+   "more": 0.1633,
+   "more_range": [
+    0.1241,
+    0.1988
+   ],
+   "share_gain": 0.0684,
+   "share_gain_range": [
+    0.0528,
+    0.0822
+   ]
+  },
+  "ours against fra, killed, top 0.1": {
+   "a": 779,
+   "b": 693,
+   "all": 1285,
+   "more": 0.1241,
+   "more_range": [
+    0.0662,
+    0.1829
+   ],
+   "share_gain": 0.0669,
+   "share_gain_range": [
+    0.0364,
+    0.0944
+   ]
+  },
+  "fix against fra, hit, top 0.01": {
+   "a": 1125,
+   "b": 1070,
+   "all": 8759,
+   "more": 0.0514,
+   "more_range": [
+    -0.047,
+    0.145
+   ],
+   "share_gain": 0.0063,
+   "share_gain_range": [
+    -0.0059,
+    0.0171
+   ]
+  },
+  "fix against fra, hit, top 0.05": {
+   "a": 2610,
+   "b": 2489,
+   "all": 8759,
+   "more": 0.0486,
+   "more_range": [
+    0.006,
+    0.0942
+   ],
+   "share_gain": 0.0138,
+   "share_gain_range": [
+    0.0017,
+    0.0271
+   ]
+  },
+  "fix against fra, hit, top 0.1": {
+   "a": 3775,
+   "b": 3667,
+   "all": 8759,
+   "more": 0.0295,
+   "more_range": [
+    0.0143,
+    0.0449
+   ],
+   "share_gain": 0.0123,
+   "share_gain_range": [
+    0.006,
+    0.0188
+   ]
+  },
+  "fix against fra, killed, top 0.1": {
+   "a": 736,
+   "b": 693,
+   "all": 1285,
+   "more": 0.062,
+   "more_range": [
+    0.0348,
+    0.092
+   ],
+   "share_gain": 0.0335,
+   "share_gain_range": [
+    0.0189,
+    0.048
+   ]
+  },
+  "ours against fix, hit, top 0.01": {
+   "a": 1246,
+   "b": 1125,
+   "all": 8759,
+   "more": 0.1076,
+   "more_range": [
+    0.0327,
+    0.1876
+   ],
+   "share_gain": 0.0138,
+   "share_gain_range": [
+    0.0039,
+    0.0233
+   ]
+  },
+  "ours against fix, hit, top 0.05": {
+   "a": 3014,
+   "b": 2610,
+   "all": 8759,
+   "more": 0.1548,
+   "more_range": [
+    0.1132,
+    0.1963
+   ],
+   "share_gain": 0.0461,
+   "share_gain_range": [
+    0.0329,
+    0.0588
+   ]
+  },
+  "ours against fix, hit, top 0.1": {
+   "a": 4266,
+   "b": 3775,
+   "all": 8759,
+   "more": 0.1301,
+   "more_range": [
+    0.094,
+    0.164
+   ],
+   "share_gain": 0.0561,
+   "share_gain_range": [
+    0.0415,
+    0.0699
+   ]
+  },
+  "ours against fix, killed, top 0.1": {
+   "a": 779,
+   "b": 736,
+   "all": 1285,
+   "more": 0.0584,
+   "more_range": [
+    0.0061,
+    0.1097
+   ],
+   "share_gain": 0.0335,
+   "share_gain_range": [
+    0.0036,
+    0.0603
+   ]
+  }
+ }
+}
