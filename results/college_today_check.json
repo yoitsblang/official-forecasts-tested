@@ -1,0 +1,83 @@
+{
+ "today": {
+  "ap": 0.2468,
+  "ap_year": 0.2516,
+  "auc": 0.793,
+  "top27": 122,
+  "of": 243,
+  "found10": 0.3596,
+  "pooled100": 64,
+  "expected": 2123,
+  "actual": 2261,
+  "brier": 0.084,
+  "ours_ahead": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "study_old_facts": {
+  "ap": 0.1566,
+  "ap_year": 0.1722,
+  "auc": 0.7364,
+  "top27": 69,
+  "of": 243,
+  "found10": 0.2791,
+  "pooled100": 34,
+  "expected": 1712,
+  "actual": 2261,
+  "brier": 0.0238,
+  "ours_ahead": [
+   0.0897,
+   0.0681,
+   0.1098
+  ]
+ },
+ "today_nofresh": {
+  "ap": 0.17,
+  "ap_year": 0.1839,
+  "auc": 0.7523,
+  "top27": 69,
+  "of": 243,
+  "found10": 0.299,
+  "pooled100": 32,
+  "expected": 1831,
+  "actual": 2261,
+  "brier": 0.0359,
+  "ours_ahead": [
+   0.076,
+   0.057,
+   0.0971
+  ]
+ },
+ "ours": {
+  "ap": 0.2468,
+  "ap_year": 0.2516,
+  "auc": 0.793,
+  "top27": 122,
+  "of": 243,
+  "found10": 0.3596,
+  "pooled100": 64,
+  "expected": 2123,
+  "actual": 2261,
+  "brier": 0.084,
+  "ap_95": [
+   0.2016,
+   0.3013
+  ]
+ },
+ "exam 2024": {
+  "today": {
+   "ap": 0.0809,
+   "top50": 5
+  },
+  "study_old_facts": {
+   "ap": 0.0596,
+   "top50": 2
+  },
+  "today_nofresh": {
+   "ap": 0.0623,
+   "top50": 2
+  }
+ }
+}

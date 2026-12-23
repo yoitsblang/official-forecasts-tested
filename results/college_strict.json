@@ -1,0 +1,417 @@
+{
+ "all": {
+  "ours": {
+   "ap": 0.226,
+   "ap_year": 0.2422,
+   "auc": 0.7825,
+   "top27": 119,
+   "of": 243,
+   "found10": 0.3485,
+   "pooled100": 59,
+   "expected": 2013,
+   "actual": 2261,
+   "brier": 0.0667,
+   "ap_95": [
+    0.1875,
+    0.2711
+   ]
+  },
+  "study_small": {
+   "ap": 0.1396,
+   "ap_year": 0.1646,
+   "auc": 0.7212,
+   "top27": 70,
+   "of": 243,
+   "found10": 0.2583,
+   "pooled100": 24,
+   "expected": 1549,
+   "actual": 2261,
+   "brier": 0.0075,
+   "ours_ahead": [
+    0.0862,
+    0.0675,
+    0.1059
+   ]
+  },
+  "study": {
+   "ap": 0.115,
+   "ap_year": 0.1312,
+   "auc": 0.6846,
+   "top27": 54,
+   "of": 243,
+   "found10": 0.1964,
+   "pooled100": 20,
+   "expected": 1050,
+   "actual": 2261,
+   "brier": -0.071,
+   "ours_ahead": [
+    0.1111,
+    0.0817,
+    0.1429
+   ]
+  },
+  "ours_nofresh": {
+   "ap": 0.151,
+   "ap_year": 0.1722,
+   "auc": 0.737,
+   "top27": 63,
+   "of": 243,
+   "found10": 0.2738,
+   "pooled100": 16,
+   "expected": 1676,
+   "actual": 2261,
+   "brier": 0.0166,
+   "ours_ahead": [
+    0.0747,
+    0.058,
+    0.0934
+   ]
+  },
+  "one": {
+   "ap": 0.1338,
+   "ap_year": 0.138,
+   "auc": 0.6552,
+   "top27": 27,
+   "of": 243,
+   "found10": 0.2627,
+   "pooled100": 4,
+   "ours_ahead": [
+    0.0928,
+    0.0664,
+    0.1215
+   ]
+  }
+ },
+ "no closings January to June": {
+  "ours": {
+   "ap": 0.181,
+   "ap_year": 0.2001,
+   "auc": 0.7704,
+   "top27": 98,
+   "of": 243,
+   "found10": 0.3361,
+   "pooled100": 49,
+   "expected": 1932,
+   "actual": 1898,
+   "brier": 0.0318,
+   "ap_95": [
+    0.1427,
+    0.2229
+   ]
+  },
+  "study_small": {
+   "ap": 0.1159,
+   "ap_year": 0.1413,
+   "auc": 0.7143,
+   "top27": 59,
+   "of": 243,
+   "found10": 0.2608,
+   "pooled100": 19,
+   "expected": 1511,
+   "actual": 1898,
+   "brier": -0.0037,
+   "ours_ahead": [
+    0.0649,
+    0.046,
+    0.0846
+   ]
+  },
+  "study": {
+   "ap": 0.0973,
+   "ap_year": 0.1147,
+   "auc": 0.6809,
+   "top27": 49,
+   "of": 243,
+   "found10": 0.196,
+   "pooled100": 18,
+   "expected": 1027,
+   "actual": 1898,
+   "brier": -0.0803,
+   "ours_ahead": [
+    0.0837,
+    0.0563,
+    0.1149
+   ]
+  },
+  "ours_nofresh": {
+   "ap": 0.1253,
+   "ap_year": 0.1472,
+   "auc": 0.7296,
+   "top27": 57,
+   "of": 243,
+   "found10": 0.2724,
+   "pooled100": 12,
+   "expected": 1633,
+   "actual": 1898,
+   "brier": 0.0025,
+   "ours_ahead": [
+    0.0555,
+    0.0385,
+    0.075
+   ]
+  },
+  "one": {
+   "ap": 0.1043,
+   "ap_year": 0.108,
+   "auc": 0.6426,
+   "top27": 19,
+   "of": 243,
+   "found10": 0.2397,
+   "pooled100": 3,
+   "ours_ahead": [
+    0.077,
+    0.049,
+    0.1056
+   ]
+  }
+ },
+ "aid still paid last quarter": {
+  "ours": {
+   "ap": 0.2342,
+   "ap_year": 0.2515,
+   "auc": 0.7849,
+   "top27": 123,
+   "of": 243,
+   "found10": 0.3544,
+   "pooled100": 59,
+   "expected": 1869,
+   "actual": 2147,
+   "brier": 0.0737,
+   "ap_95": [
+    0.1917,
+    0.2793
+   ]
+  },
+  "study_small": {
+   "ap": 0.1436,
+   "ap_year": 0.1704,
+   "auc": 0.7246,
+   "top27": 73,
+   "of": 243,
+   "found10": 0.265,
+   "pooled100": 25,
+   "expected": 1447,
+   "actual": 2147,
+   "brier": 0.0106,
+   "ours_ahead": [
+    0.09,
+    0.0699,
+    0.1107
+   ]
+  },
+  "study": {
+   "ap": 0.1175,
+   "ap_year": 0.1347,
+   "auc": 0.6878,
+   "top27": 57,
+   "of": 243,
+   "found10": 0.1966,
+   "pooled100": 20,
+   "expected": 985,
+   "actual": 2147,
+   "brier": -0.0679,
+   "ours_ahead": [
+    0.1163,
+    0.0865,
+    0.1492
+   ]
+  },
+  "ours_nofresh": {
+   "ap": 0.1562,
+   "ap_year": 0.179,
+   "auc": 0.7403,
+   "top27": 70,
+   "of": 243,
+   "found10": 0.279,
+   "pooled100": 21,
+   "expected": 1564,
+   "actual": 2147,
+   "brier": 0.0211,
+   "ours_ahead": [
+    0.0776,
+    0.0594,
+    0.098
+   ]
+  },
+  "one": {
+   "ap": 0.1613,
+   "ap_year": 0.1678,
+   "auc": 0.6612,
+   "top27": 86,
+   "of": 243,
+   "found10": 0.2813,
+   "pooled100": 39,
+   "ours_ahead": [
+    0.0725,
+    0.0484,
+    0.101
+   ]
+  }
+ },
+ "four-year nonprofit": {
+  "ours": {
+   "ap": 0.1451,
+   "ap_year": 0.1704,
+   "auc": 0.8621,
+   "top27": 49,
+   "of": 243,
+   "found10": 0.4833,
+   "pooled100": 29,
+   "expected": 196,
+   "actual": 240,
+   "brier": 0.0631,
+   "ap_95": [
+    0.0722,
+    0.2435
+   ]
+  },
+  "study_small": {
+   "ap": 0.0836,
+   "ap_year": 0.0948,
+   "auc": 0.8261,
+   "top27": 32,
+   "of": 243,
+   "found10": 0.4292,
+   "pooled100": 17,
+   "expected": 143,
+   "actual": 240,
+   "brier": 0.0241,
+   "ours_ahead": [
+    0.0577,
+    0.0224,
+    0.1054
+   ]
+  },
+  "study": {
+   "ap": 0.0623,
+   "ap_year": 0.0739,
+   "auc": 0.7888,
+   "top27": 22,
+   "of": 243,
+   "found10": 0.3458,
+   "pooled100": 15,
+   "expected": 56,
+   "actual": 240,
+   "brier": -0.0146,
+   "ours_ahead": [
+    0.0807,
+    0.0306,
+    0.1447
+   ]
+  },
+  "ours_nofresh": {
+   "ap": 0.0848,
+   "ap_year": 0.0971,
+   "auc": 0.8422,
+   "top27": 30,
+   "of": 243,
+   "found10": 0.4542,
+   "pooled100": 17,
+   "expected": 160,
+   "actual": 240,
+   "brier": 0.0289,
+   "ours_ahead": [
+    0.0571,
+    0.0208,
+    0.0977
+   ]
+  },
+  "one": {
+   "ap": 0.0447,
+   "ap_year": 0.0558,
+   "auc": 0.6755,
+   "top27": 13,
+   "of": 243,
+   "found10": 0.35,
+   "pooled100": 4,
+   "ours_ahead": [
+    0.0989,
+    0.0345,
+    0.1928
+   ]
+  }
+ },
+ "one per owner (ours' riskiest)": {
+  "ours": {
+   "ap": 0.1942,
+   "ap_year": 0.2099,
+   "auc": 0.7876,
+   "top27": 95,
+   "of": 243,
+   "found10": 0.3533,
+   "pooled100": 45,
+   "expected": 1644,
+   "actual": 1650,
+   "brier": 0.0454,
+   "ap_95": [
+    0.1687,
+    0.2238
+   ]
+  },
+  "study_small": {
+   "ap": 0.1193,
+   "ap_year": 0.138,
+   "auc": 0.7265,
+   "top27": 57,
+   "of": 243,
+   "found10": 0.2455,
+   "pooled100": 21,
+   "expected": 1274,
+   "actual": 1650,
+   "brier": -0.0006,
+   "ours_ahead": [
+    0.0748,
+    0.0595,
+    0.0921
+   ]
+  },
+  "study": {
+   "ap": 0.1049,
+   "ap_year": 0.1205,
+   "auc": 0.7014,
+   "top27": 48,
+   "of": 243,
+   "found10": 0.2061,
+   "pooled100": 20,
+   "expected": 873,
+   "actual": 1650,
+   "brier": -0.0719,
+   "ours_ahead": [
+    0.0893,
+    0.0702,
+    0.1105
+   ]
+  },
+  "ours_nofresh": {
+   "ap": 0.1317,
+   "ap_year": 0.1491,
+   "auc": 0.7434,
+   "top27": 56,
+   "of": 243,
+   "found10": 0.2733,
+   "pooled100": 23,
+   "expected": 1371,
+   "actual": 1650,
+   "brier": 0.0106,
+   "ours_ahead": [
+    0.0627,
+    0.0495,
+    0.0786
+   ]
+  },
+  "one": {
+   "ap": 0.1148,
+   "ap_year": 0.1192,
+   "auc": 0.6502,
+   "top27": 31,
+   "of": 243,
+   "found10": 0.2679,
+   "pooled100": 5,
+   "ours_ahead": [
+    0.0796,
+    0.0594,
+    0.1013
+   ]
+  }
+ }
+}

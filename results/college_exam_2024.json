@@ -1,0 +1,77 @@
+{
+ "rows": 3210,
+ "closed": 77,
+ "ours": {
+  "ap": 0.1616,
+  "top27": 9,
+  "top50": 14,
+  "top100": 20,
+  "found10": 0.519,
+  "four_year_nonprofit_found10": "10 of 20"
+ },
+ "study": {
+  "ap": 0.0852,
+  "top27": 5,
+  "top50": 6,
+  "top100": 12,
+  "found10": 0.351,
+  "four_year_nonprofit_found10": "7 of 20",
+  "ours_ahead": [
+   0.0797,
+   0.0217,
+   0.1447
+  ]
+ },
+ "study_small": {
+  "ap": 0.1282,
+  "top27": 6,
+  "top50": 12,
+  "top100": 19,
+  "found10": 0.455,
+  "four_year_nonprofit_found10": "9 of 20",
+  "ours_ahead": [
+   0.0349,
+   -0.0058,
+   0.084
+  ]
+ },
+ "ours_nofresh": {
+  "ap": 0.1306,
+  "top27": 7,
+  "top50": 9,
+  "top100": 17,
+  "found10": 0.429,
+  "four_year_nonprofit_found10": "8 of 20",
+  "ours_ahead": [
+   0.032,
+   0.0044,
+   0.0688
+  ]
+ },
+ "one": {
+  "ap": 0.0376,
+  "top27": 0,
+  "top50": 2,
+  "top100": 4,
+  "found10": 0.208,
+  "four_year_nonprofit_found10": "3 of 20",
+  "ours_ahead": [
+   0.1328,
+   0.0725,
+   0.2146
+  ]
+ },
+ "flags": {
+  "ap": 0.0322,
+  "top27": 1,
+  "top50": 2,
+  "top100": 8,
+  "found10": 0.182,
+  "four_year_nonprofit_found10": "4 of 20",
+  "ours_ahead": [
+   0.1378,
+   0.0726,
+   0.2205
+  ]
+ }
+}
