@@ -67,8 +67,62 @@ We looked up the news for 28 of the 183 leaders, read the others against the ele
 | Fewer Americans in the information sector than a year earlier | 62% | 78% | Our own range for the same number (6.1% down to 1.2% down) leaves almost no room for a rise. This is between the two. |
 | A training run of 2e27 operations or more (record now 9.4e26) | 45% | 57% | Our own range for the same number says about 70%. This is between the two. |
 
-### Presidents in the middle of a fixed term
+### Presidents in the middle of a fixed term, and a second version of the model
 
-For 24 elected presidents no vote is due in 2027, and we had stored 10% to 21% for them. That is too high. Now we'd say **6%** for each: Chile, Cyprus, Dominican Republic, Ecuador, Ghana, Guyana, Honduras, Indonesia, Kiribati, Lithuania, Maldives, Mauritania, Mexico, Namibia, Palau, Panama, Philippines, Sierra Leone, South Korea, Sri Lanka, Suriname, São Tomé, Uruguay, Zambia.
+For 24 elected presidents no vote is due in 2027, and we had stored 10% to 21% for them. That is too high. It took three tries.
 
-How we got there, including the step that failed. In our test years 2005 to 2019 there were 440 such cases. The model said 12% on average, and 15 (3.4%) were gone a year later. So our first fix was a flat 4%, or 6% from age 72. Then we tried that on 2021 to 2025, which it had not seen, and there it did **worse** than the model (log loss 0.303 against 0.279): 12 of 145 were gone. Four of those 12 were not early exits at all: two scheduled handovers and two prime ministers filed under presidents. Without the misfiled countries and those two handovers, 8 of 128 were gone, 6%. We cleaned that list after seeing the result, so take the 6% as a sensible number and not as a tested one.
+1. **A flat rate, failed.** In 2005 to 2019 few such presidents were gone a year later, so we tried a flat 4%, or 6% from age 72. On 2021 to 2025 it did worse than the model (log loss 0.303 against 0.279). Dropped.
+2. **The cause.** The model took the gap between *all* national votes, so a vote for parliament halfway through a term counted as a vote on the president. It also looked at the day of the vote and not at the day the winner takes over, which can be months later.
+3. **A second version, passed.** It uses only the vote that decides the job, the usual wait until the handover, and whether the leader has won as often as anyone there before. Rules written first, choices made on 1990 to 2004, then one look:
+
+| Years | Forecasts | Gone | Log loss, first version | Second version |
+|---|---|---|---|---|
+| 2005 to 2019 | 2,829 | 457 | 0.3744 | 0.3611 |
+| 2021 to 2025 | 928 | 148 | 0.3852 | 0.3710 |
+
+Together the gain is 0.0135 (95% range 0.0045 to 0.0236). Of the 20 leaders it called likeliest to go each year, 54% went; for the first version 48.5%. With the new inputs shuffled among similar countries it gains nothing (-0.005). For parliaments and monarchies it is no better than the first. We knew these years from the first version, so the clean test is December 2027.
+
+It is still too high in mid-term: 10% on average, and 49 of 772 (6%) were gone. So for these presidents we now say the middle of the model and 6%, or 6% where our data file has the wrong kind of government. That last step was chosen after the test.
+
+| Mid-term president of | Stored | Now |
+|---|---|---|
+| Chile | 13% | 9% |
+| Cyprus | 20% | 6% |
+| Dominican Republic | 16% | 9% |
+| Ecuador | 10% | 7% |
+| Ghana | 12% | 8% |
+| Guyana | 14% | 6% |
+| Honduras | 14% | 10% |
+| Indonesia | 11% | 8% |
+| Kiribati | 19% | 9% |
+| Lithuania | 18% | 6% |
+| Maldives | 14% | 8% |
+| Mauritania | 12% | 6% |
+| Mexico | 12% | 8% |
+| Namibia | 10% | 6% |
+| Palau | 15% | 8% |
+| Panama | 12% | 8% |
+| Philippines | 21% | 11% |
+| Sierra Leone | 21% | 10% |
+| South Korea | 12% | 8% |
+| Sri Lanka | 11% | 8% |
+| Suriname | 21% | 6% |
+| São Tomé | 18% | 6% |
+| Uruguay | 11% | 7% |
+| Zambia | 21% | 10% |
+
+For 11 other leaders the second version moves the number by five points or more:
+
+| Leader | Stored | Now |
+|---|---|---|
+| Hibatullah Akhundzada is out in Afghanistan | 25% | 13% |
+| Abdelmadjid Tebboune is out in Algeria | 22% | 15% |
+| Faustin-Archange Touadéra is out in Central African Republic | 24% | 15% |
+| Azali Assoumani is out in Comoros | 23% | 15% |
+| Roosevelt Skerrit is out in Dominica | 20% | 14% |
+| Dickon Mitchell is out in Grenada | 24% | 16% |
+| Alassane Ouattara is out in Ivory Coast | 28% | 17% |
+| William Ruto is out in Kenya | 39% | 46% |
+| Nyam-Osoryn Uchral is out in Mongolia | 12% | 17% |
+| Christopher Luxon is out in New Zealand | 25% | 18% |
+| Kais Saied is out in Tunisia | 22% | 15% |

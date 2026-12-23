@@ -2,7 +2,7 @@
 
 838 calls, stored on 23 December 2026, before the year began. The date that counts is the time of the push to GitHub. Nothing in [`2027.json`](2027.json) will be changed; what happens will be written in a separate file, hits and misses alike.
 
-**Nine bills, 47 leaders and a handful of other calls have a [correction](CORRECTIONS.md) beside them.** We found those mistakes ourselves on the same day; the stored numbers stay and get scored.
+**Nine bills, 60 leaders and a handful of other calls have a [correction](CORRECTIONS.md) beside them.** We found those mistakes ourselves on the same day; the stored numbers stay and get scored.
 
 **This is an experiment, not a proven forecaster.** Some parts come from models that passed a test on years they had not seen (Supreme Court cases, leaders leaving office, home prices by city, baby names, bills). Many are plain counts of how often such a thing happened before. Many of the big ones are the judgment of an AI that starts from those counts. Each call says which. Chances are chances: about one in five of the calls marked 80% should fail.
 
