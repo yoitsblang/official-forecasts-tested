@@ -23,6 +23,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | US Census Bureau, housing units, county outlines, centres of population | the same |
 | US Department of Education, Federal Student Aid: [loans and grants by school and quarter](https://studentaid.gov/data-center/student/title-iv), cash monitoring lists, closed-school list (archived copy of 1 April 2025) | college closures |
 | US Department of Education, IPEDS, through the Urban Institute's [Education Data Portal](https://educationdata.urban.org) (ODC-By 1.0) | the same |
+| US Centers for Medicare & Medicaid Services, [nursing home files](https://data.cms.gov/provider-data/topics/nursing-homes) (stars, citations; older copies from the Internet Archive) and [daily nurse staffing](https://data.cms.gov/quality-of-care/payroll-based-journal-daily-nurse-staffing) | nursing homes |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
 
