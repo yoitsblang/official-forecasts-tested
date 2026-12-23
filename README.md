@@ -44,7 +44,7 @@ Then:
 - `plans/` the rules, written before the data was looked at
 - `code/` the scripts (Python 3.12, `pip install -r code/requirements.txt`)
 - `live/` **sealed forecasts**, each stored before the event next to the official one, with a SHA-256 fingerprint. A commit's date here is only as good as GitHub's push time, so count only those pushed before the event.
-- [`live/world2027/`](live/world2027/README.md) **what we expect of 2027**: hundreds of calls with their chances, stored before the year began. An experiment, scored in public as things happen
+- [`live/world2027/`](live/world2027/README.md) **what we expect of 2027**: hundreds of calls with their chances, stored before the year began. With [corrections](live/world2027/CORRECTIONS.md) for the ones we got wrong on day one. An experiment, scored in public as things happen
 
 ## Run something
 

@@ -1,0 +1,567 @@
+{
+ "what": "The second batch, stored after 2027.json and never changed. chance = how likely we think it is.",
+ "stored": "2026-12-23 05:16 ET",
+ "sha256_of_the_full_private_list": "9d48f88075e8ee579501c5e99811b5364c382eb0ff81a96b026c39ad8f36ab63",
+ "calls": [
+  {
+   "id": "sx_dc",
+   "area": "Nature",
+   "call": "Snowflakes in Washington, D.C., on Christmas Day",
+   "rule": "A trace of snow or more at Reagan National on December 25, in the weather service's daily report",
+   "chance": 0.7,
+   "by": "2026-12-26",
+   "made_from": "tested model",
+   "why": "Three weather models with 122 runs give 47% for measurable snow; the weather service expects rain turning to snow before 7 am. A few flakes are enough here."
+  },
+  {
+   "id": "sx_phl",
+   "area": "Nature",
+   "call": "Snowflakes in Philadelphia on Christmas Day",
+   "rule": "A trace of snow or more at the airport on December 25, in the weather service's daily report",
+   "chance": 0.66,
+   "by": "2026-12-26",
+   "made_from": "tested model",
+   "why": "Our 122 model runs give 50% for measurable snow; the weather service has rain and snow until 1 pm. A few flakes are enough."
+  },
+  {
+   "id": "sx_nyc",
+   "area": "Nature",
+   "call": "Snowflakes in New York on Christmas Day",
+   "rule": "A trace of snow or more in Central Park on December 25, in the weather service's daily report",
+   "chance": 0.38,
+   "by": "2026-12-26",
+   "made_from": "tested model",
+   "why": "Our 122 model runs give 27% for measurable snow; the weather service has a chance of rain and snow between 10 am and 1 pm."
+  },
+  {
+   "id": "sx_bdl",
+   "area": "Nature",
+   "call": "Snowflakes in Hartford, Connecticut, on Christmas Day",
+   "rule": "A trace of snow or more at Bradley airport on December 25, in the weather service's daily report",
+   "chance": 0.5,
+   "by": "2026-12-26",
+   "made_from": "tested model",
+   "why": "Our 122 model runs give 34% for measurable snow; the weather service has a chance of rain and snow from 9 am to 1 pm."
+  },
+  {
+   "id": "sx_det",
+   "area": "Nature",
+   "call": "Snowflakes in Detroit on Christmas Day",
+   "rule": "A trace of snow or more at the main airport on December 25, in the weather service's daily report",
+   "chance": 0.48,
+   "by": "2026-12-26",
+   "made_from": "tested model",
+   "why": "Almost no model run has measurable snow there, but snow showers off the lakes often leave a trace."
+  },
+  {
+   "id": "sx_pit",
+   "area": "Nature",
+   "call": "Snowflakes in Pittsburgh on Christmas Day",
+   "rule": "A trace of snow or more at the airport on December 25, in the weather service's daily report",
+   "chance": 0.4,
+   "by": "2026-12-26",
+   "made_from": "tested model",
+   "why": "The snow showers should end around 1 am; after that it looks dry. 17% of our 122 model runs have measurable snow."
+  },
+  {
+   "id": "sx_chi",
+   "area": "Nature",
+   "call": "Snowflakes in Chicago on Christmas Eve",
+   "rule": "A trace of snow or more at O'Hare on December 24, in the weather service's daily report",
+   "chance": 0.9,
+   "by": "2026-12-25",
+   "made_from": "tested model",
+   "why": "61% of our 122 model runs have measurable snow, and scattered snow showers nearly always leave at least a trace."
+  },
+  {
+   "id": "sx_ind",
+   "area": "Nature",
+   "call": "Snowflakes in Indianapolis on Christmas Eve",
+   "rule": "A trace of snow or more at the airport on December 24, in the weather service's daily report",
+   "chance": 0.66,
+   "by": "2026-12-25",
+   "made_from": "tested model",
+   "why": "Only 16% of our 122 model runs have measurable snow, but a trace is enough."
+  },
+  {
+   "id": "tsa",
+   "area": "Money",
+   "call": "Christmas week flying: over 2.5 million a day",
+   "rule": "Average number of people through US airport security from December 21 to 27 above 2.5 million",
+   "chance": 0.55,
+   "by": "2026-12-28",
+   "made_from": "tested model",
+   "why": "Our travel model expects 2.52 million a day. It learned from every holiday week since 2019."
+  },
+  {
+   "id": "core12",
+   "area": "Money",
+   "call": "Prices without food and gas up 2.9% or more",
+   "rule": "Core consumer prices in December against a year before, out January 13, 2.9% or higher",
+   "chance": 0.66,
+   "by": "2027-01-13",
+   "made_from": "engine and judged",
+   "why": "The last three months averaged 0.29% each; it takes 0.16% to get there."
+  },
+  {
+   "id": "mariah",
+   "area": "Culture",
+   "call": "Mariah Carey is number one again",
+   "rule": "All I Want for Christmas Is You tops the Billboard Hot 100 dated January 2, 2027",
+   "chance": 0.96,
+   "by": "2026-12-30",
+   "made_from": "record",
+   "why": "It has reached number one every December since 2019."
+  },
+  {
+   "id": "meas26",
+   "area": "Health",
+   "call": "More than 10,000 measles cases in 2026",
+   "rule": "The CDC's final count for 2026 is above 10,000",
+   "chance": 0.82,
+   "by": "2027-01-31",
+   "made_from": "judged",
+   "why": "The count passed 9,500 already, and late reports get added in January."
+  },
+  {
+   "id": "ebola15",
+   "area": "Health",
+   "call": "Ebola passes 15,000 confirmed cases",
+   "rule": "15,000 confirmed cases or more in the present outbreak by January 31",
+   "chance": 0.88,
+   "by": "2027-01-31",
+   "made_from": "record",
+   "why": "13,566 on December 21, growing by about 435 a week."
+  },
+  {
+   "id": "quake7",
+   "area": "Nature",
+   "call": "A big earthquake in January",
+   "rule": "Magnitude 7.0 or more anywhere in the world, January 1 to 31",
+   "chance": 0.72,
+   "by": "2027-01-31",
+   "made_from": "record",
+   "why": "556 of them since 1990, about 15 a year."
+  },
+  {
+   "id": "quakeca",
+   "area": "Nature",
+   "call": "California shakes in January",
+   "rule": "Magnitude 5.0 or more in or near California, January 1 to 31",
+   "chance": 0.34,
+   "by": "2027-01-31",
+   "made_from": "record",
+   "why": "183 since 1990 in and around the state, about five a year."
+  },
+  {
+   "id": "quake8ca",
+   "area": "Nature",
+   "call": "California's big one, magnitude 8",
+   "rule": "Magnitude 8.0 or more in California before the end of 2028",
+   "chance": 0.005,
+   "by": "2028-12-31",
+   "made_from": "record",
+   "why": "The two biggest in 170 years, in 1857 and 1906, both stayed just under 8."
+  },
+  {
+   "id": "bills120",
+   "area": "Laws",
+   "call": "At least 120 of the 133 finished bills become law",
+   "rule": "Of the 133 bills that both chambers passed in the same words by December 23, at least 120 have a law number by January 31",
+   "chance": 0.92,
+   "by": "2027-01-31",
+   "made_from": "record",
+   "why": "Since 2004, 487 of 504 bills at this point became law. This replaces our wrong call that nearly all of 201 bills would."
+  },
+  {
+   "id": "aliens",
+   "area": "Science",
+   "call": "Washington says aliens are real",
+   "rule": "The president, a cabinet member or a federal agency states flatly that life or technology from beyond Earth exists, by the end of 2027",
+   "chance": 0.012,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "Nothing like it has ever happened."
+  },
+  {
+   "id": "plague",
+   "area": "Health",
+   "call": "Pneumonic plague in the US",
+   "rule": "A confirmed human case of plague in the lungs, by the end of 2027",
+   "chance": 0.22,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "The US has about seven plague cases a year, nearly all from flea bites in the West; the lung kind shows up only every few years."
+  },
+  {
+   "id": "hegimp",
+   "area": "Power",
+   "call": "The House impeaches Pete Hegseth by the end of June",
+   "rule": "The House passes at least one article of impeachment against the defense secretary",
+   "chance": 0.36,
+   "by": "2027-06-30",
+   "made_from": "judged",
+   "why": "Democrats take the House in January and many want it, but leaders like to pick their fights, and he may leave first."
+  },
+  {
+   "id": "gambling",
+   "area": "Laws",
+   "call": "Gamblers can deduct all their losses again",
+   "rule": "The 90% cap on deducting gambling losses is changed by law by the end of 2027",
+   "chance": 0.3,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "Both parties back a fix, but it needs a tax bill to ride on, and Trump has to sign it."
+  },
+  {
+   "id": "cardcap",
+   "area": "Laws",
+   "call": "A cap on credit card interest",
+   "rule": "A national limit on credit card rates is in force or signed by the end of 2027",
+   "chance": 0.17,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "Trump says he'd work with Democrats, who run both chambers from January, on a 10% cap. But the banks fight it hard, and no such bill has ever come to a vote."
+  },
+  {
+   "id": "tcheck",
+   "area": "Money",
+   "call": "Tariff checks arrive",
+   "rule": "At least a million Americans get $1,000 or more paid from tariff money by the end of 2027",
+   "chance": 0.02,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "It needs Congress, and Democrats run both chambers from January."
+  },
+  {
+   "id": "hotdog",
+   "area": "Money",
+   "call": "Costco raises the price of its hot dog",
+   "rule": "The hot dog and soda combo costs more than $1.50 at US stores by the end of 2027",
+   "chance": 0.02,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "It has cost $1.50 since 1985. In March the CEO said it won't change as long as he's around."
+  },
+  {
+   "id": "hsr",
+   "area": "Money",
+   "call": "California lays its first high-speed track",
+   "rule": "Rail is laid on the main line in the Central Valley by the end of May 2027",
+   "chance": 0.68,
+   "by": "2027-05-31",
+   "made_from": "judged",
+   "why": "This project has missed most of its dates."
+  },
+  {
+   "id": "shipfl",
+   "area": "Science",
+   "call": "Starship flies from Florida",
+   "rule": "A Starship lifts off from Florida by the end of February 2027",
+   "chance": 0.72,
+   "by": "2027-02-28",
+   "made_from": "judged",
+   "why": "New launch pads usually slip by a month or two."
+  },
+  {
+   "id": "gtapc",
+   "area": "Culture",
+   "call": "GTA 6 comes to the PC",
+   "rule": "Rockstar sells a PC version by the end of 2027",
+   "chance": 0.64,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "GTA 5 took 19 months to reach the PC, Red Dead 2 took 12. December 2027 is month 13."
+  },
+  {
+   "id": "uksnap",
+   "area": "World",
+   "call": "Britain calls an early election",
+   "rule": "A UK general election is announced by January 1, 2028",
+   "chance": 0.14,
+   "by": "2028-01-01",
+   "made_from": "judged",
+   "why": "The next one isn't due until 2029, and Labour would put its big majority from 2024 at risk."
+  },
+  {
+   "id": "factor",
+   "area": "Science",
+   "call": "Someone cracks the math behind internet security",
+   "rule": "A fast method for ordinary computers to split huge numbers into primes is found by the end of 2027",
+   "chance": 0.02,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "People have searched for fifty years, and nothing public suggests they are close."
+  },
+  {
+   "id": "tw4",
+   "area": "World",
+   "call": "Washington tells Americans not to go to Taiwan",
+   "rule": "The State Department puts Taiwan at its highest warning level by the end of 2027",
+   "chance": 0.05,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "That level is for war or collapse. We give an invasion 3%."
+  },
+  {
+   "id": "gastax",
+   "area": "Laws",
+   "call": "A federal gas tax holiday",
+   "rule": "A law suspends or cuts the 18.4-cent federal gas tax by the end of 2027",
+   "chance": 0.03,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "Presidents have asked for it; Congress has never done it."
+  },
+  {
+   "id": "gopimp",
+   "area": "Power",
+   "call": "A Republican in Congress calls for impeaching Trump",
+   "rule": "Any Republican senator or representative says clearly that he should be impeached, by the end of 2027",
+   "chance": 0.52,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "It takes only one of more than 200, but most of those who voted for it in 2021 lost their seats or quit."
+  },
+  {
+   "id": "a25",
+   "area": "Power",
+   "call": "The cabinet moves to sideline Trump",
+   "rule": "The vice president and cabinet declare him unable to do the job, by the end of 2027",
+   "chance": 0.01,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "This part of the 25th Amendment has never been used since 1967."
+  },
+  {
+   "id": "nyctax",
+   "area": "Laws",
+   "call": "New York raises taxes on companies",
+   "rule": "A higher corporate tax rate in New York, for the state or the city, becomes law by the end of 2027",
+   "chance": 0.7,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "Mayor Mamdani has asked for it all year, and on December 7 Governor Hochul put a corporate increase on the table herself."
+  },
+  {
+   "id": "mullin",
+   "area": "Power",
+   "call": "Markwayne Mullin is out at Homeland Security",
+   "rule": "His departure is announced or happens by the end of 2027",
+   "chance": 0.42,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "Our numbers for cabinet members run from 25 to 57%. His job, immigration, is among the hottest."
+  },
+  {
+   "id": "patel",
+   "area": "Power",
+   "call": "Kash Patel is out at the FBI",
+   "rule": "His departure is announced or happens by the end of 2027",
+   "chance": 0.52,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "He has made powerful enemies and Democrats will question him from January, but Trump has stood by him."
+  },
+  {
+   "id": "fam30",
+   "area": "Health",
+   "call": "A family health plan at work tops $30,000",
+   "rule": "KFF's yearly survey of employers, out in the fall of 2027, shows an average of $30,000 or more",
+   "chance": 0.6,
+   "by": "2027-11-15",
+   "made_from": "judged",
+   "why": "It was $28,303 this year. It takes a 6% rise; the last ones were 7, 7, 6 and 5%, and employers expect the biggest cost jump since 2003."
+  },
+  {
+   "id": "snap35",
+   "area": "People",
+   "call": "Fewer than 35 million people on food stamps",
+   "rule": "The latest monthly count published by December 31, 2027 is below 35 million",
+   "chance": 0.8,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "36.35 million in June 2026, down 5.3 million in a year; new work rules and state costs keep pushing people off."
+  },
+  {
+   "id": "cola28",
+   "area": "Money",
+   "call": "A smaller Social Security raise for 2028",
+   "rule": "The raise announced in October 2027 is below this year's 3.6%",
+   "chance": 0.68,
+   "by": "2027-10-15",
+   "made_from": "engine and judged",
+   "why": "It follows prices from July to September. Our engine has prices without food and gas up 2.8% by the end of 2027."
+  },
+  {
+   "id": "jackpot",
+   "area": "Culture",
+   "call": "A lottery jackpot passes $1 billion",
+   "rule": "Powerball or Mega Millions advertises $1 billion or more at some point in 2027",
+   "chance": 0.92,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "It has happened every year since 2021, this year in August."
+  },
+  {
+   "id": "jackrec",
+   "area": "Culture",
+   "call": "The biggest lottery jackpot ever",
+   "rule": "A jackpot above $2.04 billion in 2027",
+   "chance": 0.12,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "The record has stood since November 2022; at least three later ones came within $300 million."
+  },
+  {
+   "id": "el_de",
+   "area": "World",
+   "call": "Germany elects its first female president",
+   "rule": "Ilse Aigner is elected by the federal assembly on January 30",
+   "chance": 0.9,
+   "by": "2027-01-30",
+   "made_from": "judged",
+   "why": "The two governing parties have a majority in the assembly of 1,260, but the vote is secret."
+  },
+  {
+   "id": "el_kg",
+   "area": "World",
+   "call": "Sadyr Japarov wins again in Kyrgyzstan",
+   "rule": "He wins the presidential vote on January 27",
+   "chance": 0.97,
+   "by": "2027-01-29",
+   "made_from": "judged",
+   "why": "His main rival is out of the race, and nobody else comes close."
+  },
+  {
+   "id": "el_mn",
+   "area": "World",
+   "call": "The ruling party's man wins Mongolia",
+   "rule": "Gombojav Zandanshatar is elected president on February 25 or in the runoff",
+   "chance": 0.51,
+   "by": "2027-03-15",
+   "made_from": "judged",
+   "why": "The polls are tied, 37 to 37."
+  },
+  {
+   "id": "el_sv",
+   "area": "World",
+   "call": "Nayib Bukele wins again in El Salvador",
+   "rule": "He wins the vote on February 28",
+   "chance": 0.985,
+   "by": "2027-03-02",
+   "made_from": "judged",
+   "why": "Nearly nine in ten approve of him, and the limit on terms was scrapped."
+  },
+  {
+   "id": "el_fj",
+   "area": "World",
+   "call": "Fiji keeps its prime minister",
+   "rule": "Sitiveni Rabuka is prime minister on March 31, after the vote of February 3",
+   "chance": 0.68,
+   "by": "2027-03-31",
+   "made_from": "judged",
+   "why": "His party leads with 27.5%, twice the next one."
+  },
+  {
+   "id": "el_ee",
+   "area": "World",
+   "call": "Estonia's Centre Party comes first",
+   "rule": "Most votes on March 7",
+   "chance": 0.74,
+   "by": "2027-03-10",
+   "made_from": "judged",
+   "why": "25.5% in the latest average, five points ahead."
+  },
+  {
+   "id": "el_fi",
+   "area": "World",
+   "call": "Finland votes in the Social Democrats",
+   "rule": "The Social Democrats come first on April 18",
+   "chance": 0.82,
+   "by": "2027-04-20",
+   "made_from": "judged",
+   "why": "21.7% in the latest poll by the public broadcaster, first place."
+  },
+  {
+   "id": "el_gr",
+   "area": "World",
+   "call": "Greece's ruling party comes first again",
+   "rule": "New Democracy gets the most votes at the next election, due by July 25",
+   "chance": 0.89,
+   "by": "2027-07-26",
+   "made_from": "judged",
+   "why": "28%, down from 41 last time, but nobody else is close."
+  },
+  {
+   "id": "el_mx",
+   "area": "World",
+   "call": "Morena wins at least 10 of 17 Mexican states",
+   "rule": "Governors elected on June 6, 2027",
+   "chance": 0.85,
+   "by": "2027-06-10",
+   "made_from": "judged",
+   "why": "The party has 45%, three times the next one."
+  },
+  {
+   "id": "el_ao",
+   "area": "World",
+   "call": "Angola gets a new president",
+   "rule": "Somebody other than João Lourenço is president by October 31, after the vote of August 24",
+   "chance": 0.94,
+   "by": "2027-10-31",
+   "made_from": "judged",
+   "why": "He has served his two terms, and his party named Manuel Homem."
+  },
+  {
+   "id": "el_ie",
+   "area": "World",
+   "call": "Ireland swaps its prime minister",
+   "rule": "A Fine Gael politician is Taoiseach on December 31",
+   "chance": 0.87,
+   "by": "2027-12-31",
+   "made_from": "record",
+   "why": "The coalition deal hands the job over on November 16, 2027; the last such deal was kept in 2022."
+  },
+  {
+   "id": "el_in",
+   "area": "World",
+   "call": "Modi's candidate becomes India's president",
+   "rule": "The candidate of the BJP-led alliance wins in July",
+   "chance": 0.94,
+   "by": "2027-07-31",
+   "made_from": "judged",
+   "why": "Lawmakers elect the president, and the alliance and its friends have the votes."
+  },
+  {
+   "id": "el_ht",
+   "area": "World",
+   "call": "Haiti finally votes",
+   "rule": "Haitians vote for a president or parliament in 2027",
+   "chance": 0.24,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "There has been no national vote since 2016, gangs hold most of the capital, and the summer date is reported as postponed."
+  },
+  {
+   "id": "el_ps",
+   "area": "World",
+   "call": "Palestinians hold a national election",
+   "rule": "A vote for president or parliament is held in 2027",
+   "chance": 0.12,
+   "by": "2027-12-31",
+   "made_from": "judged",
+   "why": "The last ones were in 2005 and 2006, and every date since was dropped."
+  },
+  {
+   "id": "el_ss",
+   "area": "World",
+   "call": "South Sudan holds its first election",
+   "rule": "The vote planned for February 11 takes place by February 28",
+   "chance": 0.15,
+   "by": "2027-02-28",
+   "made_from": "record",
+   "why": "It has been put off again and again since 2015, most lately this month."
+  }
+ ]
+}

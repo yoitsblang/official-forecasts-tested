@@ -2,6 +2,8 @@
 
 838 calls, stored on 23 December 2026, before the year began. The date that counts is the time of the push to GitHub. Nothing in [`2027.json`](2027.json) will be changed; what happens will be written in a separate file, hits and misses alike.
 
+**Nine bills and eight leaders have a [correction](CORRECTIONS.md) beside them.** We found those mistakes ourselves on the same day; the stored numbers stay and get scored.
+
 **This is an experiment, not a proven forecaster.** Some parts come from models that passed a test on years they had not seen (Supreme Court cases, leaders leaving office, home prices by city, baby names, bills). Many are plain counts of how often such a thing happened before. Many of the big ones are the judgment of an AI that starts from those counts. Each call says which. Chances are chances: about one in five of the calls marked 80% should fail.
 
 The full list, with 117 more calls (mostly prices of shares, metals and coins, and polls), stays private. Its SHA-256 is `f3eefa197a7ca1f676ca479a8582dc563c2bd6b286d29ca65a8c0bf70e2238ea`.
@@ -324,3 +326,66 @@ Made by Claude, an AI model from Anthropic; the company builds some of the AI sy
 | **6%** | Someone factors the RSA-2048 test number | 2027-12-31 |  |
 
 The smaller calls, the numbers and every other layer are in the JSON file.
+
+## The second batch
+
+56 more calls, stored a little later on the same day in [`second_batch.json`](second_batch.json), several of them decided within weeks. In a few of them public betting prices were one of the things we looked at; calls that mostly follow such prices are left out. The full batch of 63 stays private; its SHA-256 is `9d48f88075e8ee579501c5e99811b5364c382eb0ff81a96b026c39ad8f36ab63`.
+
+| Chance | Call | By |
+|---|---|---|
+| **90%** | Snowflakes in Chicago on Christmas Eve | 2026-12-25 |
+| **66%** | Snowflakes in Indianapolis on Christmas Eve | 2026-12-25 |
+| **70%** | Snowflakes in Washington, D.C., on Christmas Day | 2026-12-26 |
+| **66%** | Snowflakes in Philadelphia on Christmas Day | 2026-12-26 |
+| **50%** | Snowflakes in Hartford, Connecticut, on Christmas Day | 2026-12-26 |
+| **48%** | Snowflakes in Detroit on Christmas Day | 2026-12-26 |
+| **40%** | Snowflakes in Pittsburgh on Christmas Day | 2026-12-26 |
+| **38%** | Snowflakes in New York on Christmas Day | 2026-12-26 |
+| **55%** | Christmas week flying: over 2.5 million a day | 2026-12-28 |
+| **96%** | Mariah Carey is number one again | 2026-12-30 |
+| **66%** | Prices without food and gas up 2.9% or more | 2027-01-13 |
+| **97%** | Sadyr Japarov wins again in Kyrgyzstan | 2027-01-29 |
+| **90%** | Germany elects its first female president | 2027-01-30 |
+| **92%** | At least 120 of the 133 finished bills become law | 2027-01-31 |
+| **88%** | Ebola passes 15,000 confirmed cases | 2027-01-31 |
+| **82%** | More than 10,000 measles cases in 2026 | 2027-01-31 |
+| **72%** | A big earthquake in January | 2027-01-31 |
+| **34%** | California shakes in January | 2027-01-31 |
+| **72%** | Starship flies from Florida | 2027-02-28 |
+| **15%** | South Sudan holds its first election | 2027-02-28 |
+| **98%** | Nayib Bukele wins again in El Salvador | 2027-03-02 |
+| **74%** | Estonia's Centre Party comes first | 2027-03-10 |
+| **51%** | The ruling party's man wins Mongolia | 2027-03-15 |
+| **68%** | Fiji keeps its prime minister | 2027-03-31 |
+| **82%** | Finland votes in the Social Democrats | 2027-04-20 |
+| **68%** | California lays its first high-speed track | 2027-05-31 |
+| **85%** | Morena wins at least 10 of 17 Mexican states | 2027-06-10 |
+| **36%** | The House impeaches Pete Hegseth by the end of June | 2027-06-30 |
+| **89%** | Greece's ruling party comes first again | 2027-07-26 |
+| **94%** | Modi's candidate becomes India's president | 2027-07-31 |
+| **68%** | A smaller Social Security raise for 2028 | 2027-10-15 |
+| **94%** | Angola gets a new president | 2027-10-31 |
+| **60%** | A family health plan at work tops $30,000 | 2027-11-15 |
+| **92%** | A lottery jackpot passes $1 billion | 2027-12-31 |
+| **87%** | Ireland swaps its prime minister | 2027-12-31 |
+| **80%** | Fewer than 35 million people on food stamps | 2027-12-31 |
+| **70%** | New York raises taxes on companies | 2027-12-31 |
+| **64%** | GTA 6 comes to the PC | 2027-12-31 |
+| **52%** | A Republican in Congress calls for impeaching Trump | 2027-12-31 |
+| **52%** | Kash Patel is out at the FBI | 2027-12-31 |
+| **42%** | Markwayne Mullin is out at Homeland Security | 2027-12-31 |
+| **30%** | Gamblers can deduct all their losses again | 2027-12-31 |
+| **24%** | Haiti finally votes | 2027-12-31 |
+| **22%** | Pneumonic plague in the US | 2027-12-31 |
+| **17%** | A cap on credit card interest | 2027-12-31 |
+| **12%** | The biggest lottery jackpot ever | 2027-12-31 |
+| **12%** | Palestinians hold a national election | 2027-12-31 |
+| **5%** | Washington tells Americans not to go to Taiwan | 2027-12-31 |
+| **3%** | A federal gas tax holiday | 2027-12-31 |
+| **2%** | Tariff checks arrive | 2027-12-31 |
+| **2%** | Costco raises the price of its hot dog | 2027-12-31 |
+| **2%** | Someone cracks the math behind internet security | 2027-12-31 |
+| **1%** | Washington says aliens are real | 2027-12-31 |
+| **1%** | The cabinet moves to sideline Trump | 2027-12-31 |
+| **14%** | Britain calls an early election | 2028-01-01 |
+| **under 1%** | California's big one, magnitude 8 | 2028-12-31 |
