@@ -168,3 +168,8 @@ This time we went through the bigger calls that the third look had left out, pic
 | Germany elects its first female president | 90% | 96% | Both governing parties and the Greens stand behind her. |
 | Haiti finally votes | 24% | 29% | On October 28 the vote was moved from December 13, 2026 to July 18, 2027. We had an older state. |
 | Palestinians hold a national election | 12% | 17% | A decree has set the vote for September 11, 2027. |
+## Fifth look, the same day: one more number
+
+| Call | Stored | Now | What we missed |
+|---|---|---|---|
+| Ebola in central Africa passes 20,000 confirmed cases | 50% | 60% | Our reason leaned on the province where the outbreak slows down most. In all of the region new cases have fallen by about 3% a week since September, and at that rate it gets there in late May. |
