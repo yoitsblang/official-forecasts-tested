@@ -28,3 +28,8 @@ We gave 96.5% to 201 bills as waiting for a signature. Nine of them had passed t
 
 ## A tested model that did not know the obvious (2026-12-23)
 Our odds for leaders leaving office passed a test on years they had not seen, so we stored them for every country without reading them one by one. It gave a president who has used up his two terms a 13% chance of leaving in his election year. Passing a test on the average says little about the cases where a public fact settles the matter. Now each list is read against term limits, handover deals and candidate lists before it is stored.
+
+## Calls that contradicted each other, and a fix that failed its test (2026-12-23)
+A thousand stored predictions, made by several models, and nobody had asked whether they fit together. We gave 22% to Cuba's Communist Party losing control and 11% to its leader being gone, though the first brings the second with it. We asked one question twice and answered 45% and 60%. In Serbia the government had already lost its election, and we still gave its prime minister 38%. A short program now checks such pairs before anything is stored.
+
+The second half is about the repair. Presidents in the middle of a term looked too likely to fall, and a flat 4% beat our model clearly on the years where we had noticed the problem. On the next five years it lost. **A repair made for a problem you saw in the data must be tested on other data, like everything else.** [What we say now, and why](live/world2027/CORRECTIONS.md).
