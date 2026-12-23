@@ -1,5 +1,5 @@
 """Which US highway bridges will be closed in next year's federal record? Against the government's own condition label.
-   python -m augur.bridges build A B | prep A B | exam | older | dry | seal      plan: research/bridges/PLAN.md
+   python -m augur.bridges build A B | prep A B | exam | older | dry | seal | two      plan: research/bridges/PLAN.md
 Data: BridgeSpan (CC BY 4.0, Zenodo 24915907), a yearly copy of the National Bridge Inventory, checked against the official 2024 and 2025 files."""
 import json, sys, time
 from pathlib import Path
@@ -172,6 +172,14 @@ def older():
     O = pd.concat(O); O.to_parquet(D / "scored_older.parquet"); a = O[O.t <= 2024]; test(a, "record one year older, closed 2020 to 2025", R); test(a[a.r > 4], "same, not labelled poor", R); test(O[O.t == 2025], "same, 2026", R); f.write_text(json.dumps(R, indent=1))
 
 
+def two_years():
+    """how often a bridge was closed within the next two files, by its rank on both chances together (answers to 2019 only); added 2026-12-23 18:21, after the lists were sealed"""
+    A = pd.read_parquet(D / "scored.parquet"); C = pd.read_parquet(D / "scored_older.parquet"); M = train_older(range(2003, 2019)); O = []
+    for t in range(2019, 2025): g = pd.read_parquet(D / f"feat/g{t}.parquet"); x = A[A.t == t][["st", "ours", "rating", "y"]].copy(); x["o2"] = pd.Series(chance(M, g), g.index).reindex(x.index); x["y2"] = C[C.t == t + 1].y.reindex(x.index).fillna(0); x["s"] = x.ours + x.o2; x["hit"] = x.y + x.y2; x["t"] = t; O.append(x)
+    O = pd.concat(O); O.to_parquet(D / "two_years.parquet"); E = [0, 100, 500, 1000, 2000, 4000, 8000, 16000, 41000, 10 ** 6]; O["k"] = O.groupby("t").s.rank(ascending=False, method="first"); O["q"] = O.groupby("t").rating.rank(ascending=False, method="first"); a = O.groupby(pd.cut(O.k, E), observed=True).agg(bridges=("s", "size"), said=("s", "mean"), closed=("hit", "mean")); a["official_order_closed"] = O.groupby(pd.cut(O.q, E), observed=True).hit.mean()
+    R = dict(closed=int(O.hit.sum()), expected=round(float(O.s.sum())), first_1000=[int(O.hit[O.k <= 1000].sum()), int(O.hit[O.q <= 1000].sum())], first_5000=[int(O.hit[O.k <= 5000].sum()), int(O.hit[O.q <= 5000].sum())], by_rank=[dict(up_to=e, **{c: round(float(v), 4) for c, v in r.items()}) for e, (_, r) in zip(E[1:], a.iterrows())]); (OUT / "two_years.json").write_text(json.dumps(R, indent=1)); print(json.dumps(R)[:900])
+
+
 def seal(dry=False):
     """two lists from the file of 2026, written once: closed in the file of 2027 (part of it has happened by now, but is in no federal file), and open in 2027 but closed in 2028"""
     import hashlib
@@ -192,6 +200,7 @@ def main():
     if k == "older": older()
     if k == "seal": seal()
     if k == "dry": seal(True)
+    if k == "two": two_years()
 
 
 if __name__ == "__main__": main()

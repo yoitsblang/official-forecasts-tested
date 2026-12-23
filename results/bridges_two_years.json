@@ -1,0 +1,77 @@
+{
+ "closed": 11441,
+ "expected": 11189,
+ "first_1000": [
+  1092,
+  384
+ ],
+ "first_5000": [
+  3200,
+  2153
+ ],
+ "by_rank": [
+  {
+   "up_to": 100,
+   "bridges": 600.0,
+   "said": 0.4696,
+   "closed": 0.285,
+   "official_order_closed": 0.0433
+  },
+  {
+   "up_to": 500,
+   "bridges": 2400.0,
+   "said": 0.2724,
+   "closed": 0.1958,
+   "official_order_closed": 0.0667
+  },
+  {
+   "up_to": 1000,
+   "bridges": 3000.0,
+   "said": 0.1803,
+   "closed": 0.1503,
+   "official_order_closed": 0.066
+  },
+  {
+   "up_to": 2000,
+   "bridges": 6000.0,
+   "said": 0.128,
+   "closed": 0.1155,
+   "official_order_closed": 0.0623
+  },
+  {
+   "up_to": 4000,
+   "bridges": 12000.0,
+   "said": 0.0845,
+   "closed": 0.0843,
+   "official_order_closed": 0.0762
+  },
+  {
+   "up_to": 8000,
+   "bridges": 24000.0,
+   "said": 0.0522,
+   "closed": 0.0539,
+   "official_order_closed": 0.0497
+  },
+  {
+   "up_to": 16000,
+   "bridges": 48000.0,
+   "said": 0.0299,
+   "closed": 0.0337,
+   "official_order_closed": 0.0308
+  },
+  {
+   "up_to": 41000,
+   "bridges": 150000.0,
+   "said": 0.0133,
+   "closed": 0.0145,
+   "official_order_closed": 0.0148
+  },
+  {
+   "up_to": 1000000,
+   "bridges": 3451254.0,
+   "said": 0.0009,
+   "closed": 0.001,
+   "official_order_closed": 0.0014
+  }
+ ]
+}

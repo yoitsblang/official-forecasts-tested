@@ -77,6 +77,19 @@ Two chances for each of the 620,485 bridges open in the 2026 record are sealed i
 - **Closed in the record of 2027**, due in the summer. Part of these closings has happened by now, but is in no federal file yet.
 - **Still open in 2027 and closed in the record of 2028.** Nearly all of this lies ahead.
 
+**How far to trust the numbers in the lists.** We tested both chances together on the years before, after sealing. Of the 1,000 bridges a year ranked riskiest, 1,092 of 6,000 closed within two records, against 384 by the official order. But the chances at the very top run too high:
+
+| Our rank | We said | Closed within two records | By the official order |
+|---|---|---|---|
+| 1 to 100 | 47% | 29% | 4% |
+| 101 to 500 | 27% | 20% | 7% |
+| 501 to 1,000 | 18% | 15% | 7% |
+| 1,001 to 2,000 | 13% | 12% | 6% |
+| 2,001 to 4,000 | 8% | 8% | 8% |
+| any bridge | 0.3% | 0.3% | 0.3% |
+
+So use the order, and read the top percentages as too high. The sealed file stays as it is.
+
 ## Has this been done?
 
 Many studies forecast condition ratings, and some the weight limits. We searched for studies that forecast closings, or that check how many closed bridges had been called poor, and found none. That does not prove there are none.

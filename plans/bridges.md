@@ -38,3 +38,6 @@ A separate agent, own code, own model (54 inputs, learned on files 2005 to 2018)
 
 ## Sealed 2026-12-23 23:07 UTC
 `ledger/world2027/bridges_2027.json`, sha256 af577b04c0ca (field "made" is the start of the run, 18:03). 620,485 open bridges. Closed in the file of 2027: 944 expected, 302 of them in the first 5,000. Open in 2027 and closed in the file of 2028: 977 expected, 297 in the first 5,000. To be scored on: closings among our first 1,000, first 5,000, and the official first 5,000; expected number within 15%. Ours should be ahead of the official order at 5,000 in both.
+
+## After sealing, 23:21 UTC
+Both chances together, tested on records 2019 to 2024 with answers to 2019 (two_years.json): first 1,000 a year 1,092 closings within two files, official order 384; first 5,000 3,200 against 2,153, of 11,441. **Weakness of the sealed numbers:** right up to about 12%, too high above: ranks 1 to 100 said 47%, happened 29%. The order is what counts; the sealed file is not changed. (A first version of this check ranked bridges wrongly because those closed in the first year had no second chance in the stored table; found because the top 100 closed less often than the next 400.)
