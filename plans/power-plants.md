@@ -48,7 +48,7 @@ The list of month t is printed about four weeks after the month ends, so part of
 
 # Result (added after the exam; the text above is unchanged)
 
-One look on December 24, 2026, 16:39 UTC. **Seven of seven claims held.** 24 lists, 18,981 listings due within a year, 4,781 units, 3,886 plants.
+One look on December 24, 2026, 16:38 UTC. **Seven of seven claims held.** 24 lists, 18,981 listings due within a year, 4,781 units, 3,886 plants.
 
 | Claim | Result |
 |---|---|
