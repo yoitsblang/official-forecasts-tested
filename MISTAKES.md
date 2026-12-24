@@ -65,3 +65,5 @@ Reading names found a second one, after the first list had been stored: "cleared
 An average can be fine while single answers are wrong. **Before a list goes out, read names from its top and check them by hand.**
 
 The plan of the same study says 18 calendars. There were 19: 18 could be followed for a year, the newest for less than six months.
+
+For the power plants we listed our worst misses by name and found a big gas plant in Ohio that we had been sure of and that "never started". It runs. When it opened, its one entry had been replaced by four with other numbers. 87 units had gone on like that. Joined up, the result did not change, but the test had already been run, so both versions are in the results. **Look at your worst misses by name before you believe them: some are mistakes in the data, not in the forecast.**
