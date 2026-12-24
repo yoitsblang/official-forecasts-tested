@@ -49,3 +49,10 @@ In the next test our plan said: if the copy of the old formula misses its entry 
 The first version of our list of deadly roads for 2025 to 2029 expected 9,985 deadly crashes in its first 5,000 squares. The tested list had 6,523 for the same length. The new model had learned from the years 2020 to 2022, when deaths jumped, and took the jump for normal. We saw it because we compared the two numbers before sealing. The order was fine; the level was lowered by 21%.
 
 In the same study the plan for the Pennsylvania test carried the time 21:40, although it was stored at 21:31 and the result came at 21:33. Read as written, the plan would have come after the result. We had guessed the time instead of looking at the clock. **The date that counts is the one of the stored version, not the one in the text.**
+
+## Our copy of the EPA's score was not the EPA's score (2026-12-23)
+For the tap-water study we first rebuilt the agency's priority score from its memo and tested our copy. The copy agreed with the agency's real list on only about 65 to 80% of the systems, and it made the agency look worse than it is. We threw that comparison away and used the lists the agency had really published, from the Internet Archive. **To test somebody's list, get the list.** A rebuilt one tests the rebuilder.
+
+The flag column we first read is empty in the files after 2020. The list is in another column. Had we not looked, the agency would have caught zero.
+
+The second program also stopped us from saying too much. Our lead is real, but most of it is systems that break the same kind of rule again. For a new kind of problem neither program has a proven lead.

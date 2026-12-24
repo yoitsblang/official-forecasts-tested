@@ -1,0 +1,115 @@
+{
+ "all": {
+  "list": 5817,
+  "broke": 10466,
+  "epa": 1618,
+  "year1": 2899,
+  "simple": 3013,
+  "ours": 3300,
+  "people_epa": 6.7,
+  "people_year1": 10.5,
+  "people_simple": 12.6,
+  "people_ours": 12.0
+ },
+ "no open formal order": {
+  "list": 5158,
+  "broke": 8025,
+  "epa": 1151,
+  "year1": 1456,
+  "simple": 1500,
+  "ours": 1775,
+  "people_epa": 5.7,
+  "people_year1": 9.6,
+  "people_simple": 10.3,
+  "people_ours": 9.9
+ },
+ "every state its own list": {
+  "epa": 1618,
+  "year1": 2315,
+  "simple": 2372,
+  "ours": 2541,
+  "states": 62,
+  "ours_ahead": 49,
+  "ours_behind": 6
+ },
+ "without the five states that help us most": {
+  "list": 4355,
+  "broke": 6669,
+  "epa": 974,
+  "year1": 1402,
+  "simple": 1452,
+  "ours": 1651,
+  "people_epa": 5.4,
+  "people_year1": 7.7,
+  "people_simple": 10.5,
+  "people_ours": 9.5,
+  "states": [
+   "OK",
+   "CA",
+   "TX",
+   "LA",
+   "CO"
+  ]
+ },
+ "on the list, no health violation in five years": {
+  "share": 0.418,
+  "broke": 0.079,
+  "others_on_the_list": 0.421,
+  "all_systems": 0.053
+ },
+ "broke a limit last year": {
+  "systems": 7318,
+  "on_the_list": 0.271,
+  "again": 0.451,
+  "again_not_listed": 0.421
+ },
+ "said and came": [
+  [
+   0.012,
+   0.011,
+   99529
+  ],
+  [
+   0.031,
+   0.035,
+   59556
+  ],
+  [
+   0.069,
+   0.079,
+   22571
+  ],
+  [
+   0.137,
+   0.171,
+   9518
+  ],
+  [
+   0.276,
+   0.307,
+   3863
+  ],
+  [
+   0.493,
+   0.512,
+   1474
+  ],
+  [
+   0.701,
+   0.701,
+   1154
+  ],
+  [
+   0.876,
+   0.886,
+   1240
+  ]
+ ],
+ "our data one quarter older": {
+  "list": 5827,
+  "epa": 1618,
+  "year1": 2792,
+  "simple": 2942,
+  "ours": 3188
+ }
+}
