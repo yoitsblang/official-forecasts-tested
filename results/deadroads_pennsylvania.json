@@ -1,0 +1,114 @@
+{
+ "history": 64799,
+ "to_find": 25630,
+ "squares": 38623,
+ "state_all": {
+  "300": {
+   "best_five": 1503.0,
+   "best_all": 1487.0,
+   "recipe": 1421.0,
+   "five_count": 1360.6,
+   "all_count": 1446.8
+  },
+  "1000": {
+   "best_five": 3225.0,
+   "best_all": 3411.0,
+   "recipe": 3331.0,
+   "five_count": 2744.8,
+   "all_count": 3202.8
+  },
+  "3000": {
+   "best_five": 5921.0,
+   "best_all": 6126.0,
+   "recipe": 6190.0,
+   "five_count": 4897.8,
+   "all_count": 5750.5
+  }
+ },
+ "state_deadly": {
+  "300": {
+   "best_five": 289.0,
+   "best_all": 300.0,
+   "recipe": 327.0,
+   "five_count": 262.2,
+   "all_count": 298.7
+  },
+  "1000": {
+   "best_five": 604.0,
+   "best_all": 651.0,
+   "recipe": 676.0,
+   "five_count": 516.8,
+   "all_count": 616.2
+  },
+  "3000": {
+   "best_five": 1045.0,
+   "best_all": 1138.0,
+   "recipe": 1157.0,
+   "five_count": 896.6,
+   "all_count": 1072.3
+  }
+ },
+ "philadelphia_all": {
+  "100": {
+   "best_five": 607.0,
+   "best_all": 639.0,
+   "recipe": 644.0,
+   "five_count": 592.0,
+   "all_count": 606.7
+  },
+  "200": {
+   "best_five": 982.0,
+   "best_all": 1010.0,
+   "recipe": 1036.0,
+   "five_count": 930.9,
+   "all_count": 989.0
+  },
+  "400": {
+   "best_five": 1535.0,
+   "best_all": 1580.0,
+   "recipe": 1603.0,
+   "five_count": 1461.4,
+   "all_count": 1571.0
+  }
+ },
+ "philadelphia_deadly": {
+  "100": {
+   "best_five": 155.0,
+   "best_all": 157.0,
+   "recipe": 153.0,
+   "five_count": 152.5,
+   "all_count": 145.3
+  },
+  "200": {
+   "best_five": 255.0,
+   "best_all": 241.0,
+   "recipe": 251.0,
+   "five_count": 234.2,
+   "all_count": 242.2
+  },
+  "400": {
+   "best_five": 370.0,
+   "best_all": 359.0,
+   "recipe": 371.0,
+   "five_count": 351.3,
+   "all_count": 368.8
+  }
+ },
+ "three_or_more": {
+  "3+": {
+   "squares": 1264,
+   "before": 3.94,
+   "after": 2.53
+  },
+  "5+": {
+   "squares": 275,
+   "before": 6.33,
+   "after": 4.72
+  },
+  "8+": {
+   "squares": 54,
+   "before": 9.43,
+   "after": 7.02
+  }
+ }
+}
