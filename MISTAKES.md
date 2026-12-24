@@ -56,3 +56,12 @@ For the tap-water study we first rebuilt the agency's priority score from its me
 The flag column we first read is empty in the files after 2020. The list is in another column. Had we not looked, the agency would have caught zero.
 
 The second program also stopped us from saying too much. Our lead is real, but most of it is systems that break the same kind of rule again. For a new kind of problem neither program has a proven lead.
+
+## Rules that were already printed, and a desk that had cleared something else (2026-12-24)
+For the federal rules we wanted chances as of today, half a year after the calendar came out. The first try gave a near certain chance to rules that had been printed in April and May. The calendar still listed them, and our filter for that only worked on the day a calendar appears. We saw it because we read the top of the list and looked rules up by name. 337 rules were taken out and the check on 24 past calendars was run again.
+
+Reading names found a second one, after the first list had been stored: "cleared by the White House" could mean that an earlier proposal had been cleared, not the final rule we were asked about. That was so for about half of the 38 final rules marked as cleared. On past calendars it hardly changes the average error (0.1621 against 0.1615), for a single rule it can be as much as 55 points. The stored list was not touched. A second one stands beside it and 2027 will judge both.
+
+An average can be fine while single answers are wrong. **Before a list goes out, read names from its top and check them by hand.**
+
+The plan of the same study says 18 calendars. There were 19: 18 could be followed for a year, the newest for less than six months.
