@@ -25,6 +25,16 @@ Date still ahead, each forecast counted once. Small groups can be off by ten poi
 | National Endowment for the Humanities | 43 | 58% | 23% | 24 | 8% | 67% |
 | Substance Abuse and Mental Health Services Administration | 35 | 34% | 29% | too few | | |
 
+## Grants people know
+
+| Forecast | Date it gave | What happened |
+|---|---|---|
+| NCI Community Oncology Research Program, cancer trials in local hospitals, community sites, about 73 million dollars | August 29, 2025 | opened May 21, 2026 |
+| Research for the World Trade Center Health Program, about 41 million | June 4, 2025 | opened May 8, 2026 |
+| Preschool Development Grant, about 222 million | February 28, 2025 | opened November 18, 2025 |
+| Gabriella Miller Kids First, sequencing center for childhood cancer research, about 7 million | July 30, 2025 | opened October 29, 2026 |
+| Comprehensive Suicide Prevention, CDC, about 50 million | February 3, 2025, then February 28, 2025 | not opened by December 23, 2026 |
+
 ## What to do with it
 
 Before writing: look at the date. If it passed more than a year ago, or there is none, ask the contact named in the forecast before spending a week on it. If it passed lately, expect months, not weeks. And keep your own copy, because the page may be gone later.
