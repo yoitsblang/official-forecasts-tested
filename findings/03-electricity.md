@@ -18,6 +18,8 @@ Demand: closer in all 99 places on four continents, clearly in 97.
 
 **Say this with it.** A large part is a standing lean. Taking off each operator's average miss of the last 28 days already gives 21.0 of the 26.1 points in the US and 22.9 of the 29.5 for European sun. On top of that simple fix ours adds 6.5% (US demand), 8.9% (Europe since 2020), 6.3% (Brazil), 2.1% (Australia), 8.6% (European sun). Where an operator already forecasts well, the gain is small: Bonneville 1.9%, Duke Carolinas 2.2%, TVA 2.5%. Some filed forecasts are plainly broken and flatter us. Some operators use better numbers in house than the ones they file.
 
+**Where the US gains come from** (added December 25, 2026, after an independent audit). The row on demand one to five days ahead is mostly New York: for tomorrow 31% closer in its 11 zones, 14% in the Midwest, 3% in the Southwest Power Pool, whose fifth day is a tie. A plain regression fitted again every day gets about nine tenths of it. For the sun, New York's "what happened" is the operator's own estimate of rooftop panels. On the metered sun of the Southwest Power Pool we beat the official number by about 13%, but not a simple 28-day scaling of it (0.6% closer, inside the noise).
+
 **Real days (operator, ours, happened, thousand MWh).** Los Angeles 2022-05-15: 54, 69, 72. PacifiCorp East 2022-09-20: 151, 131, 131. Netherlands 2019-06-29: 192, 271, 271. Spain, sun, 2026-08-07: 254, 295, 301. Losses: Duke Florida in Hurricane Milton 2024-10-10: 105, 138, 82. Netherlands 2019-12-14: 262, 310, 253.
 
 **A model frozen in 2018 still works.** Fitted on data to the end of 2018 and never touched again, it was 22.9% closer over the next eight years.

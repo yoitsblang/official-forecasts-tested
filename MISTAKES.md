@@ -85,3 +85,7 @@ We wanted to learn from the list of federal grant forecasts how often they fail.
 ## 560 million dollars for a small fire (2026-12-25)
 
 For wildfire costs we claimed that small first projections burst and big ones hold. It came out that way in practice and in the test. Then the independent check read the biggest projections one by one: seven of 100 million dollars or more had zeros too many, one of them 560 million for a fire that cost 0.6 million. They made the big fires look cheap. Without them the big ones overrun too, and half of that claim fails. We had looked at the largest overruns for typing errors, but not at the largest projections. **Look for slips on both sides of a fraction.** The same check showed that our "middle projection is exactly right" came largely from projections made when the bill was nearly known. [Finding 30](findings/30-wildfire-containment-dates.md)
+
+## Better on average, worse at the peak (2026-12-25)
+
+Our river forecasts beat the official ones by 12% over three years, and we had said that they are worse on fast rises. We had not looked at the one moment most people care about: the crest. An independent audit did, and our own recount with a different rule agrees: at peaks of two feet or more the official forecast is 5.8% closer, at four feet or more 8.5%. Most river days are quiet, and that is where our gain lives. An average over all days can hide a loss on the days that matter. New rule: every forecast is also scored on the days people would look it up for.

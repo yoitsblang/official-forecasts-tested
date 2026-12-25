@@ -1,0 +1,68 @@
+[
+ {
+  "rise_feet": 2,
+  "gauges": 116,
+  "crests": 1744,
+  "forecasts": 5050,
+  "official_miss_feet": 1.955,
+  "our_miss_feet": 2.068,
+  "closer_by": -0.0578,
+  "range": [
+   -0.0704,
+   -0.0454
+  ],
+  "too_low_official": 1.423,
+  "too_low_ours": 1.847,
+  "gauges_with_crests": 107,
+  "gauges_where_ours_is_closer": 24,
+  "by_lead": {
+   "24": -0.0562,
+   "48": -0.0676,
+   "72": -0.0508
+  }
+ },
+ {
+  "rise_feet": 4,
+  "gauges": 116,
+  "crests": 720,
+  "forecasts": 2093,
+  "official_miss_feet": 2.896,
+  "our_miss_feet": 3.144,
+  "closer_by": -0.0854,
+  "range": [
+   -0.1038,
+   -0.0682
+  ],
+  "too_low_official": 2.239,
+  "too_low_ours": 2.921,
+  "gauges_with_crests": 86,
+  "gauges_where_ours_is_closer": 16,
+  "by_lead": {
+   "24": -0.0785,
+   "48": -0.098,
+   "72": -0.0792
+  }
+ },
+ {
+  "rise_feet": 1,
+  "gauges": 116,
+  "crests": 3064,
+  "forecasts": 8883,
+  "official_miss_feet": 1.436,
+  "our_miss_feet": 1.495,
+  "closer_by": -0.0411,
+  "range": [
+   -0.0523,
+   -0.0306
+  ],
+  "too_low_official": 0.983,
+  "too_low_ours": 1.293,
+  "gauges_with_crests": 114,
+  "gauges_where_ours_is_closer": 32,
+  "by_lead": {
+   "24": -0.0427,
+   "48": -0.0453,
+   "72": -0.0369
+  }
+ }
+]
