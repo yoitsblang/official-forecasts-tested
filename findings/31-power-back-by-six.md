@@ -23,7 +23,7 @@ So if it is noon and the map says 3 PM, most people are back well before. To be 
 
 ![Share of customers whose power was back in time: 84% by the first time shown, 91% by the company's own measure, 96% by the last time shown](img/power-back-by-six.png)
 
-**What this does not say.** It is one company, up to 2022. "Back" means the map no longer counts the customer; we can't see your switch. **If someone in the house depends on powered medical equipment, plan for the long end, not for the time on the map.**
+**What this does not say.** The numbers above are for one company, up to 2022. [Two others](#is-it-like-this-everywhere-two-more-companies) keep their times more often: 75 and 80% of outages with five or more customers, against 65% here. "Back" means the map no longer counts the customer; we can't see your switch. **If someone in the house depends on powered medical equipment, plan for the long end, not for the time on the map.**
 
 ## Where 91% comes from
 
@@ -73,6 +73,33 @@ The rules were [written down](../plans/power-back-by-six.md) before any time was
 
 **What the second count confirmed.** With the same rule for outages that change their number it found 65% where we have 66% (more than one customer), 76% where we have 76% (one), 51% where we have 53% (1,000 or more), 57% for second times and 95% of moves going later. It also found that outages are swallowed by bigger ones nearby. Following those too, 63% of outages with more than one customer were over by the first time, still inside the claim.
 
+## Is it like this everywhere? Two more companies
+
+Two other people keep public copies of outage maps: [Nova Scotia Power](https://github.com/danp/nspoweroutages) in Canada (January 2021 to December 2026) and [Rocky Mountain Power](https://github.com/richardsondev/rmp-outages) in Utah, Idaho and Wyoming (August 2023 to December 2026). Same rules, outages with five or more customers. Their maps give no outage numbers, so an outage is recognized by its start time and place, which leaves more room for error. That is why each figure stands here twice: our count, then the separate second count.
+
+| | PG&E, California | Rocky Mountain Power | Nova Scotia Power |
+|---|---|---|---|
+| Outages | 24,956 | 13,049 / 15,691 | 23,027 / 21,837 |
+| Usual promised wait | 3.1 hours | 3.1 / 3.2 | 4.8 / 4.8 |
+| **Over by the first time shown** | **65%** | **75 / 76%** | **80 / 82%** |
+| 5 to 99 customers | 67% | 73 / 74% | 83 / 84% |
+| 100 to 999 | 60% | 79 / 81% | 79 / 81% |
+| 1,000 or more | 53% | 88 / 88% | 74 / 76% |
+| Customers back by then | 84% | 91% (second count only) | 81% (second count only) |
+| Second time kept | 56% | 71 / 72% | 74 / 77% |
+| Over by twice the promised wait | 81% | 92 / 92% | 92 / 93% |
+| Over within an hour of the time | 20% | 28 / 26% | 17 / 16% |
+
+- **It depends on the company.** The same words on a map are worth 65% in one place and 80% in another.
+- **Large outages are not always worse.** In Utah they are on time more often, in California and Nova Scotia less often.
+- **A second time was kept less often than a first at all three.**
+- **Nowhere does the time tell you the hour.** Most outages end well before it. Part of being "right" is simply promising a long wait: Nova Scotia promises the longest.
+- Rocky Mountain Power got worse: from 80% in 2023 to 70 or 71% in 2026, in both counts.
+
+We had written down six claims for each of the two. **Seven of the twelve failed,** six of them because both companies did better than California had made us expect. Held at both: a second time is kept less often than a first.
+
+The weak spots: in Nova Scotia about 4% of outages seem to go on under a new start time, which takes one to two points off. At Rocky Mountain Power outages that melt into a shared mark on the map are left out; keeping them in gives 74 to 77%.
+
 ## Details
 
 - **Data:** [simonw/pge-outages-pre-2024](https://github.com/simonw/pge-outages-pre-2024), 66,011 readable copies of the outage list, June 2019 to April 2022 with gaps (the largest in our test: late June to early November 2021), and [simonw/pge-outages](https://github.com/simonw/pge-outages) for 2024, which holds only outages shown at a single point. Thanks to Simon Willison for keeping them.
@@ -82,4 +109,4 @@ The rules were [written down](../plans/power-back-by-six.md) before any time was
 - **Storms:** outages blamed on weather often got no time at all, so this is mostly about ordinary days.
 - **Left out:** planned work, shutoffs for fire weather, outages that came onto the map more than an hour after they began, and first times less than 30 minutes ahead.
 - **Set by hand:** the archive has a field for the automatic time; when it is empty we take the time as set by hand. That is our reading, not the company's.
-- Code: `poweron.py`, `poweron3.py` (customers), `power_chart.py`.
+- Code: `poweron.py`, `poweron3.py` (customers), `poweron2.py` (the two other companies), `power_chart.py`.

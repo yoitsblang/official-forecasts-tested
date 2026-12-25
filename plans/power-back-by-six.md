@@ -100,3 +100,21 @@ The blind recount (own code, raw files) agrees on every whole-outage number: wit
 1. **"By customers 58%" was wrong.** Large outages come back in sections; the count of customers falls before the number disappears. Followed copy by copy with hand-overs (`augur/poweron3.py`): **84% of customers back by the first time** (practice years 83%, bounds 83 to 85%, with every possible move to other numbers 83%), PG&E's own measure **91%** (practice 90%), last time shown 96%. So the company's "more than 91%" can be reproduced. By size, customers back by the first time: 75/70/77/90%.
 2. Outages are swallowed by bigger ones nearby. Following that too, 63% instead of 66% of outages with more than one customer are over by the first time.
 These numbers were not claims. The eight claims are about whole outages and stand.
+
+## The two companies, opened (10:21 and 10:29 AM; claims were committed 10:08, 7e11b76)
+| | PG&E (for comparison, more than one customer) | Rocky Mountain Power | Nova Scotia Power |
+|---|---|---|---|
+| Outages with 5 or more customers | 29,069 | 13,049 | 23,027 |
+| Middle promised wait, hours | 3.1 | 3.1 | 4.8 |
+| Over by the first time | 66% | 75% (74 to 76) | 80% (79 to 82) |
+| 5 to 99 / 100 to 999 / 1,000+ | 67 / 60 / 53 | 73 / 79 / 88 | 83 / 79 / 74 |
+| Second time | 57% | 71% | 74% |
+| Last time shown | 95% | 82% | 94% |
+| Real wait / promised, 50 / 80 / 90% | 0.6 / 1.9 / 3.2 | 0.56 / 1.19 / 1.79 | 0.37 / 1.00 / 1.65 |
+| Over by twice the promised wait | | 92% | 92% |
+
+Claims. Rocky Mountain: A and C hold; B, D, E, F fail. Nova Scotia: B, C, D hold; A (by a hair), E, F fail. Six of the seven misses are in one direction (Rocky Mountain D is the exception): **both companies are better than PG&E made me expect.** What holds in all three: a second time holds less often than a first.
+Checks: Rocky Mountain, pieces with the same start within 30 km followed: 71% (1,000+ still 80%); Nova Scotia, outages followed by a new mark within 1 km with at least half the customers: 4%, so 78 to 80%.
+A blind second count is running; nothing about these two is public before it.
+
+**Second count (blind, 11:00 AM):** Rocky Mountain 76.1% (15,691 outages), Nova Scotia 82.4% (21,837); sizes in the same direction as ours (74/81/88 and 84/81/76); second time 72 and 77%; twice the wait 92 and 93%. Customers back by the first time: 91% and 81%. It counts an outage that vanishes and returns with the same start as one (6% of outages), and links up to 10 km in Nova Scotia. Traps found: Nova Scotia rewrites start times (4%, one to two points), bursts where many marks vanish at once, a hole in July 2023; Rocky Mountain merges marks closer than 1.6 km, our 5 km rule drops more than needed (74 to 77% with them); its share falls from 80% (2023) to 71% (2026) in both counts.
