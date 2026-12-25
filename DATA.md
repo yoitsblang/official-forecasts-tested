@@ -38,6 +38,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | [FDA drug shortage list](https://www.accessdata.fda.gov/scripts/drugshortages/) (public), 150 copies of 2019 to 2026 kept by the Internet Archive | drug shortage dates |
 | [ICS-209-PLUS](https://doi.org/10.6084/m9.figshare.19858927), version 3: US wildfire reports 1999 to 2020, cleaned file and original forms | wildfire containment dates |
 | [simonw/pge-outages-pre-2024](https://github.com/simonw/pge-outages-pre-2024) (Apache 2.0) and [simonw/pge-outages](https://github.com/simonw/pge-outages): copies of PG&E's outage map, 2019 to 2022 and since 2024; [danp/nspoweroutages](https://github.com/danp/nspoweroutages): Nova Scotia Power since December 2020; [richardsondev/rmp-outages](https://github.com/richardsondev/rmp-outages): Rocky Mountain Power since August 2023 | power restoration times |
+| English [Wikipedia](https://en.wikipedia.org) (CC BY-SA 4.0): "List of American films of" and "in video games" pages, versions of each quarter day 2011 to 2026 | release dates |
 | [TVmaze](https://www.tvmaze.com) (CC BY-SA 4.0): list of shows and episode dates of 5,897 scripted English-language shows, taken December 25, 2026 | TV renewals |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |

@@ -1,0 +1,2317 @@
+{
+ "made": "2026-12-25",
+ "says": "chance that the film (United States) or game (first region) comes out within 7 days of the day named here",
+ "rule": "looked up in Wikipedia's lists of American films and of video games by year; a renamed title is followed by its article",
+ "rows": [
+  {
+   "kind": "film",
+   "title": "Pendulum",
+   "due": "2027-01-01",
+   "p": 0.849
+  },
+  {
+   "kind": "film",
+   "title": "You Deserve Each Other",
+   "due": "2027-01-06",
+   "p": 0.945
+  },
+  {
+   "kind": "film",
+   "title": "Billy Knight",
+   "due": "2027-01-08",
+   "p": 0.895
+  },
+  {
+   "kind": "film",
+   "title": "Hurricanna",
+   "due": "2027-01-08",
+   "p": 0.905
+  },
+  {
+   "kind": "film",
+   "title": "The Liberation",
+   "due": "2027-01-08",
+   "p": 0.902
+  },
+  {
+   "kind": "film",
+   "title": "Ugly Cry",
+   "due": "2027-01-08",
+   "p": 0.895
+  },
+  {
+   "kind": "film",
+   "title": "American Dollhouse",
+   "due": "2027-01-15",
+   "p": 0.873
+  },
+  {
+   "kind": "film",
+   "title": "Children of Blood and Bone",
+   "due": "2027-01-15",
+   "p": 0.901
+  },
+  {
+   "kind": "film",
+   "title": "Painter",
+   "due": "2027-01-15",
+   "p": 0.908
+  },
+  {
+   "kind": "film",
+   "title": "River",
+   "due": "2027-01-15",
+   "p": 0.93
+  },
+  {
+   "kind": "film",
+   "title": "The Beekeeper 2",
+   "due": "2027-01-15",
+   "p": 0.891
+  },
+  {
+   "kind": "film",
+   "title": "The Take",
+   "due": "2027-01-15",
+   "p": 0.934
+  },
+  {
+   "kind": "film",
+   "title": "Air Bud Returns",
+   "due": "2027-01-22",
+   "p": 0.782
+  },
+  {
+   "kind": "film",
+   "title": "Imposters",
+   "due": "2027-01-22",
+   "p": 0.825
+  },
+  {
+   "kind": "film",
+   "title": "Lords of War",
+   "due": "2027-01-22",
+   "p": 0.83
+  },
+  {
+   "kind": "film",
+   "title": "Lucy Schulman",
+   "due": "2027-01-22",
+   "p": 0.859
+  },
+  {
+   "kind": "film",
+   "title": "The Panic",
+   "due": "2027-01-22",
+   "p": 0.847
+  },
+  {
+   "kind": "film",
+   "title": "The Third Parent",
+   "due": "2027-01-22",
+   "p": 0.773
+  },
+  {
+   "kind": "film",
+   "title": "Imaginal Disk",
+   "due": "2027-01-27",
+   "p": 0.844
+  },
+  {
+   "kind": "film",
+   "title": "Drag",
+   "due": "2027-01-29",
+   "p": 0.772
+  },
+  {
+   "kind": "film",
+   "title": "Just Picture It",
+   "due": "2027-01-29",
+   "p": 0.922
+  },
+  {
+   "kind": "film",
+   "title": "Kristallnacht",
+   "due": "2027-01-29",
+   "p": 0.851
+  },
+  {
+   "kind": "film",
+   "title": "Maserati: The Brothers",
+   "due": "2027-01-29",
+   "p": 0.855
+  },
+  {
+   "kind": "film",
+   "title": "Slayground",
+   "due": "2027-01-29",
+   "p": 0.878
+  },
+  {
+   "kind": "film",
+   "title": "The Rescue",
+   "due": "2027-01-29",
+   "p": 0.855
+  },
+  {
+   "kind": "film",
+   "title": "Visitation",
+   "due": "2027-01-29",
+   "p": 0.864
+  },
+  {
+   "kind": "film",
+   "title": "The Possession at Gladstone Manor",
+   "due": "2027-02-02",
+   "p": 0.829
+  },
+  {
+   "kind": "film",
+   "title": "Subversion",
+   "due": "2027-02-03",
+   "p": 0.919
+  },
+  {
+   "kind": "film",
+   "title": "Ice Age: Boiling Point",
+   "due": "2027-02-05",
+   "p": 0.857
+  },
+  {
+   "kind": "film",
+   "title": "Karōshi",
+   "due": "2027-02-05",
+   "p": 0.897
+  },
+  {
+   "kind": "film",
+   "title": "Lice",
+   "due": "2027-02-05",
+   "p": 0.839
+  },
+  {
+   "kind": "film",
+   "title": "Play Dead",
+   "due": "2027-02-05",
+   "p": 0.933
+  },
+  {
+   "kind": "film",
+   "title": "Remain",
+   "due": "2027-02-05",
+   "p": 0.913
+  },
+  {
+   "kind": "film",
+   "title": "The Comeback King",
+   "due": "2027-02-05",
+   "p": 0.934
+  },
+  {
+   "kind": "film",
+   "title": "Red, White & Royal Wedding",
+   "due": "2027-02-10",
+   "p": 0.928
+  },
+  {
+   "kind": "film",
+   "title": "Wishful Thinking",
+   "due": "2027-02-10",
+   "p": 0.835
+  },
+  {
+   "kind": "film",
+   "title": "If You Should Leave Before Me",
+   "due": "2027-02-12",
+   "p": 0.834
+  },
+  {
+   "kind": "film",
+   "title": "Narnia: The Magician's Nephew",
+   "due": "2027-02-12",
+   "p": 0.904
+  },
+  {
+   "kind": "film",
+   "title": "Saturn Return",
+   "due": "2027-02-12",
+   "p": 0.922
+  },
+  {
+   "kind": "film",
+   "title": "Babies",
+   "due": "2027-02-19",
+   "p": 0.792
+  },
+  {
+   "kind": "film",
+   "title": "CoComelon: The Movie",
+   "due": "2027-02-19",
+   "p": 0.905
+  },
+  {
+   "kind": "film",
+   "title": "Fight for '84",
+   "due": "2027-02-19",
+   "p": 0.837
+  },
+  {
+   "kind": "film",
+   "title": "Run Amok",
+   "due": "2027-02-19",
+   "p": 0.769
+  },
+  {
+   "kind": "film",
+   "title": "The Mark",
+   "due": "2027-02-19",
+   "p": 0.792
+  },
+  {
+   "kind": "film",
+   "title": "Wife & Dog",
+   "due": "2027-02-19",
+   "p": 0.774
+  },
+  {
+   "kind": "film",
+   "title": "K-Pop: The Debut",
+   "due": "2027-02-26",
+   "p": 0.668
+  },
+  {
+   "kind": "film",
+   "title": "Live Like That",
+   "due": "2027-02-26",
+   "p": 0.561
+  },
+  {
+   "kind": "film",
+   "title": "Seekers of Infinite Love",
+   "due": "2027-02-26",
+   "p": 0.708
+  },
+  {
+   "kind": "film",
+   "title": "Bad Lieutenant: Tokyo",
+   "due": "2027-03-05",
+   "p": 0.803
+  },
+  {
+   "kind": "film",
+   "title": "Gatto",
+   "due": "2027-03-05",
+   "p": 0.909
+  },
+  {
+   "kind": "film",
+   "title": "The Thomas Crown Affair",
+   "due": "2027-03-05",
+   "p": 0.734
+  },
+  {
+   "kind": "film",
+   "title": "Wind of Change",
+   "due": "2027-03-05",
+   "p": 0.827
+  },
+  {
+   "kind": "film",
+   "title": "Basic",
+   "due": "2027-03-12",
+   "p": 0.731
+  },
+  {
+   "kind": "film",
+   "title": "Judgment Day",
+   "due": "2027-03-12",
+   "p": 0.868
+  },
+  {
+   "kind": "film",
+   "title": "The Exorcist: Martyrs",
+   "due": "2027-03-12",
+   "p": 0.88
+  },
+  {
+   "kind": "film",
+   "title": "Sonic the Hedgehog 4",
+   "due": "2027-03-19",
+   "p": 0.765
+  },
+  {
+   "kind": "film",
+   "title": "The Nightingale",
+   "due": "2027-03-19",
+   "p": 0.748
+  },
+  {
+   "kind": "film",
+   "title": "Day Drinker",
+   "due": "2027-03-26",
+   "p": 0.66
+  },
+  {
+   "kind": "film",
+   "title": "Godzilla x Kong: Supernova",
+   "due": "2027-03-26",
+   "p": 0.763
+  },
+  {
+   "kind": "film",
+   "title": "The Saviors",
+   "due": "2027-03-26",
+   "p": 0.658
+  },
+  {
+   "kind": "film",
+   "title": "Road House 2",
+   "due": "2027-03-31",
+   "p": 0.838
+  },
+  {
+   "kind": "film",
+   "title": "Play House",
+   "due": "2027-04-02",
+   "p": 0.724
+  },
+  {
+   "kind": "film",
+   "title": "The Surgeon",
+   "due": "2027-04-02",
+   "p": 0.694
+  },
+  {
+   "kind": "film",
+   "title": "Romy and Michele 2",
+   "due": "2027-04-08",
+   "p": 0.801
+  },
+  {
+   "kind": "film",
+   "title": "Boys for Life",
+   "due": "2027-04-09",
+   "p": 0.612
+  },
+  {
+   "kind": "film",
+   "title": "Panic Carefully",
+   "due": "2027-04-09",
+   "p": 0.82
+  },
+  {
+   "kind": "film",
+   "title": "Chasing Summer",
+   "due": "2027-04-16",
+   "p": 0.66
+  },
+  {
+   "kind": "film",
+   "title": "Cliffhanger",
+   "due": "2027-04-16",
+   "p": 0.715
+  },
+  {
+   "kind": "film",
+   "title": "Monitor",
+   "due": "2027-04-16",
+   "p": 0.659
+  },
+  {
+   "kind": "film",
+   "title": "Not Alone",
+   "due": "2027-04-16",
+   "p": 0.856
+  },
+  {
+   "kind": "film",
+   "title": "They Know",
+   "due": "2027-04-16",
+   "p": 0.623
+  },
+  {
+   "kind": "film",
+   "title": "A Place in Hell",
+   "due": "2027-04-23",
+   "p": 0.72
+  },
+  {
+   "kind": "film",
+   "title": "Family Movie",
+   "due": "2027-04-23",
+   "p": 0.67
+  },
+  {
+   "kind": "film",
+   "title": "Spaceballs: The New One",
+   "due": "2027-04-23",
+   "p": 0.679
+  },
+  {
+   "kind": "film",
+   "title": "One Second After",
+   "due": "2027-04-30",
+   "p": 0.606
+  },
+  {
+   "kind": "film",
+   "title": "The Legend of Zelda",
+   "due": "2027-04-30",
+   "p": 0.677
+  },
+  {
+   "kind": "film",
+   "title": "Voltron",
+   "due": "2027-05-05",
+   "p": 0.831
+  },
+  {
+   "kind": "film",
+   "title": "The Resurrection of the Christ: Part One",
+   "due": "2027-05-06",
+   "p": 0.792
+  },
+  {
+   "kind": "film",
+   "title": "Anything but Ghosts",
+   "due": "2027-05-07",
+   "p": 0.75
+  },
+  {
+   "kind": "film",
+   "title": "Beach Read",
+   "due": "2027-05-07",
+   "p": 0.7
+  },
+  {
+   "kind": "film",
+   "title": "F.A.S.T.",
+   "due": "2027-05-14",
+   "p": 0.808
+  },
+  {
+   "kind": "film",
+   "title": "Bad Fairies",
+   "due": "2027-05-21",
+   "p": 0.822
+  },
+  {
+   "kind": "film",
+   "title": "How to Train Your Dragon 2",
+   "due": "2027-05-21",
+   "p": 0.83
+  },
+  {
+   "kind": "film",
+   "title": "Recluse",
+   "due": "2027-05-21",
+   "p": 0.574
+  },
+  {
+   "kind": "film",
+   "title": "The Revenge of La Llorona",
+   "due": "2027-05-21",
+   "p": 0.74
+  },
+  {
+   "kind": "film",
+   "title": "Greyhound 2",
+   "due": "2027-05-28",
+   "p": 0.705
+  },
+  {
+   "kind": "film",
+   "title": "Star Wars: Starfighter",
+   "due": "2027-05-28",
+   "p": 0.827
+  },
+  {
+   "kind": "film",
+   "title": "John Rambo",
+   "due": "2027-06-04",
+   "p": 0.63
+  },
+  {
+   "kind": "film",
+   "title": "Skeletons",
+   "due": "2027-06-04",
+   "p": 0.656
+  },
+  {
+   "kind": "film",
+   "title": "Possession",
+   "due": "2027-06-11",
+   "p": 0.493
+  },
+  {
+   "kind": "film",
+   "title": "Untitled New Line Cinema film",
+   "due": "2027-06-18",
+   "p": 0.29
+  },
+  {
+   "kind": "film",
+   "title": "Spider-Man: Beyond the Spider-Verse",
+   "due": "2027-06-18",
+   "p": 0.743
+  },
+  {
+   "kind": "film",
+   "title": "The Hole",
+   "due": "2027-06-25",
+   "p": 0.496
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Ocean's Eleven prequel",
+   "due": "2027-06-25",
+   "p": 0.405
+  },
+  {
+   "kind": "film",
+   "title": "Shrek 5",
+   "due": "2027-06-30",
+   "p": 0.757
+  },
+  {
+   "kind": "film",
+   "title": "The Summer I Turned Pretty: The Movie",
+   "due": "2027-06-30",
+   "p": 0.582
+  },
+  {
+   "kind": "film",
+   "title": "Man of Tomorrow",
+   "due": "2027-07-09",
+   "p": 0.754
+  },
+  {
+   "kind": "film",
+   "title": "Crawl 2",
+   "due": "2027-07-16",
+   "p": 0.513
+  },
+  {
+   "kind": "film",
+   "title": "Fake Skating",
+   "due": "2027-07-16",
+   "p": 0.616
+  },
+  {
+   "kind": "film",
+   "title": "A Minecraft Movie Squared",
+   "due": "2027-07-23",
+   "p": 0.722
+  },
+  {
+   "kind": "film",
+   "title": "A Quiet Place Part III",
+   "due": "2027-07-30",
+   "p": 0.567
+  },
+  {
+   "kind": "film",
+   "title": "The Comebacker",
+   "due": "2027-07-30",
+   "p": 0.449
+  },
+  {
+   "kind": "film",
+   "title": "Jason Statham Stole My Bike",
+   "due": "2027-08-06",
+   "p": 0.434
+  },
+  {
+   "kind": "film",
+   "title": "Snoop",
+   "due": "2027-08-06",
+   "p": 0.806
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Blumhouse Productions film",
+   "due": "2027-08-13",
+   "p": 0.197
+  },
+  {
+   "kind": "film",
+   "title": "Jason",
+   "due": "2027-08-13",
+   "p": 0.563
+  },
+  {
+   "kind": "film",
+   "title": "Shiver",
+   "due": "2027-08-13",
+   "p": 0.657
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Teenage Mutant Ninja Turtles: Mutant Mayhem sequel",
+   "due": "2027-08-13",
+   "p": 0.232
+  },
+  {
+   "kind": "film",
+   "title": "Get Lite",
+   "due": "2027-08-20",
+   "p": 0.587
+  },
+  {
+   "kind": "film",
+   "title": "Narcs",
+   "due": "2027-08-20",
+   "p": 0.379
+  },
+  {
+   "kind": "film",
+   "title": "The Young People",
+   "due": "2027-08-20",
+   "p": 0.583
+  },
+  {
+   "kind": "film",
+   "title": "Molepeople",
+   "due": "2027-08-27",
+   "p": 0.385
+  },
+  {
+   "kind": "film",
+   "title": "The Simpsons vs. the Future: The Movie",
+   "due": "2027-09-03",
+   "p": 0.574
+  },
+  {
+   "kind": "film",
+   "title": "The Conjuring: First Communion",
+   "due": "2027-09-10",
+   "p": 0.724
+  },
+  {
+   "kind": "film",
+   "title": "Nasty",
+   "due": "2027-09-17",
+   "p": 0.464
+  },
+  {
+   "kind": "film",
+   "title": "Blair Witch Project",
+   "due": "2027-09-24",
+   "p": 0.403
+  },
+  {
+   "kind": "film",
+   "title": "Untitled DreamWorks Animation film",
+   "due": "2027-09-24",
+   "p": 0.169
+  },
+  {
+   "kind": "film",
+   "title": "Compassionate Release",
+   "due": "2027-10-01",
+   "p": 0.444
+  },
+  {
+   "kind": "film",
+   "title": "The Great Beyond",
+   "due": "2027-10-01",
+   "p": 0.537
+  },
+  {
+   "kind": "film",
+   "title": "The Haunting of Hotel Transylvania",
+   "due": "2027-10-08",
+   "p": 0.316
+  },
+  {
+   "kind": "film",
+   "title": "Sleepover",
+   "due": "2027-10-08",
+   "p": 0.54
+  },
+  {
+   "kind": "film",
+   "title": "The Mummy: Book of the Dead",
+   "due": "2027-10-15",
+   "p": 0.789
+  },
+  {
+   "kind": "film",
+   "title": "Paranormal Activity",
+   "due": "2027-10-22",
+   "p": 0.311
+  },
+  {
+   "kind": "film",
+   "title": "Charlie vs. the Chocolate Factory",
+   "due": "2027-11-05",
+   "p": 0.64
+  },
+  {
+   "kind": "film",
+   "title": "Naughty",
+   "due": "2027-11-05",
+   "p": 0.794
+  },
+  {
+   "kind": "film",
+   "title": "Treasure Island",
+   "due": "2027-11-11",
+   "p": 0.421
+  },
+  {
+   "kind": "film",
+   "title": "Margie Claus",
+   "due": "2027-11-12",
+   "p": 0.675
+  },
+  {
+   "kind": "film",
+   "title": "Seasons",
+   "due": "2027-11-12",
+   "p": 0.495
+  },
+  {
+   "kind": "film",
+   "title": "Tomorrow, and Tomorrow, and Tomorrow",
+   "due": "2027-11-12",
+   "p": 0.249
+  },
+  {
+   "kind": "film",
+   "title": "The Families Stone",
+   "due": "2027-11-19",
+   "p": 0.57
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Daniels film",
+   "due": "2027-11-19",
+   "p": 0.235
+  },
+  {
+   "kind": "film",
+   "title": "Frozen 3",
+   "due": "2027-11-24",
+   "p": 0.729
+  },
+  {
+   "kind": "film",
+   "title": "24 Jump Street",
+   "due": "2027-12-10",
+   "p": 0.468
+  },
+  {
+   "kind": "film",
+   "title": "Avengers: Secret Wars",
+   "due": "2027-12-17",
+   "p": 0.841
+  },
+  {
+   "kind": "film",
+   "title": "The Housemaid's Secret",
+   "due": "2027-12-17",
+   "p": 0.476
+  },
+  {
+   "kind": "film",
+   "title": "The Lord of the Rings: The Hunt for Gollum",
+   "due": "2027-12-17",
+   "p": 0.733
+  },
+  {
+   "kind": "film",
+   "title": "Buds",
+   "due": "2027-12-22",
+   "p": 0.276
+  },
+  {
+   "kind": "film",
+   "title": "Alone at Dawn",
+   "due": "2027-12-25",
+   "p": 0.568
+  },
+  {
+   "kind": "film",
+   "title": "Lizard Music",
+   "due": "2027-12-25",
+   "p": 0.453
+  },
+  {
+   "kind": "film",
+   "title": "Paris Paramount",
+   "due": "2027-12-25",
+   "p": 0.391
+  },
+  {
+   "kind": "film",
+   "title": "Grandgear",
+   "due": "2028-01-14",
+   "p": 0.19
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Longlegs film",
+   "due": "2028-01-14",
+   "p": 0.091
+  },
+  {
+   "kind": "film",
+   "title": "Viva La Madness",
+   "due": "2028-01-21",
+   "p": 0.355
+  },
+  {
+   "kind": "film",
+   "title": "Resolution",
+   "due": "2028-01-28",
+   "p": 0.522
+  },
+  {
+   "kind": "film",
+   "title": "Heart Eyes 2",
+   "due": "2028-02-04",
+   "p": 0.214
+  },
+  {
+   "kind": "film",
+   "title": "Murder, She Wrote",
+   "due": "2028-02-04",
+   "p": 0.458
+  },
+  {
+   "kind": "film",
+   "title": "Hollow",
+   "due": "2028-02-11",
+   "p": 0.211
+  },
+  {
+   "kind": "film",
+   "title": "The Batman: Part II",
+   "due": "2028-02-18",
+   "p": 0.504
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Walt Disney Pictures film",
+   "due": "2028-02-18",
+   "p": 0.121
+  },
+  {
+   "kind": "film",
+   "title": "Elden Ring",
+   "due": "2028-03-03",
+   "p": 0.364
+  },
+  {
+   "kind": "film",
+   "title": "Ghost Market",
+   "due": "2028-03-10",
+   "p": 0.427
+  },
+  {
+   "kind": "film",
+   "title": "Fast Forever",
+   "due": "2028-03-17",
+   "p": 0.66
+  },
+  {
+   "kind": "film",
+   "title": "Oh, the Places You'll Go!",
+   "due": "2028-03-17",
+   "p": 0.313
+  },
+  {
+   "kind": "film",
+   "title": "Tangled",
+   "due": "2028-03-31",
+   "p": 0.545
+  },
+  {
+   "kind": "film",
+   "title": "Evil Dead Wrath",
+   "due": "2028-04-07",
+   "p": 0.365
+  },
+  {
+   "kind": "film",
+   "title": "The Beatles – A Four-Film Cinematic Event",
+   "due": "2028-04-07",
+   "p": 0.416
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Illumination and Nintendo film",
+   "due": "2028-04-14",
+   "p": 0.078
+  },
+  {
+   "kind": "film",
+   "title": "Untitled X-Men film",
+   "due": "2028-05-05",
+   "p": 0.247
+  },
+  {
+   "kind": "film",
+   "title": "Final Destination 7",
+   "due": "2028-05-12",
+   "p": 0.246
+  },
+  {
+   "kind": "film",
+   "title": "One Italian Summer",
+   "due": "2028-05-12",
+   "p": 0.147
+  },
+  {
+   "kind": "film",
+   "title": "Miami Vice '85",
+   "due": "2028-05-19",
+   "p": 0.612
+  },
+  {
+   "kind": "film",
+   "title": "Lilo & Stitch 2",
+   "due": "2028-05-26",
+   "p": 0.492
+  },
+  {
+   "kind": "film",
+   "title": "The Resurrection of the Christ: Part Two",
+   "due": "2028-05-26",
+   "p": 0.469
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Days of Thunder sequel",
+   "due": "2028-06-02",
+   "p": 0.091
+  },
+  {
+   "kind": "film",
+   "title": "Helldivers",
+   "due": "2028-06-09",
+   "p": 0.199
+  },
+  {
+   "kind": "film",
+   "title": "The Mandela Catalogue",
+   "due": "2028-06-09",
+   "p": 0.183
+  },
+  {
+   "kind": "film",
+   "title": "Incredibles 3",
+   "due": "2028-06-16",
+   "p": 0.462
+  },
+  {
+   "kind": "film",
+   "title": "Call of Duty",
+   "due": "2028-06-30",
+   "p": 0.118
+  },
+  {
+   "kind": "film",
+   "title": "Donkey",
+   "due": "2028-06-30",
+   "p": 0.272
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Hello Kitty film",
+   "due": "2028-07-21",
+   "p": 0.11
+  },
+  {
+   "kind": "film",
+   "title": "Ghost Rider",
+   "due": "2028-07-28",
+   "p": 0.287
+  },
+  {
+   "kind": "film",
+   "title": "The Flood",
+   "due": "2028-08-11",
+   "p": 0.183
+  },
+  {
+   "kind": "film",
+   "title": "Gladys",
+   "due": "2028-09-08",
+   "p": 0.19
+  },
+  {
+   "kind": "film",
+   "title": "Dynamic Duo",
+   "due": "2028-09-22",
+   "p": 0.383
+  },
+  {
+   "kind": "film",
+   "title": "Untitled M. Night Shyamalan film",
+   "due": "2028-09-22",
+   "p": 0.074
+  },
+  {
+   "kind": "film",
+   "title": "Gremlins 3",
+   "due": "2028-10-06",
+   "p": 0.232
+  },
+  {
+   "kind": "film",
+   "title": "Freddy the 13th",
+   "due": "2028-10-13",
+   "p": 0.134
+  },
+  {
+   "kind": "film",
+   "title": "Untitled G.I. Joe film",
+   "due": "2028-10-20",
+   "p": 0.1
+  },
+  {
+   "kind": "film",
+   "title": "Untitled The Duffer Brothers film",
+   "due": "2028-11-03",
+   "p": 0.055
+  },
+  {
+   "kind": "film",
+   "title": "The Lunar Chronicles",
+   "due": "2028-11-03",
+   "p": 0.242
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Teenage Mutant Ninja Turtles film",
+   "due": "2028-11-17",
+   "p": 0.049
+  },
+  {
+   "kind": "film",
+   "title": "Clay",
+   "due": "2028-11-22",
+   "p": 0.295
+  },
+  {
+   "kind": "film",
+   "title": "Jehanne d'Arc",
+   "due": "2028-11-22",
+   "p": 0.14
+  },
+  {
+   "kind": "film",
+   "title": "Black Panther III",
+   "due": "2028-12-15",
+   "p": 0.278
+  },
+  {
+   "kind": "film",
+   "title": "Untitled Sonic the Hedgehog spin-off film",
+   "due": "2028-12-22",
+   "p": 0.049
+  },
+  {
+   "kind": "game",
+   "title": "Vivid World (WW)",
+   "due": "2026-12-28",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Armatus",
+   "due": "2027-01-07",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "BrokenLore: Ascend",
+   "due": "2027-01-07",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Ember & Blade",
+   "due": "2027-01-08",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Bad House",
+   "due": "2027-01-11",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "The Hambagu Shop",
+   "due": "2027-01-11",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "High Roller Penny",
+   "due": "2027-01-12",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Maximum Thunderness",
+   "due": "2027-01-12",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Paper Shredder",
+   "due": "2027-01-12",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "To Kill a God",
+   "due": "2027-01-12",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Lucky Luke: The Lonesome Cowboy Collection",
+   "due": "2027-01-13",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "13Z: The Zodiac Trials",
+   "due": "2027-01-14",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Bounty Sisters (WW)",
+   "due": "2027-01-14",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Danganronpa 2×2",
+   "due": "2027-01-14",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Sturmjäger",
+   "due": "2027-01-14",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Terranigma",
+   "due": "2027-01-14",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Ananta",
+   "due": "2027-01-15",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Fitness Boxing: Touken Ranbu – Shutsujin! Exercise Honmaru (JP)",
+   "due": "2027-01-15",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Stranger Than Heaven",
+   "due": "2027-01-15",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "TankRat",
+   "due": "2027-01-15",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Arisen Force: Vonimir",
+   "due": "2027-01-18",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Cook, Serve, Delicious!: Re-Mustard!",
+   "due": "2027-01-18",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Curse of the Crimson Stag",
+   "due": "2027-01-18",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Construction Simulator: Evolution",
+   "due": "2027-01-19",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "isekizima: Ruins and Tails Journey",
+   "due": "2027-01-19",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Nitro Kid",
+   "due": "2027-01-19",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Teach my Little Sister How to Drive",
+   "due": "2027-01-19",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Titan Quest II",
+   "due": "2027-01-19",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Cats in the Shell",
+   "due": "2027-01-20",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Storyteller: Special Edition",
+   "due": "2027-01-20",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Usual June",
+   "due": "2027-01-20",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Arizona Sunshine",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Broken Sword: The Smoking Mirror – Reforged",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Crystals of Irm",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Demon Tides",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "DevilConnection",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Dungeons & Dragons: Long Rest Tavern",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Frostrail",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Hark the Ghoul",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Janet DeMornay Is A Slumlord (and a witch)",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Lelu",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Panzer Dragoon II Zwei: Remake",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "RollerCoaster Tycoon Wonderworks",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Shadowstone",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Starfinder: Afterlight",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Talaka",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Temtem: Swarm",
+   "due": "2027-01-21",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Lenin Street Geek Shop",
+   "due": "2027-01-22",
+   "p": 0.928
+  },
+  {
+   "kind": "game",
+   "title": "Bless You Again",
+   "due": "2027-01-26",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Cleaner Company",
+   "due": "2027-01-26",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Everything is Crab",
+   "due": "2027-01-26",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Forza Horizon 6",
+   "due": "2027-01-26",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Villion: Code (WW)",
+   "due": "2027-01-26",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Voivod: The Nuclear Warrior",
+   "due": "2027-01-26",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Caladrius 2/Dark Element",
+   "due": "2027-01-27",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Hollow Home",
+   "due": "2027-01-27",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Prison Of Husks",
+   "due": "2027-01-27",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Rockbeasts",
+   "due": "2027-01-27",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Everholm",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "The 9th Dragon",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Come to my Party!",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Earth Defense Force 6",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Ever After Again: A Stories Adventure",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Fate/Extra Record",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Gal Guardians: Servants of the Dark",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Karous: The Blur of Re:venant – New Order (JP)",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Kimiiro Patra IF (JP)",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Mago: Hyperdelicious Edition",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Metroid Ravenous",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Mirth Island",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Seasons of Books and Keys",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Taito Milestones 5 (JP)",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Tropico 7",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Until Dawn 2",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Warhammer 40,000: Dark Heresy",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Witchbrook",
+   "due": "2027-01-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "[[Magical Girl Witch Trials",
+   "due": "2027-01-29",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Elta: Defy All Gods",
+   "due": "2027-02-02",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Curse Warrior (WW)",
+   "due": "2027-02-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "He-Man and the Masters of the Universe: Dragon Pearl of Destruction",
+   "due": "2027-02-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Metro 2039",
+   "due": "2027-02-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Muramasa: Revenant Blades",
+   "due": "2027-02-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Romancing SaGa 3: Destinies United",
+   "due": "2027-02-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "They Are Here: Alien Abduction Horror",
+   "due": "2027-02-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Sagas of Lumin",
+   "due": "2027-02-05",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Sopa: Tale of the Stolen Potato",
+   "due": "2027-02-05",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Outward 2",
+   "due": "2027-02-08",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Rideshare \"Stimulator\"",
+   "due": "2027-02-09",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Rizz Dungeon: Skeleton Key to My Heart",
+   "due": "2027-02-09",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Wardens of Avalon",
+   "due": "2027-02-09",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Astonishia Story (WW)",
+   "due": "2027-02-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Company of Heroes: Definitive Edition",
+   "due": "2027-02-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Demi and the Fractured Dream",
+   "due": "2027-02-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Gunny Ascend",
+   "due": "2027-02-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Spyder: Agent 8",
+   "due": "2027-02-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Tomb Raider: Legacy of Atlantis",
+   "due": "2027-02-12",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Midnight Horde",
+   "due": "2027-02-15",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Monsterest",
+   "due": "2027-02-16",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Witchfire",
+   "due": "2027-02-16",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Yu-Gi-Oh! Tag Force GX",
+   "due": "2027-02-16",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Among Us Story: On Guard",
+   "due": "2027-02-17",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "WheelMates",
+   "due": "2027-02-17",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Zeverland",
+   "due": "2027-02-17",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Monster Jam Mania",
+   "due": "2027-02-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Mr. Magpie's Harmless Card Game",
+   "due": "2027-02-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Persona 4 Revival",
+   "due": "2027-02-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Psikyo Memories",
+   "due": "2027-02-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Whisk",
+   "due": "2027-02-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "The Road of Dust and Sorrow",
+   "due": "2027-02-19",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Tales of Tuscany",
+   "due": "2027-02-22",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Fable",
+   "due": "2027-02-23",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Final Fantasy XIV: Evercold",
+   "due": "2027-02-23",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "ARIA BLUE I. Natsuoto (JP)",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Demon Kill Demon: Yomi 1984 (JP)",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "The Detectorist Guild",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Hyrule Warriors: Age of Calamity – Definitive Edition",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Seeker Eye (JP)",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Storybook Series: The Liar Princess / The Cruel King (JP)",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Ys VIII: Lacrimosa of Dana",
+   "due": "2027-02-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Konosuba: Prosperity to This Beloved Town! (JP)",
+   "due": "2027-02-28",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Meg’s Monster",
+   "due": "2027-03-01",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "State of Decay 3",
+   "due": "2027-03-02",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Acornia: Mirror Worlds",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Cassette Beasts 2002",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Eternal Anima",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Kirby and the World Beyond",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Next: The Portopia Serial Murder Case (JP)",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Shin-chan: Me and the Professor on Summer Vacation",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Shin-chan: Shiro and the Coal Town",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Trine 6: Together in Time",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Windblown",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Wo Long 2: Wings of Ember",
+   "due": "2027-03-04",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Gundam Rogue Orbit",
+   "due": "2027-03-05",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Clutch",
+   "due": "2027-03-08",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Petal Runner",
+   "due": "2027-03-08",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Aliens: Fireteam Elite 2",
+   "due": "2027-03-09",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Grave Seasons",
+   "due": "2027-03-09",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Ghost Haunting",
+   "due": "2027-03-10",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Into the Dead: Our Darkest Days",
+   "due": "2027-03-10",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Shadow of the Road",
+   "due": "2027-03-10",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Trainwatch",
+   "due": "2027-03-10",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "My Arms Are Longer Now",
+   "due": "2027-03-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Nautus",
+   "due": "2027-03-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Road Kings",
+   "due": "2027-03-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "The Talos Principle 3",
+   "due": "2027-03-11",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Nobunaga's Ambition: Hishou (JP/AS)",
+   "due": "2027-03-12",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Humankind 2",
+   "due": "2027-03-16",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "007 First Light",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Anime Rilakkuma Goyururi Chara Cross (JP)",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "The Apothecary Diaries: The False Imperial Brother",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "The Duskbloods",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Earth Defense Force 6.2: Invaders from Another World (JP)",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Senxin Aleste (JP)",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Wandering Sword",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Xplorite",
+   "due": "2027-03-18",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Resident Evil Requiem: Echoes of Spencer",
+   "due": "2027-03-19",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Baptiste",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Girls und Panzer: All-Star Tank Carnival (JP)",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Gungrave G.O.R.E: Blood Heat",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Mr. Records",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Renai, Hajimemashite (JP)",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "ReVamp",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Saihate Station: Twilight Edition",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Sentimental Graffiti Re (JP)",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Sunsoft is Back! Retro Game Selection 3",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Super Battle Golf",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "White Album 2 Visual Enhanced",
+   "due": "2027-03-25",
+   "p": 0.842
+  },
+  {
+   "kind": "game",
+   "title": "Toxic Crusaders",
+   "due": "2027-04-01",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Erosion",
+   "due": "2027-04-02",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Spyro: A Realm Beyond",
+   "due": "2027-04-02",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Exodus",
+   "due": "2027-04-07",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Final Fantasy VII Revelation",
+   "due": "2027-04-08",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Xelan Force AE (JP)",
+   "due": "2027-04-08",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Psycho Dead",
+   "due": "2027-04-15",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Stronghold 4",
+   "due": "2027-04-20",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Funghi Days",
+   "due": "2027-04-22",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Kitaria Fables 2",
+   "due": "2027-04-22",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Lufia I & II: The Sinistrals Saga",
+   "due": "2027-04-22",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Melty Blood: Twi-Lumina",
+   "due": "2027-04-22",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Rabi x Laby: The Forgotten Story (JP)",
+   "due": "2027-04-22",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Design & Conjure",
+   "due": "2027-04-23",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Mega Man: Dual Override",
+   "due": "2027-04-23",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Injustice 3",
+   "due": "2027-04-27",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "[[Magical Girl Witch Trials",
+   "due": "2027-04-27",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Mariachi Legends",
+   "due": "2027-04-27",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Pony Island 2: Panda Circus",
+   "due": "2027-04-27",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Lords of the Fallen II",
+   "due": "2027-04-29",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "The Eminence in Shadow: Phantom Echoes",
+   "due": "2027-05-13",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "The Grimm Reapress and the Drearytale Monster (WW)",
+   "due": "2027-05-13",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "God of War Laufey",
+   "due": "2027-05-20",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Persona 4 Revival",
+   "due": "2027-05-20",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Back 4 Blood 2",
+   "due": "2027-05-27",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Sword & Fairy: The Twin Blades",
+   "due": "2027-05-28",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Farmbotic",
+   "due": "2027-06-02",
+   "p": 0.748
+  },
+  {
+   "kind": "game",
+   "title": "Earthion",
+   "due": "2027-06-24",
+   "p": 0.611
+  },
+  {
+   "kind": "game",
+   "title": "Rustown",
+   "due": "2027-06-30",
+   "p": 0.611
+  },
+  {
+   "kind": "game",
+   "title": "Squadron 42",
+   "due": "2027-06-30",
+   "p": 0.611
+  },
+  {
+   "kind": "game",
+   "title": "Corpse Party II: Darkness Distortion",
+   "due": "2027-07-22",
+   "p": 0.611
+  },
+  {
+   "kind": "game",
+   "title": "Showa American Story",
+   "due": "2027-10-28",
+   "p": 0.611
+  }
+ ]
+}

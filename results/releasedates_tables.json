@@ -1,0 +1,384 @@
+{
+ "exam": {
+  "film": {
+   "up to 30": {
+    "n": 480,
+    "titles": 477,
+    "week": 0.948,
+    "range": [
+     0.929,
+     0.967
+    ],
+    "same": 0.912,
+    "later": 0.025,
+    "earlier": 0.004,
+    "gone": 0.023,
+    "slip_middle": 69.0
+   },
+   "31 to 90": {
+    "n": 696,
+    "titles": 672,
+    "week": 0.878,
+    "range": [
+     0.853,
+     0.902
+    ],
+    "same": 0.813,
+    "later": 0.083,
+    "earlier": 0.01,
+    "gone": 0.029,
+    "slip_middle": 157.5
+   },
+   "91 to 180": {
+    "n": 597,
+    "titles": 536,
+    "week": 0.693,
+    "range": [
+     0.652,
+     0.731
+    ],
+    "same": 0.593,
+    "later": 0.209,
+    "earlier": 0.059,
+    "gone": 0.039,
+    "slip_middle": 112.0
+   },
+   "181 to 365": {
+    "n": 738,
+    "titles": 430,
+    "week": 0.538,
+    "range": [
+     0.495,
+     0.583
+    ],
+    "same": 0.453,
+    "later": 0.282,
+    "earlier": 0.077,
+    "gone": 0.103,
+    "slip_middle": 157.5
+   },
+   "more than 365": {
+    "n": 657,
+    "titles": 290,
+    "week": 0.338,
+    "range": [
+     0.286,
+     0.393
+    ],
+    "same": 0.286,
+    "later": 0.307,
+    "earlier": 0.055,
+    "gone": 0.3,
+    "slip_middle": 231.0
+   }
+  },
+  "game": {
+   "up to 30": {
+    "n": 847,
+    "titles": 820,
+    "week": 0.934,
+    "range": [
+     0.917,
+     0.95
+    ],
+    "same": 0.924,
+    "later": 0.055,
+    "earlier": 0.0,
+    "gone": 0.011,
+    "slip_middle": 76.0
+   },
+   "31 to 90": {
+    "n": 1039,
+    "titles": 959,
+    "week": 0.851,
+    "range": [
+     0.828,
+     0.873
+    ],
+    "same": 0.835,
+    "later": 0.118,
+    "earlier": 0.005,
+    "gone": 0.026,
+    "slip_middle": 91.0
+   },
+   "91 to 180": {
+    "n": 431,
+    "titles": 403,
+    "week": 0.749,
+    "range": [
+     0.709,
+     0.79
+    ],
+    "same": 0.724,
+    "later": 0.197,
+    "earlier": 0.016,
+    "gone": 0.037,
+    "slip_middle": 105.0
+   },
+   "181 to 365": {
+    "n": 48,
+    "titles": 43,
+    "week": 0.625,
+    "range": [
+     0.471,
+     0.771
+    ],
+    "same": 0.604,
+    "later": 0.292,
+    "earlier": 0.021,
+    "gone": 0.062,
+    "slip_middle": 237.5
+   }
+  }
+ },
+ "practice": {
+  "film": {
+   "up to 30": {
+    "n": 353,
+    "titles": 352,
+    "week": 0.884,
+    "range": [
+     0.85,
+     0.915
+    ],
+    "same": 0.856,
+    "later": 0.051,
+    "earlier": 0.008,
+    "gone": 0.057,
+    "slip_middle": 87.5
+   },
+   "31 to 90": {
+    "n": 682,
+    "titles": 669,
+    "week": 0.837,
+    "range": [
+     0.807,
+     0.865
+    ],
+    "same": 0.751,
+    "later": 0.101,
+    "earlier": 0.016,
+    "gone": 0.045,
+    "slip_middle": 105.0
+   },
+   "91 to 180": {
+    "n": 755,
+    "titles": 712,
+    "week": 0.703,
+    "range": [
+     0.671,
+     0.734
+    ],
+    "same": 0.597,
+    "later": 0.183,
+    "earlier": 0.049,
+    "gone": 0.065,
+    "slip_middle": 119.5
+   },
+   "181 to 365": {
+    "n": 1126,
+    "titles": 708,
+    "week": 0.529,
+    "range": [
+     0.493,
+     0.566
+    ],
+    "same": 0.447,
+    "later": 0.257,
+    "earlier": 0.088,
+    "gone": 0.126,
+    "slip_middle": 121.0
+   },
+   "more than 365": {
+    "n": 1406,
+    "titles": 642,
+    "week": 0.286,
+    "range": [
+     0.251,
+     0.325
+    ],
+    "same": 0.231,
+    "later": 0.277,
+    "earlier": 0.076,
+    "gone": 0.361,
+    "slip_middle": 283.5
+   }
+  },
+  "game": {
+   "up to 30": {
+    "n": 678,
+    "titles": 649,
+    "week": 0.913,
+    "range": [
+     0.89,
+     0.934
+    ],
+    "same": 0.873,
+    "later": 0.071,
+    "earlier": 0.003,
+    "gone": 0.013,
+    "slip_middle": 73.5
+   },
+   "31 to 90": {
+    "n": 872,
+    "titles": 790,
+    "week": 0.834,
+    "range": [
+     0.809,
+     0.86
+    ],
+    "same": 0.774,
+    "later": 0.13,
+    "earlier": 0.009,
+    "gone": 0.028,
+    "slip_middle": 63.0
+   },
+   "91 to 180": {
+    "n": 353,
+    "titles": 330,
+    "week": 0.711,
+    "range": [
+     0.663,
+     0.759
+    ],
+    "same": 0.629,
+    "later": 0.232,
+    "earlier": 0.025,
+    "gone": 0.031,
+    "slip_middle": 61.5
+   },
+   "181 to 365": {
+    "n": 49,
+    "titles": 47,
+    "week": 0.531,
+    "range": [
+     0.396,
+     0.688
+    ],
+    "same": 0.449,
+    "later": 0.367,
+    "earlier": 0.082,
+    "gone": 0.02,
+    "slip_middle": 106.5
+   }
+  }
+ },
+ "pandemic": {
+  "film": {
+   "up to 30": {
+    "n": 108,
+    "titles": 106,
+    "week": 0.843,
+    "range": [
+     0.766,
+     0.907
+    ],
+    "same": 0.796,
+    "later": 0.12,
+    "earlier": 0.0,
+    "gone": 0.037,
+    "slip_middle": 98.0
+   },
+   "31 to 90": {
+    "n": 195,
+    "titles": 180,
+    "week": 0.692,
+    "range": [
+     0.624,
+     0.757
+    ],
+    "same": 0.631,
+    "later": 0.277,
+    "earlier": 0.01,
+    "gone": 0.021,
+    "slip_middle": 105.0
+   },
+   "91 to 180": {
+    "n": 217,
+    "titles": 188,
+    "week": 0.387,
+    "range": [
+     0.32,
+     0.459
+    ],
+    "same": 0.323,
+    "later": 0.553,
+    "earlier": 0.009,
+    "gone": 0.051,
+    "slip_middle": 248.5
+   },
+   "181 to 365": {
+    "n": 351,
+    "titles": 195,
+    "week": 0.191,
+    "range": [
+     0.142,
+     0.243
+    ],
+    "same": 0.142,
+    "later": 0.632,
+    "earlier": 0.04,
+    "gone": 0.137,
+    "slip_middle": 293.0
+   },
+   "more than 365": {
+    "n": 398,
+    "titles": 181,
+    "week": 0.095,
+    "range": [
+     0.057,
+     0.14
+    ],
+    "same": 0.07,
+    "later": 0.457,
+    "earlier": 0.035,
+    "gone": 0.412,
+    "slip_middle": 360.5
+   }
+  },
+  "game": {
+   "up to 30": {
+    "n": 170,
+    "titles": 169,
+    "week": 0.947,
+    "range": [
+     0.911,
+     0.977
+    ],
+    "same": 0.935,
+    "later": 0.024,
+    "earlier": 0.0,
+    "gone": 0.029,
+    "slip_middle": 151.0
+   },
+   "31 to 90": {
+    "n": 217,
+    "titles": 208,
+    "week": 0.853,
+    "range": [
+     0.803,
+     0.897
+    ],
+    "same": 0.839,
+    "later": 0.115,
+    "earlier": 0.005,
+    "gone": 0.028,
+    "slip_middle": 49.0
+   },
+   "91 to 180": {
+    "n": 93,
+    "titles": 85,
+    "week": 0.667,
+    "range": [
+     0.568,
+     0.764
+    ],
+    "same": 0.667,
+    "later": 0.29,
+    "earlier": 0.0,
+    "gone": 0.043,
+    "slip_middle": 112.0
+   }
+  }
+ }
+}
