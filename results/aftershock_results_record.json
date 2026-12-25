@@ -1,0 +1,532 @@
+{
+ "quakes_with_a_forecast": 353,
+ "in_the_US_boxes": 338,
+ "false_alarms_left_out": 11,
+ "kept": 227,
+ "deleted": 98,
+ "equal or bigger within 7 days": {
+  "archive": {
+   "quakes": 224,
+   "said": 9.18,
+   "came": 3,
+   "came_per_said": 0.33,
+   "lo": 0.0,
+   "hi": 0.75
+  },
+  "deleted": {
+   "quakes": 98,
+   "said": 4.01,
+   "came": 12,
+   "came_per_said": 2.99,
+   "lo": 1.54,
+   "hi": 4.58
+  },
+  "complete": {
+   "quakes": 322,
+   "said": 13.19,
+   "came": 15,
+   "came_per_said": 1.14,
+   "lo": 0.61,
+   "hi": 1.7
+  }
+ },
+ "equal or bigger within 30 days": {
+  "archive": {
+   "quakes": 215,
+   "said": 11.59,
+   "came": 3,
+   "came_per_said": 0.26,
+   "lo": 0.0,
+   "hi": 0.6
+  },
+  "deleted": {
+   "quakes": 96,
+   "said": 5.21,
+   "came": 12,
+   "came_per_said": 2.3,
+   "lo": 1.19,
+   "hi": 3.48
+  },
+  "complete": {
+   "quakes": 311,
+   "said": 16.8,
+   "came": 15,
+   "came_per_said": 0.89,
+   "lo": 0.47,
+   "hi": 1.36
+  }
+ },
+ "F3 followed by an equal or bigger quake within 30 days": {
+  "all": 15,
+  "deleted": 12
+ },
+ "smallest size, 30 days": {
+  "shallow": {
+   "(0.0, 0.1]": {
+    "archive": {
+     "quakes": 171,
+     "said": 62.8,
+     "came": 51,
+     "came_per_said": 0.81,
+     "lo": 0.65,
+     "hi": 0.99
+    },
+    "complete": {
+     "quakes": 248,
+     "said": 88.64,
+     "came": 86,
+     "came_per_said": 0.97,
+     "lo": 0.82,
+     "hi": 1.13
+    }
+   },
+   "(0.1, 0.5]": {
+    "archive": {
+     "quakes": 170,
+     "said": 46.55,
+     "came": 45,
+     "came_per_said": 0.97,
+     "lo": 0.74,
+     "hi": 1.21
+    },
+    "complete": {
+     "quakes": 222,
+     "said": 60.27,
+     "came": 65,
+     "came_per_said": 1.08,
+     "lo": 0.88,
+     "hi": 1.3
+    }
+   },
+   "(0.5, 2.0]": {
+    "archive": {
+     "quakes": 168,
+     "said": 40.11,
+     "came": 37,
+     "came_per_said": 0.92,
+     "lo": 0.69,
+     "hi": 1.16
+    },
+    "complete": {
+     "quakes": 208,
+     "said": 48.42,
+     "came": 51,
+     "came_per_said": 1.05,
+     "lo": 0.83,
+     "hi": 1.29
+    }
+   },
+   "(10.0, 20.0]": {
+    "archive": {
+     "quakes": 168,
+     "said": 22.81,
+     "came": 21,
+     "came_per_said": 0.92,
+     "lo": 0.61,
+     "hi": 1.28
+    },
+    "complete": {
+     "quakes": 206,
+     "said": 28.82,
+     "came": 28,
+     "came_per_said": 0.97,
+     "lo": 0.67,
+     "hi": 1.3
+    }
+   },
+   "(2.0, 5.0]": {
+    "archive": {
+     "quakes": 166,
+     "said": 32.59,
+     "came": 30,
+     "came_per_said": 0.92,
+     "lo": 0.67,
+     "hi": 1.19
+    },
+    "complete": {
+     "quakes": 200,
+     "said": 38.48,
+     "came": 38,
+     "came_per_said": 0.99,
+     "lo": 0.75,
+     "hi": 1.25
+    }
+   },
+   "(20.0, 60.0]": {
+    "archive": {
+     "quakes": 173,
+     "said": 17.13,
+     "came": 17,
+     "came_per_said": 0.99,
+     "lo": 0.6,
+     "hi": 1.46
+    },
+    "complete": {
+     "quakes": 200,
+     "said": 20.89,
+     "came": 22,
+     "came_per_said": 1.05,
+     "lo": 0.69,
+     "hi": 1.49
+    }
+   },
+   "(5.0, 10.0]": {
+    "archive": {
+     "quakes": 164,
+     "said": 27.53,
+     "came": 25,
+     "came_per_said": 0.91,
+     "lo": 0.64,
+     "hi": 1.23
+    },
+    "complete": {
+     "quakes": 198,
+     "said": 33.3,
+     "came": 33,
+     "came_per_said": 0.99,
+     "lo": 0.72,
+     "hi": 1.3
+    }
+   }
+  },
+  "deep": {
+   "(0.0, 0.1]": {
+    "archive": {
+     "quakes": 25,
+     "said": 7.98,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "complete": {
+     "quakes": 32,
+     "said": 9.45,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "(0.1, 0.5]": {
+    "archive": {
+     "quakes": 25,
+     "said": 4.23,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "complete": {
+     "quakes": 31,
+     "said": 4.8,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "(0.5, 2.0]": {
+    "archive": {
+     "quakes": 25,
+     "said": 3.13,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "complete": {
+     "quakes": 31,
+     "said": 3.53,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "(10.0, 20.0]": {
+    "archive": {
+     "quakes": 27,
+     "said": 1.15,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "complete": {
+     "quakes": 31,
+     "said": 1.26,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "(2.0, 5.0]": {
+    "archive": {
+     "quakes": 25,
+     "said": 2.23,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "complete": {
+     "quakes": 31,
+     "said": 2.51,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "(20.0, 60.0]": {
+    "archive": {
+     "quakes": 26,
+     "said": 0.72,
+     "came": 1,
+     "came_per_said": 1.39,
+     "lo": 0.0,
+     "hi": 5.24
+    },
+    "complete": {
+     "quakes": 28,
+     "said": 0.75,
+     "came": 1,
+     "came_per_said": 1.33,
+     "lo": 0.0,
+     "hi": 4.92
+    }
+   },
+   "(5.0, 10.0]": {
+    "archive": {
+     "quakes": 25,
+     "said": 1.55,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "complete": {
+     "quakes": 31,
+     "said": 1.75,
+     "came": 0,
+     "came_per_said": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  }
+ },
+ "by size, first version, 7 days, shallow": {
+  "3.0": {
+   "archive": {
+    "quakes": 64,
+    "said": 28.43,
+    "came": 26,
+    "came_per_said": 0.91,
+    "lo": 0.64,
+    "hi": 1.2
+   },
+   "complete": {
+    "quakes": 97,
+    "said": 40.0,
+    "came": 45,
+    "came_per_said": 1.12,
+    "lo": 0.89,
+    "hi": 1.39
+   }
+  },
+  "4.0": {
+   "archive": {
+    "quakes": 167,
+    "said": 37.13,
+    "came": 24,
+    "came_per_said": 0.65,
+    "lo": 0.44,
+    "hi": 0.87
+   },
+   "complete": {
+    "quakes": 252,
+    "said": 51.52,
+    "came": 45,
+    "came_per_said": 0.87,
+    "lo": 0.66,
+    "hi": 1.09
+   }
+  },
+  "5.0": {
+   "archive": {
+    "quakes": 197,
+    "said": 13.76,
+    "came": 6,
+    "came_per_said": 0.44,
+    "lo": 0.16,
+    "hi": 0.73
+   },
+   "complete": {
+    "quakes": 286,
+    "said": 17.09,
+    "came": 15,
+    "came_per_said": 0.88,
+    "lo": 0.51,
+    "hi": 1.27
+   }
+  },
+  "6.0": {
+   "archive": {
+    "quakes": 197,
+    "said": 2.68,
+    "came": 1,
+    "came_per_said": 0.37,
+    "lo": 0.0,
+    "hi": 0.97
+   },
+   "complete": {
+    "quakes": 286,
+    "said": 3.14,
+    "came": 3,
+    "came_per_said": 0.96,
+    "lo": 0.0,
+    "hi": 2.1
+   }
+  }
+ },
+ "cases": [
+  {
+   "t0": "2025-03-19 08:13",
+   "place": "98 km SSE of Adak, Alaska",
+   "m": 5.0,
+   "depth": 13.018,
+   "po": 0.071,
+   "gone": true,
+   "removed": 1.01
+  },
+  {
+   "t0": "2025-06-03 07:34",
+   "place": "17 km NNW of Stanley, Idaho",
+   "m": 4.0,
+   "depth": 10.0,
+   "po": 0.076,
+   "gone": true,
+   "removed": 0.72
+  },
+  {
+   "t0": "2025-08-30 04:54",
+   "place": "55 km NE of Valmy, Nevada",
+   "m": 4.1,
+   "depth": 7.8,
+   "po": 0.075,
+   "gone": true,
+   "removed": 0.09
+  },
+  {
+   "t0": "2025-09-04 19:01",
+   "place": "94 km SSW of Nikolski, Alaska",
+   "m": 5.1,
+   "depth": 35.0,
+   "po": 0.069,
+   "gone": true,
+   "removed": 19.01
+  },
+  {
+   "t0": "2025-09-09 11:47",
+   "place": "188 km WSW of Port Orford, Oregon",
+   "m": 4.3,
+   "depth": 10.0,
+   "po": 0.016,
+   "gone": false,
+   "removed": 0.51
+  },
+  {
+   "t0": "2026-03-02 23:46",
+   "place": "227 km ESE of Attu Station, Alaska",
+   "m": 5.3,
+   "depth": 10.0,
+   "po": 0.068,
+   "gone": true,
+   "removed": 2.01
+  },
+  {
+   "t0": "2026-03-04 13:26",
+   "place": "227 km ESE of Attu Station, Alaska",
+   "m": 5.4,
+   "depth": 10.0,
+   "po": 0.068,
+   "gone": true,
+   "removed": 0.26
+  },
+  {
+   "t0": "2026-03-05 11:30",
+   "place": "2026 Red River Parish, Louisiana Earthquake",
+   "m": 4.4,
+   "depth": 2.48,
+   "po": 0.06,
+   "gone": false,
+   "removed": NaN
+  },
+  {
+   "t0": "2026-05-10 02:22",
+   "place": "3 km WSW of Brawley, CA",
+   "m": 4.05,
+   "depth": 15.05,
+   "po": 0.124,
+   "gone": true,
+   "removed": 0.09
+  },
+  {
+   "t0": "2026-05-10 03:39",
+   "place": "2 km W of Brawley, CA",
+   "m": 4.48,
+   "depth": 15.9,
+   "po": 0.123,
+   "gone": true,
+   "removed": 0.26
+  },
+  {
+   "t0": "2026-07-14 12:12",
+   "place": "105 km SSE of False Pass, Alaska",
+   "m": 5.3,
+   "depth": 35.451,
+   "po": 0.08,
+   "gone": false,
+   "removed": 0.51
+  },
+  {
+   "t0": "2026-07-23 09:30",
+   "place": "101 km SE of Atka, Alaska",
+   "m": 5.1,
+   "depth": 35.0,
+   "po": 0.069,
+   "gone": true,
+   "removed": 49.01
+  },
+  {
+   "t0": "2026-08-05 00:25",
+   "place": "31 km NNW of Covelo, CA",
+   "m": 4.22,
+   "depth": 7.87,
+   "po": 0.007,
+   "gone": true,
+   "removed": 1.01
+  },
+  {
+   "t0": "2026-09-03 18:45",
+   "place": "108 km SSW of Nikolski, Alaska",
+   "m": 5.3,
+   "depth": 10.0,
+   "po": 0.068,
+   "gone": true,
+   "removed": 11.03
+  },
+  {
+   "t0": "2026-09-27 07:01",
+   "place": "21 km W of Preston, Nevada",
+   "m": 4.1,
+   "depth": 6.0,
+   "po": 0.074,
+   "gone": true,
+   "removed": 0.51
+  }
+ ]
+}

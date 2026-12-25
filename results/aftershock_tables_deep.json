@@ -1,0 +1,353 @@
+{
+ "world": {
+  "0-35": {
+   "quakes": 958,
+   "said": 0.4791,
+   "came": 0.3591,
+   "hits": 344,
+   "times": 1.33,
+   "lo": 1.24,
+   "hi": 1.45,
+   "count_said": 1.662,
+   "count_came": 3.576
+  },
+  "35-70": {
+   "quakes": 199,
+   "said": 0.5219,
+   "came": 0.3065,
+   "hits": 61,
+   "times": 1.7,
+   "lo": 1.45,
+   "hi": 2.07,
+   "count_said": 2.423,
+   "count_came": 4.864
+  },
+  "70-150": {
+   "quakes": 172,
+   "said": 0.5039,
+   "came": 0.1395,
+   "hits": 24,
+   "times": 3.61,
+   "lo": 2.68,
+   "hi": 5.43,
+   "count_said": 1.351,
+   "count_came": 0.32
+  },
+  "150-300": {
+   "quakes": 103,
+   "said": 0.5006,
+   "came": 0.0874,
+   "hits": 9,
+   "times": 5.73,
+   "lo": 3.61,
+   "hi": 12.75,
+   "count_said": 1.135,
+   "count_came": 0.126
+  },
+  "300-800": {
+   "quakes": 158,
+   "said": 0.5168,
+   "came": 0.1709,
+   "hits": 27,
+   "times": 3.02,
+   "lo": 2.23,
+   "hi": 4.46,
+   "count_said": 1.685,
+   "count_came": 0.519
+  }
+ },
+ "bigger": {
+  "archive": {
+   "quakes": 224,
+   "said": 9.18,
+   "came": 3,
+   "came_per_said": 0.33,
+   "lo": 0.0,
+   "hi": 0.75
+  },
+  "deleted": {
+   "quakes": 98,
+   "said": 4.01,
+   "came": 12,
+   "came_per_said": 2.99,
+   "lo": 1.54,
+   "hi": 4.58
+  },
+  "complete": {
+   "quakes": 322,
+   "said": 13.19,
+   "came": 15,
+   "came_per_said": 1.14,
+   "lo": 0.61,
+   "hi": 1.7
+  }
+ },
+ "ages": {
+  "shallow": {
+   "(0.0, 0.1]": {
+    "quakes": 248,
+    "said": 87.83,
+    "came": 85,
+    "came_per_said": 0.97,
+    "lo": 0.82,
+    "hi": 1.13
+   },
+   "(0.1, 0.5]": {
+    "quakes": 223,
+    "said": 60.16,
+    "came": 64,
+    "came_per_said": 1.06,
+    "lo": 0.86,
+    "hi": 1.28
+   },
+   "(0.5, 2.0]": {
+    "quakes": 209,
+    "said": 48.36,
+    "came": 50,
+    "came_per_said": 1.03,
+    "lo": 0.82,
+    "hi": 1.27
+   },
+   "(2.0, 5.0]": {
+    "quakes": 201,
+    "said": 38.44,
+    "came": 38,
+    "came_per_said": 0.99,
+    "lo": 0.74,
+    "hi": 1.25
+   },
+   "(5.0, 10.0]": {
+    "quakes": 199,
+    "said": 33.28,
+    "came": 33,
+    "came_per_said": 0.99,
+    "lo": 0.72,
+    "hi": 1.3
+   },
+   "(10.0, 20.0]": {
+    "quakes": 206,
+    "said": 28.79,
+    "came": 28,
+    "came_per_said": 0.97,
+    "lo": 0.68,
+    "hi": 1.31
+   },
+   "(20.0, 60.0]": {
+    "quakes": 200,
+    "said": 20.87,
+    "came": 22,
+    "came_per_said": 1.05,
+    "lo": 0.69,
+    "hi": 1.48
+   },
+   "first version": {
+    "quakes": 274,
+    "said": 90.59,
+    "came": 87,
+    "came_per_said": 0.96,
+    "lo": 0.81,
+    "hi": 1.12
+   }
+  },
+  "deep": {
+   "(0.0, 0.1]": {
+    "quakes": 31,
+    "said": 9.81,
+    "came": 1,
+    "came_per_said": 0.1,
+    "lo": 0.0,
+    "hi": 0.33
+   },
+   "(0.1, 0.5]": {
+    "quakes": 30,
+    "said": 4.91,
+    "came": 1,
+    "came_per_said": 0.2,
+    "lo": 0.0,
+    "hi": 0.66
+   },
+   "(0.5, 2.0]": {
+    "quakes": 30,
+    "said": 3.59,
+    "came": 1,
+    "came_per_said": 0.28,
+    "lo": 0.0,
+    "hi": 0.94
+   },
+   "(2.0, 5.0]": {
+    "quakes": 30,
+    "said": 2.54,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(5.0, 10.0]": {
+    "quakes": 30,
+    "said": 1.76,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(10.0, 20.0]": {
+    "quakes": 31,
+    "said": 1.29,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(20.0, 60.0]": {
+    "quakes": 28,
+    "said": 0.77,
+    "came": 1,
+    "came_per_said": 1.3,
+    "lo": 0.0,
+    "hi": 4.87
+   },
+   "first version": {
+    "quakes": 34,
+    "said": 9.86,
+    "came": 1,
+    "came_per_said": 0.1,
+    "lo": 0.0,
+    "hi": 0.32
+   }
+  }
+ },
+ "ages by final depth": {
+  "shallow": {
+   "(0.0, 0.1]": {
+    "quakes": 248,
+    "said": 88.64,
+    "came": 86,
+    "came_per_said": 0.97,
+    "lo": 0.82,
+    "hi": 1.13
+   },
+   "(0.1, 0.5]": {
+    "quakes": 222,
+    "said": 60.27,
+    "came": 65,
+    "came_per_said": 1.08,
+    "lo": 0.88,
+    "hi": 1.3
+   },
+   "(0.5, 2.0]": {
+    "quakes": 208,
+    "said": 48.42,
+    "came": 51,
+    "came_per_said": 1.05,
+    "lo": 0.83,
+    "hi": 1.29
+   },
+   "(2.0, 5.0]": {
+    "quakes": 200,
+    "said": 38.48,
+    "came": 38,
+    "came_per_said": 0.99,
+    "lo": 0.75,
+    "hi": 1.25
+   },
+   "(5.0, 10.0]": {
+    "quakes": 198,
+    "said": 33.3,
+    "came": 33,
+    "came_per_said": 0.99,
+    "lo": 0.72,
+    "hi": 1.3
+   },
+   "(10.0, 20.0]": {
+    "quakes": 206,
+    "said": 28.82,
+    "came": 28,
+    "came_per_said": 0.97,
+    "lo": 0.67,
+    "hi": 1.3
+   },
+   "(20.0, 60.0]": {
+    "quakes": 200,
+    "said": 20.89,
+    "came": 22,
+    "came_per_said": 1.05,
+    "lo": 0.69,
+    "hi": 1.49
+   },
+   "first version": {
+    "quakes": 276,
+    "said": 91.42,
+    "came": 88,
+    "came_per_said": 0.96,
+    "lo": 0.82,
+    "hi": 1.12
+   }
+  },
+  "deep": {
+   "(0.0, 0.1]": {
+    "quakes": 32,
+    "said": 9.45,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(0.1, 0.5]": {
+    "quakes": 31,
+    "said": 4.8,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(0.5, 2.0]": {
+    "quakes": 31,
+    "said": 3.53,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(2.0, 5.0]": {
+    "quakes": 31,
+    "said": 2.51,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(5.0, 10.0]": {
+    "quakes": 31,
+    "said": 1.75,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(10.0, 20.0]": {
+    "quakes": 31,
+    "said": 1.26,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "(20.0, 60.0]": {
+    "quakes": 28,
+    "said": 0.75,
+    "came": 1,
+    "came_per_said": 1.33,
+    "lo": 0.0,
+    "hi": 4.92
+   },
+   "first version": {
+    "quakes": 35,
+    "said": 9.5,
+    "came": 0,
+    "came_per_said": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  }
+ }
+}

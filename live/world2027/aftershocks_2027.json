@@ -1,0 +1,18 @@
+{
+ "written": "2026-12-24 20:23 ET",
+ "what": "Our aftershock model against the official US forecasts of 2027, on the complete record (deleted forecasts included).",
+ "model_sha256": "3ac98ac0cd704bc14ae32a7d82f18c035eb27f95c6a3e163b1ce0dd90e3ca4c6",
+ "model": "ledger/world2027/aftershock_model (three tree models as text, settings, start values)",
+ "covers": "Every USGS aftershock forecast (ComCat product oaf, searched with includedeleted=true) for quakes from 2026-12-25 to 2027-12-24 inside the boxes of augur/oafget.py; false alarms (no earthquake, or final size under 3.5) left out; versions nearest to 20 minutes, 6 hours, 1, 3, 7, 14, 30 days; windows of 1, 7 and 30 days that are over; sizes as in augur/oaf.py floor(). Every quake the same weight. Counts so far are those in the official file.",
+ "claims": {
+  "A1": "our chances have less log loss than the official ones, 95% range above zero (redrawing quakes)",
+  "A2": "in the complete record an equal or bigger quake within 7 days comes between 0.6 and 1.67 times as often as the official chances say",
+  "A3": "in the archive without the deleted ones it comes less than 0.6 times as often as said"
+ },
+ "chance_we_give": {
+  "A1": 0.8,
+  "A2": 0.8,
+  "A3": 0.85
+ },
+ "score": "from 2028-01-25: augur.oafget forecasts, deleted, catalog; augur.oafrecord; the exam of augur.oaf with the stored model"
+}

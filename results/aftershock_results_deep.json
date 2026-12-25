@@ -1,0 +1,165 @@
+{
+ "W1 deep": {
+  "quakes": 433,
+  "said": 0.5078,
+  "came": 0.1386,
+  "hits": 60,
+  "times": 3.66,
+  "lo": 2.97,
+  "hi": 4.73,
+  "count_said": 1.422,
+  "count_came": 0.346
+ },
+ "W2 shallow": {
+  "quakes": 1157,
+  "said": 0.4864,
+  "came": 0.35,
+  "hits": 405,
+  "times": 1.39,
+  "lo": 1.3,
+  "hi": 1.5,
+  "count_said": 1.793,
+  "count_came": 3.798
+ },
+ "W3 repair on deep": [
+  42.0,
+  26.4,
+  55.8
+ ],
+ "W4 deep, wide circle": {
+  "quakes": 433,
+  "said": 0.5078,
+  "came": 0.2309,
+  "hits": 100,
+  "times": 2.2,
+  "lo": 1.89,
+  "hi": 2.63,
+  "count_said": 1.422,
+  "count_came": 0.626
+ },
+ "shallow, wide circle": {
+  "quakes": 1157,
+  "said": 0.4864,
+  "came": 0.516,
+  "hits": 597,
+  "times": 0.94,
+  "lo": 0.9,
+  "hi": 0.99,
+  "count_said": 1.793,
+  "count_came": 5.843
+ },
+ "by depth": {
+  "0-35": {
+   "quakes": 958,
+   "said": 0.4791,
+   "came": 0.3591,
+   "hits": 344,
+   "times": 1.33,
+   "lo": 1.24,
+   "hi": 1.45,
+   "count_said": 1.662,
+   "count_came": 3.576
+  },
+  "35-50": {
+   "quakes": 132,
+   "said": 0.529,
+   "came": 0.3409,
+   "hits": 45,
+   "times": 1.55,
+   "lo": 1.29,
+   "hi": 1.95,
+   "count_said": 3.021,
+   "count_came": 6.424
+  },
+  "50-70": {
+   "quakes": 67,
+   "said": 0.508,
+   "came": 0.2388,
+   "hits": 16,
+   "times": 2.13,
+   "lo": 1.53,
+   "hi": 3.41,
+   "count_said": 1.246,
+   "count_came": 1.791
+  },
+  "70-100": {
+   "quakes": 59,
+   "said": 0.4947,
+   "came": 0.1186,
+   "hits": 7,
+   "times": 4.17,
+   "lo": 2.53,
+   "hi": 13.01,
+   "count_said": 1.256,
+   "count_came": 0.576
+  },
+  "100-150": {
+   "quakes": 113,
+   "said": 0.5088,
+   "came": 0.1504,
+   "hits": 17,
+   "times": 3.38,
+   "lo": 2.42,
+   "hi": 5.46,
+   "count_said": 1.401,
+   "count_came": 0.186
+  },
+  "150-300": {
+   "quakes": 103,
+   "said": 0.5006,
+   "came": 0.0874,
+   "hits": 9,
+   "times": 5.73,
+   "lo": 3.61,
+   "hi": 12.75,
+   "count_said": 1.135,
+   "count_came": 0.126
+  },
+  "300-800": {
+   "quakes": 158,
+   "said": 0.5168,
+   "came": 0.1709,
+   "hits": 27,
+   "times": 3.02,
+   "lo": 2.23,
+   "hi": 4.46,
+   "count_said": 1.685,
+   "count_came": 0.519
+  }
+ },
+ "by size, deep": {
+  "5.9-6.45": {
+   "quakes": 265,
+   "said": 0.3853,
+   "came": 0.0491,
+   "hits": 13,
+   "times": 7.85,
+   "lo": 5.05,
+   "hi": 14.72,
+   "count_said": 0.368,
+   "count_came": 0.053
+  },
+  "6.45-6.95": {
+   "quakes": 111,
+   "said": 0.6197,
+   "came": 0.1622,
+   "hits": 18,
+   "times": 3.82,
+   "lo": 2.66,
+   "hi": 6.28,
+   "count_said": 1.153,
+   "count_came": 0.216
+  },
+  "6.95-9": {
+   "quakes": 57,
+   "said": 0.8596,
+   "came": 0.5088,
+   "hits": 29,
+   "times": 1.69,
+   "lo": 1.35,
+   "hi": 2.29,
+   "count_said": 6.843,
+   "count_came": 1.965
+  }
+ }
+}

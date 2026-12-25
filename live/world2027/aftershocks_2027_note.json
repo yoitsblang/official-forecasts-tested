@@ -1,0 +1,6 @@
+{
+ "written": "2026-12-24 20:28 ET",
+ "to": "aftershocks_2027.json (f65fac6920c7), which stays as it is",
+ "why": "The agency's settings also delete a forecast about 350 days after its last version (removal_forecast_age P350D). By January 2028 most forecasts of 2027 will be gone from a normal search for that reason, which has nothing to do with what followed.",
+ "so": "For claim A3 'deleted' means: withdrawn less than 300 days after its last version. Forecasts that expired by age count as kept. Nothing else changes."
+}

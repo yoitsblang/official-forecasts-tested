@@ -1,0 +1,19 @@
+{
+ "written": "2026-12-24 20:13 ET",
+ "what": "Official US aftershock forecasts for deep quakes: the number of quakes that get an aftershock within 30 days will be far below the sum of the official chances.",
+ "covers": "Every quake 70 km or deeper (depth in the first issued file) with an official USGS forecast (ComCat product oaf) made from 2026-12-25 to 2027-12-24, inside the boxes of augur/oafget.py. First issued version, 30-day window, official circle, sizes 4 and up (5 and up in the Marianas box).",
+ "rule_ours": "The official method with the start value a lowered by 1.25 (one eighteenth of the aftershocks), spread unchanged; count so far not used.",
+ "claims": {
+  "D1": "sum of the official chances is at least 2 times the number of quakes that got one",
+  "D2": "our chances have less log loss than the official ones",
+  "D3": "for shallower quakes the official sum is between 0.67 and 1.75 times what came"
+ },
+ "chance_we_give": {
+  "D1": 0.93,
+  "D2": 0.95,
+  "D3": 0.85
+ },
+ "count_expected": "about 12 to 18 deep quakes a year",
+ "score": "from 2028-01-25: python -m augur.oafget forecasts, catalog; then the count as in augur/oaf.py outcomes()",
+ "not": "Not a statement that any place is safe. Deep quakes had damaging aftershocks too."
+}

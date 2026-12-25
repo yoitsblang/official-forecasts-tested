@@ -67,3 +67,10 @@ An average can be fine while single answers are wrong. **Before a list goes out,
 The plan of the same study says 18 calendars. There were 19: 18 could be followed for a year, the newest for less than six months.
 
 For the power plants we listed our worst misses by name and found a big gas plant in Ohio that we had been sure of and that "never started". It runs. When it opened, its one entry had been replaced by four with other numbers. 87 units had gone on like that. Joined up, the result did not change, but the test had already been run, so both versions are in the results. **Look at your worst misses by name before you believe them: some are mistakes in the data, not in the forecast.**
+
+## A lead of 22% that shrank to 7%, and the hole behind it (2026-12-24)
+
+Our aftershock model had 22% less error than our copy of the official method on the practice years. On the forecasts really issued in 2025 and 2026 it was 7%, with a range that touches zero, so the main claim failed. We first wrote that the agency simply picks calmer quakes. Then we counted the quakes for which the archive has no forecast: 16 of 83 had been followed by an equal or bigger one, against 1 of 193 with a forecast. The archive drops a forecast when a bigger quake follows, and a normal search does not say so. We had scored a record from which cases were removed because of what came later. On the complete record the lead is 15%, but that was a second look, so it stays a failed claim until 2027 decides. Lesson: before scoring an archive, ask what has been deleted from it, and why.
+
+We then blamed every deletion on a bigger quake. The independent check found that about half were quakes that had turned out too small. [Finding 24](findings/24-aftershock-forecasts.md)
+
