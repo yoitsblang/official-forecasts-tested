@@ -28,6 +28,16 @@ Something cheaper than a bigger car: the belt. In the 1,755 crashes where one dr
 | Both drivers belted, aged 25 to 64 | 509 | 38.5% | 80.7% |
 | Two stars apart or more | 63 | 81% | 75% |
 
+Match-ups that happened often enough to count, five-star car first. They say little about the models and a lot about the weights:
+
+| Five-star car | The other car | Crashes | Driver of the five-star car died |
+|---|---|---|---|
+| Toyota Camry | Chevrolet Silverado, about 4 stars | 20 | 19 |
+| Honda Civic | Chevrolet Silverado | 15 | 13 |
+| Toyota Corolla | Ram 1500, about 4 stars | 10 | 9 |
+| Honda Accord | Nissan Rogue, 4 stars, 300 pounds heavier | 8 | 4 |
+| Honda Accord | Nissan Sentra, 4 stars, 400 pounds lighter | 6 | 0 |
+
 Why below 50%? Pickups are heavy and mostly get four stars, partly for their risk of rolling over. A light car with five stars often meets a heavy one with four. The better-rated car was the heavier one in only 37% of the crashes. When it was, its driver lived in 78%. When it was not, in 23%.
 
 | Pounds between the two cars | Crashes | Heavier car's driver lived |
