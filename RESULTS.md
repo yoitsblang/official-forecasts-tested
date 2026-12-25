@@ -19,7 +19,7 @@
 | **beaten** | NOAA space weather center | Magnetic storm index, 1 to 3 days ahead | 11.1% | 9.8 to 12.4 | 24,353 forecasts since 2004 |
 | **beaten** | National Weather Service odds | Gusts of 35 mph tomorrow, 63 airports it had never seen | 10.8% | 9.7 to 11.9 | 225,029 half-days since 2022 |
 | **beaten** | Europe's national grid operators | Tomorrow's wind power, 25 countries | 9.9% | 9.5 to 10.3 | 1,517,307 hourly forecasts since 2019 |
-| **beaten** | NOAA Storm Prediction Center | Damaging wind, next day, Lower 48 states | 9.6% | 8.4 to 10.9 | 2,179 days since 2021 |
+| **beaten** | NOAA Storm Prediction Center | Reports of damaging wind (mostly unmeasured, see finding 4), next day, Lower 48 states | 9.6% | 8.4 to 10.9 | 2,179 days since 2021 |
 | **beaten** | National Weather Service guidance | Highs and lows, 1 to 3 days ahead, 127 airports | 8.6% | 8.3 to 8.9 | 1,366,818 forecasts since 2021 |
 | **beaten** | National Weather Service odds | Thunder tomorrow, 63 airports it had never seen | 7.6% | 6.9 to 8.3 | 225,029 half-days since 2022 |
 | **beaten** | New York and Southwest grid operators | US solar power tomorrow, 12 areas | 7.4% | 6.3 to 8.5 | 270,630 hourly forecasts since 2022 |
