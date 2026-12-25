@@ -1,0 +1,207 @@
+{
+ "K1 exact names": {
+  "pairs": 3868,
+  "differ": 2084,
+  "stars": 0.489,
+  "weight": 0.739,
+  "star_lb": [
+   250,
+   164,
+   338
+  ]
+ },
+ "K2 one rating per model": {
+  "pairs": 3391,
+  "differ": 1640,
+  "stars": 0.502,
+  "weight": 0.734,
+  "star_lb": [
+   273,
+   183,
+   365
+  ]
+ },
+ "K3 no pickups": {
+  "pairs": 3489,
+  "differ": 1814,
+  "stars": 0.53,
+  "weight": 0.721,
+  "star_lb": [
+   238,
+   149,
+   329
+  ]
+ },
+ "K4 belted, 25-64": {
+  "pairs": 942,
+  "differ": 509,
+  "stars": 0.385,
+  "weight": 0.807,
+  "star_lb": [
+   134,
+   -51,
+   330
+  ]
+ },
+ "K5 head-on": {
+  "pairs": 2616,
+  "differ": 1512,
+  "stars": 0.422,
+  "weight": 0.789,
+  "star_lb": [
+   189,
+   92,
+   289
+  ]
+ },
+ "K6 2020": {
+  "pairs": 685,
+  "differ": 395,
+  "stars": 0.41,
+  "weight": 0.795,
+  "star_lb": [
+   163,
+   -47,
+   386
+  ]
+ },
+ "K6 2021": {
+  "pairs": 990,
+  "differ": 564,
+  "stars": 0.413,
+  "weight": 0.771,
+  "star_lb": [
+   209,
+   31,
+   396
+  ]
+ },
+ "K6 2022": {
+  "pairs": 1091,
+  "differ": 595,
+  "stars": 0.434,
+  "weight": 0.782,
+  "star_lb": [
+   199,
+   42,
+   363
+  ]
+ },
+ "K6 2023": {
+  "pairs": 1258,
+  "differ": 700,
+  "stars": 0.43,
+  "weight": 0.771,
+  "star_lb": [
+   211,
+   58,
+   371
+  ]
+ },
+ "K6 2024": {
+  "pairs": 1322,
+  "differ": 728,
+  "stars": 0.451,
+  "weight": 0.775,
+  "star_lb": [
+   323,
+   153,
+   501
+  ]
+ },
+ "K7 one star or more": {
+  "pairs": 5346,
+  "differ": 2091,
+  "stars": 0.459,
+  "weight": 0.761,
+  "star_lb": [
+   228,
+   151,
+   308
+  ]
+ },
+ "K7 two stars or more": {
+  "pairs": 5346,
+  "differ": 63,
+  "stars": 0.81,
+  "weight": 0.746,
+  "star_lb": [
+   228,
+   151,
+   308
+  ]
+ },
+ "K8 both 2011-2015": {
+  "pairs": 895,
+  "differ": 501,
+  "stars": 0.409,
+  "weight": 0.745,
+  "star_lb": [
+   73,
+   -108,
+   263
+  ]
+ },
+ "K8 both 2016+": {
+  "pairs": 1921,
+  "differ": 980,
+  "stars": 0.381,
+  "weight": 0.787,
+  "star_lb": [
+   164,
+   17,
+   316
+  ]
+ },
+ "K9 star gap vs weight gap, correlation": {
+  "OVERALL_STARS": -0.247,
+  "OVERALL_FRNT_STARS": -0.135,
+  "OVERALL_SIDE_STARS": 0.223,
+  "ROLLOVER_STARS": -0.459
+ },
+ "K9 OVERALL_FRNT_STARS": {
+  "n": 5346,
+  "star": [
+   0.135,
+   0.052,
+   0.219
+  ]
+ },
+ "K9 OVERALL_SIDE_STARS": {
+  "n": 5346,
+  "star": [
+   0.317,
+   0.188,
+   0.445
+  ]
+ },
+ "K9 ROLLOVER_STARS": {
+  "n": 5346,
+  "star": [
+   0.093,
+   -0.016,
+   0.203
+  ]
+ },
+ "K9 mean pounds by stars": {
+  "2.0": [
+   3384,
+   19
+  ],
+  "3.0": [
+   3530,
+   115
+  ],
+  "4.0": [
+   4375,
+   4954
+  ],
+  "5.0": [
+   3622,
+   5604
+  ]
+ },
+ "K10 weight from VIN": {
+  "pairs": 2
+ }
+}

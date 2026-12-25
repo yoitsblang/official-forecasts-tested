@@ -74,3 +74,6 @@ Our aftershock model had 22% less error than our copy of the official method on 
 
 We then blamed every deletion on a bigger quake. The independent check found that about half were quakes that had turned out too small. [Finding 24](findings/24-aftershock-forecasts.md)
 
+## "Better stars, more deaths": a headline we almost wrote (2026-12-25)
+
+In deadly crashes between two cars the driver of the better-rated car lived in only 43%. It held on years we had not seen, so it looked like a finding. It was mostly pickups: heavy, and rated four stars partly because they roll over more easily. Without them it is 53%. Then the independent check showed that better-rated cars are also newer, and that this alone explains about half of what a star seemed to be worth. Lesson: a result can pass a clean test and still have the wrong explanation. Take out the most unusual group and look again before writing the headline. [Finding 25](findings/25-star-ratings.md)
