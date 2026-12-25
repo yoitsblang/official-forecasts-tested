@@ -36,8 +36,11 @@ def archive(a=1996, b=2025):
 
 def fresh():
     """This year's reports, only those not stored yet, one listing and one connection."""
-    y = pd.Timestamp.now("UTC").year; u = f"ftp://ftp.swpc.noaa.gov/pub/warehouse/{y}/RSGA/"; c = ["curl", "-s", "-m", "900", "-A", "ResearchClient/1.0"]; L = [w.split()[-1] for w in subprocess.run(c + [u], capture_output=True, text=True).stdout.splitlines() if w.strip().endswith("RSGA.txt")]; new = [f for f in L if not (D / "live" / f).exists()]; (D / "live").mkdir(parents=True, exist_ok=True)
-    if new: k = D / "live/get.txt"; k.write_text("\n".join(f'url = "{u + f}"\noutput = "{(D / "live" / f).as_posix()}"' for f in new)); subprocess.run(c + ["-K", str(k)])
+    now = pd.Timestamp.now("UTC"); c = ["curl", "-s", "-m", "900", "-A", "ResearchClient/1.0"]; L, new = [], []; (D / "live").mkdir(parents=True, exist_ok=True)
+    for y in sorted({now.year, (now - pd.Timedelta(days=10)).year}):      # the evening of December 31 is already January 1 there; soon after, the old year is packed into one archive (2026-12-25)
+        if 2026 <= y < now.year: archive(y, y)
+        u = f"ftp://ftp.swpc.noaa.gov/pub/warehouse/{y}/RSGA/"; l = [w.split()[-1] for w in subprocess.run(c + [u], capture_output=True, text=True).stdout.splitlines() if w.strip().endswith("RSGA.txt")]; L += l; new += [(u, f) for f in l if not (D / "live" / f).exists()]
+    if new: k = D / "live/get.txt"; k.write_text("\n".join(f'url = "{u + f}"\noutput = "{(D / "live" / f).as_posix()}"' for u, f in new)); subprocess.run(c + ["-K", str(k)])
     print("listed", len(L), "new", len(new)); load()
 
 

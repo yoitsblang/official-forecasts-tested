@@ -34,6 +34,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | US National Centers for Environmental Information, [Climate Normals 1991-2020 and 1981-2010](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals) (freeze days by station) and daily minimum temperatures of [GHCN-Daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily), 1961 to 2026, from its open copy on Amazon (`noaa-ghcn-pds`); NOAA Climate Prediction Center, [Oceanic Nino Index](https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt) | frost dates |
 | US National Highway Traffic Safety Administration, [crash-test ratings of every rated car](https://static.nhtsa.gov/nhtsa/downloads/Safercar/Safercar_data.csv), with the fatal crash files 2011 to 2024 above. Some weights in it are wrong or missing | star ratings |
 | US Geological Survey: [earthquake catalog](https://earthquake.usgs.gov/fdsnws/event/1/) with the archived aftershock forecasts (product type `oaf`), 2000 to December 2026 | aftershock forecasts |
+| [Grants.gov](https://www.grants.gov): its public search service, and eleven daily copies of its full list (January 2019 to October 2025) from the [Internet Archive](https://web.archive.org) | grant forecasts |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
 

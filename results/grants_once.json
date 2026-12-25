@@ -1,0 +1,482 @@
+{
+ "2019 to 2024": {
+  "all": {
+   "n": 848,
+   "on time": 331,
+   "within a year": 344,
+   "later": 2,
+   "never": 171,
+   "deleted": 137
+  },
+  "NIH": {
+   "n": 97,
+   "on time": 38,
+   "within a year": 37,
+   "later": 2,
+   "never": 20,
+   "deleted": 18
+  },
+  "Health Resources": {
+   "n": 96,
+   "on time": 38,
+   "within a year": 43,
+   "later": 0,
+   "never": 15,
+   "deleted": 15
+  },
+  "CDC": {
+   "n": 223,
+   "on time": 105,
+   "within a year": 74,
+   "later": 0,
+   "never": 44,
+   "deleted": 25
+  },
+  "Children and Families": {
+   "n": 198,
+   "on time": 48,
+   "within a year": 114,
+   "later": 0,
+   "never": 36,
+   "deleted": 35
+  },
+  "Community Living": {
+   "n": 113,
+   "on time": 53,
+   "within a year": 37,
+   "later": 0,
+   "never": 23,
+   "deleted": 22
+  },
+  "other Health Department": {
+   "n": 25,
+   "on time": 5,
+   "within a year": 11,
+   "later": 0,
+   "never": 9,
+   "deleted": 0
+  },
+  "Humanities": {
+   "n": 43,
+   "on time": 25,
+   "within a year": 8,
+   "later": 0,
+   "never": 10,
+   "deleted": 10
+  },
+  "Substance Abuse and Mental Health": {
+   "n": 35,
+   "on time": 12,
+   "within a year": 13,
+   "later": 0,
+   "never": 10,
+   "deleted": 9
+  }
+ },
+ "2025": {
+  "all": {
+   "n": 547,
+   "on time": 23,
+   "within a year": 277,
+   "later": 17,
+   "never": 230,
+   "deleted": 98
+  },
+  "Humanities": {
+   "n": 24,
+   "on time": 2,
+   "within a year": 6,
+   "later": 0,
+   "never": 16,
+   "deleted": 16
+  },
+  "CDC": {
+   "n": 64,
+   "on time": 0,
+   "within a year": 24,
+   "later": 0,
+   "never": 40,
+   "deleted": 19
+  },
+  "Community Living": {
+   "n": 60,
+   "on time": 0,
+   "within a year": 36,
+   "later": 0,
+   "never": 24,
+   "deleted": 24
+  },
+  "Children and Families": {
+   "n": 45,
+   "on time": 0,
+   "within a year": 20,
+   "later": 0,
+   "never": 25,
+   "deleted": 24
+  },
+  "other Health Department": {
+   "n": 19,
+   "on time": 0,
+   "within a year": 11,
+   "later": 0,
+   "never": 8,
+   "deleted": 0
+  },
+  "NIH": {
+   "n": 304,
+   "on time": 19,
+   "within a year": 168,
+   "later": 17,
+   "never": 100,
+   "deleted": 0
+  }
+ },
+ "by promised date": {
+  "before January 20, 2025": {
+   "n": 723,
+   "on time": 307,
+   "within a year": 306,
+   "later": 2,
+   "never": 108,
+   "deleted": 85,
+   "opened_and_deleted": 128,
+   "delay": 15,
+   "delay_quarter": 45
+  },
+  "January 20 to September 30, 2025": {
+   "n": 263,
+   "on time": 33,
+   "within a year": 115,
+   "later": 10,
+   "never": 105,
+   "deleted": 61,
+   "opened_and_deleted": 5,
+   "delay": 130,
+   "delay_quarter": 265
+  },
+  "October 1, 2025 to December 8, 2026": {
+   "n": 277,
+   "on time": 14,
+   "within a year": 161,
+   "later": 6,
+   "never": 96,
+   "deleted": 24,
+   "opened_and_deleted": 1,
+   "delay": 152,
+   "delay_quarter": 238
+  }
+ },
+ "old or no date, copies of 2024, each once, counted from the day of the copy": {
+  "date passed up to a year ago": {
+   "n": 223,
+   "requests_for_information": 11,
+   "grants": 212,
+   "opened_within_a_year": 128
+  },
+  "date passed more than a year ago": {
+   "n": 65,
+   "requests_for_information": 16,
+   "grants": 49,
+   "opened_within_a_year": 7
+  },
+  "no date": {
+   "n": 269,
+   "requests_for_information": 86,
+   "grants": 183,
+   "opened_within_a_year": 43
+  }
+ },
+ "date ahead, copies of 2024, each once, counted from the day of the copy": {
+  "n": 555,
+  "requests_for_information": 0,
+  "opened_within_a_year": 408
+ },
+ "copies": {
+  "20190119": {
+   "ahead": {
+    "n": 93,
+    "on time": 23,
+    "within a year": 61,
+    "later": 0,
+    "never": 9,
+    "deleted": 7
+   },
+   "past": {
+    "n": 87,
+    "on time": 5,
+    "within a year": 33,
+    "later": 5,
+    "never": 44,
+    "deleted": 43
+   },
+   "none": {
+    "n": 19,
+    "on time": 0,
+    "within a year": 6,
+    "later": 0,
+    "never": 13,
+    "deleted": 13
+   }
+  },
+  "20201016": {
+   "ahead": {
+    "n": 137,
+    "on time": 37,
+    "within a year": 80,
+    "later": 0,
+    "never": 20,
+    "deleted": 19
+   },
+   "past": {
+    "n": 120,
+    "on time": 6,
+    "within a year": 66,
+    "later": 8,
+    "never": 40,
+    "deleted": 27
+   },
+   "none": {
+    "n": 69,
+    "on time": 0,
+    "within a year": 32,
+    "later": 0,
+    "never": 37,
+    "deleted": 29
+   }
+  },
+  "20210318": {
+   "ahead": {
+    "n": 98,
+    "on time": 35,
+    "within a year": 48,
+    "later": 0,
+    "never": 15,
+    "deleted": 15
+   },
+   "past": {
+    "n": 115,
+    "on time": 5,
+    "within a year": 53,
+    "later": 11,
+    "never": 46,
+    "deleted": 31
+   },
+   "none": {
+    "n": 107,
+    "on time": 0,
+    "within a year": 57,
+    "later": 0,
+    "never": 50,
+    "deleted": 36
+   }
+  },
+  "20240120": {
+   "ahead": {
+    "n": 175,
+    "on time": 88,
+    "within a year": 71,
+    "later": 0,
+    "never": 16,
+    "deleted": 16
+   },
+   "past": {
+    "n": 180,
+    "on time": 5,
+    "within a year": 55,
+    "later": 12,
+    "never": 108,
+    "deleted": 73
+   },
+   "none": {
+    "n": 191,
+    "on time": 0,
+    "within a year": 34,
+    "later": 0,
+    "never": 157,
+    "deleted": 123
+   }
+  },
+  "20240513": {
+   "ahead": {
+    "n": 55,
+    "on time": 36,
+    "within a year": 10,
+    "later": 0,
+    "never": 9,
+    "deleted": 8
+   },
+   "past": {
+    "n": 151,
+    "on time": 4,
+    "within a year": 29,
+    "later": 8,
+    "never": 110,
+    "deleted": 69
+   },
+   "none": {
+    "n": 200,
+    "on time": 0,
+    "within a year": 11,
+    "later": 0,
+    "never": 189,
+    "deleted": 132
+   }
+  },
+  "20240920": {
+   "ahead": {
+    "n": 326,
+    "on time": 126,
+    "within a year": 94,
+    "later": 2,
+    "never": 104,
+    "deleted": 75
+   },
+   "past": {
+    "n": 137,
+    "on time": 0,
+    "within a year": 17,
+    "later": 10,
+    "never": 110,
+    "deleted": 76
+   },
+   "none": {
+    "n": 249,
+    "on time": 0,
+    "within a year": 14,
+    "later": 0,
+    "never": 235,
+    "deleted": 150
+   }
+  },
+  "20241112": {
+   "ahead": {
+    "n": 281,
+    "on time": 105,
+    "within a year": 70,
+    "later": 0,
+    "never": 106,
+    "deleted": 75
+   },
+   "past": {
+    "n": 145,
+    "on time": 3,
+    "within a year": 24,
+    "later": 9,
+    "never": 109,
+    "deleted": 78
+   },
+   "none": {
+    "n": 241,
+    "on time": 0,
+    "within a year": 10,
+    "later": 0,
+    "never": 231,
+    "deleted": 156
+   }
+  },
+  "20250127": {
+   "ahead": {
+    "n": 153,
+    "on time": 2,
+    "within a year": 45,
+    "later": 0,
+    "never": 106,
+    "deleted": 71
+   },
+   "past": {
+    "n": 152,
+    "on time": 2,
+    "within a year": 14,
+    "later": 7,
+    "never": 129,
+    "deleted": 74
+   },
+   "none": {
+    "n": 248,
+    "on time": 0,
+    "within a year": 9,
+    "later": 0,
+    "never": 239,
+    "deleted": 159
+   }
+  },
+  "20250406": {
+   "ahead": {
+    "n": 53,
+    "on time": 2,
+    "within a year": 16,
+    "later": 0,
+    "never": 35,
+    "deleted": 27
+   },
+   "past": {
+    "n": 153,
+    "on time": 0,
+    "within a year": 28,
+    "later": 5,
+    "never": 120,
+    "deleted": 68
+   },
+   "none": {
+    "n": 90,
+    "on time": 0,
+    "within a year": 9,
+    "later": 0,
+    "never": 81,
+    "deleted": 4
+   }
+  },
+  "20250701": {
+   "ahead": {
+    "n": 188,
+    "on time": 18,
+    "within a year": 101,
+    "later": 14,
+    "never": 55,
+    "deleted": 7
+   },
+   "past": {
+    "n": 159,
+    "on time": 0,
+    "within a year": 45,
+    "later": 27,
+    "never": 87,
+    "deleted": 43
+   },
+   "none": {
+    "n": 101,
+    "on time": 0,
+    "within a year": 15,
+    "later": 0,
+    "never": 86,
+    "deleted": 6
+   }
+  },
+  "20251001": {
+   "ahead": {
+    "n": 282,
+    "on time": 6,
+    "within a year": 173,
+    "later": 7,
+    "never": 96,
+    "deleted": 23
+   },
+   "past": {
+    "n": 189,
+    "on time": 0,
+    "within a year": 57,
+    "later": 29,
+    "never": 103,
+    "deleted": 39
+   },
+   "none": {
+    "n": 110,
+    "on time": 0,
+    "within a year": 14,
+    "later": 0,
+    "never": 96,
+    "deleted": 6
+   }
+  }
+ }
+}
