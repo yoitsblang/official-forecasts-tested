@@ -1,0 +1,100 @@
+{
+ "near": [
+  [
+   0.8,
+   2,
+   523
+  ],
+  [
+   0.9,
+   3,
+   924
+  ],
+  [
+   0.95,
+   4,
+   404
+  ],
+  [
+   1,
+   8,
+   328
+  ],
+  [
+   1.1,
+   14,
+   374
+  ],
+  [
+   99,
+   18,
+   511
+  ]
+ ],
+ "far": [
+  [
+   0.95,
+   11,
+   536
+  ],
+  [
+   1.1,
+   16,
+   172
+  ],
+  [
+   99,
+   25,
+   124
+  ]
+ ],
+ "over25": [
+  14,
+  1055
+ ],
+ "no_price": [
+  12,
+  9863
+ ],
+ "middle_cut_if_too_high": 0.167,
+ "clues": [
+  [
+   "Value 10% or more above the price paid, brought up to date",
+   "bought in a normal sale within 15 years",
+   18,
+   511
+  ],
+  [
+   "Built more than 90 years ago",
+   "newer homes: 10%",
+   15,
+   2760
+  ],
+  [
+   "Value rose more than in most homes in town",
+   "top fifth; the rest: 11%",
+   15,
+   1946
+  ],
+  [
+   "Same owner for more than 12 years",
+   "3 to 12 years: 10%",
+   14,
+   3113
+  ],
+  [
+   "All homes",
+   "98 towns, 2022 to 2026",
+   11,
+   13759
+  ],
+  [
+   "Value below 95% of the price paid, brought up to date",
+   "bought in a normal sale within 15 years",
+   3,
+   1851
+  ]
+ ],
+ "n": 13759,
+ "towns": 98
+}
