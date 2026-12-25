@@ -35,6 +35,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | US National Highway Traffic Safety Administration, [crash-test ratings of every rated car](https://static.nhtsa.gov/nhtsa/downloads/Safercar/Safercar_data.csv), with the fatal crash files 2011 to 2024 above. Some weights in it are wrong or missing | star ratings |
 | US Geological Survey: [earthquake catalog](https://earthquake.usgs.gov/fdsnws/event/1/) with the archived aftershock forecasts (product type `oaf`), 2000 to December 2026 | aftershock forecasts |
 | [Grants.gov](https://www.grants.gov): its public search service, and eleven daily copies of its full list (January 2019 to October 2025) from the [Internet Archive](https://web.archive.org) | grant forecasts |
+| [FDA drug shortage list](https://www.accessdata.fda.gov/scripts/drugshortages/) (public), 150 copies of 2019 to 2026 kept by the Internet Archive | drug shortage dates |
 | [TVmaze](https://www.tvmaze.com) (CC BY-SA 4.0): list of shows and episode dates of 5,897 scripted English-language shows, taken December 25, 2026 | TV renewals |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |
