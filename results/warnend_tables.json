@@ -1,0 +1,282 @@
+{
+ "still": {
+  "CF.Y": {
+   "name": "Coastal flood advisory",
+   "areas": 14299,
+   "still": 0.202,
+   "by_year": [
+    0.1539,
+    0.2524
+   ],
+   "early": 0.24,
+   "stated_hours": 19.0,
+   "longer_hours": 14.0
+  },
+  "FA.W": {
+   "name": "Flood warning (areal)",
+   "areas": 19779,
+   "still": 0.458,
+   "by_year": [
+    0.4385,
+    0.4764
+   ],
+   "early": 0.156,
+   "stated_hours": 5.9,
+   "longer_hours": 7.0
+  },
+  "FF.W": {
+   "name": "Flash flood warning",
+   "areas": 53049,
+   "still": 0.326,
+   "by_year": [
+    0.2936,
+    0.3506
+   ],
+   "early": 0.209,
+   "stated_hours": 3.1,
+   "longer_hours": 2.0
+  },
+  "FG.Y": {
+   "name": "Dense fog advisory",
+   "areas": 126533,
+   "still": 0.211,
+   "by_year": [
+    0.1977,
+    0.2269
+   ],
+   "early": 0.223,
+   "stated_hours": 7.5,
+   "longer_hours": 2.0
+  },
+  "FL.W": {
+   "name": "River flood warning",
+   "areas": 18440,
+   "still": 0.381,
+   "by_year": [
+    0.3729,
+    0.3969
+   ],
+   "early": 0.598,
+   "stated_hours": 52.0,
+   "longer_hours": 15.4
+  },
+  "FZ.W": {
+   "name": "Freeze warning",
+   "areas": 41576,
+   "still": 0.026,
+   "by_year": [
+    0.0193,
+    0.0309
+   ],
+   "early": 0.12,
+   "stated_hours": 28.3,
+   "longer_hours": 1.0
+  },
+  "HT.Y": {
+   "name": "Heat advisory",
+   "areas": 123847,
+   "still": 0.157,
+   "by_year": [
+    0.1174,
+    0.1803
+   ],
+   "early": 0.144,
+   "stated_hours": 29.9,
+   "longer_hours": 24.0
+  },
+  "HW.W": {
+   "name": "High wind warning",
+   "areas": 24572,
+   "still": 0.092,
+   "by_year": [
+    0.0617,
+    0.1193
+   ],
+   "early": 0.407,
+   "stated_hours": 29.8,
+   "longer_hours": 4.2
+  },
+  "SV.W": {
+   "name": "Severe thunderstorm warning",
+   "areas": 314359,
+   "still": 0.338,
+   "by_year": [
+    0.3179,
+    0.3459
+   ],
+   "early": 0.192,
+   "stated_hours": 0.8,
+   "longer_hours": null
+  },
+  "TO.W": {
+   "name": "Tornado warning",
+   "areas": 31557,
+   "still": 0.22,
+   "by_year": [
+    0.1853,
+    0.2567
+   ],
+   "early": 0.251,
+   "stated_hours": 0.6,
+   "longer_hours": null
+  },
+  "WI.Y": {
+   "name": "Wind advisory",
+   "areas": 122518,
+   "still": 0.162,
+   "by_year": [
+    0.1338,
+    0.1824
+   ],
+   "early": 0.258,
+   "stated_hours": 27.5,
+   "longer_hours": 5.0
+  },
+  "WS.W": {
+   "name": "Winter storm warning",
+   "areas": 28182,
+   "still": 0.123,
+   "by_year": [
+    0.086,
+    0.1414
+   ],
+   "early": 0.56,
+   "stated_hours": 46.7,
+   "longer_hours": 7.9
+  },
+  "WW.Y": {
+   "name": "Winter weather advisory",
+   "areas": 93498,
+   "still": 0.178,
+   "by_year": [
+    0.1584,
+    0.192
+   ],
+   "early": 0.404,
+   "stated_hours": 30.2,
+   "longer_hours": 6.0
+  }
+ },
+ "watches": {
+  "CF.A": {
+   "k": "CF.A",
+   "name": "Coastal flood watch",
+   "watches": 297,
+   "areas": 1782,
+   "true": 0.7957,
+   "range": "0.75-0.84",
+   "less": 0.1723,
+   "nothing": 0.032
+  },
+  "EC.A": {
+   "k": "EC.A",
+   "name": "",
+   "watches": 195,
+   "areas": 4743,
+   "true": 0.832,
+   "range": "0.78-0.88",
+   "less": 0.1672,
+   "nothing": 0.0008
+  },
+  "EH.A": {
+   "k": "EH.A",
+   "name": "Extreme heat watch",
+   "watches": 413,
+   "areas": 7818,
+   "true": 0.779,
+   "range": "0.74-0.82",
+   "less": 0.1921,
+   "nothing": 0.0289
+  },
+  "FW.A": {
+   "k": "FW.A",
+   "name": "Fire weather watch",
+   "watches": 3427,
+   "areas": 36447,
+   "true": 0.9352,
+   "range": "0.93-0.94",
+   "less": 0.0,
+   "nothing": 0.0648
+  },
+  "FZ.A": {
+   "k": "FZ.A",
+   "name": "Freeze watch",
+   "watches": 1424,
+   "areas": 23223,
+   "true": 0.9422,
+   "range": "0.93-0.95",
+   "less": 0.0337,
+   "nothing": 0.0242
+  },
+  "HW.A": {
+   "k": "HW.A",
+   "name": "High wind watch",
+   "watches": 2067,
+   "areas": 16777,
+   "true": 0.8451,
+   "range": "0.83-0.86",
+   "less": 0.1025,
+   "nothing": 0.0523
+  },
+  "HZ.A": {
+   "k": "HZ.A",
+   "name": "",
+   "watches": 93,
+   "areas": 1326,
+   "true": 0.9902,
+   "range": "0.98-1.00",
+   "less": 0.0,
+   "nothing": 0.0098
+  },
+  "SV.A": {
+   "k": "SV.A",
+   "name": "Severe thunderstorm watch",
+   "watches": 6980,
+   "areas": 106250,
+   "true": 0.5139,
+   "range": "0.51-0.52",
+   "less": 0.0,
+   "nothing": 0.4861
+  },
+  "TO.A": {
+   "k": "TO.A",
+   "name": "Tornado watch",
+   "watches": 2973,
+   "areas": 52185,
+   "true": 0.2095,
+   "range": "0.20-0.22",
+   "less": 0.351,
+   "nothing": 0.4395
+  },
+  "WC.A": {
+   "k": "WC.A",
+   "name": "",
+   "watches": 120,
+   "areas": 2693,
+   "true": 0.8125,
+   "range": "0.73-0.89",
+   "less": 0.1849,
+   "nothing": 0.0026
+  },
+  "WS.A": {
+   "k": "WS.A",
+   "name": "Winter storm watch",
+   "watches": 2871,
+   "areas": 28836,
+   "true": 0.8192,
+   "range": "0.81-0.83",
+   "less": 0.1673,
+   "nothing": 0.0135
+  },
+  "XH.A": {
+   "k": "XH.A",
+   "name": "Extreme heat watch",
+   "watches": 256,
+   "areas": 5201,
+   "true": 0.772,
+   "range": "0.72-0.82",
+   "less": 0.2159,
+   "nothing": 0.0121
+  }
+ }
+}
