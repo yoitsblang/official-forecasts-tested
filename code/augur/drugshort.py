@@ -241,6 +241,52 @@ def exam():
     f.write_text(json.dumps(R, indent=1)); print(json.dumps(R))
 
 
+def lists(a=date(2019, 1, 1)):
+    """every copy from day a on as {package: line}"""
+    T = [t for t in copies() if good(D / f"{t}.csv") and day(t) >= a]; C = []
+    for t in T:
+        k = {}
+        for x in read(t):
+            if x["key"] not in k or (k[x["key"]]["status"] != "current" and x["status"] == "current"): x["st"], x["p"] = state(x), promise(x); k[x["key"]] = x
+        C.append(k)
+    return [day(t) for t in T], C
+
+
+def near(a=date(2022, 10, 1), b=LAST):
+    """looked at afterwards: a medicine still short a few days or weeks before its date. Share listed as back in a copy soon after the date and about six weeks later; one vote per maker, drug and date"""
+    days, C = lists()
+    for lo, hi in ((3, 14), (15, 45)):
+        for w in ((0, 7), (0, 14), (38, 52), (80, 100)):
+            n = {}
+            for i, (d, k) in enumerate(zip(days, C)):
+                if not a <= d <= b: continue
+                for key, x in k.items():
+                    if x["status"] != "current" or x["st"] not in ("out", "limited") or not x["p"] or not lo <= (x["p"][1] - d).days <= hi: continue
+                    due = x["p"][1]; j = next((j for j in range(i + 1, len(days)) if w[0] <= (days[j] - due).days <= w[1]), None)
+                    if j is not None: n.setdefault((x["co"], x["drug"], due), []).append(C[j].get(key, {}).get("st") == "back")
+            print(f"date {lo} to {hi} days ahead, copy {w[0]} to {w[1]} days after it: {100 * sum(sum(z) / len(z) for z in n.values()) / len(n):.0f}% back, {len(n)} medicines, {len({q[2] for q in n})} dates")
+
+
+def moved(a=date(2022, 10, 1)):
+    """looked at afterwards: is the second or third date for the same shortage kept as often as the first? Ranges draw whole makers again"""
+    import numpy as np
+    from collections import Counter
+    days, C = lists(); seen, E, now = {}, [], []; end = days[-1]
+    for i, (d, k) in enumerate(zip(days, C)):
+        for key, x in k.items():
+            if x["status"] != "current" or x["st"] not in ("out", "limited"): seen.pop(key, None); continue
+            if not x["p"]: continue
+            due = x["p"][1]; h = seen.setdefault(key, [])
+            if not h or h[-1] != due:
+                h.append(due)
+                if due >= d >= a: E.append(dict(co=x["co"], drug=x["drug"], copy=i, mv=min(2, len(h) - 1), due=due, bk=next((days[j] for j in range(i + 1, len(days)) if C[j].get(key, {}).get("st") == "back"), None)))
+            if i == len(days) - 1 and due >= d: now.append(min(2, len(h) - 1))
+        for key in [z for z in seen if z not in k]: del seen[key]
+    n = Counter((e["co"], e["drug"], e["copy"]) for e in E); cos = sorted({e["co"] for e in E}); G = np.random.default_rng(2); W = [Counter(G.choice(cos, len(cos))) for _ in range(300)]; print(len(E), "dates; open now: never moved, once, twice or more", [now.count(m) for m in range(3)])
+    def share(m, h, W): z = [e for e in E if e["mv"] == m and (end - e["due"]).days >= h]; w = [W[e["co"]] / n[e["co"], e["drug"], e["copy"]] for e in z]; return 100 * sum(v for v, e in zip(w, z) if e["bk"] and (e["bk"] - e["due"]).days <= h) / max(sum(w), 1e-9)
+    for h in (0, 45, 180): r = [share(m, h, dict.fromkeys(cos, 1)) for m in range(3)]; q = np.array([[share(m, h, w) for m in range(3)] for w in W]); print(h, "days after: first, second, later dates", [round(x) for x in r], "later minus first, 95%", np.percentile(q[:, 2] - q[:, 0], (2.5, 97.5)).round(0))
+
+
 def forward():
     """every date that stands open in the newest copy, with the share that was back after so many days in 2022 to 2026"""
     import hashlib, json
@@ -255,4 +301,4 @@ def forward():
     print(sorted(Counter(x["due"][:7] for x in out.values()).items()), Counter(x["kind"] for x in out.values()))
 
 
-if __name__ == "__main__": {"get": get, "practice": practice, "exam": exam, "curve": curve, "forward": forward}[sys.argv[1]]()
+if __name__ == "__main__": {"get": get, "practice": practice, "exam": exam, "curve": curve, "forward": forward, "near": near, "moved": moved}[sys.argv[1]]()

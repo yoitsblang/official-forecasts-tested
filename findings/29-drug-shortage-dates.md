@@ -33,6 +33,12 @@ The days are those of the copies. The true day lies between two copies, sometime
 
 Take it as the earliest day, not the likely one. For planning, the middle case is about two months after the date, and one package in eight is still not back a year later.
 
+**Look for an earlier date.** A date that has been moved before is worth less. For the first date of a shortage 76% were back half a year later (counted a little differently from the 77% above), for the second 72%, for the third or any later one 60% (difference to the first: 5 to 21 points when whole makers are drawn again). After 45 days it was 47, 43 and 37%, a difference that could still be chance. Of the 215 packages with a date ahead on December 22, 2026, 93 had already been moved at least twice.
+
+**The closer the date, the less the odds from above apply.** They count from the day the date was first named, and the quick returns are gone by then. Of medicines still short 3 to 14 days before their date, 15% were listed as available within a week after it, and 46% about six weeks later. With 15 to 45 days to go it was 27% and 47%.
+
+These two paragraphs were added on December 25, 2026, after the test below. They were not among the claims, and nobody has rebuilt them yet.
+
 ## The test
 
 The rules were [written down](../plans/drug-shortage-dates.md) before any date was compared with what happened. We practiced on dates given in 2019 to 2021, wrote four claims, then opened October 2022 to November 2026 once.
@@ -58,7 +64,7 @@ These four use only packages with a copy of the list soon after the date (1,223)
 
 ## Locked for 2027
 
-On December 25, 2026, 216 packages had a date ahead, 39 of them December 2026 and 26 as far off as December 2029. Their chances are [stored here](../live/drugs/drugs_2026-12-25.json): for each kind of date, the share that was back by the day, 45 and 180 days later. They are group averages, not forecasts for one medicine. First count in February 2027.
+On December 25, 2026, 216 packages had a date ahead, 39 of them December 2026 and 26 as far off as December 2029. Their chances are [stored here](../live/drugs/drugs_2026-12-25.json): for each kind of date, the share that was back by the day, 45 and 180 days later. They are group averages, not forecasts for one medicine. **Correction, the same day:** for the 39 December dates the stored share for the day itself is too high, because these medicines were still short days before. We expect about 15% within a week after the date, not the 24% that the file averages. The file stays as it was locked. First count in February 2027.
 
 ## Details
 
