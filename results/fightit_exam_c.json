@@ -1,0 +1,145 @@
+{
+ "city": {
+  "by_year": {
+   "2023": {
+    "heard": 188431,
+    "won": 0.307,
+    "noshow": 255251
+   },
+   "2024": {
+    "heard": 210756,
+    "won": 0.315,
+    "noshow": 312534
+   },
+   "2025": {
+    "heard": 196714,
+    "won": 0.352,
+    "noshow": 356053
+   }
+  },
+  "all": {
+   "heard": 595901,
+   "won": 0.325,
+   "noshow": 923838
+  },
+  "sanitation": {
+   "heard": 161073,
+   "won": 0.494,
+   "noshow": 513415
+  },
+  "agencies": {
+   "ASBESTOS CONTROL PROGRAM": [
+    3513,
+    0.069,
+    744
+   ],
+   "COOLING TOWERS - DOHMH": [
+    1885,
+    0.465,
+    910
+   ],
+   "DCA - Tobacco Retail Dealer": [
+    2116,
+    0.28,
+    11583
+   ],
+   "DEP - BUREAU OF ENV. COMPLIANC": [
+    58967,
+    0.137,
+    112980
+   ],
+   "DEP - BWSO": [
+    11585,
+    0.105,
+    7093
+   ],
+   "DEPT OF TRANSPORTATION": [
+    16109,
+    0.38,
+    46306
+   ],
+   "DEPT. OF BUILDINGS": [
+    91346,
+    0.211,
+    29694
+   ],
+   "DOH MENTAL HEALTH": [
+    12333,
+    0.308,
+    6569
+   ],
+   "DOHMH - BFSCS": [
+    21590,
+    0.085,
+    13219
+   ],
+   "DOHMH - CHILD CARE": [
+    2985,
+    0.155,
+    1667
+   ],
+   "DOS - ENFORCEMENT AGENTS": [
+    39837,
+    0.474,
+    154202
+   ],
+   "FIRE DEPARTMENT OF NYC": [
+    100642,
+    0.031,
+    41742
+   ],
+   "MISCELLANEOUS AGENCIES": [
+    2127,
+    0.627,
+    4042
+   ],
+   "NYPD TRANSPORT INTELLIGENCE DI": [
+    5596,
+    0.233,
+    4631
+   ],
+   "PCS - DOHMH": [
+    44230,
+    0.486,
+    54937
+   ],
+   "POLICE DEPARTMENT": [
+    42752,
+    0.944,
+    33242
+   ],
+   "SANITATION OTHERS": [
+    106983,
+    0.513,
+    316759
+   ],
+   "SANITATION POLICE": [
+    2811,
+    0.447,
+    9071
+   ],
+   "SANITATION RECYCLING": [
+    8808,
+    0.435,
+    27694
+   ],
+   "SANITATION VENDOR ENFORCEMENT": [
+    2275,
+    0.279,
+    4415
+   ]
+  },
+  "sanitation_imposed": {
+   "lost": 93,
+   "noshow": 247,
+   "settled": 295
+  }
+ },
+ "held": {
+  "cases": 590027,
+  "better_agency": 0.261,
+  "better_code": 0.271,
+  "kinds": 462,
+  "rank": 0.911
+ }
+}

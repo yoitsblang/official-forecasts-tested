@@ -1,0 +1,494 @@
+{
+ "insurance": {
+  "n": 8237,
+  "won": 0.677,
+  "by_year": {
+   "2023": [
+    2246,
+    0.642
+   ],
+   "2024": [
+    2715,
+    0.655
+   ],
+   "2025": [
+    2730,
+    0.723
+   ],
+   "2026": [
+    546,
+    0.696
+   ]
+  },
+  "by_type": {
+   "Experimental/Investigational": [
+    1321,
+    0.503
+   ],
+   "Medical Necessity": [
+    6894,
+    0.71
+   ],
+   "Urgent Care": [
+    22,
+    0.773
+   ]
+  },
+  "better": 0.1411,
+  "range": [
+   0.1251,
+   0.1588
+  ],
+  "top_tenth": 0.918,
+  "low_tenth": 0.296,
+  "bands": [
+   {
+    "n": 205,
+    "said": 0.159,
+    "was": 0.195
+   },
+   {
+    "n": 448,
+    "said": 0.252,
+    "was": 0.312
+   },
+   {
+    "n": 617,
+    "said": 0.352,
+    "was": 0.399
+   },
+   {
+    "n": 829,
+    "said": 0.453,
+    "was": 0.524
+   },
+   {
+    "n": 1106,
+    "said": 0.549,
+    "was": 0.599
+   },
+   {
+    "n": 1019,
+    "said": 0.651,
+    "was": 0.674
+   },
+   {
+    "n": 1103,
+    "said": 0.754,
+    "was": 0.779
+   },
+   {
+    "n": 1743,
+    "said": 0.845,
+    "was": 0.84
+   },
+   {
+    "n": 1167,
+    "said": 0.943,
+    "was": 0.893
+   }
+  ]
+ },
+ "order": {
+  "treatments": 37,
+  "rank": 0.746
+ },
+ "treatments": [
+  [
+   "Diag Imag & Screen",
+   "Lab Work",
+   554,
+   0.301,
+   120,
+   0.267
+  ],
+  [
+   "Rehab/Svcs SNF Inpt",
+   "Inpt Admission",
+   97,
+   0.227,
+   52,
+   0.269
+  ],
+  [
+   "Pharmacy",
+   "Cardiac Rx",
+   98,
+   0.439,
+   54,
+   0.296
+  ],
+  [
+   "Diag Imag & Screen",
+   "CT Scan",
+   131,
+   0.427,
+   67,
+   0.313
+  ],
+  [
+   "Reconstr/Plast Proc",
+   "Other",
+   149,
+   0.705,
+   41,
+   0.341
+  ],
+  [
+   "Pain Management",
+   "Other",
+   123,
+   0.512,
+   128,
+   0.352
+  ],
+  [
+   "Pharmacy",
+   "Pain Medication",
+   327,
+   0.312,
+   86,
+   0.372
+  ],
+  [
+   "Orthopedic Proc",
+   "Other",
+   161,
+   0.422,
+   62,
+   0.435
+  ],
+  [
+   "Elect/Therm/Radfreq",
+   "Other",
+   83,
+   0.542,
+   41,
+   0.463
+  ],
+  [
+   "DME",
+   "Other",
+   271,
+   0.428,
+   110,
+   0.464
+  ],
+  [
+   "Autism Related Tx",
+   "Appld Behav Analysis",
+   201,
+   0.592,
+   40,
+   0.525
+  ],
+  [
+   "Pharmacy",
+   "Hormones",
+   331,
+   0.426,
+   215,
+   0.526
+  ],
+  [
+   "Cancer Care",
+   "Other",
+   92,
+   0.598,
+   47,
+   0.532
+  ],
+  [
+   "Cardio-Vasc Proc",
+   "Other",
+   115,
+   0.548,
+   42,
+   0.548
+  ],
+  [
+   "Diag Imag & Screen",
+   "MRI",
+   296,
+   0.446,
+   200,
+   0.565
+  ],
+  [
+   "Diag Imag & Screen",
+   "Genetic/Genomic Test",
+   397,
+   0.491,
+   185,
+   0.573
+  ],
+  [
+   "Elect/Therm/Radfreq",
+   "Radiofreq Ablat",
+   113,
+   0.478,
+   69,
+   0.58
+  ],
+  [
+   "Pharmacy",
+   "IVIG Therapy",
+   160,
+   0.556,
+   86,
+   0.593
+  ],
+  [
+   "Cancer Care",
+   "Proton Beam",
+   124,
+   0.266,
+   102,
+   0.618
+  ],
+  [
+   "Cancer Care",
+   "Radiation Therapy",
+   86,
+   0.581,
+   43,
+   0.651
+  ],
+  [
+   "Pharmacy",
+   "Other",
+   458,
+   0.574,
+   95,
+   0.653
+  ],
+  [
+   "Pharmacy",
+   "Botox Injection",
+   113,
+   0.69,
+   58,
+   0.672
+  ],
+  [
+   "Pharmacy",
+   "Anti-inflammatories",
+   112,
+   0.562,
+   51,
+   0.706
+  ],
+  [
+   "Diag Imag & Screen",
+   "PET Scan",
+   93,
+   0.602,
+   58,
+   0.707
+  ],
+  [
+   "Pain Management",
+   "Nerve Block",
+   119,
+   0.521,
+   97,
+   0.732
+  ],
+  [
+   "Acute Med Svc Inpt",
+   "Admission",
+   78,
+   0.474,
+   60,
+   0.733
+  ],
+  [
+   "Ear-Nose-Thro Proc",
+   "Other",
+   94,
+   0.521,
+   44,
+   0.75
+  ],
+  [
+   "Pharmacy",
+   "Diabetic Medication",
+   72,
+   0.708,
+   216,
+   0.759
+  ],
+  [
+   "Pharmacy",
+   "Skin Treatment",
+   292,
+   0.671,
+   147,
+   0.803
+  ],
+  [
+   "Pharmacy",
+   "Digestion/GI Rx",
+   120,
+   0.783,
+   109,
+   0.807
+  ],
+  [
+   "Mental Health",
+   "RTC",
+   657,
+   0.795,
+   733,
+   0.814
+  ],
+  [
+   "Pharmacy",
+   "Biologics",
+   198,
+   0.727,
+   321,
+   0.822
+  ],
+  [
+   "Mental Health",
+   "Partial Hospital",
+   134,
+   0.604,
+   68,
+   0.853
+  ],
+  [
+   "Pharmacy",
+   "Migraine Rx",
+   78,
+   0.795,
+   94,
+   0.862
+  ],
+  [
+   "Pharmacy",
+   "Weight Control",
+   76,
+   0.855,
+   1474,
+   0.87
+  ],
+  [
+   "Mental Health",
+   "Intensive Outpt Prog",
+   264,
+   0.686,
+   45,
+   0.889
+  ],
+  [
+   "Pain Management",
+   "Viscosupp Injection",
+   554,
+   0.924,
+   284,
+   0.965
+  ]
+ ],
+ "board": {
+  "all": {
+   "attorney": {
+    "n": 516554,
+    "won": 0.435,
+    "cut": 0.08
+   },
+   "self": {
+    "n": 205377,
+    "won": 0.585,
+    "cut": 0.082
+   }
+  },
+  "by_year": {
+   "2023 attorney": {
+    "n": 157617,
+    "won": 0.409,
+    "cut": 0.08
+   },
+   "2023 self": {
+    "n": 61204,
+    "won": 0.6,
+    "cut": 0.087
+   },
+   "2024 attorney": {
+    "n": 172321,
+    "won": 0.437,
+    "cut": 0.083
+   },
+   "2024 self": {
+    "n": 65461,
+    "won": 0.562,
+    "cut": 0.083
+   },
+   "2025 attorney": {
+    "n": 186616,
+    "won": 0.456,
+    "cut": 0.076
+   },
+   "2025 self": {
+    "n": 78712,
+    "won": 0.593,
+    "cut": 0.078
+   }
+  },
+  "same": {
+   "alone": 0.585,
+   "attorney": 0.435
+  }
+ },
+ "assessor": {
+  "all": {
+   "attorney": {
+    "n": 336651,
+    "won": 0.181,
+    "cut": 0.113
+   },
+   "self": {
+    "n": 189671,
+    "won": 0.205,
+    "cut": 0.089
+   }
+  },
+  "by_year": {
+   "2023 attorney": {
+    "n": 94358,
+    "won": 0.182,
+    "cut": 0.133
+   },
+   "2023 self": {
+    "n": 56378,
+    "won": 0.224,
+    "cut": 0.098
+   },
+   "2024 attorney": {
+    "n": 116923,
+    "won": 0.19,
+    "cut": 0.122
+   },
+   "2024 self": {
+    "n": 66951,
+    "won": 0.208,
+    "cut": 0.091
+   },
+   "2025 attorney": {
+    "n": 125370,
+    "won": 0.17,
+    "cut": 0.092
+   },
+   "2025 self": {
+    "n": 66342,
+    "won": 0.185,
+    "cut": 0.081
+   }
+  },
+  "same": {
+   "alone": 0.205,
+   "attorney": 0.171
+  }
+ }
+}

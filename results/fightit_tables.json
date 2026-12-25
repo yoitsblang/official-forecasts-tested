@@ -1,0 +1,322 @@
+{
+ "care": [
+  [
+   "Something else, or all kinds",
+   8237,
+   68
+  ],
+  [
+   "Weight loss drug",
+   1474,
+   87
+  ],
+  [
+   "Diabetes drug",
+   216,
+   76
+  ],
+  [
+   "Biologic drug (Humira, Stelara and others)",
+   321,
+   82
+  ],
+  [
+   "Drug for skin disease",
+   147,
+   80
+  ],
+  [
+   "Drug for stomach or bowel",
+   109,
+   81
+  ],
+  [
+   "Migraine drug",
+   94,
+   86
+  ],
+  [
+   "Hormones",
+   215,
+   53
+  ],
+  [
+   "Cancer drug",
+   104,
+   52
+  ],
+  [
+   "Pain medicine",
+   86,
+   37
+  ],
+  [
+   "Heart drug",
+   54,
+   30
+  ],
+  [
+   "Immune globulin infusions",
+   86,
+   59
+  ],
+  [
+   "Other drug",
+   602,
+   68
+  ],
+  [
+   "Mental health: residential stay",
+   733,
+   81
+  ],
+  [
+   "Mental health: day program",
+   114,
+   87
+  ],
+  [
+   "Therapy for autism",
+   99,
+   55
+  ],
+  [
+   "Knee injections (hyaluronic acid)",
+   290,
+   97
+  ],
+  [
+   "Nerve block or epidural",
+   140,
+   69
+  ],
+  [
+   "Sinus surgery",
+   95,
+   85
+  ],
+  [
+   "Bone or joint surgery",
+   222,
+   29
+  ],
+  [
+   "Plastic or reconstructive surgery",
+   176,
+   38
+  ],
+  [
+   "Proton therapy for cancer",
+   102,
+   62
+  ],
+  [
+   "MRI scan",
+   200,
+   56
+  ],
+  [
+   "CT scan",
+   67,
+   31
+  ],
+  [
+   "PET scan",
+   58,
+   71
+  ],
+  [
+   "Genetic test",
+   185,
+   57
+  ],
+  [
+   "Other lab test",
+   120,
+   27
+  ],
+  [
+   "Glucose monitor",
+   71,
+   69
+  ],
+  [
+   "Special bed",
+   41,
+   71
+  ],
+  [
+   "Other device or equipment",
+   320,
+   53
+  ],
+  [
+   "Hospital admission",
+   75,
+   67
+  ],
+  [
+   "Nursing home or rehab stay",
+   87,
+   23
+  ],
+  [
+   "Physical therapy or other outpatient rehab",
+   83,
+   43
+  ]
+ ],
+ "tickets": [
+  [
+   "Garbage or sanitation, any kind",
+   161073,
+   49
+  ],
+  [
+   "Dirty sidewalk or area",
+   33385,
+   48
+  ],
+  [
+   "Not cleaned 18 inches into the street",
+   32138,
+   54
+  ],
+  [
+   "Trash put out too early or on the wrong day",
+   22756,
+   42
+  ],
+  [
+   "Rats or conditions that attract them",
+   44230,
+   49
+  ],
+  [
+   "Building work without a permit",
+   9673,
+   36
+  ],
+  [
+   "Buildings department, any kind",
+   91346,
+   21
+  ],
+  [
+   "Restaurant or food service",
+   21590,
+   8
+  ],
+  [
+   "Street vendor (health department)",
+   12333,
+   31
+  ],
+  [
+   "Truck or car idling",
+   48763,
+   13
+  ],
+  [
+   "Street or curb (transportation department)",
+   16109,
+   38
+  ],
+  [
+   "Police: bicycle on the sidewalk",
+   4653,
+   97
+  ],
+  [
+   "Police: smoking in a park",
+   3061,
+   96
+  ],
+  [
+   "Police, any kind",
+   42752,
+   94
+  ],
+  [
+   "Fire department",
+   100642,
+   3
+  ]
+ ],
+ "board": {
+  "attorney": {
+   "n": 516554,
+   "won": 0.435,
+   "cut": 0.08
+  },
+  "self": {
+   "n": 205377,
+   "won": 0.585,
+   "cut": 0.082
+  }
+ },
+ "assessor": {
+  "attorney": {
+   "n": 336651,
+   "won": 0.181,
+   "cut": 0.113
+  },
+  "self": {
+   "n": 189671,
+   "won": 0.205,
+   "cut": 0.089
+  }
+ },
+ "rank": [
+  [
+   "Refused weight loss drug",
+   "outside review, California",
+   87
+  ],
+  [
+   "Refused residential mental health stay",
+   "outside review, California",
+   81
+  ],
+  [
+   "All refused care",
+   "outside review, California",
+   68
+  ],
+  [
+   "Property tax on a house, without an attorney",
+   "appeals board, Chicago",
+   59
+  ],
+  [
+   "Garbage ticket",
+   "hearing, New York City",
+   49
+  ],
+  [
+   "Property tax on a house, with an attorney",
+   "appeals board, Chicago",
+   44
+  ],
+  [
+   "Refused lab test",
+   "outside review, California",
+   27
+  ],
+  [
+   "Buildings department ticket",
+   "hearing, New York City",
+   21
+  ],
+  [
+   "Property tax on a house, first try",
+   "at the assessor, Chicago",
+   21
+  ],
+  [
+   "Fire department ticket",
+   "hearing, New York City",
+   3
+  ]
+ ]
+}
