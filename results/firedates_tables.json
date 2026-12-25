@@ -1,0 +1,208 @@
+{
+ "spread": {
+  "more than a week early": 18.9,
+  "4 to 7 days early": 14.8,
+  "2 or 3 days early": 7.5,
+  "within a day": 14.6,
+  "2 or 3 days late": 4.1,
+  "4 to 7 days late": 8.4,
+  "8 to 30 days late": 12.7,
+  "over a month late": 8.2,
+  "never reported": 10.8
+ },
+ "fires": 584,
+ "known": 465,
+ "if_unknown": [
+  0.445,
+  0.649
+ ],
+ "groups": {
+  "California": {
+   "fires": 80,
+   "kept": 48,
+   "report_day": 46,
+   "early2": 26,
+   "late7": 35
+  },
+  "Alaska": {
+   "fires": 58,
+   "kept": 33,
+   "report_day": 31,
+   "early2": 26,
+   "late7": 60
+  },
+  "all other states": {
+   "fires": 327,
+   "kept": 62,
+   "report_day": 59,
+   "early2": 48,
+   "late7": 28
+  },
+  "10,000 acres or more": {
+   "fires": 78,
+   "kept": 45,
+   "report_day": 40,
+   "early2": 28,
+   "late7": 40
+  },
+  "less than a quarter contained": {
+   "fires": 387,
+   "kept": 52,
+   "report_day": 50,
+   "early2": 37,
+   "late7": 37
+  },
+  "a quarter or more contained": {
+   "fires": 78,
+   "kept": 73,
+   "report_day": 71,
+   "early2": 62,
+   "late7": 14
+  }
+ },
+ "all_reports_by_age_of_fire": {
+  "0 to 3 days": [
+   576,
+   73
+  ],
+  "4 to 7": [
+   553,
+   61
+  ],
+  "8 to 14": [
+   540,
+   55
+  ],
+  "15 to 30": [
+   473,
+   50
+  ],
+  "31 to 60": [
+   320,
+   50
+  ],
+  "over 60": [
+   137,
+   64
+  ]
+ },
+ "all_reports_by_percent_contained": {
+  "0 to 10": [
+   747,
+   54
+  ],
+  "11 to 50": [
+   665,
+   60
+  ],
+  "51 to 75": [
+   485,
+   63
+  ],
+  "76 to 99": [
+   427,
+   73
+  ]
+ },
+ "all_reports_by_people_on_the_fire": {
+  "up to 100": [
+   848,
+   64
+  ],
+  "101 to 300": [
+   481,
+   58
+  ],
+  "301 to 700": [
+   201,
+   46
+  ],
+  "over 700": [
+   53,
+   31
+  ]
+ },
+ "known_fires": [
+  {
+   "name": "Soberanes",
+   "state": "CA",
+   "seen": "2016-07-22",
+   "due": "2016-07-29",
+   "contained": "2016-10-12",
+   "report": "2016-10-12",
+   "late": 75
+  },
+  {
+   "name": "Eagle Creek",
+   "state": "OR",
+   "seen": "2017-09-04",
+   "due": "2017-09-30",
+   "contained": "2017-11-30",
+   "report": "2017-12-18",
+   "late": 61
+  },
+  {
+   "name": "Thomas",
+   "state": "CA",
+   "seen": "2017-12-06",
+   "due": "2017-12-24",
+   "contained": "2018-01-12",
+   "report": "2018-01-12",
+   "late": 19
+  },
+  {
+   "name": "Camp",
+   "state": "CA",
+   "seen": "2018-11-08",
+   "due": "2018-11-22",
+   "contained": "2018-11-25",
+   "report": "2018-11-25",
+   "late": 3
+  },
+  {
+   "name": "Carr",
+   "state": "CA",
+   "seen": "2018-07-23",
+   "due": "2018-07-31",
+   "contained": "2018-08-30",
+   "report": "2018-08-30",
+   "late": 30
+  },
+  {
+   "name": "Kincade",
+   "state": "CA",
+   "seen": "2019-10-24",
+   "due": "2019-10-31",
+   "contained": "2019-11-07",
+   "report": "2019-11-07",
+   "late": 7
+  },
+  {
+   "name": "Grizzly Creek",
+   "state": "CO",
+   "seen": "2020-08-10",
+   "due": "2020-08-21",
+   "contained": "2020-12-16",
+   "report": "2020-12-18",
+   "late": 117
+  },
+  {
+   "name": "Cameron Peak",
+   "state": "CO",
+   "seen": "2020-08-13",
+   "due": "2020-08-21",
+   "contained": "2020-12-02",
+   "report": "2020-12-02",
+   "late": 103
+  },
+  {
+   "name": "Creek",
+   "state": "CA",
+   "seen": "2020-09-05",
+   "due": "2020-10-15",
+   "contained": "2020-12-24",
+   "report": "2020-12-24",
+   "late": 70
+  }
+ ]
+}

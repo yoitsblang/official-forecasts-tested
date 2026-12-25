@@ -36,6 +36,7 @@ No raw data is stored here. Each script fetches its own from the public source.
 | US Geological Survey: [earthquake catalog](https://earthquake.usgs.gov/fdsnws/event/1/) with the archived aftershock forecasts (product type `oaf`), 2000 to December 2026 | aftershock forecasts |
 | [Grants.gov](https://www.grants.gov): its public search service, and eleven daily copies of its full list (January 2019 to October 2025) from the [Internet Archive](https://web.archive.org) | grant forecasts |
 | [FDA drug shortage list](https://www.accessdata.fda.gov/scripts/drugshortages/) (public), 150 copies of 2019 to 2026 kept by the Internet Archive | drug shortage dates |
+| [ICS-209-PLUS](https://doi.org/10.6084/m9.figshare.19858927), version 3: US wildfire reports 1999 to 2020, cleaned file and original forms | wildfire containment dates |
 | [TVmaze](https://www.tvmaze.com) (CC BY-SA 4.0): list of shows and episode dates of 5,897 scripted English-language shows, taken December 25, 2026 | TV renewals |
 | CDC forecast hubs, European respiratory hub | flu, COVID-19, RSV |
 | [Wikidata](https://www.wikidata.org) (CC0) through [QLever](https://qlever.dev) | families |

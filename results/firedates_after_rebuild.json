@@ -1,0 +1,106 @@
+{
+ "1999 closed counts as contained": {
+  "kept": 0.611,
+  "fires": 388,
+  "never_at_100": 59,
+  "of_these_closed": 46
+ },
+ "2014 closed counts as contained": {
+  "kept": 0.646,
+  "fires": 579,
+  "never_at_100": 169,
+  "of_these_closed": 164
+ },
+ "2001 mistyped projections, 5M+": 11,
+ "2001 5M+": {
+  "fires": 165,
+  "middle": 0.98,
+  "within": 0.558,
+  "double": 0.121,
+  "half": 0.121,
+  "ratio": 1.11,
+  "without_three": 1.03
+ },
+ "2001 under 5M": {
+  "fires": 3621,
+  "middle": 1.0,
+  "within": 0.402,
+  "double": 0.183,
+  "half": 0.144,
+  "ratio": 2.3,
+  "without_three": 1.98
+ },
+ "2001 1M+": {
+  "fires": 701,
+  "middle": 1.0,
+  "within": 0.458,
+  "double": 0.146,
+  "half": 0.127,
+  "ratio": 1.41,
+  "without_three": 1.26
+ },
+ "2001 1M+ first day": {
+  "fires": 248,
+  "middle": 0.98,
+  "within": 0.226,
+  "double": 0.234,
+  "half": 0.254,
+  "ratio": 2.28,
+  "without_three": 1.6
+ },
+ "2001 1M+ later": {
+  "fires": 453,
+  "middle": 1.0,
+  "within": 0.585,
+  "double": 0.097,
+  "half": 0.057,
+  "ratio": 1.17,
+  "without_three": 1.11
+ },
+ "2014 mistyped projections, 5M+": 8,
+ "2014 5M+": {
+  "fires": 230,
+  "middle": 1.0,
+  "within": 0.478,
+  "double": 0.165,
+  "half": 0.126,
+  "ratio": 1.25,
+  "without_three": 1.16
+ },
+ "2014 under 5M": {
+  "fires": 3346,
+  "middle": 1.0,
+  "within": 0.429,
+  "double": 0.171,
+  "half": 0.162,
+  "ratio": 2.47,
+  "without_three": 2.25
+ },
+ "2014 1M+": {
+  "fires": 691,
+  "middle": 1.0,
+  "within": 0.357,
+  "double": 0.216,
+  "half": 0.156,
+  "ratio": 1.47,
+  "without_three": 1.4
+ },
+ "2014 1M+ first day": {
+  "fires": 373,
+  "middle": 1.0,
+  "within": 0.188,
+  "double": 0.287,
+  "half": 0.231,
+  "ratio": 2.03,
+  "without_three": 1.85
+ },
+ "2014 1M+ later": {
+  "fires": 318,
+  "middle": 1.0,
+  "within": 0.557,
+  "double": 0.132,
+  "half": 0.069,
+  "ratio": 1.24,
+  "without_three": 1.14
+ }
+}
