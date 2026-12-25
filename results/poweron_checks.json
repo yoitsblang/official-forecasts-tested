@@ -1,0 +1,186 @@
+{
+ "main, more than one customer": [
+  29069,
+  0.656
+ ],
+ "1000+": [
+  1165,
+  0.527
+ ],
+ "copies at most 30 min apart at the end": [
+  21096,
+  0.659
+ ],
+ "promise within 30 min of the start": [
+  22064,
+  0.664
+ ],
+ "not followed through new numbers": [
+  29069,
+  0.689
+ ],
+ "never a new number near": [
+  26158,
+  0.681
+ ],
+ "exact start shared with no other outage": [
+  26964,
+  0.647
+ ],
+ "without December 2021 and January 2021": [
+  22701,
+  0.664
+ ],
+ "one per start minute and place": [
+  27268,
+  0.646
+ ],
+ "promised 0 to 2.5 h ahead": [
+  5271,
+  0.587
+ ],
+ "promised 2.5 to 3.5 h ahead": [
+  14612,
+  0.646
+ ],
+ "promised 3.5 to 6 h ahead": [
+  6287,
+  0.702
+ ],
+ "promised 6 to 12 h ahead": [
+  1710,
+  0.725
+ ],
+ "promised 12 to 48 h ahead": [
+  750,
+  0.675
+ ],
+ "a repair crew already named": [
+  4271,
+  0.686
+ ],
+ "automatic time": [
+  24056,
+  0.648
+ ],
+ "another time than the automatic one": [
+  0,
+  NaN
+ ],
+ "over after x promised waits, one: 25 50 66 75 80 90 95%": [
+  0.25,
+  0.5,
+  0.75,
+  0.97,
+  1.15,
+  1.91,
+  2.92
+ ],
+ "hours past the promised time, one: 66 75 80 90 95%": [
+  -0.7,
+  -0.1,
+  0.4,
+  2.6,
+  5.6
+ ],
+ "over after x promised waits, 2+: 25 50 66 75 80 90 95%": [
+  0.26,
+  0.62,
+  1.01,
+  1.45,
+  1.86,
+  3.21,
+  4.64
+ ],
+ "hours past the promised time, 2+: 66 75 80 90 95%": [
+  0.0,
+  1.5,
+  2.8,
+  6.9,
+  11.7
+ ],
+ "over after x promised waits, 100+: 25 50 66 75 80 90 95%": [
+  0.25,
+  0.72,
+  1.38,
+  2.1,
+  2.6,
+  4.13,
+  5.69
+ ],
+ "hours past the promised time, 100+: 66 75 80 90 95%": [
+  1.3,
+  3.6,
+  5.1,
+  9.6,
+  14.4
+ ],
+ "over after x promised waits, 1000+: 25 50 66 75 80 90 95%": [
+  0.26,
+  0.87,
+  1.96,
+  2.75,
+  3.21,
+  4.84,
+  6.27
+ ],
+ "hours past the promised time, 1000+: 66 75 80 90 95%": [
+  2.9,
+  5.0,
+  6.4,
+  10.6,
+  15.4
+ ],
+ "places with 150+: worst": {
+  "Fairfield": [
+   173,
+   0.52
+  ],
+  "Vallejo": [
+   209,
+   0.53
+  ],
+  "Los Gatos": [
+   183,
+   0.55
+  ],
+  "South San Francisco": [
+   169,
+   0.57
+  ],
+  "San Mateo": [
+   169,
+   0.59
+  ]
+ },
+ "best": {
+  "Santa Maria": [
+   181,
+   0.72
+  ],
+  "Concord": [
+   187,
+   0.72
+  ],
+  "Santa Rosa": [
+   342,
+   0.73
+  ],
+  "Daly City": [
+   184,
+   0.74
+  ],
+  "Santa Cruz": [
+   162,
+   0.76
+  ]
+ },
+ "minute of the promised time": {
+  "0": 9094,
+  "30": 6504,
+  "45": 6155,
+  "15": 6063,
+  "59": 178,
+  "1": 46
+ }
+}

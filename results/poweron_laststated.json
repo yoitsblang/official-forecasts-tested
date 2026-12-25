@@ -1,0 +1,107 @@
+{
+ "all": {
+  "n": 123763,
+  "first time": 0.736,
+  "last time shown (this number)": 0.963,
+  "last time shown, within an hour either side": 0.236,
+  "last time shown, met but at most 2 h early": 0.542,
+  "last time, by customers": 0.953,
+  "first time, by customers": 0.578,
+  "time shown 1 h before the end": [
+   81550,
+   0.827
+  ],
+  "time shown 2 h before the end": [
+   49695,
+   0.603
+  ],
+  "time shown 4 h before the end": [
+   24212,
+   0.327
+  ]
+ },
+ "one": {
+  "n": 94694,
+  "first time": 0.761,
+  "last time shown (this number)": 0.967,
+  "last time shown, within an hour either side": 0.237,
+  "last time shown, met but at most 2 h early": 0.562,
+  "last time, by customers": 0.967,
+  "first time, by customers": 0.761,
+  "time shown 1 h before the end": [
+   62115,
+   0.829
+  ],
+  "time shown 2 h before the end": [
+   35951,
+   0.582
+  ],
+  "time shown 4 h before the end": [
+   15559,
+   0.265
+  ]
+ },
+ "2+": {
+  "n": 29069,
+  "first time": 0.656,
+  "last time shown (this number)": 0.949,
+  "last time shown, within an hour either side": 0.232,
+  "last time shown, met but at most 2 h early": 0.478,
+  "last time, by customers": 0.953,
+  "first time, by customers": 0.575,
+  "time shown 1 h before the end": [
+   19435,
+   0.823
+  ],
+  "time shown 2 h before the end": [
+   13744,
+   0.66
+  ],
+  "time shown 4 h before the end": [
+   8653,
+   0.439
+  ]
+ },
+ "100+": {
+  "n": 6005,
+  "first time": 0.585,
+  "last time shown (this number)": 0.949,
+  "last time shown, within an hour either side": 0.244,
+  "last time shown, met but at most 2 h early": 0.465,
+  "last time, by customers": 0.952,
+  "first time, by customers": 0.563,
+  "time shown 1 h before the end": [
+   4021,
+   0.815
+  ],
+  "time shown 2 h before the end": [
+   3029,
+   0.657
+  ],
+  "time shown 4 h before the end": [
+   2123,
+   0.441
+  ]
+ },
+ "1000+": {
+  "n": 1165,
+  "first time": 0.527,
+  "last time shown (this number)": 0.948,
+  "last time shown, within an hour either side": 0.232,
+  "last time shown, met but at most 2 h early": 0.456,
+  "last time, by customers": 0.955,
+  "first time, by customers": 0.555,
+  "time shown 1 h before the end": [
+   771,
+   0.79
+  ],
+  "time shown 2 h before the end": [
+   616,
+   0.623
+  ],
+  "time shown 4 h before the end": [
+   474,
+   0.411
+  ]
+ }
+}

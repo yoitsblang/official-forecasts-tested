@@ -1,0 +1,52 @@
+{
+ "2+": {
+  "still_out_share": 0.157,
+  "back_within_hours": {
+   "1": 0.309,
+   "2": 0.497,
+   "4": 0.687,
+   "8": 0.841,
+   "12": 0.907,
+   "24": 0.972
+  },
+  "outages_nobody_back": 0.282
+ },
+ "2-99": {
+  "still_out_share": 0.301,
+  "back_within_hours": {
+   "1": 0.242,
+   "2": 0.4,
+   "4": 0.591,
+   "8": 0.794,
+   "12": 0.885,
+   "24": 0.973
+  },
+  "outages_nobody_back": 0.312
+ },
+ "100-999": {
+  "still_out_share": 0.227,
+  "back_within_hours": {
+   "1": 0.287,
+   "2": 0.45,
+   "4": 0.623,
+   "8": 0.804,
+   "12": 0.877,
+   "24": 0.955
+  },
+  "outages_nobody_back": 0.193
+ },
+ "1000+": {
+  "still_out_share": 0.1,
+  "back_within_hours": {
+   "1": 0.368,
+   "2": 0.597,
+   "4": 0.802,
+   "8": 0.905,
+   "12": 0.951,
+   "24": 0.989
+  },
+  "outages_nobody_back": 0.06
+ },
+ "ends at the last copy with it": 0.852,
+ "ends at the first copy without it": 0.83
+}
