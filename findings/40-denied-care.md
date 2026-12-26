@@ -15,7 +15,11 @@
 
 ## The test
 
-The [plan](../plans/denied-care.md) was written before we looked at who wins. We practiced on decisions up to 2022, wrote nine claims, and opened 2023 to 2026 once. The forecast uses only what a patient knows beforehand. Words that give away the verdict were cut from the text.
+The [plan](../plans/denied-care.md) was written before we looked at who wins. We practiced on decisions up to 2022, wrote nine claims, and then scored 2023 to 2026. The forecast uses only what a patient knows beforehand. Words that give away the verdict were cut from the text.
+
+**Correction, December 26, 2026: this was not a fresh exam.** The first version of this page said that the decisions of 2023 to 2026 were opened once. That was wrong. We had opened the same decisions a day earlier for [finding 35](35-worth-fighting.md), which already gave the overall share, 97% for the gel shots, 87% for weight loss drugs, 69% for glucose monitors and 23% for nursing home stays. We did not notice before the claims were written. So claims 4 to 8 below repeat or overlap with numbers we already had, and should not count as predictions. Claims 1 to 3 are about a new forecast. It was built and fixed on decisions up to 2022 only, but its test cases were not untouched either. A clean test needs decisions made after June 2026.
+
+On the same decisions the new forecast has 2.8% less error than the one of finding 35 (2.0 to 3.6; less in each of the four years).
 
 | Claim | Result | |
 |---|---|---|
@@ -43,4 +47,4 @@ This is not medical or legal advice.
 
 ## Details
 
-Source: file of June 2026. Code: [`denied.py`](../code/augur/denied.py), tables: [`denied_exam.json`](../results/denied_exam.json).
+Source: file of June 2026. Code: [`denied.py`](../code/augur/denied.py), tables: [`denied_exam.json`](../results/denied_exam.json), [`denied_versus.json`](../results/denied_versus.json).

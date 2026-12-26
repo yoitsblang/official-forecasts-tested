@@ -77,4 +77,10 @@ def report(d, q):
     O["inside the same treatment"] = {"urgent minus standard": inside("IMRType", "Expedited", "Standard"), "women minus men": inside("PatientGender", "Female", "Male")}; return O
 
 
+def versus():
+    """The forecast of F324 (augur/fightit.py, a day earlier) and this one on the same decisions."""
+    a = pd.read_parquet("AUGUR_DATA/fightit/imr_forecast.parquet")[["ReferenceID", "p"]].drop_duplicates("ReferenceID").rename(columns={"p": "day_before"}); q = pd.read_parquet(D / "exam.parquet").merge(a, on="ReferenceID"); A, B = ll(q.day_before, q.won).values, ll(q.ours, q.won).values; r = np.random.default_rng(3); g = lambda i: 100 * (1 - B[i].mean() / A[i].mean()); c = [g(r.integers(0, len(q), len(q))) for _ in range(2000)]
+    O = dict(rows=len(q), less_error=round(float(g(slice(None))), 2), range=np.percentile(c, [2.5, 97.5]).round(2).tolist(), by_year={int(y): round(float(g((q.y == y).values)), 1) for y in sorted(q.y.unique())}); (R / "versus.json").write_bytes(json.dumps(O, indent=1).encode()); print(O)
+
+
 if __name__ == "__main__": globals()[sys.argv[1]]()
