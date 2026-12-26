@@ -6,7 +6,7 @@
 - **The part matters most.** Backup cameras: 19%. Seat belts and the electrical system: 7%. Engine and transmission: 3 to 4%. Accelerator and speed control: 2 of 1,738.
 - **New cars get recalled, old ones rarely.** In a car's first two years or so, 9 to 11%. At 13 to 20 years, half a percent.
 - **An open federal investigation helps less than we thought.** 10% were recalled, against 4% for similar cases without one. We had claimed three times as often; it was 2.3 times.
-- **A forecast can do much better than counting complaints.** Of our 2,000 likeliest cases, 469 were recalled. Of the 2,000 with the most complaints, 200.
+- **A forecast can do much better than counting complaints.** Of our 2,000 likeliest cases, 469 were recalled. Of the 2,000 with the most complaints, 200. Part of this lead is easy: parts that were recalled lately are often recalled again. Without them it is 272 against 114.
 
 ![Share of cases recalled within a year by part. Backup camera 19%, seat belts 7, electrical system 7, fuel or electric drive 4, body 4, transmission 4, brakes 4, air bags 3, steering 3, engine 3, down to under 1 for lane keeping, wheels and speed control](img/recalls.png)
 
@@ -54,6 +54,15 @@ The [plan](../plans/car-recalls.md) and its six claims were written before any c
 - **Earlier recalls drive much of this.** Parts recalled in the two years before were recalled again in 16% of cases, the others in 2.5%. Many complaints are about a recall that already exists, for example because parts aren't available.
 - The cases are not independent: the 1,629 recalled cases it counted come from 549 recalls, and one recall covers 66 of them.
 - The effect of investigations is unsteady: 4.3 times in one snapshot, 1.1 times in the latest.
+
+**Third count (December 26).** Another AI rebuilt the forecast from the raw files and got the same 469 and 200. Then it split the cases, and we repeated the split with the same result:
+
+| | Cases | Recalled | Our top 500 per snapshot | Most complaints | Area under the curve |
+|---|---|---|---|---|---|
+| Not recalled in the two years before | 36,730 | 2.5% | 272 of 2,000 | 114 | 0.784 |
+| Recalled in the two years before | 4,471 | 16.3% | 416 of 2,000 | 354 | 0.600 |
+
+So for a part without a recent recall, our likeliest cases come true in 14 of 100 and not in 23. It is still more than twice as good as counting complaints. For a part that was recalled lately, our order is hardly better than theirs, and our small chances are too small: where we said 2 to 10%, about 12% came. It also read the complaints of 100 recalled cases with 20 or more of them: 57 were about the fault that was then recalled, but in 29 of these the fault had been recalled before.
 
 **Changed after practice, before the exam.** The practice year 2019 was mostly the recall of exploding Takata air bags, which followed a public schedule. All recalls of inflators that can rupture are left out, as outcome and as history. Chances ran too high after that wave, so they are set on the last three years of training snapshots instead of two.
 
