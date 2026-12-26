@@ -14,7 +14,7 @@ Can the forecasts that institutions publish every day be made better using only 
 | High water at 147 US tide stations, next day | 18.5% | after removing the official number's lean; worse than official in big hurricanes |
 | The Sun's radio brightness, 1 to 3 days (US Air Force and NOAA) | 10 to 13% | holds in an untouched year |
 | River levels, 116 US rivers, 1 to 3 days | 12% | worse on fast rises and at the peak; for floods use the official one |
-| Reports of damaging wind, NOAA Storm Prediction Center | 9.6% | counts reports, mostly fallen trees and wires; on measured gusts the gain is likely much smaller. Tornadoes and hail did not pass |
+| Reports of damaging wind, NOAA Storm Prediction Center | 9.6% | counts reports, mostly fallen trees and wires; on measured gusts this version has no lead; taught on measured gusts only, the method leads by 4.8%. Tornadoes and hail did not pass |
 | Tomorrow's wind power, 25 European countries | 9.9% | |
 | Highs and lows, 127 US airports | 8.6% | |
 
