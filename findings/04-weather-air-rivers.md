@@ -12,6 +12,8 @@ All tests: rules first, only earlier dates to learn from, one look, then attempt
 | National Weather Service odds | thunder tomorrow, 63 airports never seen | 225,029 | 7.6% | 6.9 to 8.3 |
 | NOAA Space Weather Prediction Center | chance of a strong flare tomorrow | 6,177 days | 6.7% | 5.0 to 8.5 |
 
+**After the change of May 5, 2026.** The Weather Service replaced the model behind these odds that day. Another AI repeated the airport test on the 28,762 windows since then: gusts 14.2% (12.0 to 16.3) and thunder 4.9% (3.3 to 6.8) still hold. For rain nothing is left (−0.6%), so we make no claim for rain. In the first weeks after the change our chances were also badly off in single ranges, because we had learned from the old model.
+
 - **Air quality.** Agencies missed by 11.4 points on the typical forecast of 2023, ours by 8.1. Outside California on smoke days over 100 there is almost no gain (39.8% caught against 41.2%).
 - **Rivers.** The first score was 15.6%. Twelve gauges turned out to measure the sea and twelve more had a fixed gap between two zero points; without them it is 12%. **On fast rises ours is 3.8% worse.** This does not see a flash flood coming. **At the peak itself the official number is better** (added December 25, 2026, after an independent audit): on 1,744 river crests of two feet or more it was 5.8% closer than ours (4.5 to 7.0), on 720 crests of four feet or more 8.5%, and closer at 83 of 107 gauges. Both guess peaks too low, by 1.4 feet and 1.8 feet. Ours earns its 12% on steady and falling water. For a flood, use the official forecast.
 - **Highs and lows.** Typical miss 2.22 against 2.03 degrees Fahrenheit; 127 of 127 airports better.

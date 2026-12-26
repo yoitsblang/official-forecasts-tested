@@ -1,0 +1,355 @@
+{
+ "facts": {
+  "cars": 13555620,
+  "alive": 0.6231,
+  "years_or_miles": {
+   "ages 4 to 12": {
+    "miles_30k": -13.75,
+    "years_3": -13.77,
+    "one_year": -4.08,
+    "ten_k": -4.36,
+    "miles_worth_a_year": 9356
+   },
+   "ages 4 to 7": {
+    "miles_30k": -10.14,
+    "years_3": -4.07,
+    "one_year": -1.71,
+    "ten_k": -3.17,
+    "miles_worth_a_year": 5408
+   },
+   "ages 8 to 12": {
+    "miles_30k": -16.16,
+    "years_3": -18.27,
+    "one_year": -5.67,
+    "ten_k": -5.33,
+    "miles_worth_a_year": 10634
+   }
+  },
+  "miles last year, same model, age and total miles": {
+   "<2k": [
+    832637,
+    3.41
+   ],
+   "2-4k": [
+    1700953,
+    2.48
+   ],
+   "4-6k": [
+    2011960,
+    0.86
+   ],
+   "6-8k": [
+    1788872,
+    -0.3
+   ],
+   "8-10k": [
+    1318053,
+    -1.14
+   ],
+   "10-12k": [
+    865283,
+    -1.8
+   ],
+   "12-15k": [
+    715091,
+    -2.68
+   ],
+   "15-20k": [
+    450369,
+    -3.85
+   ],
+   ">20k": [
+    261999,
+    -5.85
+   ]
+  },
+  "faults, points, all together": {
+   "brakes failed": [
+    -3.1,
+    0.1207,
+    -5.76
+   ],
+   "brakes noted": [
+    -1.37,
+    0.1578,
+    -1.45
+   ],
+   "steering failed": [
+    -3.39,
+    0.0379,
+    -5.99
+   ],
+   "steering noted": [
+    -2.55,
+    0.0298,
+    -2.93
+   ],
+   "suspension failed": [
+    -2.69,
+    0.1528,
+    -4.94
+   ],
+   "suspension noted": [
+    -1.73,
+    0.1165,
+    -1.32
+   ],
+   "tires failed": [
+    -3.18,
+    0.0919,
+    -4.94
+   ],
+   "tires noted": [
+    -1.59,
+    0.138,
+    -1.6
+   ],
+   "body failed": [
+    -4.84,
+    0.014,
+    -8.51
+   ],
+   "body noted": [
+    -5.28,
+    0.0062,
+    -6.32
+   ],
+   "exhaust failed": [
+    -3.49,
+    0.0528,
+    -5.97
+   ],
+   "exhaust noted": [
+    -2.71,
+    0.0278,
+    -3.06
+   ],
+   "lights failed": [
+    -3.25,
+    0.2262,
+    -5.04
+   ],
+   "lights noted": [
+    0.18,
+    0.02,
+    0.6
+   ],
+   "rust failed": [
+    -3.14,
+    0.04,
+    -7.61
+   ],
+   "rust noted": [
+    -0.94,
+    0.0697,
+    -2.49
+   ]
+  },
+  "clean sheet against the rest": 3.7,
+  "models": 339,
+  "worst": {
+   "ROVER CITYROVER": -59.2,
+   "DAEWOO TACUMA": -42.1,
+   "CHEVROLET TACUMA": -38.6,
+   "MAZDA RX8": -38.3,
+   "MG ZR": -36.0,
+   "FIAT STILO": -33.0,
+   "ROVER STREETWISE": -31.8,
+   "DAEWOO LANOS": -31.8,
+   "DAEWOO MATIZ": -31.7,
+   "ROVER 25": -30.0,
+   "FIAT BRAVA": -29.5,
+   "FORD KA": -28.5,
+   "MG ZS": -26.6,
+   "CHEVROLET LACETTI": -26.2,
+   "FIAT SEICENTO": -25.3
+  },
+  "best": {
+   "LAND ROVER DEFENDER 110": 21.1,
+   "MERCEDES CLK 320": 21.5,
+   "VOLVO XC70": 21.8,
+   "MERCEDES CLK 230K": 22.3,
+   "JAGUAR XJ6": 22.9,
+   "AUDI TT": 23.5,
+   "LAND ROVER DEFENDER 90": 23.8,
+   "LAND ROVER RANGE ROVER": 24.1,
+   "TOYOTA HI-ACE": 24.2,
+   "JAGUAR XJ8": 25.0,
+   "VOLVO V70": 25.7,
+   "AUDI A2": 26.3,
+   "TOYOTA PREVIA": 26.6,
+   "TOYOTA YARIS VERSO": 26.8,
+   "JAGUAR XK8": 26.9,
+   "LAND ROVER DISCOVERY": 27.9,
+   "VOLKSWAGEN TRANSPORTER": 31.3,
+   "MERCEDES SLK 230K": 33.7,
+   "VOLKSWAGEN CARAVELLE": 34.4,
+   "BMW Z3": 36.0
+  },
+  "spread 10 to 90": [
+   -18.4,
+   17.4
+  ],
+  "makes": {
+   "DAEWOO": -31.6,
+   "ROVER": -22.9,
+   "MG": -20.7,
+   "CHEVROLET": -19.8,
+   "ALFA ROMEO": -14.8,
+   "FIAT": -13.9,
+   "RENAULT": -12.5,
+   "KIA": -8.5,
+   "PEUGEOT": -6.9,
+   "HYUNDAI": -6.5,
+   "CITROEN": -6.0,
+   "MAZDA": -5.9,
+   "CHRYSLER": -5.3,
+   "VAUXHALL": -5.2,
+   "DAIHATSU": -3.4,
+   "FORD": -2.6,
+   "SMART (MCC)": -1.8,
+   "SEAT": -1.2,
+   "NISSAN": -1.2,
+   "SUZUKI": -0.7,
+   "SAAB": 1.8,
+   "MITSUBISHI": 2.7,
+   "SKODA": 4.8,
+   "SUBARU": 6.9,
+   "JEEP": 7.3,
+   "JAGUAR": 8.8,
+   "MERCEDES": 10.1,
+   "BMW": 10.4,
+   "TOYOTA": 10.9,
+   "LEXUS": 11.6,
+   "VOLKSWAGEN": 11.8,
+   "HONDA": 12.9,
+   "VOLVO": 13.2,
+   "AUDI": 13.9,
+   "MINI": 14.0,
+   "PORSCHE": 14.9,
+   "LAND ROVER": 18.6
+  }
+ },
+ "forecast": {
+  "cars": 1500000,
+  "came": 0.6226,
+  "said": {
+   "one": 0.6309,
+   "age": 0.617,
+   "table": 0.6177,
+   "ours": 0.6254
+  },
+  "loss": {
+   "one": 0.6629,
+   "age": 0.5447,
+   "table": 0.516,
+   "ours": 0.46
+  },
+  "ours on one": [
+   30.61,
+   29.28,
+   32.06
+  ],
+  "ours on age": [
+   15.55,
+   14.53,
+   16.72
+  ],
+  "ours on table": [
+   10.85,
+   9.47,
+   12.62
+  ],
+  "bands": [
+   [
+    0,
+    0.1,
+    86521,
+    0.062,
+    0.06
+   ],
+   [
+    0.1,
+    0.2,
+    116100,
+    0.149,
+    0.148
+   ],
+   [
+    0.2,
+    0.3,
+    104328,
+    0.249,
+    0.25
+   ],
+   [
+    0.3,
+    0.4,
+    94642,
+    0.349,
+    0.348
+   ],
+   [
+    0.4,
+    0.5,
+    93600,
+    0.45,
+    0.447
+   ],
+   [
+    0.5,
+    0.6,
+    101162,
+    0.551,
+    0.546
+   ],
+   [
+    0.6,
+    0.7,
+    118992,
+    0.652,
+    0.647
+   ],
+   [
+    0.7,
+    0.8,
+    161764,
+    0.753,
+    0.747
+   ],
+   [
+    0.8,
+    0.9,
+    288813,
+    0.857,
+    0.852
+   ],
+   [
+    0.9,
+    1.01,
+    334078,
+    0.933,
+    0.933
+   ]
+  ],
+  "pairs right": {
+   "age": 0.777,
+   "table": 0.807,
+   "ours": 0.85
+  },
+  "weight": {
+   "age": 2383,
+   "miles": 1280,
+   "eff": 743,
+   "my": 159,
+   "effmake": 123,
+   "n_fail": 119,
+   "cc": 90,
+   "fu": 82,
+   "rust": 39,
+   "n_note": 10,
+   "re": 6,
+   "f4": 2
+  }
+ }
+}

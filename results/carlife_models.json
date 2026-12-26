@@ -1,0 +1,1649 @@
+{
+"columns": [
+"cars 2019",
+"points 2019 to 2024",
+"points 2013 to 2018"
+],
+"models": {
+"LEXUS RX400H": [
+3258,
+31.6,
+10.8
+],
+"VOLKSWAGEN TRANSPORTER": [
+47004,
+21.2,
+31.3
+],
+"TOYOTA HI-ACE": [
+2270,
+20.4,
+24.2
+],
+"VOLVO V70": [
+10114,
+19.9,
+25.7
+],
+"TOYOTA PRIUS": [
+27682,
+19.3,
+12.7
+],
+"VOLVO XC70": [
+5357,
+19.2,
+21.8
+],
+"MERCEDES VITO": [
+3020,
+18.4,
+10.4
+],
+"VOLKSWAGEN CARAVELLE": [
+2385,
+17.0,
+34.4
+],
+"LAND ROVER FREELANDER": [
+55180,
+16.9,
+12.2
+],
+"LEXUS RX450H": [
+3613,
+15.3,
+null
+],
+"HONDA FRV": [
+3329,
+15.0,
+13.0
+],
+"HONDA CR-V": [
+50944,
+14.8,
+20.3
+],
+"MERCEDES-BENZ CLK": [
+2140,
+14.7,
+null
+],
+"LEXUS IS250": [
+4519,
+14.6,
+4.9
+],
+"VOLVO XC90": [
+13633,
+14.5,
+19.9
+],
+"MERCEDES-BENZ VITO": [
+12099,
+14.2,
+null
+],
+"MERCEDES SLK 200K": [
+4179,
+13.8,
+17.6
+],
+"BMW 535": [
+2096,
+13.5,
+13.3
+],
+"VOLVO S80": [
+2237,
+12.7,
+9.3
+],
+"MERCEDES C 180K": [
+4438,
+12.4,
+7.7
+],
+"BMW 525": [
+4496,
+12.1,
+15.5
+],
+"VOLKSWAGEN CADDY": [
+33966,
+12.1,
+11.2
+],
+"AUDI TT": [
+29713,
+12.0,
+23.5
+],
+"LAND ROVER DISCOVERY": [
+30453,
+11.6,
+27.9
+],
+"VOLVO V50": [
+16463,
+10.5,
+12.3
+],
+"HONDA INSIGHT": [
+5142,
+10.2,
+null
+],
+"NISSAN X-TRAIL": [
+12470,
+10.2,
+14.7
+],
+"JAGUAR XK": [
+3455,
+9.9,
+7.3
+],
+"MAZDA MX5": [
+20135,
+9.5,
+12.7
+],
+"VOLKSWAGEN TOURAN": [
+27295,
+9.4,
+13.3
+],
+"TOYOTA RAV-4": [
+10427,
+9.2,
+15.2
+],
+"BMW 530": [
+6787,
+9.2,
+17.4
+],
+"HONDA ACCORD": [
+9442,
+9.1,
+7.1
+],
+"RENAULT MASTER": [
+2506,
+9.1,
+8.5
+],
+"VOLVO XC60": [
+13582,
+9.1,
+null
+],
+"RENAULT TRAFIC": [
+17909,
+9.1,
+12.8
+],
+"MERCEDES C 200": [
+3670,
+8.9,
+10.3
+],
+"TOYOTA COROLLA": [
+8722,
+8.8,
+11.8
+],
+"BMW Z4": [
+10754,
+8.8,
+11.7
+],
+"PORSCHE CAYMAN": [
+3606,
+8.7,
+3.0
+],
+"AUDI A4": [
+73932,
+8.6,
+12.4
+],
+"MITSUBISHI SHOGUN": [
+5256,
+8.6,
+16.4
+],
+"HONDA JAZZ": [
+88712,
+8.4,
+12.0
+],
+"TOYOTA RAV4": [
+12929,
+8.3,
+null
+],
+"HONDA CIVIC": [
+87548,
+8.3,
+11.8
+],
+"PORSCHE BOXSTER": [
+5212,
+8.2,
+19.5
+],
+"TOYOTA YARIS": [
+107309,
+8.1,
+13.3
+],
+"MERCEDES C 220": [
+8402,
+8.1,
+12.4
+],
+"NISSAN PRIMASTAR": [
+3860,
+8.0,
+11.5
+],
+"VOLKSWAGEN CADDY MAXI LIFE": [
+2488,
+8.0,
+null
+],
+"JAGUAR XKR": [
+2728,
+7.9,
+17.3
+],
+"VOLKSWAGEN TIGUAN": [
+31282,
+7.8,
+5.7
+],
+"LEXUS CT": [
+7594,
+7.7,
+null
+],
+"VOLKSWAGEN TOUAREG": [
+8893,
+7.6,
+9.2
+],
+"NISSAN NOTE": [
+66150,
+7.4,
+5.1
+],
+"VAUXHALL VIVARO": [
+32395,
+7.3,
+12.1
+],
+"AUDI A3": [
+115824,
+7.2,
+12.3
+],
+"BMW X5": [
+18661,
+6.8,
+20.8
+],
+"NISSAN QASHQAI+2": [
+4138,
+6.8,
+null
+],
+"AUDI A6": [
+34903,
+6.8,
+9.4
+],
+"SKODA ROOMSTER": [
+9646,
+6.8,
+2.3
+],
+"AUDI Q7": [
+11235,
+6.7,
+6.4
+],
+"VOLKSWAGEN GOLF": [
+231441,
+6.7,
+14.1
+],
+"TOYOTA AURIS": [
+50733,
+6.6,
+0.3
+],
+"CHRYSLER-JEEP 300": [
+2156,
+6.6,
+1.3
+],
+"JAGUAR XJ": [
+4329,
+6.5,
+9.9
+],
+"SKODA YETI": [
+18679,
+6.4,
+null
+],
+"TOYOTA COROLLA VERSO": [
+2226,
+6.3,
+9.7
+],
+"LAND ROVER RANGE ROVER": [
+20850,
+6.3,
+24.1
+],
+"FORD KUGA": [
+36746,
+6.2,
+null
+],
+"VOLKSWAGEN BEETLE": [
+11453,
+6.2,
+18.9
+],
+"NISSAN QASHQAI": [
+125104,
+6.2,
+5.2
+],
+"AUDI Q5": [
+16174,
+6.1,
+null
+],
+"VOLVO V60": [
+6279,
+6.0,
+null
+],
+"BMW X3": [
+18294,
+6.0,
+12.3
+],
+"VOLKSWAGEN GOLF PLUS": [
+3331,
+5.9,
+7.8
+],
+"MERCEDES C 180": [
+2307,
+5.8,
+8.2
+],
+"VOLVO C70": [
+3766,
+5.6,
+8.8
+],
+"PORSCHE CAYENNE": [
+5107,
+5.5,
+12.8
+],
+"VOLKSWAGEN SCIROCCO": [
+16539,
+5.1,
+null
+],
+"LAND ROVER DEFENDER": [
+13887,
+5.1,
+null
+],
+"TOYOTA VERSO": [
+9401,
+5.0,
+null
+],
+"SUZUKI JIMNY": [
+4065,
+5.0,
+9.4
+],
+"TOYOTA IQ": [
+8918,
+4.8,
+null
+],
+"HONDA CR-Z": [
+2008,
+4.7,
+null
+],
+"VOLVO C30": [
+13685,
+4.7,
+2.6
+],
+"TOYOTA AYGO": [
+59208,
+4.7,
+4.1
+],
+"NISSAN MICRA": [
+63843,
+4.6,
+0.6
+],
+"BMW 123": [
+2322,
+4.5,
+null
+],
+"SKODA OCTAVIA": [
+45466,
+4.5,
+5.9
+],
+"PORSCHE 911": [
+7306,
+4.3,
+13.3
+],
+"AUDI A5": [
+34812,
+4.2,
+3.0
+],
+"MERCEDES-BENZ SPRINTER": [
+2382,
+4.2,
+null
+],
+"SUBARU FORESTER": [
+3503,
+4.0,
+14.0
+],
+"VOLKSWAGEN POLO": [
+154038,
+3.9,
+8.1
+],
+"FORD S-MAX": [
+33176,
+3.9,
+8.2
+],
+"PEUGEOT EXPERT": [
+8731,
+3.8,
+7.2
+],
+"FORD TRANSIT CONNECT": [
+32988,
+3.8,
+11.3
+],
+"SEAT ALHAMBRA": [
+4552,
+3.6,
+12.1
+],
+"FIAT SCUDO": [
+3184,
+3.6,
+3.3
+],
+"MINI MINI": [
+119546,
+3.4,
+14.1
+],
+"AUDI Q3": [
+14937,
+3.4,
+null
+],
+"MINI MINI (R60)": [
+7153,
+3.3,
+null
+],
+"NISSAN JUKE": [
+58134,
+3.3,
+null
+],
+"TOYOTA AVENSIS": [
+26165,
+3.2,
+0.5
+],
+"BMW 3 SERIES": [
+143996,
+3.2,
+null
+],
+"VOLKSWAGEN PASSAT CC": [
+3648,
+3.2,
+null
+],
+"BMW X1": [
+15655,
+3.2,
+null
+],
+"PEUGEOT 107": [
+59973,
+3.1,
+4.6
+],
+"BMW 120": [
+16324,
+3.1,
+10.5
+],
+"FORD FUSION": [
+24556,
+3.1,
+7.1
+],
+"VOLVO S60": [
+4242,
+3.1,
+8.1
+],
+"FIAT DUCATO": [
+16229,
+3.0,
+7.7
+],
+"VOLVO V40": [
+12446,
+2.9,
+11.1
+],
+"LAND ROVER RANGE ROVER SPORT": [
+28866,
+2.9,
+9.9
+],
+"TOYOTA URBAN CRUISER": [
+2059,
+2.8,
+null
+],
+"BMW 5 SERIES": [
+10542,
+2.8,
+null
+],
+"VOLKSWAGEN UP": [
+25460,
+2.7,
+null
+],
+"MERCEDES-BENZ B": [
+19387,
+2.6,
+null
+],
+"CITROEN C1": [
+55818,
+2.6,
+3.8
+],
+"MITSUBISHI OUTLANDER": [
+7211,
+2.6,
+4.4
+],
+"SKODA FABIA": [
+65652,
+2.6,
+5.1
+],
+"SKODA CITIGO": [
+8388,
+2.5,
+null
+],
+"FORD GALAXY": [
+22396,
+2.5,
+9.9
+],
+"VOLKSWAGEN PASSAT": [
+62133,
+2.4,
+4.9
+],
+"NISSAN PATHFINDER": [
+3649,
+2.4,
+5.6
+],
+"MERCEDES-BENZ ML": [
+9111,
+2.4,
+null
+],
+"NISSAN NV200": [
+6984,
+2.4,
+null
+],
+"VAUXHALL MOKKA": [
+18944,
+2.3,
+null
+],
+"SKODA SUPERB": [
+9750,
+2.3,
+-4.1
+],
+"AUDI A8": [
+3294,
+2.3,
+6.5
+],
+"HYUNDAI IX20": [
+7155,
+2.2,
+null
+],
+"PEUGEOT BOXER": [
+7183,
+2.2,
+8.6
+],
+"MINI COOPER": [
+10910,
+2.2,
+null
+],
+"BMW 520": [
+26649,
+2.2,
+8.7
+],
+"LAND ROVER RANGE ROVER EVOQUE": [
+21336,
+2.2,
+null
+],
+"PEUGEOT 107 ALLURE": [
+2156,
+2.1,
+null
+],
+"FORD FIESTA": [
+426648,
+2.1,
+0.2
+],
+"SEAT MII": [
+3836,
+2.1,
+null
+],
+"BENTLEY CONTINENTAL": [
+3501,
+2.1,
+3.0
+],
+"FIAT 500": [
+82111,
+2.1,
+0.1
+],
+"MAZDA 2": [
+41738,
+2.1,
+1.0
+],
+"FIAT 500C": [
+5333,
+2.1,
+null
+],
+"MERCEDES A 150": [
+2584,
+2.0,
+0.9
+],
+"KIA SOUL": [
+7542,
+2.0,
+null
+],
+"MERCEDES-BENZ C": [
+67370,
+1.9,
+null
+],
+"AUDI A1": [
+41258,
+1.9,
+null
+],
+"BMW 118": [
+34040,
+1.8,
+7.2
+],
+"MERCEDES E 220": [
+3655,
+1.8,
+7.5
+],
+"KIA VENGA": [
+12327,
+1.8,
+null
+],
+"MERCEDES-BENZ SLK": [
+8030,
+1.7,
+null
+],
+"VOLKSWAGEN SHARAN": [
+6748,
+1.7,
+7.8
+],
+"CITROEN DISPATCH": [
+9421,
+1.7,
+5.6
+],
+"FORD B-MAX": [
+14711,
+1.7,
+null
+],
+"VOLKSWAGEN EOS": [
+9188,
+1.7,
+3.5
+],
+"LONDON TAXIS INT TX4": [
+2202,
+1.6,
+null
+],
+"SAAB 9-3": [
+20995,
+1.6,
+1.9
+],
+"RENAULT CAPTUR": [
+7196,
+1.6,
+null
+],
+"SUZUKI SX4": [
+12352,
+1.5,
+1.1
+],
+"CITROEN RELAY": [
+3218,
+1.5,
+-6.7
+],
+"FORD GRAND C-MAX": [
+9678,
+1.5,
+null
+],
+"MINI COUNTRYMAN": [
+5888,
+1.4,
+null
+],
+"VOLVO S40": [
+9416,
+1.4,
+2.7
+],
+"VAUXHALL CORSA SE AUTO": [
+2161,
+1.4,
+null
+],
+"JAGUAR XF": [
+33811,
+1.4,
+3.4
+],
+"FIAT 500 C": [
+2072,
+1.4,
+null
+],
+"VAUXHALL ASTRA ENERGY": [
+2603,
+1.4,
+null
+],
+"SEAT EXEO": [
+3186,
+1.3,
+null
+],
+"VAUXHALL ADAM": [
+9041,
+1.3,
+null
+],
+"MINI COOPER D": [
+3295,
+1.3,
+null
+],
+"SUZUKI SPLASH": [
+9235,
+1.2,
+null
+],
+"MERCEDES-BENZ CLS": [
+5770,
+1.2,
+null
+],
+"MITSUBISHI L200": [
+15836,
+1.0,
+3.4
+],
+"MERCEDES B 180": [
+2032,
+1.0,
+3.9
+],
+"MERCEDES-BENZ A": [
+32562,
+1.0,
+null
+],
+"ISUZU RODEO": [
+2458,
+0.9,
+3.1
+],
+"VAUXHALL ASTRAVAN": [
+3459,
+0.9,
+3.3
+],
+"MINI ONE": [
+6796,
+0.9,
+null
+],
+"FORD C-MAX": [
+46002,
+0.8,
+3.5
+],
+"MERCEDES A 180": [
+3209,
+0.7,
+3.1
+],
+"HYUNDAI I10": [
+64238,
+0.7,
+1.2
+],
+"CITROEN BERLINGO": [
+44869,
+0.6,
+3.7
+],
+"PEUGEOT 2008": [
+7422,
+0.6,
+null
+],
+"FORD RANGER": [
+12250,
+0.5,
+9.2
+],
+"HYUNDAI SANTA FE": [
+10216,
+0.5,
+3.6
+],
+"RENAULT KANGOO": [
+15674,
+0.4,
+-2.9
+],
+"MERCEDES-BENZ E": [
+44472,
+0.4,
+null
+],
+"BMW 730": [
+2715,
+0.4,
+5.8
+],
+"VAUXHALL CORSA ENERGY AC": [
+2689,
+0.4,
+null
+],
+"HYUNDAI IX35": [
+19721,
+0.3,
+null
+],
+"PEUGEOT PARTNER": [
+31130,
+0.2,
+3.4
+],
+"VAUXHALL CORSA SE": [
+5926,
+0.2,
+null
+],
+"HYUNDAI I30": [
+34940,
+0.2,
+-0.2
+],
+"MAZDA CX-5": [
+5978,
+0.1,
+null
+],
+"KIA SPORTAGE": [
+36900,
+-0.0,
+0.9
+],
+"MITSUBISHI ASX": [
+6174,
+-0.0,
+null
+],
+"MINI COOPER S": [
+3794,
+-0.2,
+null
+],
+"MERCEDES-BENZ S": [
+4082,
+-0.2,
+null
+],
+"SUBARU IMPREZA": [
+3644,
+-0.3,
+4.8
+],
+"SUZUKI SWIFT": [
+33831,
+-0.3,
+-5.6
+],
+"MAZDA 3": [
+34182,
+-0.5,
+-0.4
+],
+"SMART (MCC) FORTWO CABRIOLET": [
+2175,
+-0.6,
+null
+],
+"FIAT 500L": [
+5937,
+-0.6,
+null
+],
+"BMW 420": [
+2777,
+-0.7,
+null
+],
+"FORD FOCUS": [
+329054,
+-0.8,
+1.5
+],
+"VAUXHALL AGILA": [
+14936,
+-0.9,
+0.2
+],
+"HYUNDAI I20": [
+34143,
+-0.9,
+null
+],
+"BMW 1 SERIES": [
+24568,
+-1.1,
+null
+],
+"MERCEDES-BENZ CLA": [
+2332,
+-1.4,
+null
+],
+"JAGUAR X TYPE": [
+11785,
+-1.5,
+6.1
+],
+"FORD MONDEO": [
+85364,
+-1.6,
+-7.6
+],
+"CITROEN DS3": [
+34193,
+-1.7,
+null
+],
+"VOLKSWAGEN FOX": [
+16546,
+-1.7,
+1.3
+],
+"SMART (MCC) FORTWO COUPE": [
+9898,
+-1.7,
+-3.0
+],
+"DACIA SANDERO": [
+9083,
+-1.8,
+null
+],
+"KIA CEED": [
+39360,
+-1.8,
+-2.4
+],
+"FORD TRANSIT": [
+73838,
+-1.9,
+-0.9
+],
+"SAAB 9-5": [
+3314,
+-2.0,
+2.1
+],
+"SUZUKI ALTO": [
+21364,
+-2.0,
+-19.7
+],
+"NISSAN NAVARA": [
+14750,
+-2.0,
+-11.9
+],
+"KIA PICANTO": [
+47465,
+-2.1,
+-2.6
+],
+"SUZUKI GRAND VITARA": [
+8291,
+-2.1,
+4.7
+],
+"ABARTH 500": [
+2482,
+-2.2,
+null
+],
+"VOLKSWAGEN AMAROK": [
+2746,
+-2.2,
+null
+],
+"ALFA ROMEO GIULIETTA": [
+9330,
+-2.3,
+null
+],
+"SEAT LEON": [
+40501,
+-2.3,
+1.2
+],
+"SKODA RAPID": [
+4091,
+-2.3,
+null
+],
+"KIA SORENTO": [
+10247,
+-2.4,
+10.2
+],
+"FIAT PANDA": [
+34514,
+-2.5,
+1.1
+],
+"DAIHATSU SIRION": [
+3241,
+-2.7,
+-2.0
+],
+"VAUXHALL CORSA SXI AC": [
+6688,
+-2.7,
+null
+],
+"JAGUAR S TYPE": [
+2516,
+-2.7,
+9.0
+],
+"VAUXHALL ASTRA SRI": [
+3822,
+-2.8,
+null
+],
+"AUDI A7": [
+3646,
+-2.8,
+null
+],
+"TOYOTA HILUX": [
+14343,
+-2.8,
+7.7
+],
+"PEUGEOT 208": [
+21425,
+-2.9,
+null
+],
+"BMW X6": [
+3754,
+-2.9,
+null
+],
+"VOLKSWAGEN CC": [
+4653,
+-3.0,
+null
+],
+"CITROEN DS4": [
+5187,
+-3.1,
+null
+],
+"SEAT ALTEA": [
+9114,
+-3.2,
+3.8
+],
+"BMW M3": [
+3097,
+-3.2,
+10.2
+],
+"DACIA DUSTER": [
+6135,
+-3.4,
+null
+],
+"CITROEN DS5": [
+2217,
+-3.5,
+null
+],
+"VAUXHALL ASTRA GTC": [
+10857,
+-3.5,
+null
+],
+"NISSAN LEAF": [
+2129,
+-3.6,
+null
+],
+"BMW 116": [
+33146,
+-3.6,
+3.8
+],
+"PEUGEOT 208 ACTIVE": [
+5790,
+-3.6,
+null
+],
+"NISSAN PIXO": [
+6326,
+-3.6,
+null
+],
+"KIA RIO": [
+30773,
+-3.6,
+-19.8
+],
+"PEUGEOT 3008": [
+26750,
+-4.0,
+null
+],
+"CITROEN C3": [
+63306,
+-4.2,
+-0.5
+],
+"RENAULT GRAND MODUS": [
+2105,
+-4.3,
+null
+],
+"PEUGEOT RCZ": [
+4480,
+-4.8,
+null
+],
+"RENAULT TWINGO": [
+8392,
+-4.8,
+-2.7
+],
+"VAUXHALL COMBO": [
+27834,
+-4.9,
+-3.0
+],
+"FIAT QUBO": [
+2122,
+-5.0,
+null
+],
+"LEXUS IS220": [
+4158,
+-5.1,
+1.4
+],
+"SEAT IBIZA": [
+59611,
+-5.7,
+-7.0
+],
+"FIAT DOBLO": [
+14830,
+-6.1,
+-0.8
+],
+"PEUGEOT 508": [
+5684,
+-6.1,
+null
+],
+"HYUNDAI GETZ": [
+8613,
+-6.2,
+-2.5
+],
+"VAUXHALL CORSA SXI": [
+2018,
+-6.3,
+null
+],
+"VAUXHALL CORSA LIMITED EDITION": [
+5399,
+-6.3,
+null
+],
+"VOLKSWAGEN JETTA": [
+7890,
+-6.3,
+-3.6
+],
+"RENAULT CLIO": [
+107351,
+-6.6,
+-9.1
+],
+"HYUNDAI I40": [
+5399,
+-6.8,
+null
+],
+"CHRYSLER YPSILON": [
+2477,
+-6.9,
+null
+],
+"RENAULT MODUS": [
+5978,
+-7.0,
+-1.9
+],
+"FORD FOCUS C-MAX": [
+7733,
+-7.0,
+0.6
+],
+"CHRYSLER GRAND VOYAGER": [
+2474,
+-7.1,
+null
+],
+"PEUGEOT 308 CC": [
+2887,
+-7.7,
+null
+],
+"PEUGEOT 407 SW": [
+3425,
+-7.7,
+-6.9
+],
+"MITSUBISHI COLT": [
+14262,
+-8.0,
+-4.3
+],
+"PEUGEOT 5008": [
+6200,
+-8.0,
+null
+],
+"VAUXHALL ASTRA": [
+235553,
+-8.1,
+-3.4
+],
+"BMW 640": [
+2313,
+-8.2,
+null
+],
+"VAUXHALL CORSA S ECOFLEX": [
+3846,
+-8.4,
+null
+],
+"CITROEN NEMO": [
+6591,
+-8.5,
+null
+],
+"CHEVROLET SPARK": [
+9780,
+-8.8,
+null
+],
+"PEUGEOT BIPPER": [
+7742,
+-9.0,
+null
+],
+"VAUXHALL ANTARA": [
+8088,
+-9.0,
+null
+],
+"VAUXHALL CORSA": [
+270573,
+-9.2,
+-7.0
+],
+"ALFA ROMEO MITO": [
+9714,
+-9.3,
+null
+],
+"FIAT PUNTO EVO": [
+2092,
+-10.0,
+null
+],
+"HYUNDAI TUCSON": [
+3241,
+-10.1,
+3.6
+],
+"HYUNDAI COUPE": [
+3590,
+-10.3,
+-11.9
+],
+"MITSUBISHI LANCER": [
+5219,
+-10.6,
+-9.8
+],
+"ALFA ROMEO 159": [
+3179,
+-10.9,
+-4.0
+],
+"MAZDA 5": [
+8951,
+-11.1,
+-2.7
+],
+"VAUXHALL ZAFIRA": [
+114284,
+-11.2,
+-2.0
+],
+"VAUXHALL MERIVA": [
+46061,
+-11.7,
+-5.2
+],
+"FIAT FIORINO": [
+2790,
+-11.7,
+null
+],
+"PEUGEOT 307 SW": [
+3551,
+-11.8,
+-5.9
+],
+"MAZDA 6": [
+26223,
+-11.9,
+-17.4
+],
+"FORD KA": [
+79796,
+-12.5,
+-28.5
+],
+"RENAULT LAGUNA": [
+7521,
+-12.5,
+-24.9
+],
+"KIA SEDONA": [
+4270,
+-12.5,
+-15.4
+],
+"PEUGEOT 308": [
+49624,
+-12.8,
+-6.6
+],
+"VAUXHALL CORSAVAN": [
+2889,
+-12.9,
+-7.1
+],
+"HYUNDAI AMICA": [
+3406,
+-14.2,
+-6.6
+],
+"VAUXHALL INSIGNIA": [
+70781,
+-14.5,
+null
+],
+"RENAULT MEGANE": [
+58241,
+-14.7,
+-17.7
+],
+"CITROEN C4": [
+60782,
+-15.0,
+-14.0
+],
+"PEUGEOT 207": [
+115955,
+-15.3,
+-3.5
+],
+"CHEVROLET ORLANDO": [
+2867,
+-15.4,
+null
+],
+"CITROEN C5": [
+6256,
+-15.7,
+-13.6
+],
+"CITROEN XSARA": [
+17799,
+-16.2,
+-16.6
+],
+"CHEVROLET CRUZE": [
+3798,
+-16.3,
+null
+],
+"RENAULT SCENIC": [
+24049,
+-16.6,
+-20.6
+],
+"KIA CARENS": [
+5908,
+-16.6,
+-18.4
+],
+"PEUGEOT 407": [
+3748,
+-16.9,
+-17.4
+],
+"CHEVROLET CAPTIVA": [
+5236,
+-17.2,
+null
+],
+"VAUXHALL VECTRA": [
+30543,
+-17.7,
+-14.9
+],
+"RENAULT GRAND SCENIC": [
+14581,
+-18.3,
+-23.2
+],
+"FIAT PUNTO": [
+41973,
+-18.3,
+-19.3
+],
+"PEUGEOT 307 CC": [
+2366,
+-18.6,
+-3.5
+],
+"VAUXHALL TIGRA": [
+5474,
+-18.6,
+-5.7
+],
+"CITROEN GRAND C4 PICASSO": [
+4205,
+-19.5,
+null
+],
+"FIAT GRAND PUNTO": [
+3011,
+-19.6,
+null
+],
+"PEUGEOT 307": [
+13143,
+-19.7,
+-9.5
+],
+"FIAT GRANDE PUNTO": [
+5371,
+-20.7,
+null
+],
+"CHEVROLET AVEO": [
+7498,
+-22.5,
+null
+],
+"PEUGEOT 206": [
+8582,
+-23.0,
+-9.7
+],
+"CITROEN C2": [
+8084,
+-25.7,
+-10.3
+],
+"FIAT BRAVO": [
+6731,
+-26.8,
+-12.1
+],
+"CHEVROLET MATIZ": [
+9226,
+-31.6,
+-13.0
+],
+"CHEVROLET LACETTI": [
+2990,
+-38.4,
+-26.2
+],
+"CHEVROLET KALOS": [
+2895,
+-38.5,
+-18.3
+]
+}
+}
