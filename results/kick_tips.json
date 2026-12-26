@@ -1,0 +1,250 @@
+{
+ "2024-2026": {
+  "goal half as high | all": [
+   15306,
+   12639,
+   6.6,
+   0.5
+  ],
+  "goal half as high | after a failure": [
+   2971,
+   2769,
+   5.3,
+   0.8
+  ],
+  "goal half as high | after a win": [
+   12335,
+   9870,
+   2.9,
+   0.4
+  ],
+  "30 days instead of 60 | all": [
+   15306,
+   11664,
+   -2.9,
+   2.3
+  ],
+  "30 days instead of 60 | after a failure": [
+   2971,
+   2213,
+   -1.5,
+   3.7
+  ],
+  "30 days instead of 60 | after a win": [
+   12335,
+   9451,
+   -4.0,
+   2.4
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | all": [
+   4385,
+   744,
+   2.5,
+   2.7
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | after a failure": [
+   723,
+   204,
+   -2.0,
+   6.4
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | after a win": [
+   3662,
+   540,
+   2.7,
+   2.3
+  ],
+  "Tuesday instead of the weekend | all": [
+   4107,
+   656,
+   -0.4,
+   3.0
+  ],
+  "Tuesday instead of the weekend | after a failure": [
+   539,
+   186,
+   0.8,
+   6.8
+  ],
+  "Tuesday instead of the weekend | after a win": [
+   3568,
+   470,
+   -1.7,
+   2.7
+  ],
+  "draft of 30 days or more instead of 7 or less | all": [
+   7637,
+   1020,
+   -5.4,
+   2.6
+  ],
+  "draft of 30 days or more instead of 7 or less | after a failure": [
+   1535,
+   401,
+   -6.4,
+   4.5
+  ],
+  "draft of 30 days or more instead of 7 or less | after a win": [
+   6102,
+   619,
+   -4.3,
+   2.7
+  ],
+  "goal half as high | different people": [
+   65500,
+   null,
+   4.4,
+   0.1
+  ],
+  "30 days instead of 60 | different people": [
+   65500,
+   null,
+   18.1,
+   0.8
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | different people": [
+   25185,
+   null,
+   18.6,
+   1.1
+  ],
+  "Tuesday instead of the weekend | different people": [
+   28936,
+   null,
+   15.7,
+   1.1
+  ],
+  "draft of 30 days or more instead of 7 or less | different people": [
+   46211,
+   null,
+   26.1,
+   0.8
+  ]
+ },
+ "2019-2021": {
+  "goal half as high | all": [
+   9243,
+   8264,
+   8.0,
+   0.6
+  ],
+  "goal half as high | after a failure": [
+   2857,
+   2717,
+   5.4,
+   0.8
+  ],
+  "goal half as high | after a win": [
+   6386,
+   5547,
+   3.5,
+   0.6
+  ],
+  "30 days instead of 60 | all": [
+   9243,
+   7414,
+   -8.1,
+   2.8
+  ],
+  "30 days instead of 60 | after a failure": [
+   2857,
+   2244,
+   -1.4,
+   3.9
+  ],
+  "30 days instead of 60 | after a win": [
+   6386,
+   5170,
+   -6.6,
+   3.1
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | all": [
+   2718,
+   676,
+   1.1,
+   3.3
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | after a failure": [
+   756,
+   254,
+   0.1,
+   5.9
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | after a win": [
+   1962,
+   422,
+   -0.2,
+   3.1
+  ],
+  "Tuesday instead of the weekend | all": [
+   1784,
+   394,
+   -0.4,
+   4.6
+  ],
+  "Tuesday instead of the weekend | after a failure": [
+   427,
+   150,
+   -1.3,
+   7.6
+  ],
+  "Tuesday instead of the weekend | after a win": [
+   1357,
+   244,
+   -1.5,
+   4.4
+  ],
+  "draft of 30 days or more instead of 7 or less | all": [
+   3979,
+   942,
+   -5.3,
+   2.9
+  ],
+  "draft of 30 days or more instead of 7 or less | after a failure": [
+   1387,
+   389,
+   -5.3,
+   4.7
+  ],
+  "draft of 30 days or more instead of 7 or less | after a win": [
+   2592,
+   553,
+   -2.3,
+   2.9
+  ],
+  "goal half as high | different people": [
+   61060,
+   null,
+   4.5,
+   0.1
+  ],
+  "30 days instead of 60 | different people": [
+   61060,
+   null,
+   17.8,
+   0.8
+  ],
+  "morning (6 to 11) instead of afternoon or evening (15 to 23), US | different people": [
+   23705,
+   null,
+   17.3,
+   1.1
+  ],
+  "Tuesday instead of the weekend | different people": [
+   23870,
+   null,
+   9.8,
+   1.2
+  ],
+  "draft of 30 days or more instead of 7 or less | different people": [
+   40156,
+   null,
+   20.9,
+   0.9
+  ]
+ },
+ "won, corrected by quarter and category": {
+  "all": 0.61,
+  "games": 0.715
+ }
+}
