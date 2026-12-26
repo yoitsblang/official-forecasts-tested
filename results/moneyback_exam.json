@@ -1,0 +1,827 @@
+{
+ "n": 208741,
+ "paid": 0.1073,
+ "loss": {
+  "r_all": 0.3178,
+  "r_iss": 0.3055,
+  "r_co": 0.2772,
+  "t": 0.2652,
+  "g": 0.2587
+ },
+ "auc": {
+  "r_all": 0.68,
+  "r_iss": 0.734,
+  "r_co": 0.806,
+  "t": 0.833,
+  "g": 0.845
+ },
+ "bands": {
+  "(0.0, 0.02]": [
+   80626,
+   0.003,
+   0.006
+  ],
+  "(0.02, 0.05]": [
+   24987,
+   0.034,
+   0.044
+  ],
+  "(0.05, 0.1]": [
+   30206,
+   0.073,
+   0.079
+  ],
+  "(0.1, 0.2]": [
+   32179,
+   0.145,
+   0.151
+  ],
+  "(0.2, 0.3]": [
+   19058,
+   0.245,
+   0.25
+  ],
+  "(0.3, 0.5]": [
+   17704,
+   0.392,
+   0.382
+  ],
+  "(0.5, 1.0]": [
+   3981,
+   0.559,
+   0.518
+  ]
+ },
+ "alike": {
+  "Bank account": {
+   "BANK OF AMERICA, NATIONAL ASSOCIATION": {
+    "y2025": [
+     6609,
+     0.362,
+     0.363,
+     1.0
+    ],
+    "y2026": [
+     6149,
+     0.387,
+     0.389,
+     1.0
+    ]
+   },
+   "CITIBANK, N.A.": {
+    "y2025": [
+     3444,
+     0.232,
+     0.227,
+     1.0
+    ],
+    "y2026": [
+     2521,
+     0.264,
+     0.263,
+     1.0
+    ]
+   },
+   "CITIZENS FINANCIAL GROUP, INC.": {
+    "y2025": [
+     977,
+     0.288,
+     0.3,
+     0.98
+    ],
+    "y2026": [
+     760,
+     0.258,
+     0.25,
+     0.98
+    ]
+   },
+   "TD BANK US HOLDING COMPANY": {
+    "y2025": [
+     1279,
+     0.23,
+     0.219,
+     1.0
+    ],
+    "y2026": [
+     1081,
+     0.229,
+     0.233,
+     0.99
+    ]
+   },
+   "HUNTINGTON NATIONAL BANK, THE": {
+    "y2025": [
+     732,
+     0.236,
+     0.246,
+     0.98
+    ],
+    "y2026": [
+     873,
+     0.218,
+     0.229,
+     0.98
+    ]
+   },
+   "Paypal Holdings, Inc": {
+    "y2025": [
+     1059,
+     0.144,
+     0.135,
+     0.81
+    ],
+    "y2026": [
+     1189,
+     0.208,
+     0.205,
+     0.92
+    ]
+   },
+   "NAVY FEDERAL CREDIT UNION": {
+    "y2025": [
+     10573,
+     0.044,
+     0.101,
+     1.0
+    ],
+    "y2026": [
+     2388,
+     0.141,
+     0.134,
+     0.97
+    ]
+   },
+   "PNC Bank N.A.": {
+    "y2025": [
+     1630,
+     0.09,
+     0.095,
+     0.99
+    ],
+    "y2026": [
+     1463,
+     0.133,
+     0.133,
+     1.0
+    ]
+   },
+   "JPMORGAN CHASE & CO.": {
+    "y2025": [
+     8896,
+     0.082,
+     0.111,
+     1.0
+    ],
+    "y2026": [
+     6443,
+     0.119,
+     0.122,
+     1.0
+    ]
+   },
+   "UNITED SERVICES AUTOMOBILE ASSOCIATION": {
+    "y2025": [
+     1218,
+     0.126,
+     0.136,
+     0.98
+    ],
+    "y2026": [
+     1138,
+     0.11,
+     0.117,
+     0.98
+    ]
+   },
+   "WELLS FARGO & COMPANY": {
+    "y2025": [
+     8149,
+     0.129,
+     0.123,
+     1.0
+    ],
+    "y2026": [
+     6882,
+     0.125,
+     0.113,
+     1.0
+    ]
+   },
+   "ALLY FINANCIAL INC.": {
+    "y2025": [
+     681,
+     0.1,
+     0.123,
+     0.94
+    ],
+    "y2026": [
+     681,
+     0.12,
+     0.084,
+     0.92
+    ]
+   },
+   "SOFI TECHNOLOGIES, INC.": {
+    "y2025": [
+     1959,
+     0.077,
+     0.083,
+     0.99
+    ],
+    "y2026": [
+     1542,
+     0.088,
+     0.084,
+     0.99
+    ]
+   },
+   "Chime Financial Inc": {
+    "y2025": [
+     5354,
+     0.084,
+     0.072,
+     1.0
+    ],
+    "y2026": [
+     5474,
+     0.064,
+     0.065,
+     1.0
+    ]
+   },
+   "TRUIST FINANCIAL CORPORATION": {
+    "y2025": [
+     1851,
+     0.071,
+     0.073,
+     1.0
+    ],
+    "y2026": [
+     1604,
+     0.06,
+     0.065,
+     0.99
+    ]
+   },
+   "U.S. BANCORP": {
+    "y2025": [
+     1875,
+     0.076,
+     0.073,
+     1.0
+    ],
+    "y2026": [
+     1689,
+     0.067,
+     0.065,
+     1.0
+    ]
+   },
+   "CAPITAL ONE FINANCIAL CORPORATION": {
+    "y2025": [
+     7895,
+     0.011,
+     0.018,
+     1.0
+    ],
+    "y2026": [
+     2861,
+     0.028,
+     0.029,
+     1.0
+    ]
+   },
+   "GOLDMAN SACHS BANK USA": {
+    "y2025": [
+     560,
+     0.0,
+     0.0,
+     0.66
+    ],
+    "y2026": [
+     615,
+     0.008,
+     0.009,
+     0.6
+    ]
+   },
+   "Block, Inc.": {
+    "y2025": [
+     3563,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "y2026": [
+     2652,
+     0.001,
+     0.001,
+     0.98
+    ]
+   }
+  },
+  "Card": {
+   "BANK OF AMERICA, NATIONAL ASSOCIATION": {
+    "y2025": [
+     3745,
+     0.403,
+     0.352,
+     1.0
+    ],
+    "y2026": [
+     3915,
+     0.391,
+     0.336,
+     0.99
+    ]
+   },
+   "Bread Financial Holdings, Inc.": {
+    "y2025": [
+     2605,
+     0.355,
+     0.289,
+     0.98
+    ],
+    "y2026": [
+     2298,
+     0.348,
+     0.311,
+     0.99
+    ]
+   },
+   "CITIBANK, N.A.": {
+    "y2025": [
+     8053,
+     0.307,
+     0.296,
+     1.0
+    ],
+    "y2026": [
+     7918,
+     0.306,
+     0.295,
+     1.0
+    ]
+   },
+   "TD BANK US HOLDING COMPANY": {
+    "y2025": [
+     982,
+     0.242,
+     0.258,
+     0.93
+    ],
+    "y2026": [
+     852,
+     0.235,
+     0.248,
+     0.96
+    ]
+   },
+   "AMERICAN EXPRESS COMPANY": {
+    "y2025": [
+     4390,
+     0.155,
+     0.164,
+     1.0
+    ],
+    "y2026": [
+     3771,
+     0.169,
+     0.175,
+     0.99
+    ]
+   },
+   "GOLDMAN SACHS BANK USA": {
+    "y2025": [
+     2148,
+     0.298,
+     0.245,
+     0.98
+    ],
+    "y2026": [
+     1929,
+     0.228,
+     0.165,
+     0.92
+    ]
+   },
+   "WELLS FARGO & COMPANY": {
+    "y2025": [
+     2482,
+     0.154,
+     0.154,
+     1.0
+    ],
+    "y2026": [
+     2385,
+     0.154,
+     0.157,
+     0.99
+    ]
+   },
+   "CAPITAL ONE FINANCIAL CORPORATION": {
+    "y2025": [
+     8785,
+     0.118,
+     0.132,
+     1.0
+    ],
+    "y2026": [
+     8496,
+     0.147,
+     0.155,
+     1.0
+    ]
+   },
+   "SYNCHRONY FINANCIAL": {
+    "y2025": [
+     6188,
+     0.18,
+     0.171,
+     1.0
+    ],
+    "y2026": [
+     6001,
+     0.157,
+     0.152,
+     0.99
+    ]
+   },
+   "DISCOVER BANK": {
+    "y2025": [
+     2413,
+     0.085,
+     0.1,
+     0.99
+    ],
+    "y2026": [
+     693,
+     0.111,
+     0.126,
+     0.91
+    ]
+   },
+   "U.S. BANCORP": {
+    "y2025": [
+     1350,
+     0.112,
+     0.108,
+     0.99
+    ],
+    "y2026": [
+     1254,
+     0.117,
+     0.114,
+     0.99
+    ]
+   },
+   "JPMORGAN CHASE & CO.": {
+    "y2025": [
+     5519,
+     0.122,
+     0.119,
+     1.0
+    ],
+    "y2026": [
+     4480,
+     0.115,
+     0.112,
+     1.0
+    ]
+   },
+   "NAVY FEDERAL CREDIT UNION": {
+    "y2025": [
+     1082,
+     0.119,
+     0.109,
+     0.97
+    ],
+    "y2026": [
+     712,
+     0.107,
+     0.105,
+     0.88
+    ]
+   },
+   "CLGF Holdco 1, LLC": {
+    "y2025": [
+     909,
+     0.135,
+     0.153,
+     0.94
+    ],
+    "y2026": [
+     692,
+     0.068,
+     0.085,
+     0.91
+    ]
+   },
+   "Chime Financial Inc": {
+    "y2025": [
+     651,
+     0.049,
+     0.05,
+     0.68
+    ],
+    "y2026": [
+     731,
+     0.068,
+     0.075,
+     0.71
+    ]
+   },
+   "BARCLAYS BANK DELAWARE": {
+    "y2025": [
+     2025,
+     0.077,
+     0.082,
+     0.99
+    ],
+    "y2026": [
+     1668,
+     0.062,
+     0.067,
+     0.99
+    ]
+   }
+  }
+ },
+ "rank_repeat": {
+  "Bank account": [
+   19,
+   0.926
+  ],
+  "Card": [
+   16,
+   0.897
+  ]
+ },
+ "issues": {
+  "Bank account | Closing an account": [
+   7912,
+   0.14
+  ],
+  "Bank account | Managing an account": [
+   35425,
+   0.128
+  ],
+  "Bank account | Opening an account": [
+   4906,
+   0.092
+  ],
+  "Bank account | Problem caused by your funds being low": [
+   3306,
+   0.204
+  ],
+  "Bank account | Problem with a lender or other company charging your account": [
+   8787,
+   0.154
+  ],
+  "Car loan | Getting a loan or lease": [
+   1797,
+   0.007
+  ],
+  "Car loan | Managing the loan or lease": [
+   5103,
+   0.033
+  ],
+  "Car loan | Problems at the end of the loan or lease": [
+   2712,
+   0.047
+  ],
+  "Car loan | Repossession": [
+   4449,
+   0.009
+  ],
+  "Car loan | Struggling to pay your loan": [
+   765,
+   0.01
+  ],
+  "Card | Advertising and marketing, including promotional offers": [
+   2961,
+   0.159
+  ],
+  "Card | Closing your account": [
+   4343,
+   0.079
+  ],
+  "Card | Fees or interest": [
+   6913,
+   0.29
+  ],
+  "Card | Getting a credit card": [
+   7519,
+   0.021
+  ],
+  "Card | Other features, terms, or problems": [
+   7580,
+   0.153
+  ],
+  "Card | Problem when making payments": [
+   3348,
+   0.178
+  ],
+  "Card | Problem with a purchase shown on your statement": [
+   21934,
+   0.25
+  ],
+  "Card | Struggling to pay your bill": [
+   923,
+   0.053
+  ],
+  "Card | Trouble using your card": [
+   2535,
+   0.043
+  ],
+  "Money transfer, wallet, crypto | Confusing or missing disclosures": [
+   601,
+   0.057
+  ],
+  "Money transfer, wallet, crypto | Fraud or scam": [
+   7954,
+   0.075
+  ],
+  "Money transfer, wallet, crypto | Managing, opening, or closing your mobile wallet account": [
+   1688,
+   0.02
+  ],
+  "Money transfer, wallet, crypto | Money was not available when promised": [
+   1959,
+   0.096
+  ],
+  "Money transfer, wallet, crypto | Other service problem": [
+   708,
+   0.049
+  ],
+  "Money transfer, wallet, crypto | Other transaction problem": [
+   4026,
+   0.095
+  ],
+  "Money transfer, wallet, crypto | Problem with customer service": [
+   412,
+   0.058
+  ],
+  "Money transfer, wallet, crypto | Trouble accessing funds in your mobile or digital wallet": [
+   2823,
+   0.041
+  ],
+  "Money transfer, wallet, crypto | Unauthorized transactions or other transaction problem": [
+   4745,
+   0.151
+  ],
+  "Money transfer, wallet, crypto | Unexpected or other fees": [
+   368,
+   0.101
+  ],
+  "Mortgage | Applying for a mortgage or refinancing an existing mortgage": [
+   2245,
+   0.028
+  ],
+  "Mortgage | Closing on a mortgage": [
+   1844,
+   0.036
+  ],
+  "Mortgage | Struggling to pay mortgage": [
+   6654,
+   0.006
+  ],
+  "Mortgage | Trouble during payment process": [
+   11376,
+   0.018
+  ],
+  "Personal or payday loan | Charged fees or interest you didn't expect": [
+   2948,
+   0.036
+  ],
+  "Personal or payday loan | Getting the loan": [
+   1300,
+   0.016
+  ],
+  "Personal or payday loan | Problem when making payments": [
+   2167,
+   0.045
+  ],
+  "Personal or payday loan | Problem with additional add-on products or services": [
+   1146,
+   0.039
+  ],
+  "Personal or payday loan | Problem with the payoff process at the end of the loan": [
+   944,
+   0.048
+  ],
+  "Personal or payday loan | Struggling to pay your loan": [
+   1292,
+   0.011
+  ],
+  "Prepaid card | Problem getting a card or closing an account": [
+   710,
+   0.111
+  ],
+  "Prepaid card | Problem with a purchase or transfer": [
+   1618,
+   0.119
+  ],
+  "Prepaid card | Trouble using the card": [
+   1361,
+   0.112
+  ],
+  "Prepaid card | Unexpected or other fees": [
+   506,
+   0.111
+  ],
+  "Student loan | Dealing with your lender or servicer": [
+   8221,
+   0.003
+  ],
+  "Student loan | Struggling to repay your loan": [
+   2678,
+   0.001
+  ]
+ },
+ "phone": {
+  "n": 6842,
+  "with_": 0.1154,
+  "without": 0.122,
+  "raw": [
+   0.1114,
+   0.1058
+  ]
+ },
+ "older": {
+  "n": 17861,
+  "with_": 0.1366,
+  "without": 0.133,
+  "raw": [
+   0.1313,
+   0.1049
+  ]
+ },
+ "flood": {
+  "(-1.0, 0.5]": [
+   8766,
+   0.0332,
+   0.0389,
+   0.0292
+  ],
+  "(0.5, 0.8]": [
+   9743,
+   0.0395,
+   0.0464,
+   0.0384
+  ],
+  "(0.8, 1.25]": [
+   124030,
+   0.112,
+   0.1125,
+   0.1098
+  ],
+  "(1.25, 2.0]": [
+   60625,
+   0.1247,
+   0.1275,
+   0.1234
+  ],
+  "(2.0, 1000000000.0]": [
+   5577,
+   0.0475,
+   0.041,
+   0.026
+  ]
+ },
+ "months": {
+  "2026-01": [
+   27900,
+   0.1055
+  ],
+  "2026-02": [
+   22709,
+   0.1091
+  ],
+  "2026-03": [
+   26578,
+   0.1061
+  ],
+  "2026-04": [
+   26367,
+   0.102
+  ],
+  "2026-05": [
+   24940,
+   0.1081
+  ],
+  "2026-06": [
+   25463,
+   0.1075
+  ],
+  "2026-07": [
+   27540,
+   0.106
+  ],
+  "2026-08": [
+   27244,
+   0.114
+  ]
+ }
+}
