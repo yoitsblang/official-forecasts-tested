@@ -10,7 +10,7 @@
 
 ![Share of cases recalled within a year by part. Backup camera 19%, seat belts 7, electrical system 7, fuel or electric drive 4, body 4, transmission 4, brakes 4, air bags 3, steering 3, engine 3, down to under 1 for lane keeping, wheels and speed control](img/recalls.png)
 
-**The recall may not be about your fault.** For 25 recalled cases with 20 or more complaints, the second counter read the recall next to a sample of the complaints. 11 were clearly about the same fault, 8 about another fault in the same part, and 6 could not be told. So for one exact fault the chance is lower than the numbers above.
+**The recall may not be about your fault.** For 100 recalled cases with 20 or more complaints, another AI read the recall next to a sample of the complaints. 57 were about the same fault, 32 about another fault in the same part, and 11 could not be told. But 29 of the 57 only followed up a recall that was already out. So for one exact fault the chance is lower than the numbers above.
 
 **What to do with it.** Check your car's 17-character VIN at [NHTSA](https://www.nhtsa.gov/recalls) first; the free repair may already be there. If you pay for a repair, keep the receipt with the exact fault on it. [Federal rules](https://www.law.cornell.edu/cfr/text/49/573.13) make the car company offer refunds for repairs made before a recall, covering at least the year before it reported the defect. It may refuse if the warranty would have paid, unless the dealer turned you down. Don't wait with a car that isn't safe.
 

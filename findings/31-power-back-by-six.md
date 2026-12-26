@@ -27,7 +27,7 @@ So if it is noon and the map says 3 PM, most people are back well before. To be 
 
 ## Where 91% comes from
 
-In December 2025 PG&E's chief operating officer spoke of ["more than 91% accuracy systemwide"](https://sfstandard.com/2025/12/22/san-francisco-blackout-what-we-know-pge/). How that was counted was not said. An [earlier report to the regulator](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-and-enforcement-division/documents/epss-reports/epss-december-monthly-metric-summary-20230127.pdf) (page 5, for one kind of outage) explains the company's measure: customers restored before the automatic time **or within two hours of the first time set by hand**.
+In December 2025 PG&E's chief operating officer spoke of ["more than 91% accuracy systemwide"](https://sfstandard.com/2025/12/22/san-francisco-blackout-what-we-know-pge/). How that was counted was not said. An [earlier report to the regulator](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-and-enforcement-division/documents/epss-reports/epss-december-monthly-metric-summary-20230127.pdf) (page 6, for one kind of outage) explains the company's measure: customers restored before the automatic time **or within two hours of the first time set by hand**.
 
 | Counted this way | Customers | More than one customer out | 2 to 99 out |
 |---|---|---|---|

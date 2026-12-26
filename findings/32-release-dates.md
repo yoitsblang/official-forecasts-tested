@@ -14,7 +14,7 @@ Share that came out within a week of the announced day:
 
 - **A date half a year away or more is close to a coin flip for a film.** In the last month before release it is nearly safe.
 - **When a date moves, it nearly always moves later.** Of dates 3 to 12 months ahead, 333 films came later and 92 earlier; games 99 and 8.
-- **And not by a little.** Films that slipped came out about four and a half months later (middle), games about four.
+- **And not by a little.** Of the dates 3 to 12 months ahead that slipped, half the films came out more than four and a half months later, half the games more than about four.
 - **It has not changed much.** The same count for 2012 to 2018 gives 53% for films half a year to a year ahead and 70% for three to six months. In the pandemic it was 19 and 39%.
 
 ![Share released within a week of the announced day, by how far away the day was. Films fall from 95% to 34%, video games from 93% to 62%](img/release-dates.png)
@@ -44,7 +44,7 @@ In brackets: the 95% range, drawing whole titles again. "In no list" means cance
 
 ## Can you tell which ones will move?
 
-For films a little. A forecast from what the list shows (days ahead, studio, whether the date had moved before, how long it had stood, "untitled" or not) had a 6% smaller error than the plain table above (2 to 9%). When it said 90% or more, 97% kept their day; when it said 20% or less, 13%. For games it was no better than the table.
+For films a little. A forecast from what the list shows (days ahead, studio, whether the date had moved before, how long it had stood, "untitled" or not) had a 6% smaller error than the plain table above (2.5 to 9.5%). When it said 90% or more, 97% kept their day; when it said 20% or less, 13%. For games it was no better than the table.
 
 ## The test
 

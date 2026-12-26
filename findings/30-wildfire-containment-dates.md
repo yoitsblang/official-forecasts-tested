@@ -41,7 +41,7 @@ These are famous because they were bad, so they are later than the average. The 
 | Over 700 people (53 fires) | 31% |
 | 76 to 99% contained | 73% |
 
-All reports of large fires with a date a week or more ahead, each fire with the same weight. These rows were worked out after the test. By state, first dates: California 48% (80 fires), Alaska 33% (58), all others 62%.
+All reports of large fires with a date a week or more ahead, each fire counted once in total, spread evenly over its reports. So a short fire counts more in the first rows than a long one. These rows were worked out after the test. By state, first dates: California 48% (80 fires), Alaska 33% (58), all others 62%.
 
 ## The test
 
