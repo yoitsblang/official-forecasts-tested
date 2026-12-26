@@ -1,0 +1,177 @@
+{
+ "all": {
+  "n": 7938,
+  "table_still": 0.816,
+  "habit_still": 0.717,
+  "busiest_still": 0.298,
+  "any_one": 0.397,
+  "above_best": {
+   "table": 4.14,
+   "habit": 9.858,
+   "busiest": 35.813
+  }
+ },
+ "area": {
+  "Boston, MA (Metropolitan Area)": {
+   "n": 670,
+   "table_still": 0.678,
+   "habit_still": 0.487,
+   "busiest_still": 0.457,
+   "any_one": 0.349,
+   "above_best": {
+    "table": 9.233,
+    "habit": 20.414,
+    "busiest": 21.765
+   }
+  },
+  "Chicago, IL": {
+   "n": 836,
+   "table_still": 0.967,
+   "habit_still": 0.97,
+   "busiest_still": 0.05,
+   "any_one": 0.5,
+   "above_best": {
+    "table": 0.472,
+    "habit": 0.328,
+    "busiest": 37.986
+   }
+  },
+  "Cleveland, OH (Metropolitan Area)": {
+   "n": 177,
+   "table_still": 0.757,
+   "habit_still": 0.514,
+   "busiest_still": 0.463,
+   "any_one": 0.5,
+   "above_best": {
+    "table": 7.166,
+    "habit": 21.342,
+    "busiest": 19.495
+   }
+  },
+  "Dallas/Fort Worth, TX": {
+   "n": 915,
+   "table_still": 0.937,
+   "habit_still": 0.95,
+   "busiest_still": 0.217,
+   "any_one": 0.5,
+   "above_best": {
+    "table": 1.006,
+    "habit": 0.524,
+    "busiest": 35.003
+   }
+  },
+  "Houston, TX": {
+   "n": 713,
+   "table_still": 0.899,
+   "habit_still": 0.886,
+   "busiest_still": 0.247,
+   "any_one": 0.5,
+   "above_best": {
+    "table": 1.423,
+    "habit": 1.597,
+    "busiest": 29.841
+   }
+  },
+  "Los Angeles, CA (Metropolitan Area)": {
+   "n": 892,
+   "table_still": 0.719,
+   "habit_still": 0.636,
+   "busiest_still": 0.246,
+   "any_one": 0.215,
+   "above_best": {
+    "table": 7.601,
+    "habit": 9.994,
+    "busiest": 40.016
+   }
+  },
+  "Miami, FL (Metropolitan Area)": {
+   "n": 714,
+   "table_still": 0.898,
+   "habit_still": 0.894,
+   "busiest_still": 0.661,
+   "any_one": 0.5,
+   "above_best": {
+    "table": 2.198,
+    "habit": 2.624,
+    "busiest": 19.052
+   }
+  },
+  "New York City, NY (Metropolitan Area)": {
+   "n": 1002,
+   "table_still": 0.625,
+   "habit_still": 0.299,
+   "busiest_still": 0.32,
+   "any_one": 0.291,
+   "above_best": {
+    "table": 8.585,
+    "habit": 32.875,
+    "busiest": 34.183
+   }
+  },
+  "Phoenix, AZ": {
+   "n": 185,
+   "table_still": 0.984,
+   "habit_still": 0.968,
+   "busiest_still": 0.286,
+   "any_one": 0.5,
+   "above_best": {
+    "table": 0.197,
+    "habit": 0.094,
+    "busiest": 93.98
+   }
+  },
+  "San Francisco, CA (Metropolitan Area)": {
+   "n": 632,
+   "table_still": 0.816,
+   "habit_still": 0.759,
+   "busiest_still": 0.117,
+   "any_one": 0.338,
+   "above_best": {
+    "table": 3.537,
+    "habit": 4.019,
+    "busiest": 57.99
+   }
+  },
+  "Tampa, FL (Metropolitan Area)": {
+   "n": 220,
+   "table_still": 0.991,
+   "habit_still": 0.995,
+   "busiest_still": 0.155,
+   "any_one": 0.492,
+   "above_best": {
+    "table": 0.058,
+    "habit": 0.026,
+    "busiest": 83.185
+   }
+  },
+  "Washington, DC (Metropolitan Area)": {
+   "n": 927,
+   "table_still": 0.766,
+   "habit_still": 0.567,
+   "busiest_still": 0.399,
+   "any_one": 0.338,
+   "above_best": {
+    "table": 3.93,
+    "habit": 13.511,
+    "busiest": 22.41
+   }
+  }
+ },
+ "where they differ": {
+  "n": 2066,
+  "table_still": 0.63,
+  "habit_still": 0.248,
+  "busiest_still": 0.368,
+  "any_one": 0.324,
+  "above_best": {
+   "table": 9.675,
+   "habit": 31.644,
+   "busiest": 29.223
+  }
+ },
+ "by travelers": {
+  "table_still": 0.799,
+  "other_airport": 0.737,
+  "saves_when_other": 46.607
+ }
+}
