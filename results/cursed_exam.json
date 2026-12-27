@@ -1,0 +1,1580 @@
+{
+ "2014 to 2016": {
+  "food": {
+   "openings": 3786,
+   "shared": {
+    "n": 501,
+    "gone": 0.301,
+    "around": 0.285,
+    "against_around": 1.073
+   },
+   "sold_same_name": {
+    "n": 560,
+    "gone": 0.291,
+    "around": 0.383,
+    "against_around": 0.762
+   },
+   "main": {
+    "n": 2713,
+    "gone": 0.403,
+    "around": 0.384,
+    "against_around": 1.05
+   },
+   "curve": {
+    "1": 0.048,
+    "2": 0.144,
+    "3": 0.403,
+    "5": 0.541
+   },
+   "groups": {
+    "last one 3 to 5 years": {
+     "n": 299,
+     "gone": 0.398,
+     "around": 0.389,
+     "against_around": 1.023
+    },
+    "last one 5 years or more": {
+     "n": 650,
+     "gone": 0.366,
+     "around": 0.374,
+     "against_around": 0.979
+    },
+    "no place before": {
+     "n": 921,
+     "gone": 0.317,
+     "around": 0.357,
+     "against_around": 0.888
+    },
+    "one short": {
+     "n": 479,
+     "gone": 0.474,
+     "around": 0.4,
+     "against_around": 1.183
+    },
+    "three or more short": {
+     "n": 178,
+     "gone": 0.629,
+     "around": 0.457,
+     "against_around": 1.376
+    },
+    "two short": {
+     "n": 186,
+     "gone": 0.57,
+     "around": 0.43,
+     "against_around": 1.326
+    }
+   },
+   "short_over_long": [
+    1.442,
+    1.277,
+    1.636
+   ],
+   "two_or_more_over_long": [
+    1.636,
+    1.42,
+    1.868
+   ],
+   "short_over_none": [
+    1.665,
+    1.493,
+    1.883
+   ],
+   "kind": {
+    "eat": {
+     "last one 3 to 5 years": {
+      "n": 232,
+      "gone": 0.375,
+      "around": 0.364,
+      "against_around": 1.03
+     },
+     "last one 5 years or more": {
+      "n": 500,
+      "gone": 0.338,
+      "around": 0.358,
+      "against_around": 0.943
+     },
+     "no place before": {
+      "n": 670,
+      "gone": 0.278,
+      "around": 0.332,
+      "against_around": 0.837
+     },
+     "one short": {
+      "n": 364,
+      "gone": 0.431,
+      "around": 0.378,
+      "against_around": 1.143
+     },
+     "three or more short": {
+      "n": 144,
+      "gone": 0.632,
+      "around": 0.445,
+      "against_around": 1.42
+     },
+     "two short": {
+      "n": 129,
+      "gone": 0.504,
+      "around": 0.404,
+      "against_around": 1.246
+     }
+    },
+    "store": {
+     "last one 3 to 5 years": {
+      "n": 56,
+      "gone": 0.464,
+      "around": 0.49,
+      "against_around": 0.948
+     },
+     "last one 5 years or more": {
+      "n": 135,
+      "gone": 0.459,
+      "around": 0.433,
+      "against_around": 1.06
+     },
+     "no place before": {
+      "n": 193,
+      "gone": 0.399,
+      "around": 0.437,
+      "against_around": 0.913
+     },
+     "one short": {
+      "n": 101,
+      "gone": 0.594,
+      "around": 0.481,
+      "against_around": 1.235
+     },
+     "three or more short": {
+      "n": 29,
+      "gone": 0.655,
+      "around": 0.517,
+      "against_around": 1.267
+     },
+     "two short": {
+      "n": 47,
+      "gone": 0.681,
+      "around": 0.484,
+      "against_around": 1.407
+     }
+    },
+    "unclear": {
+     "last one 3 to 5 years": {
+      "n": 11,
+      "gone": 0.545,
+      "around": 0.402,
+      "against_around": 1.358
+     },
+     "last one 5 years or more": {
+      "n": 15,
+      "gone": 0.467,
+      "around": 0.356,
+      "against_around": 1.312
+     },
+     "no place before": {
+      "n": 58,
+      "gone": 0.5,
+      "around": 0.388,
+      "against_around": 1.289
+     },
+     "one short": {
+      "n": 14,
+      "gone": 0.714,
+      "around": 0.417,
+      "against_around": 1.714
+     },
+     "three or more short": {
+      "n": 5,
+      "gone": 0.4,
+      "around": 0.467,
+      "against_around": 0.857
+     },
+     "two short": {
+      "n": 10,
+      "gone": 0.9,
+      "around": 0.5,
+      "against_around": 1.8
+     }
+    }
+   },
+   "short_before_by_vacancy": {
+    "none": {
+     "n": 381,
+     "gone": 0.509,
+     "around": 0.41,
+     "against_around": 1.243
+    },
+    "under half a year": {
+     "n": 203,
+     "gone": 0.537,
+     "around": 0.427,
+     "against_around": 1.259
+    },
+    "half to two years": {
+     "n": 149,
+     "gone": 0.557,
+     "around": 0.43,
+     "against_around": 1.295
+    },
+    "longer": {
+     "n": 110,
+     "gone": 0.536,
+     "around": 0.422,
+     "against_around": 1.271
+    }
+   },
+   "owner": {
+    "first place of the owner": {
+     "n": 2251,
+     "gone": 0.425,
+     "around": 0.393,
+     "against_around": 1.082
+    },
+    "second or later": {
+     "n": 462,
+     "gone": 0.297,
+     "around": 0.34,
+     "against_around": 0.872
+    }
+   },
+   "owner_after_short": {
+    "first place of the owner": {
+     "n": 754,
+     "gone": 0.538,
+     "around": 0.424,
+     "against_around": 1.271
+    },
+    "second or later": {
+     "n": 89,
+     "gone": 0.438,
+     "around": 0.38,
+     "against_around": 1.153
+    }
+   },
+   "strict_nothing_else_alive": {
+    "last one 3 to 5 years": {
+     "n": 191,
+     "gone": 0.45,
+     "around": 0.4,
+     "against_around": 1.127
+    },
+    "last one 5 years or more": {
+     "n": 386,
+     "gone": 0.378,
+     "around": 0.388,
+     "against_around": 0.976
+    },
+    "no place before": {
+     "n": 921,
+     "gone": 0.317,
+     "around": 0.357,
+     "against_around": 0.888
+    },
+    "one short": {
+     "n": 269,
+     "gone": 0.498,
+     "around": 0.407,
+     "against_around": 1.225
+    },
+    "three or more short": {
+     "n": 104,
+     "gone": 0.654,
+     "around": 0.46,
+     "against_around": 1.422
+    },
+    "two short": {
+     "n": 102,
+     "gone": 0.578,
+     "around": 0.449,
+     "against_around": 1.29
+    }
+   },
+   "guess": {
+    "learned_on": 7254,
+    "tried_on": 2722,
+    "gone": 0.402,
+    "without the past of the address": {
+     "order": 0.647,
+     "error": 0.226,
+     "riskiest_tenth_gone": 0.588,
+     "safest_tenth_gone": 0.195
+    },
+    "with it": {
+     "order": 0.671,
+     "error": 0.221,
+     "riskiest_tenth_gone": 0.676,
+     "safest_tenth_gone": 0.21
+    },
+    "everyone the same": {
+     "error": 0.242
+    }
+   }
+  },
+  "shop": {
+   "openings": 7903,
+   "shared": {
+    "n": 2825,
+    "gone": 0.399,
+    "around": 0.384,
+    "against_around": 1.045
+   },
+   "sold_same_name": {
+    "n": 566,
+    "gone": 0.389,
+    "around": 0.477,
+    "against_around": 0.82
+   },
+   "main": {
+    "n": 4451,
+    "gone": 0.476,
+    "around": 0.47,
+    "against_around": 1.014
+   },
+   "curve": {
+    "1": 0.062,
+    "2": 0.159,
+    "3": 0.476,
+    "5": 0.64
+   },
+   "groups": {
+    "last one 3 to 5 years": {
+     "n": 577,
+     "gone": 0.471,
+     "around": 0.465,
+     "against_around": 1.014
+    },
+    "last one 5 years or more": {
+     "n": 1036,
+     "gone": 0.425,
+     "around": 0.465,
+     "against_around": 0.913
+    },
+    "no place before": {
+     "n": 1234,
+     "gone": 0.441,
+     "around": 0.467,
+     "against_around": 0.944
+    },
+    "one short": {
+     "n": 953,
+     "gone": 0.504,
+     "around": 0.47,
+     "against_around": 1.072
+    },
+    "three or more short": {
+     "n": 278,
+     "gone": 0.612,
+     "around": 0.487,
+     "against_around": 1.257
+    },
+    "two short": {
+     "n": 373,
+     "gone": 0.574,
+     "around": 0.485,
+     "against_around": 1.182
+    }
+   },
+   "short_over_long": [
+    1.268,
+    1.164,
+    1.381
+   ],
+   "two_or_more_over_long": [
+    1.389,
+    1.268,
+    1.53
+   ],
+   "short_over_none": [
+    1.222,
+    1.136,
+    1.318
+   ],
+   "kind": {
+    "shop": {
+     "last one 3 to 5 years": {
+      "n": 577,
+      "gone": 0.471,
+      "around": 0.465,
+      "against_around": 1.014
+     },
+     "last one 5 years or more": {
+      "n": 1036,
+      "gone": 0.425,
+      "around": 0.465,
+      "against_around": 0.913
+     },
+     "no place before": {
+      "n": 1234,
+      "gone": 0.441,
+      "around": 0.467,
+      "against_around": 0.944
+     },
+     "one short": {
+      "n": 953,
+      "gone": 0.504,
+      "around": 0.47,
+      "against_around": 1.072
+     },
+     "three or more short": {
+      "n": 278,
+      "gone": 0.612,
+      "around": 0.487,
+      "against_around": 1.257
+     },
+     "two short": {
+      "n": 373,
+      "gone": 0.574,
+      "around": 0.485,
+      "against_around": 1.182
+     }
+    }
+   },
+   "short_before_by_vacancy": {
+    "none": {
+     "n": 621,
+     "gone": 0.543,
+     "around": 0.459,
+     "against_around": 1.181
+    },
+    "under half a year": {
+     "n": 230,
+     "gone": 0.543,
+     "around": 0.484,
+     "against_around": 1.124
+    },
+    "half to two years": {
+     "n": 293,
+     "gone": 0.543,
+     "around": 0.504,
+     "against_around": 1.076
+    },
+    "longer": {
+     "n": 460,
+     "gone": 0.528,
+     "around": 0.478,
+     "against_around": 1.106
+    }
+   },
+   "owner": {
+    "first place of the owner": {
+     "n": 2896,
+     "gone": 0.534,
+     "around": 0.476,
+     "against_around": 1.123
+    },
+    "second or later": {
+     "n": 1555,
+     "gone": 0.368,
+     "around": 0.459,
+     "against_around": 0.803
+    }
+   },
+   "owner_after_short": {
+    "first place of the owner": {
+     "n": 1113,
+     "gone": 0.59,
+     "around": 0.48,
+     "against_around": 1.229
+    },
+    "second or later": {
+     "n": 491,
+     "gone": 0.422,
+     "around": 0.467,
+     "against_around": 0.902
+    }
+   },
+   "strict_nothing_else_alive": {
+    "last one 3 to 5 years": {
+     "n": 424,
+     "gone": 0.474,
+     "around": 0.464,
+     "against_around": 1.021
+    },
+    "last one 5 years or more": {
+     "n": 712,
+     "gone": 0.428,
+     "around": 0.466,
+     "against_around": 0.92
+    },
+    "no place before": {
+     "n": 1234,
+     "gone": 0.441,
+     "around": 0.467,
+     "against_around": 0.944
+    },
+    "one short": {
+     "n": 624,
+     "gone": 0.508,
+     "around": 0.479,
+     "against_around": 1.06
+    },
+    "three or more short": {
+     "n": 180,
+     "gone": 0.578,
+     "around": 0.494,
+     "against_around": 1.17
+    },
+    "two short": {
+     "n": 259,
+     "gone": 0.56,
+     "around": 0.496,
+     "against_around": 1.128
+    }
+   }
+  }
+ },
+ "2021 to 2023": {
+  "food": {
+   "openings": 3192,
+   "shared": {
+    "n": 394,
+    "gone": 0.299,
+    "around": 0.279,
+    "against_around": 1.074
+   },
+   "sold_same_name": {
+    "n": 396,
+    "gone": 0.242,
+    "around": 0.333,
+    "against_around": 0.729
+   },
+   "main": {
+    "n": 2393,
+    "gone": 0.35,
+    "around": 0.341,
+    "against_around": 1.025
+   },
+   "curve": {
+    "1": 0.039,
+    "2": 0.119,
+    "3": 0.35,
+    "5": 0.675
+   },
+   "groups": {
+    "last one 3 to 5 years": {
+     "n": 276,
+     "gone": 0.37,
+     "around": 0.346,
+     "against_around": 1.067
+    },
+    "last one 5 years or more": {
+     "n": 734,
+     "gone": 0.287,
+     "around": 0.327,
+     "against_around": 0.879
+    },
+    "no place before": {
+     "n": 754,
+     "gone": 0.297,
+     "around": 0.333,
+     "against_around": 0.893
+    },
+    "one short": {
+     "n": 403,
+     "gone": 0.469,
+     "around": 0.349,
+     "against_around": 1.343
+    },
+    "three or more short": {
+     "n": 80,
+     "gone": 0.588,
+     "around": 0.426,
+     "against_around": 1.379
+    },
+    "two short": {
+     "n": 146,
+     "gone": 0.438,
+     "around": 0.379,
+     "against_around": 1.157
+    }
+   },
+   "short_over_long": [
+    1.659,
+    1.444,
+    1.91
+   ],
+   "two_or_more_over_long": [
+    1.709,
+    1.403,
+    2.045
+   ],
+   "short_over_none": [
+    1.605,
+    1.415,
+    1.838
+   ],
+   "kind": {
+    "eat": {
+     "last one 3 to 5 years": {
+      "n": 221,
+      "gone": 0.344,
+      "around": 0.33,
+      "against_around": 1.043
+     },
+     "last one 5 years or more": {
+      "n": 583,
+      "gone": 0.293,
+      "around": 0.307,
+      "against_around": 0.956
+     },
+     "no place before": {
+      "n": 492,
+      "gone": 0.207,
+      "around": 0.313,
+      "against_around": 0.662
+     },
+     "one short": {
+      "n": 299,
+      "gone": 0.421,
+      "around": 0.327,
+      "against_around": 1.289
+     },
+     "three or more short": {
+      "n": 60,
+      "gone": 0.583,
+      "around": 0.429,
+      "against_around": 1.359
+     },
+     "two short": {
+      "n": 114,
+      "gone": 0.421,
+      "around": 0.365,
+      "against_around": 1.152
+     }
+    },
+    "store": {
+     "last one 3 to 5 years": {
+      "n": 35,
+      "gone": 0.514,
+      "around": 0.452,
+      "against_around": 1.137
+     },
+     "last one 5 years or more": {
+      "n": 109,
+      "gone": 0.248,
+      "around": 0.424,
+      "against_around": 0.584
+     },
+     "no place before": {
+      "n": 171,
+      "gone": 0.439,
+      "around": 0.395,
+      "against_around": 1.111
+     },
+     "one short": {
+      "n": 65,
+      "gone": 0.662,
+      "around": 0.426,
+      "against_around": 1.554
+     },
+     "three or more short": {
+      "n": 13,
+      "gone": 0.692,
+      "around": 0.423,
+      "against_around": 1.636
+     },
+     "two short": {
+      "n": 17,
+      "gone": 0.529,
+      "around": 0.475,
+      "against_around": 1.113
+     }
+    },
+    "unclear": {
+     "last one 3 to 5 years": {
+      "n": 20,
+      "gone": 0.4,
+      "around": 0.346,
+      "against_around": 1.157
+     },
+     "last one 5 years or more": {
+      "n": 42,
+      "gone": 0.31,
+      "around": 0.355,
+      "against_around": 0.872
+     },
+     "no place before": {
+      "n": 91,
+      "gone": 0.516,
+      "around": 0.321,
+      "against_around": 1.607
+     },
+     "one short": {
+      "n": 39,
+      "gone": 0.513,
+      "around": 0.393,
+      "against_around": 1.304
+     },
+     "three or more short": {
+      "n": 7,
+      "gone": 0.429,
+      "around": 0.405,
+      "against_around": 1.059
+     },
+     "two short": {
+      "n": 15,
+      "gone": 0.467,
+      "around": 0.372,
+      "against_around": 1.254
+     }
+    }
+   },
+   "short_before_by_vacancy": {
+    "none": {
+     "n": 229,
+     "gone": 0.498,
+     "around": 0.351,
+     "against_around": 1.419
+    },
+    "under half a year": {
+     "n": 134,
+     "gone": 0.47,
+     "around": 0.368,
+     "against_around": 1.277
+    },
+    "half to two years": {
+     "n": 150,
+     "gone": 0.473,
+     "around": 0.359,
+     "against_around": 1.319
+    },
+    "longer": {
+     "n": 116,
+     "gone": 0.448,
+     "around": 0.402,
+     "against_around": 1.114
+    }
+   },
+   "owner": {
+    "first place of the owner": {
+     "n": 2002,
+     "gone": 0.374,
+     "around": 0.346,
+     "against_around": 1.08
+    },
+    "second or later": {
+     "n": 391,
+     "gone": 0.225,
+     "around": 0.315,
+     "against_around": 0.714
+    }
+   },
+   "owner_after_short": {
+    "first place of the owner": {
+     "n": 561,
+     "gone": 0.496,
+     "around": 0.371,
+     "against_around": 1.337
+    },
+    "second or later": {
+     "n": 68,
+     "gone": 0.324,
+     "around": 0.326,
+     "against_around": 0.992
+    }
+   },
+   "strict_nothing_else_alive": {
+    "last one 3 to 5 years": {
+     "n": 171,
+     "gone": 0.427,
+     "around": 0.331,
+     "against_around": 1.288
+    },
+    "last one 5 years or more": {
+     "n": 478,
+     "gone": 0.285,
+     "around": 0.331,
+     "against_around": 0.858
+    },
+    "no place before": {
+     "n": 754,
+     "gone": 0.297,
+     "around": 0.333,
+     "against_around": 0.893
+    },
+    "one short": {
+     "n": 266,
+     "gone": 0.455,
+     "around": 0.361,
+     "against_around": 1.259
+    },
+    "three or more short": {
+     "n": 50,
+     "gone": 0.58,
+     "around": 0.428,
+     "against_around": 1.354
+    },
+    "two short": {
+     "n": 92,
+     "gone": 0.457,
+     "around": 0.388,
+     "against_around": 1.178
+    }
+   },
+   "guess": {
+    "learned_on": 7755,
+    "tried_on": 2401,
+    "gone": 0.349,
+    "without the past of the address": {
+     "order": 0.659,
+     "error": 0.214,
+     "riskiest_tenth_gone": 0.625,
+     "safest_tenth_gone": 0.2
+    },
+    "with it": {
+     "order": 0.671,
+     "error": 0.21,
+     "riskiest_tenth_gone": 0.579,
+     "safest_tenth_gone": 0.175
+    },
+    "everyone the same": {
+     "error": 0.232
+    }
+   }
+  },
+  "shop": {
+   "openings": 6070,
+   "shared": {
+    "n": 2497,
+    "gone": 0.464,
+    "around": 0.422,
+    "against_around": 1.365
+   },
+   "sold_same_name": {
+    "n": 387,
+    "gone": 0.32,
+    "around": 0.44,
+    "against_around": 0.73
+   },
+   "main": {
+    "n": 3179,
+    "gone": 0.458,
+    "around": 0.45,
+    "against_around": 1.019
+   },
+   "curve": {
+    "1": 0.049,
+    "2": 0.134,
+    "3": 0.458,
+    "5": 0.754
+   },
+   "groups": {
+    "last one 3 to 5 years": {
+     "n": 346,
+     "gone": 0.491,
+     "around": 0.444,
+     "against_around": 1.106
+    },
+    "last one 5 years or more": {
+     "n": 858,
+     "gone": 0.404,
+     "around": 0.436,
+     "against_around": 0.928
+    },
+    "no place before": {
+     "n": 1127,
+     "gone": 0.449,
+     "around": 0.45,
+     "against_around": 0.997
+    },
+    "one short": {
+     "n": 587,
+     "gone": 0.484,
+     "around": 0.464,
+     "against_around": 1.043
+    },
+    "three or more short": {
+     "n": 85,
+     "gone": 0.588,
+     "around": 0.471,
+     "against_around": 1.25
+    },
+    "two short": {
+     "n": 176,
+     "gone": 0.568,
+     "around": 0.47,
+     "against_around": 1.208
+    }
+   },
+   "short_over_long": [
+    1.265,
+    1.142,
+    1.411
+   ],
+   "two_or_more_over_long": [
+    1.421,
+    1.227,
+    1.61
+   ],
+   "short_over_none": [
+    1.14,
+    1.032,
+    1.254
+   ],
+   "kind": {
+    "shop": {
+     "last one 3 to 5 years": {
+      "n": 346,
+      "gone": 0.491,
+      "around": 0.444,
+      "against_around": 1.106
+     },
+     "last one 5 years or more": {
+      "n": 858,
+      "gone": 0.404,
+      "around": 0.436,
+      "against_around": 0.928
+     },
+     "no place before": {
+      "n": 1127,
+      "gone": 0.449,
+      "around": 0.45,
+      "against_around": 0.997
+     },
+     "one short": {
+      "n": 587,
+      "gone": 0.484,
+      "around": 0.464,
+      "against_around": 1.043
+     },
+     "three or more short": {
+      "n": 85,
+      "gone": 0.588,
+      "around": 0.471,
+      "against_around": 1.25
+     },
+     "two short": {
+      "n": 176,
+      "gone": 0.568,
+      "around": 0.47,
+      "against_around": 1.208
+     }
+    }
+   },
+   "short_before_by_vacancy": {
+    "none": {
+     "n": 309,
+     "gone": 0.469,
+     "around": 0.458,
+     "against_around": 1.024
+    },
+    "under half a year": {
+     "n": 86,
+     "gone": 0.488,
+     "around": 0.477,
+     "against_around": 1.024
+    },
+    "half to two years": {
+     "n": 131,
+     "gone": 0.519,
+     "around": 0.464,
+     "against_around": 1.119
+    },
+    "longer": {
+     "n": 322,
+     "gone": 0.556,
+     "around": 0.471,
+     "against_around": 1.181
+    }
+   },
+   "owner": {
+    "first place of the owner": {
+     "n": 2291,
+     "gone": 0.498,
+     "around": 0.455,
+     "against_around": 1.094
+    },
+    "second or later": {
+     "n": 888,
+     "gone": 0.356,
+     "around": 0.436,
+     "against_around": 0.817
+    }
+   },
+   "owner_after_short": {
+    "first place of the owner": {
+     "n": 635,
+     "gone": 0.543,
+     "around": 0.475,
+     "against_around": 1.145
+    },
+    "second or later": {
+     "n": 213,
+     "gone": 0.418,
+     "around": 0.439,
+     "against_around": 0.951
+    }
+   },
+   "strict_nothing_else_alive": {
+    "last one 3 to 5 years": {
+     "n": 255,
+     "gone": 0.518,
+     "around": 0.454,
+     "against_around": 1.141
+    },
+    "last one 5 years or more": {
+     "n": 617,
+     "gone": 0.41,
+     "around": 0.442,
+     "against_around": 0.927
+    },
+    "no place before": {
+     "n": 1127,
+     "gone": 0.449,
+     "around": 0.45,
+     "against_around": 0.997
+    },
+    "one short": {
+     "n": 379,
+     "gone": 0.485,
+     "around": 0.467,
+     "against_around": 1.039
+    },
+    "three or more short": {
+     "n": 56,
+     "gone": 0.661,
+     "around": 0.488,
+     "against_around": 1.354
+    },
+    "two short": {
+     "n": 128,
+     "gone": 0.594,
+     "around": 0.469,
+     "against_around": 1.265
+    }
+   }
+  }
+ },
+ "2017 to 2020": {
+  "food": {
+   "openings": 4418,
+   "shared": {
+    "n": 543,
+    "gone": 0.298,
+    "around": 0.284,
+    "against_around": 1.064
+   },
+   "sold_same_name": {
+    "n": 630,
+    "gone": 0.262,
+    "around": 0.32,
+    "against_around": 0.819
+   },
+   "main": {
+    "n": 3227,
+    "gone": 0.331,
+    "around": 0.317,
+    "against_around": 1.044
+   },
+   "curve": {
+    "1": 0.035,
+    "2": 0.101,
+    "3": 0.331,
+    "5": 0.503
+   },
+   "groups": {
+    "last one 3 to 5 years": {
+     "n": 304,
+     "gone": 0.398,
+     "around": 0.333,
+     "against_around": 1.197
+    },
+    "last one 5 years or more": {
+     "n": 795,
+     "gone": 0.302,
+     "around": 0.321,
+     "against_around": 0.939
+    },
+    "no place before": {
+     "n": 1173,
+     "gone": 0.244,
+     "around": 0.295,
+     "against_around": 0.826
+    },
+    "one short": {
+     "n": 573,
+     "gone": 0.393,
+     "around": 0.324,
+     "against_around": 1.213
+    },
+    "three or more short": {
+     "n": 192,
+     "gone": 0.547,
+     "around": 0.371,
+     "against_around": 1.474
+    },
+    "two short": {
+     "n": 190,
+     "gone": 0.484,
+     "around": 0.339,
+     "against_around": 1.426
+    }
+   },
+   "short_over_long": [
+    1.464,
+    1.297,
+    1.66
+   ],
+   "two_or_more_over_long": [
+    1.708,
+    1.474,
+    1.958
+   ],
+   "short_over_none": [
+    1.812,
+    1.6,
+    2.082
+   ],
+   "kind": {
+    "eat": {
+     "last one 3 to 5 years": {
+      "n": 234,
+      "gone": 0.376,
+      "around": 0.314,
+      "against_around": 1.197
+     },
+     "last one 5 years or more": {
+      "n": 627,
+      "gone": 0.297,
+      "around": 0.311,
+      "against_around": 0.953
+     },
+     "no place before": {
+      "n": 908,
+      "gone": 0.225,
+      "around": 0.282,
+      "against_around": 0.797
+     },
+     "one short": {
+      "n": 463,
+      "gone": 0.393,
+      "around": 0.311,
+      "against_around": 1.262
+     },
+     "three or more short": {
+      "n": 161,
+      "gone": 0.534,
+      "around": 0.351,
+      "against_around": 1.52
+     },
+     "two short": {
+      "n": 157,
+      "gone": 0.459,
+      "around": 0.325,
+      "against_around": 1.412
+     }
+    },
+    "store": {
+     "last one 3 to 5 years": {
+      "n": 56,
+      "gone": 0.464,
+      "around": 0.403,
+      "against_around": 1.151
+     },
+     "last one 5 years or more": {
+      "n": 141,
+      "gone": 0.326,
+      "around": 0.368,
+      "against_around": 0.887
+     },
+     "no place before": {
+      "n": 207,
+      "gone": 0.319,
+      "around": 0.351,
+      "against_around": 0.908
+     },
+     "one short": {
+      "n": 85,
+      "gone": 0.365,
+      "around": 0.369,
+      "against_around": 0.989
+     },
+     "three or more short": {
+      "n": 28,
+      "gone": 0.607,
+      "around": 0.464,
+      "against_around": 1.308
+     },
+     "two short": {
+      "n": 26,
+      "gone": 0.615,
+      "around": 0.423,
+      "against_around": 1.455
+     }
+    },
+    "unclear": {
+     "last one 3 to 5 years": {
+      "n": 14,
+      "gone": 0.5,
+      "around": 0.357,
+      "against_around": 1.4
+     },
+     "last one 5 years or more": {
+      "n": 27,
+      "gone": 0.296,
+      "around": 0.321,
+      "against_around": 0.923
+     },
+     "no place before": {
+      "n": 58,
+      "gone": 0.276,
+      "around": 0.307,
+      "against_around": 0.897
+     },
+     "one short": {
+      "n": 25,
+      "gone": 0.48,
+      "around": 0.397,
+      "against_around": 1.21
+     },
+     "three or more short": {
+      "n": 3,
+      "gone": 0.667,
+      "around": 0.556,
+      "against_around": 1.2
+     },
+     "two short": {
+      "n": 7,
+      "gone": 0.571,
+      "around": 0.357,
+      "against_around": 1.6
+     }
+    }
+   },
+   "short_before_by_vacancy": {
+    "none": {
+     "n": 426,
+     "gone": 0.444,
+     "around": 0.34,
+     "against_around": 1.306
+    },
+    "under half a year": {
+     "n": 197,
+     "gone": 0.447,
+     "around": 0.327,
+     "against_around": 1.368
+    },
+    "half to two years": {
+     "n": 196,
+     "gone": 0.474,
+     "around": 0.335,
+     "against_around": 1.418
+    },
+    "longer": {
+     "n": 136,
+     "gone": 0.382,
+     "around": 0.343,
+     "against_around": 1.116
+    }
+   },
+   "owner": {
+    "first place of the owner": {
+     "n": 2672,
+     "gone": 0.354,
+     "around": 0.321,
+     "against_around": 1.104
+    },
+    "second or later": {
+     "n": 555,
+     "gone": 0.22,
+     "around": 0.3,
+     "against_around": 0.732
+    }
+   },
+   "owner_after_short": {
+    "first place of the owner": {
+     "n": 829,
+     "gone": 0.468,
+     "around": 0.336,
+     "against_around": 1.393
+    },
+    "second or later": {
+     "n": 126,
+     "gone": 0.27,
+     "around": 0.338,
+     "against_around": 0.798
+    }
+   },
+   "strict_nothing_else_alive": {
+    "last one 3 to 5 years": {
+     "n": 193,
+     "gone": 0.415,
+     "around": 0.323,
+     "against_around": 1.285
+    },
+    "last one 5 years or more": {
+     "n": 491,
+     "gone": 0.301,
+     "around": 0.325,
+     "against_around": 0.929
+    },
+    "no place before": {
+     "n": 1173,
+     "gone": 0.244,
+     "around": 0.295,
+     "against_around": 0.826
+    },
+    "one short": {
+     "n": 328,
+     "gone": 0.409,
+     "around": 0.324,
+     "against_around": 1.26
+    },
+    "three or more short": {
+     "n": 104,
+     "gone": 0.558,
+     "around": 0.372,
+     "against_around": 1.5
+    },
+    "two short": {
+     "n": 109,
+     "gone": 0.404,
+     "around": 0.323,
+     "against_around": 1.248
+    }
+   },
+   "guess": {
+    "learned_on": 4103,
+    "tried_on": 3240,
+    "gone": 0.331,
+    "without the past of the address": {
+     "order": 0.603,
+     "error": 0.225,
+     "riskiest_tenth_gone": 0.485,
+     "safest_tenth_gone": 0.194
+    },
+    "with it": {
+     "order": 0.638,
+     "error": 0.217,
+     "riskiest_tenth_gone": 0.559,
+     "safest_tenth_gone": 0.198
+    },
+    "everyone the same": {
+     "error": 0.232
+    }
+   }
+  },
+  "shop": {
+   "openings": 9320,
+   "shared": {
+    "n": 3651,
+    "gone": 0.379,
+    "around": 0.384,
+    "against_around": 1.128
+   },
+   "sold_same_name": {
+    "n": 644,
+    "gone": 0.334,
+    "around": 0.406,
+    "against_around": 0.822
+   },
+   "main": {
+    "n": 4998,
+    "gone": 0.41,
+    "around": 0.403,
+    "against_around": 1.016
+   },
+   "curve": {
+    "1": 0.056,
+    "2": 0.134,
+    "3": 0.41,
+    "5": 0.61
+   },
+   "groups": {
+    "last one 3 to 5 years": {
+     "n": 554,
+     "gone": 0.392,
+     "around": 0.398,
+     "against_around": 0.984
+    },
+    "last one 5 years or more": {
+     "n": 1253,
+     "gone": 0.383,
+     "around": 0.401,
+     "against_around": 0.956
+    },
+    "no place before": {
+     "n": 1543,
+     "gone": 0.36,
+     "around": 0.402,
+     "against_around": 0.895
+    },
+    "one short": {
+     "n": 1037,
+     "gone": 0.451,
+     "around": 0.402,
+     "against_around": 1.122
+    },
+    "three or more short": {
+     "n": 242,
+     "gone": 0.558,
+     "around": 0.422,
+     "against_around": 1.322
+    },
+    "two short": {
+     "n": 369,
+     "gone": 0.52,
+     "around": 0.414,
+     "against_around": 1.258
+    }
+   },
+   "short_over_long": [
+    1.259,
+    1.155,
+    1.372
+   ],
+   "two_or_more_over_long": [
+    1.397,
+    1.273,
+    1.55
+   ],
+   "short_over_none": [
+    1.339,
+    1.234,
+    1.451
+   ],
+   "kind": {
+    "shop": {
+     "last one 3 to 5 years": {
+      "n": 554,
+      "gone": 0.392,
+      "around": 0.398,
+      "against_around": 0.984
+     },
+     "last one 5 years or more": {
+      "n": 1253,
+      "gone": 0.383,
+      "around": 0.401,
+      "against_around": 0.956
+     },
+     "no place before": {
+      "n": 1543,
+      "gone": 0.36,
+      "around": 0.402,
+      "against_around": 0.895
+     },
+     "one short": {
+      "n": 1037,
+      "gone": 0.451,
+      "around": 0.402,
+      "against_around": 1.122
+     },
+     "three or more short": {
+      "n": 242,
+      "gone": 0.558,
+      "around": 0.422,
+      "against_around": 1.322
+     },
+     "two short": {
+      "n": 369,
+      "gone": 0.52,
+      "around": 0.414,
+      "against_around": 1.258
+     }
+    }
+   },
+   "short_before_by_vacancy": {
+    "none": {
+     "n": 634,
+     "gone": 0.472,
+     "around": 0.413,
+     "against_around": 1.142
+    },
+    "under half a year": {
+     "n": 170,
+     "gone": 0.524,
+     "around": 0.395,
+     "against_around": 1.327
+    },
+    "half to two years": {
+     "n": 296,
+     "gone": 0.514,
+     "around": 0.4,
+     "against_around": 1.284
+    },
+    "longer": {
+     "n": 548,
+     "gone": 0.465,
+     "around": 0.41,
+     "against_around": 1.136
+    }
+   },
+   "owner": {
+    "first place of the owner": {
+     "n": 3496,
+     "gone": 0.442,
+     "around": 0.407,
+     "against_around": 1.084
+    },
+    "second or later": {
+     "n": 1502,
+     "gone": 0.336,
+     "around": 0.394,
+     "against_around": 0.852
+    }
+   },
+   "owner_after_short": {
+    "first place of the owner": {
+     "n": 1194,
+     "gone": 0.506,
+     "around": 0.41,
+     "against_around": 1.235
+    },
+    "second or later": {
+     "n": 454,
+     "gone": 0.421,
+     "around": 0.403,
+     "against_around": 1.045
+    }
+   },
+   "strict_nothing_else_alive": {
+    "last one 3 to 5 years": {
+     "n": 373,
+     "gone": 0.381,
+     "around": 0.41,
+     "against_around": 0.929
+    },
+    "last one 5 years or more": {
+     "n": 849,
+     "gone": 0.373,
+     "around": 0.404,
+     "against_around": 0.924
+    },
+    "no place before": {
+     "n": 1543,
+     "gone": 0.36,
+     "around": 0.402,
+     "against_around": 0.895
+    },
+    "one short": {
+     "n": 669,
+     "gone": 0.457,
+     "around": 0.409,
+     "against_around": 1.12
+    },
+    "three or more short": {
+     "n": 146,
+     "gone": 0.555,
+     "around": 0.409,
+     "against_around": 1.356
+    },
+    "two short": {
+     "n": 252,
+     "gone": 0.512,
+     "around": 0.402,
+     "against_around": 1.272
+    }
+   }
+  }
+ },
+ "claims": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": false,
+  "6": true,
+  "7": true,
+  "8": true,
+  "9": true,
+  "10": true
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "2014 to 2016": {
+  "as in the test": [
+   1.445,
+   1.285,
+   1.643
+  ],
+  "license of the one before had ended (30 days or more)": [
+   1.448,
+   1.234,
+   1.712
+  ],
+  "never two licenses at once": [
+   1.461,
+   1.239,
+   1.688
+  ],
+  "first place of its owner": [
+   1.386,
+   1.229,
+   1.585
+  ],
+  "gone within 2.2 years": [
+   1.476,
+   1.298,
+   1.678
+  ],
+  "gone within 4.2 years": [
+   1.398,
+   1.263,
+   1.541
+  ],
+  "placebo: history of a neighbor address": [
+   1.047,
+   0.935,
+   1.15
+  ],
+  "all held together: gone after short, after long": [
+   0.516,
+   0.38,
+   1.357
+  ]
+ },
+ "2021 to 2023": {
+  "as in the test": [
+   1.667,
+   1.445,
+   1.881
+  ],
+  "license of the one before had ended (30 days or more)": [
+   1.645,
+   1.418,
+   1.996
+  ],
+  "never two licenses at once": [
+   1.662,
+   1.42,
+   2.039
+  ],
+  "first place of its owner": [
+   1.625,
+   1.387,
+   1.891
+  ],
+  "gone within 2.2 years": [
+   1.778,
+   1.527,
+   2.037
+  ],
+  "gone within 4.2 years": null,
+  "placebo: history of a neighbor address": [
+   1.06,
+   0.945,
+   1.197
+  ],
+  "all held together: gone after short, after long": [
+   0.463,
+   0.297,
+   1.558
+  ]
+ },
+ "2006 to 2013": {
+  "as in the test": [
+   1.711,
+   1.572,
+   1.88
+  ],
+  "license of the one before had ended (30 days or more)": [
+   1.644,
+   1.427,
+   1.863
+  ],
+  "never two licenses at once": [
+   1.649,
+   1.467,
+   1.861
+  ],
+  "first place of its owner": [
+   1.678,
+   1.529,
+   1.856
+  ],
+  "gone within 2.2 years": [
+   1.731,
+   1.574,
+   1.902
+  ],
+  "gone within 4.2 years": [
+   1.509,
+   1.406,
+   1.627
+  ],
+  "placebo: history of a neighbor address": [
+   1.077,
+   1.015,
+   1.162
+  ],
+  "all held together: gone after short, after long": [
+   0.575,
+   0.362,
+   1.59
+  ]
+ },
+ "after a long life": {
+  "the one before that was short": {
+   "n": 406,
+   "gone": 0.406
+  },
+  "the one before that was not": {
+   "n": 199,
+   "gone": 0.327
+  },
+  "none known": {
+   "n": 1924,
+   "gone": 0.315
+  }
+ }
+}
