@@ -35,7 +35,7 @@ def draw(out):
     b.set_title("Twice the dose per pound:\nhow many more reports to the FDA", loc="left", fontsize=12, color=INK, pad=10)
     for q in (a, b):
         q.tick_params(length=0); [q.spines[s].set_visible(False) for s in ("top", "right", "left")]
-    fig.suptitle("Dogs just over a weight line: more upset stomachs, no sign of more seizures", x=.03, ha="left", fontsize=16, fontweight="bold", color=INK, y=.975)
+    fig.suptitle("Dogs just over a weight line: owners report more upset stomachs, but not more seizures", x=.03, ha="left", fontsize=16, fontweight="bold", color=INK, y=.975)
     fig.text(.03, .02, "66,632 reports on six brands, January 2023 to 2026; bars show the 95% range. Reports are not proof, and nobody knows how many dogs took a tablet without a report. Source: openFDA; US labels.", fontsize=8.5, color=SOFT)
     fig.subplots_adjust(left=.105, right=.985, top=.79, bottom=.12, wspace=.42)
     fig.savefig(out)
