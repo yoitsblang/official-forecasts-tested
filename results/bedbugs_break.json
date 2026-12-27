@@ -1,0 +1,82 @@
+{
+ "practice": {
+  "owner signed for the repair before filing": [
+   0.3664,
+   0.316,
+   0.415,
+   393
+  ],
+  "no signature before filing": [
+   0.5159,
+   0.46,
+   0.579,
+   252
+  ],
+  "form names fewer apartments than the city found (0 included)": [
+   0.4326,
+   645
+  ],
+  "last form at any time says 0": [
+   0.4856
+  ],
+  "violations by year": {
+   "2022": {
+    "n": 558,
+    "b": 420
+   },
+   "2023": {
+    "n": 715,
+    "b": 527
+   },
+   "2024": {
+    "n": 754,
+    "b": 534
+   }
+  },
+  "found again: apartments that are the same one": [
+   0.386,
+   176
+  ],
+  "size of the buildings with a record, middle": 47.0
+ },
+ "exam": {
+  "owner signed for the repair before filing": [
+   0.4338,
+   0.386,
+   0.485,
+   355
+  ],
+  "no signature before filing": [
+   0.5388,
+   0.478,
+   0.596,
+   245
+  ],
+  "form names fewer apartments than the city found (0 included)": [
+   0.4933,
+   600
+  ],
+  "last form at any time says 0": [
+   0.5327
+  ],
+  "violations by year": {
+   "2024": {
+    "n": 754,
+    "b": 534
+   },
+   "2025": {
+    "n": 440,
+    "b": 340
+   },
+   "2026": {
+    "n": 328,
+    "b": 259
+   }
+  },
+  "found again: apartments that are the same one": [
+   0.56,
+   91
+  ],
+  "size of the buildings with a record, middle": 49.0
+ }
+}

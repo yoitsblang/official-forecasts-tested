@@ -1,0 +1,133 @@
+{
+ "forms in time": {
+  "2022": 62532,
+  "2023": 69896
+ },
+ "with 1 and more": 0.0427,
+ "with a record": 645,
+ "record, form 0": 0.4248,
+ "record, form 0, by year": {
+  "2022": [
+   0.4555,
+   292
+  ],
+  "2023": [
+   0.3994,
+   353
+  ]
+ },
+ "record, form 0, by size": {
+  "10-19": [
+   0.5818,
+   55
+  ],
+  "100+": [
+   0.2314,
+   121
+  ],
+  "20-49": [
+   0.4672,
+   229
+  ],
+  "3-5": [
+   0.7222,
+   18
+  ],
+  "50-99": [
+   0.3693,
+   176
+  ],
+  "6-9": [
+   0.6304,
+   46
+  ]
+ },
+ "record without October, form 0": {
+  "all": 0.432,
+  "2022": 0.4601,
+  "2023": 0.4071
+ },
+ "complaint, form 0": [
+  0.5824,
+  2112
+ ],
+ "form 0: record or not, violation": [
+  0.1387,
+  0.01,
+  274
+ ],
+ "form 0: record or not, complaint": [
+  0.2263,
+  0.0254,
+  274
+ ],
+ "form 0: complaint or not, violation": [
+  0.0634,
+  0.0077,
+  1230
+ ],
+ "form 0: complaint or not, complaint": [
+  0.1455,
+  0.0239,
+  1230
+ ],
+ "record: form 1+ and 0, violation": [
+  0.1375,
+  0.1387
+ ],
+ "record: form 1+ and 0, complaint": [
+  0.2561,
+  0.2263
+ ],
+ "no record: form 1+ against 0, violation": [
+  0.0295,
+  0.0086,
+  5290
+ ],
+ "filed": {
+  "2022": [
+   0.6952,
+   0.8476,
+   420
+  ],
+  "2023": [
+   0.6755,
+   0.8406,
+   527
+  ]
+ },
+ "two lists": {
+  "2022": [
+   2874,
+   292,
+   159,
+   0.0844
+  ],
+  "2023": [
+   2787,
+   353,
+   212,
+   0.0664
+  ]
+ },
+ "range of form 0": [
+  0.386,
+  0.4636
+ ],
+ "small, large": [
+  0.6218,
+  0.2314
+ ],
+ "claims": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true,
+  "9": true,
+  "10": true
+ }
+}
