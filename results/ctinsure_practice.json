@@ -1,0 +1,542 @@
+{
+ "complaints": 13297,
+ "table": {
+  "business / cancelled or not renewed": {
+   "n": 67.0,
+   "money": 0.0149,
+   "won": 0.1194,
+   "days": 24.0,
+   "middle": 8775.0
+  },
+  "business / denied": {
+   "n": 132.0,
+   "money": 0.053,
+   "won": 0.0833,
+   "days": 28.0,
+   "middle": 1558.03
+  },
+  "business / late": {
+   "n": 195.0,
+   "money": 0.1949,
+   "won": 0.241,
+   "days": 29.0,
+   "middle": 5124.45
+  },
+  "business / paid too little": {
+   "n": 85.0,
+   "money": 0.1294,
+   "won": 0.1882,
+   "days": 25.0,
+   "middle": 2564.98
+  },
+  "business / price or bill": {
+   "n": 58.0,
+   "money": 0.1207,
+   "won": 0.1379,
+   "days": 32.0,
+   "middle": 897.0
+  },
+  "business / something else": {
+   "n": 79.0,
+   "money": 0.0886,
+   "won": 0.1013,
+   "days": 29.0,
+   "middle": 4429.0
+  },
+  "car / adjuster or handling": {
+   "n": 209.0,
+   "money": 0.1196,
+   "won": 0.1866,
+   "days": 28.0,
+   "middle": 1831.65
+  },
+  "car / cancelled or not renewed": {
+   "n": 301.0,
+   "money": 0.0465,
+   "won": 0.1329,
+   "days": 30.0,
+   "middle": 527.855
+  },
+  "car / denied": {
+   "n": 761.0,
+   "money": 0.0946,
+   "won": 0.1406,
+   "days": 27.0,
+   "middle": 1590.77
+  },
+  "car / late": {
+   "n": 1141.0,
+   "money": 0.241,
+   "won": 0.3374,
+   "days": 27.0,
+   "middle": 2600.0
+  },
+  "car / paid too little": {
+   "n": 1107.0,
+   "money": 0.1491,
+   "won": 0.2078,
+   "days": 30.0,
+   "middle": 938.53
+  },
+  "car / price or bill": {
+   "n": 549.0,
+   "money": 0.1111,
+   "won": 0.1384,
+   "days": 32.0,
+   "middle": 312.32
+  },
+  "car / something else": {
+   "n": 221.0,
+   "money": 0.0995,
+   "won": 0.1222,
+   "days": 28.0,
+   "middle": 825.075
+  },
+  "dental / adjuster or handling": {
+   "n": 26.0,
+   "money": 0.3846,
+   "won": 0.4231,
+   "days": 43.0,
+   "middle": 328.005
+  },
+  "dental / denied": {
+   "n": 100.0,
+   "money": 0.4,
+   "won": 0.46,
+   "days": 31.0,
+   "middle": 415.0
+  },
+  "dental / late": {
+   "n": 57.0,
+   "money": 0.4912,
+   "won": 0.6667,
+   "days": 28.0,
+   "middle": 445.715
+  },
+  "dental / paid too little": {
+   "n": 26.0,
+   "money": 0.1538,
+   "won": 0.1923,
+   "days": 34.0,
+   "middle": 64.4
+  },
+  "dental / something else": {
+   "n": 33.0,
+   "money": 0.1818,
+   "won": 0.2727,
+   "days": 34.0,
+   "middle": 415.635
+  },
+  "disability and long-term care / adjuster or handling": {
+   "n": 40.0,
+   "money": 0.3,
+   "won": 0.3,
+   "days": 44.0,
+   "middle": 4475.625
+  },
+  "disability and long-term care / denied": {
+   "n": 54.0,
+   "money": 0.2963,
+   "won": 0.4259,
+   "days": 37.5,
+   "middle": 5610.0
+  },
+  "disability and long-term care / late": {
+   "n": 119.0,
+   "money": 0.4538,
+   "won": 0.563,
+   "days": 35.0,
+   "middle": 9156.815
+  },
+  "disability and long-term care / price or bill": {
+   "n": 184.0,
+   "money": 0.0326,
+   "won": 0.0489,
+   "days": 26.0,
+   "middle": 472.935
+  },
+  "disability and long-term care / something else": {
+   "n": 66.0,
+   "money": 0.0909,
+   "won": 0.1515,
+   "days": 35.0,
+   "middle": 7293.335
+  },
+  "health / adjuster or handling": {
+   "n": 163.0,
+   "money": 0.2515,
+   "won": 0.2883,
+   "days": 35.0,
+   "middle": 1052.49
+  },
+  "health / cancelled or not renewed": {
+   "n": 88.0,
+   "money": 0.2386,
+   "won": 0.6023,
+   "days": 23.0,
+   "middle": 599.73
+  },
+  "health / denied": {
+   "n": 303.0,
+   "money": 0.4455,
+   "won": 0.5677,
+   "days": 34.0,
+   "middle": 1469.95
+  },
+  "health / late": {
+   "n": 233.0,
+   "money": 0.4592,
+   "won": 0.588,
+   "days": 35.0,
+   "middle": 1476.68
+  },
+  "health / not medically necessary": {
+   "n": 841.0,
+   "money": 0.0226,
+   "won": 0.2354,
+   "days": 20.0,
+   "middle": 1224.21
+  },
+  "health / paid too little": {
+   "n": 342.0,
+   "money": 0.3684,
+   "won": 0.4444,
+   "days": 31.0,
+   "middle": 818.325
+  },
+  "health / price or bill": {
+   "n": 139.0,
+   "money": 0.1871,
+   "won": 0.4676,
+   "days": 28.0,
+   "middle": 687.28
+  },
+  "health / something else": {
+   "n": 249.0,
+   "money": 0.1406,
+   "won": 0.257,
+   "days": 29.0,
+   "middle": 2179.32
+  },
+  "home / adjuster or handling": {
+   "n": 75.0,
+   "money": 0.0533,
+   "won": 0.1067,
+   "days": 28.0,
+   "middle": 8525.655
+  },
+  "home / cancelled or not renewed": {
+   "n": 392.0,
+   "money": 0.0383,
+   "won": 0.1122,
+   "days": 28.0,
+   "middle": 1096.0
+  },
+  "home / denied": {
+   "n": 546.0,
+   "money": 0.0696,
+   "won": 0.0861,
+   "days": 29.0,
+   "middle": 10000.0
+  },
+  "home / late": {
+   "n": 506.0,
+   "money": 0.2332,
+   "won": 0.3103,
+   "days": 29.0,
+   "middle": 8941.04
+  },
+  "home / paid too little": {
+   "n": 408.0,
+   "money": 0.1667,
+   "won": 0.201,
+   "days": 29.0,
+   "middle": 7401.735
+  },
+  "home / price or bill": {
+   "n": 226.0,
+   "money": 0.0708,
+   "won": 0.0929,
+   "days": 35.0,
+   "middle": 392.535
+  },
+  "home / something else": {
+   "n": 53.0,
+   "money": 0.0377,
+   "won": 0.0755,
+   "days": 25.0,
+   "middle": 1245.29
+  },
+  "life and annuity / adjuster or handling": {
+   "n": 69.0,
+   "money": 0.0145,
+   "won": 0.2319,
+   "days": 37.0,
+   "middle": 10326.95
+  },
+  "life and annuity / denied": {
+   "n": 32.0,
+   "money": 0.0312,
+   "won": 0.1562,
+   "days": 26.5,
+   "middle": 506140.41
+  },
+  "life and annuity / late": {
+   "n": 405.0,
+   "money": 0.0173,
+   "won": 0.4247,
+   "days": 26.0,
+   "middle": 10136.12
+  },
+  "life and annuity / paid too little": {
+   "n": 50.0,
+   "money": 0.02,
+   "won": 0.12,
+   "days": 28.5,
+   "middle": 1353.36
+  },
+  "life and annuity / price or bill": {
+   "n": 126.0,
+   "money": 0.0079,
+   "won": 0.1825,
+   "days": 31.0,
+   "middle": 538.47
+  },
+  "life and annuity / something else": {
+   "n": 135.0,
+   "money": 0.0,
+   "won": 0.1259,
+   "days": 29.0,
+   "middle": null
+  },
+  "other / denied": {
+   "n": 116.0,
+   "money": 0.1293,
+   "won": 0.1466,
+   "days": 29.0,
+   "middle": 3400.0
+  },
+  "other / late": {
+   "n": 55.0,
+   "money": 0.2364,
+   "won": 0.3636,
+   "days": 28.0,
+   "middle": 2249.93
+  },
+  "other / not medically necessary": {
+   "n": 52.0,
+   "money": 0.0,
+   "won": 0.1538,
+   "days": 11.5,
+   "middle": null
+  },
+  "other / paid too little": {
+   "n": 28.0,
+   "money": 0.25,
+   "won": 0.3571,
+   "days": 32.0,
+   "middle": 1377.6
+  },
+  "other / price or bill": {
+   "n": 31.0,
+   "money": 0.2258,
+   "won": 0.2581,
+   "days": 39.0,
+   "middle": 346.0
+  },
+  "other / something else": {
+   "n": 1526.0,
+   "money": 0.0013,
+   "won": 0.0052,
+   "days": 11.5,
+   "middle": 7048.475
+  },
+  "pet / denied": {
+   "n": 35.0,
+   "money": 0.2,
+   "won": 0.3143,
+   "days": 39.0,
+   "middle": 732.7
+  },
+  "pet / price or bill": {
+   "n": 31.0,
+   "money": 0.0323,
+   "won": 0.129,
+   "days": 41.0,
+   "middle": 415.2
+  },
+  "renters / denied": {
+   "n": 27.0,
+   "money": 0.037,
+   "won": 0.037,
+   "days": 30.0,
+   "middle": 1691.85
+  },
+  "travel / denied": {
+   "n": 130.0,
+   "money": 0.1,
+   "won": 0.1615,
+   "days": 35.5,
+   "middle": 1966.36
+  },
+  "travel / late": {
+   "n": 61.0,
+   "money": 0.2459,
+   "won": 0.541,
+   "days": 34.0,
+   "middle": 4951.35
+  },
+  "travel / paid too little": {
+   "n": 34.0,
+   "money": 0.3529,
+   "won": 0.4706,
+   "days": 47.5,
+   "middle": 1092.18
+  }
+ },
+ "kinds": {
+  "business": [
+   635,
+   0.115,
+   0.1575,
+   28.0,
+   3745.31
+  ],
+  "car": [
+   4289,
+   0.1478,
+   0.2108,
+   29.0,
+   1436.1799999999998
+  ],
+  "dental": [
+   251,
+   0.3586,
+   0.4502,
+   32.0,
+   393.76
+  ],
+  "disability and long-term care": [
+   496,
+   0.2077,
+   0.2722,
+   31.5,
+   6156.0
+  ],
+  "health": [
+   2358,
+   0.2163,
+   0.3766,
+   28.0,
+   1075.06
+  ],
+  "home": [
+   2206,
+   0.1183,
+   0.1646,
+   29.0,
+   7288.21
+  ],
+  "life and annuity": [
+   834,
+   0.0132,
+   0.2962,
+   28.0,
+   10136.12
+  ],
+  "other": [
+   1837,
+   0.0261,
+   0.0425,
+   14.0,
+   2356.865
+  ],
+  "pet": [
+   89,
+   0.1461,
+   0.2697,
+   39.0,
+   539.55
+  ],
+  "renters": [
+   76,
+   0.1053,
+   0.1711,
+   31.0,
+   1472.645
+  ],
+  "travel": [
+   226,
+   0.1814,
+   0.3142,
+   36.0,
+   2003.37
+  ]
+ },
+ "same insurer, late and denied": {
+  "car": [
+   0.2419,
+   0.0948,
+   659
+  ],
+  "home": [
+   0.2404,
+   0.0713,
+   372
+  ]
+ },
+ "late minus denied, range": {
+  "car": [
+   0.113,
+   0.178
+  ],
+  "home": [
+   0.12,
+   0.205
+  ]
+ },
+ "reason against kind": [
+  0.0688,
+  0.0529,
+  0.0836
+ ],
+ "insurer added": [
+  0.0036,
+  -0.0034,
+  0.011
+ ],
+ "stated and seen": [
+  [
+   0.0046,
+   0.0099
+  ],
+  [
+   0.058,
+   0.0546
+  ],
+  [
+   0.1103,
+   0.1033
+  ],
+  [
+   0.1767,
+   0.1569
+  ],
+  [
+   0.3154,
+   0.279
+  ]
+ ],
+ "claims": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true,
+  "9": true,
+  "10": true
+ }
+}

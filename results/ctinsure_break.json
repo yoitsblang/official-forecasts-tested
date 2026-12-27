@@ -1,0 +1,265 @@
+{
+ "by half year, car": {
+  "2022-1": [
+   0.267,
+   172,
+   0.137,
+   117
+  ],
+  "2022-2": [
+   0.253,
+   186,
+   0.092,
+   109
+  ],
+  "2023-1": [
+   0.206,
+   170,
+   0.105,
+   133
+  ],
+  "2023-2": [
+   0.212,
+   231,
+   0.059,
+   135
+  ],
+  "2024-1": [
+   0.291,
+   189,
+   0.083,
+   133
+  ],
+  "2024-2": [
+   0.223,
+   193,
+   0.097,
+   134
+  ],
+  "2025-1": [
+   0.245,
+   192,
+   0.079,
+   114
+  ],
+  "2025-2": [
+   0.178,
+   214,
+   0.068,
+   147
+  ],
+  "2026-1": [
+   0.133,
+   210,
+   0.067,
+   134
+  ]
+ },
+ "by half year, home": {
+  "2022-1": [
+   0.255,
+   51,
+   0.107,
+   75
+  ],
+  "2022-2": [
+   0.212,
+   66,
+   0.154,
+   65
+  ],
+  "2023-1": [
+   0.373,
+   75,
+   0.071,
+   70
+  ],
+  "2023-2": [
+   0.277,
+   83,
+   0.038,
+   106
+  ],
+  "2024-1": [
+   0.186,
+   118,
+   0.042,
+   119
+  ],
+  "2024-2": [
+   0.159,
+   113,
+   0.054,
+   111
+  ],
+  "2025-1": [
+   0.366,
+   93,
+   0.05,
+   139
+  ],
+  "2025-2": [
+   0.272,
+   103,
+   0.047,
+   149
+  ],
+  "2026-1": [
+   0.157,
+   134,
+   0.015,
+   132
+  ]
+ },
+ "by half year, health": {
+  "2022-1": [
+   0.429,
+   49,
+   0.375,
+   48
+  ],
+  "2022-2": [
+   0.485,
+   33,
+   0.476,
+   42
+  ],
+  "2023-1": [
+   0.548,
+   31,
+   0.433,
+   60
+  ],
+  "2023-2": [
+   0.472,
+   36,
+   0.583,
+   48
+  ],
+  "2024-1": [
+   0.345,
+   55,
+   0.415,
+   53
+  ],
+  "2024-2": [
+   0.586,
+   29,
+   0.404,
+   52
+  ],
+  "2025-1": [
+   0.462,
+   26,
+   0.345,
+   58
+  ],
+  "2025-2": [
+   0.29,
+   31,
+   0.553,
+   47
+  ],
+  "2026-1": [
+   0.085,
+   189,
+   0.326,
+   92
+  ]
+ },
+ "health late, biggest companies, before and after": {
+  "ConnectiCare Benefits, Inc.": [
+   0.426,
+   0.086,
+   54,
+   93
+  ],
+  "Anthem Health Plans, Inc": [
+   0.412,
+   0.227,
+   68,
+   44
+  ],
+  "ConnectiCare Insurance Company, Inc": [
+   0.444,
+   0.222,
+   18,
+   18
+  ],
+  "Health Care Service Corporation, A Mutual Legal Reserve Company": [
+   0.0,
+   0.0,
+   0,
+   17
+  ],
+  "UnitedHealthcare Insurance Company": [
+   0.414,
+   0.357,
+   29,
+   14
+  ],
+  "HealthSpring National Health Insurance Company": [
+   1.0,
+   0.0,
+   1,
+   10
+  ]
+ },
+ "2025-26 without the ten biggest insurers": {
+  "('car', 'denied')": {
+   "mean": 0.089,
+   "size": 190
+  },
+  "('car', 'late')": {
+   "mean": 0.211,
+   "size": 346
+  },
+  "('home', 'denied')": {
+   "mean": 0.044,
+   "size": 272
+  },
+  "('home', 'late')": {
+   "mean": 0.255,
+   "size": 212
+  }
+ },
+ "2025-26, at least 500 dollars": {
+  "('car', 'denied')": 0.063,
+  "('car', 'late')": 0.167,
+  "('home', 'denied')": 0.038,
+  "('home', 'late')": 0.233
+ },
+ "2025-26 car, liability part or own cover": {
+  "(False, 'denied')": {
+   "mean": 0.072,
+   "size": 166
+  },
+  "(False, 'late')": {
+   "mean": 0.178,
+   "size": 269
+  },
+  "(True, 'denied')": {
+   "mean": 0.07,
+   "size": 229
+  },
+  "(True, 'late')": {
+   "mean": 0.187,
+   "size": 347
+  }
+ },
+ "2025-26, how it ended, late": {
+  "Company Position Substantiated": 0.437,
+  "none written": 0.252,
+  "Question of Fact/Contract/Provision/Legal Issue": 0.125,
+  "Claim Settled": 0.108,
+  "Complaint Withdrawn": 0.017
+ },
+ "2025-26, how it ended, denied": {
+  "Company Position Substantiated": 0.556,
+  "Question of Fact/Contract/Provision/Legal Issue": 0.207,
+  "none written": 0.172,
+  "Claim Settled": 0.029,
+  "Complaint Withdrawn": 0.006
+ },
+ "still open or closed later": 0.0192
+}
