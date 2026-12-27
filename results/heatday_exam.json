@@ -1,0 +1,684 @@
+{
+ "part": "exam",
+ "n": 255740,
+ "visits": {
+  "heat day": 47231,
+  "heat night": 2522,
+  "water day": 10438
+ },
+ "NO HEAT by day": {
+  "[-20, 25)": {
+   "n": 4479,
+   "violation": 0.419,
+   "not_required": 0.0
+  },
+  "[25, 30)": {
+   "n": 3707,
+   "violation": 0.395,
+   "not_required": 0.001
+  },
+  "[30, 35)": {
+   "n": 7136,
+   "violation": 0.357,
+   "not_required": 0.001
+  },
+  "[35, 40)": {
+   "n": 7247,
+   "violation": 0.337,
+   "not_required": 0.003
+  },
+  "[40, 45)": {
+   "n": 6643,
+   "violation": 0.309,
+   "not_required": 0.011
+  },
+  "[45, 48)": {
+   "n": 3392,
+   "violation": 0.288,
+   "not_required": 0.024
+  },
+  "[48, 50)": {
+   "n": 2402,
+   "violation": 0.275,
+   "not_required": 0.065
+  },
+  "[50, 51)": {
+   "n": 1102,
+   "violation": 0.242,
+   "not_required": 0.139
+  },
+  "[51, 52)": {
+   "n": 898,
+   "violation": 0.264,
+   "not_required": 0.183
+  },
+  "[52, 53)": {
+   "n": 829,
+   "violation": 0.229,
+   "not_required": 0.259
+  },
+  "[53, 54)": {
+   "n": 896,
+   "violation": 0.203,
+   "not_required": 0.348
+  },
+  "[54, 55)": {
+   "n": 870,
+   "violation": 0.22,
+   "not_required": 0.461
+  },
+  "[55, 56)": {
+   "n": 913,
+   "violation": 0.187,
+   "not_required": 0.545
+  },
+  "[56, 57)": {
+   "n": 1040,
+   "violation": 0.191,
+   "not_required": 0.581
+  },
+  "[57, 58)": {
+   "n": 945,
+   "violation": 0.207,
+   "not_required": 0.612
+  },
+  "[58, 60)": {
+   "n": 1147,
+   "violation": 0.167,
+   "not_required": 0.692
+  },
+  "[60, 62)": {
+   "n": 924,
+   "violation": 0.171,
+   "not_required": 0.72
+  },
+  "[62, 65)": {
+   "n": 885,
+   "violation": 0.172,
+   "not_required": 0.725
+  },
+  "[65, 70)": {
+   "n": 908,
+   "violation": 0.187,
+   "not_required": 0.722
+  },
+  "[70, 100)": {
+   "n": 868,
+   "violation": 0.162,
+   "not_required": 0.793
+  }
+ },
+ "NO HEAT at night": {
+  "[-20, 25)": {
+   "n": 380,
+   "violation": 0.434,
+   "not_required": 0.0
+  },
+  "[25, 30)": {
+   "n": 357,
+   "violation": 0.392,
+   "not_required": 0.003
+  },
+  "[30, 35)": {
+   "n": 269,
+   "violation": 0.364,
+   "not_required": 0.0
+  },
+  "[35, 40)": {
+   "n": 427,
+   "violation": 0.344,
+   "not_required": 0.0
+  },
+  "[40, 45)": {
+   "n": 325,
+   "violation": 0.323,
+   "not_required": 0.043
+  },
+  "[45, 48)": {
+   "n": 159,
+   "violation": 0.302,
+   "not_required": 0.107
+  },
+  "[48, 50)": {
+   "n": 108,
+   "violation": 0.296,
+   "not_required": 0.222
+  },
+  "[50, 51)": {
+   "n": 88,
+   "violation": 0.295,
+   "not_required": 0.511
+  },
+  "[51, 52)": {
+   "n": 51,
+   "violation": 0.333,
+   "not_required": 0.392
+  },
+  "[52, 53)": {
+   "n": 32,
+   "violation": 0.281,
+   "not_required": 0.469
+  },
+  "[53, 54)": {
+   "n": 55,
+   "violation": 0.273,
+   "not_required": 0.436
+  },
+  "[54, 55)": {
+   "n": 91,
+   "violation": 0.165,
+   "not_required": 0.637
+  },
+  "[55, 56)": {
+   "n": 33,
+   "violation": 0.182,
+   "not_required": 0.727
+  },
+  "[56, 57)": {
+   "n": 18,
+   "violation": 0.222,
+   "not_required": 0.778
+  },
+  "[57, 58)": {
+   "n": 21,
+   "violation": 0.333,
+   "not_required": 0.619
+  },
+  "[58, 60)": {
+   "n": 25,
+   "violation": 0.28,
+   "not_required": 0.56
+  },
+  "[60, 62)": {
+   "n": 26,
+   "violation": 0.231,
+   "not_required": 0.692
+  },
+  "[62, 65)": {
+   "n": 24,
+   "violation": 0.208,
+   "not_required": 0.708
+  },
+  "[65, 70)": {
+   "n": 14,
+   "violation": 0.286,
+   "not_required": 0.714
+  },
+  "[70, 100)": {
+   "n": 19,
+   "violation": 0.263,
+   "not_required": 0.737
+  }
+ },
+ "NO HOT WATER by day": {
+  "[-20, 25)": {
+   "n": 452,
+   "violation": 0.46,
+   "not_required": 0.002
+  },
+  "[25, 30)": {
+   "n": 404,
+   "violation": 0.495,
+   "not_required": 0.0
+  },
+  "[30, 35)": {
+   "n": 871,
+   "violation": 0.504,
+   "not_required": 0.003
+  },
+  "[35, 40)": {
+   "n": 1067,
+   "violation": 0.493,
+   "not_required": 0.004
+  },
+  "[40, 45)": {
+   "n": 1099,
+   "violation": 0.46,
+   "not_required": 0.022
+  },
+  "[45, 48)": {
+   "n": 652,
+   "violation": 0.474,
+   "not_required": 0.046
+  },
+  "[48, 50)": {
+   "n": 426,
+   "violation": 0.54,
+   "not_required": 0.075
+  },
+  "[50, 51)": {
+   "n": 222,
+   "violation": 0.5,
+   "not_required": 0.122
+  },
+  "[51, 52)": {
+   "n": 212,
+   "violation": 0.538,
+   "not_required": 0.17
+  },
+  "[52, 53)": {
+   "n": 181,
+   "violation": 0.508,
+   "not_required": 0.193
+  },
+  "[53, 54)": {
+   "n": 201,
+   "violation": 0.542,
+   "not_required": 0.254
+  },
+  "[54, 55)": {
+   "n": 236,
+   "violation": 0.534,
+   "not_required": 0.322
+  },
+  "[55, 56)": {
+   "n": 242,
+   "violation": 0.55,
+   "not_required": 0.343
+  },
+  "[56, 57)": {
+   "n": 320,
+   "violation": 0.538,
+   "not_required": 0.347
+  },
+  "[57, 58)": {
+   "n": 316,
+   "violation": 0.554,
+   "not_required": 0.332
+  },
+  "[58, 60)": {
+   "n": 433,
+   "violation": 0.573,
+   "not_required": 0.351
+  },
+  "[60, 62)": {
+   "n": 505,
+   "violation": 0.588,
+   "not_required": 0.36
+  },
+  "[62, 65)": {
+   "n": 592,
+   "violation": 0.578,
+   "not_required": 0.382
+  },
+  "[65, 70)": {
+   "n": 821,
+   "violation": 0.559,
+   "not_required": 0.404
+  },
+  "[70, 100)": {
+   "n": 1186,
+   "violation": 0.553,
+   "not_required": 0.406
+  }
+ },
+ "jump heat viol": [
+  -0.0126,
+  -0.0508,
+  0.0264
+ ],
+ "jump heat notreq": [
+  0.179,
+  0.074,
+  0.2816
+ ],
+ "jump water viol": [
+  0.0032,
+  -0.054,
+  0.0601
+ ],
+ "jump water notreq": [
+  0.0188,
+  -0.0422,
+  0.0804
+ ],
+ "ahead": {
+  "[-20, 25)": {
+   "heat not required": 0.0,
+   "no access": 0.253,
+   "no violation": 0.154,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.485,
+   "violation": 0.107,
+   "violation before": 0.0,
+   "n": 20666
+  },
+  "[25, 30)": {
+   "heat not required": 0.0,
+   "no access": 0.277,
+   "no violation": 0.15,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.477,
+   "violation": 0.095,
+   "violation before": 0.001,
+   "n": 21608
+  },
+  "[30, 35)": {
+   "heat not required": 0.001,
+   "no access": 0.296,
+   "no violation": 0.151,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.47,
+   "violation": 0.082,
+   "violation before": 0.0,
+   "n": 35553
+  },
+  "[35, 40)": {
+   "heat not required": 0.002,
+   "no access": 0.289,
+   "no violation": 0.159,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.47,
+   "violation": 0.079,
+   "violation before": 0.0,
+   "n": 34291
+  },
+  "[40, 45)": {
+   "heat not required": 0.008,
+   "no access": 0.284,
+   "no violation": 0.165,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.468,
+   "violation": 0.073,
+   "violation before": 0.0,
+   "n": 22110
+  },
+  "[45, 50)": {
+   "heat not required": 0.024,
+   "no access": 0.284,
+   "no violation": 0.152,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.473,
+   "violation": 0.066,
+   "violation before": 0.0,
+   "n": 24908
+  },
+  "[50, 55)": {
+   "heat not required": 0.089,
+   "no access": 0.278,
+   "no violation": 0.076,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.513,
+   "violation": 0.043,
+   "violation before": 0.0,
+   "n": 20832
+  },
+  "[55, 60)": {
+   "heat not required": 0.13,
+   "no access": 0.259,
+   "no violation": 0.042,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.528,
+   "violation": 0.041,
+   "violation before": 0.0,
+   "n": 20448
+  },
+  "[60, 65)": {
+   "heat not required": 0.117,
+   "no access": 0.308,
+   "no violation": 0.021,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.523,
+   "violation": 0.031,
+   "violation before": 0.0,
+   "n": 7592
+  },
+  "[65, 100)": {
+   "heat not required": 0.125,
+   "no access": 0.332,
+   "no violation": 0.013,
+   "open": 0.0,
+   "other": 0.0,
+   "said fixed": 0.499,
+   "violation": 0.03,
+   "violation before": 0.001,
+   "n": 6252
+  }
+ },
+ "warm ahead, same complaint temperature and month": [
+  -0.0182,
+  -0.0235,
+  -0.0107
+ ],
+ "warm ahead, same building and season": -0.0192,
+ "forecast": {
+  "under 35": {
+   "n": 78361,
+   "violation": 0.092,
+   "fixed": 0.4748,
+   "noaccess": 0.2809,
+   "not_required": 0.0004
+  },
+  "35-44": {
+   "n": 59666,
+   "violation": 0.0764,
+   "fixed": 0.471,
+   "noaccess": 0.2852,
+   "not_required": 0.0051
+  },
+  "45-54": {
+   "n": 46370,
+   "violation": 0.0538,
+   "fixed": 0.4943,
+   "noaccess": 0.2789,
+   "not_required": 0.0644
+  },
+  "55-64": {
+   "n": 24459,
+   "violation": 0.0375,
+   "fixed": 0.5341,
+   "noaccess": 0.2714,
+   "not_required": 0.1245
+  },
+  "65 up": {
+   "n": 5403,
+   "violation": 0.0296,
+   "fixed": 0.4733,
+   "noaccess": 0.3511,
+   "not_required": 0.1344
+  }
+ },
+ "forecast by now": {
+  "share": {
+   "under 35": {
+    "under 35": 0.0918,
+    "35-44": 0.0715,
+    "45-54": 0.0576,
+    "55-64": 0.0139,
+    "65 up": NaN
+   },
+   "35-44": {
+    "under 35": 0.0939,
+    "35-44": 0.0829,
+    "45-54": 0.0605,
+    "55-64": 0.037,
+    "65 up": 0.0588
+   },
+   "45-54": {
+    "under 35": 0.0849,
+    "35-44": 0.0768,
+    "45-54": 0.0497,
+    "55-64": 0.0382,
+    "65 up": 0.0298
+   },
+   "55-64": {
+    "under 35": 0.0952,
+    "35-44": 0.0759,
+    "45-54": 0.0487,
+    "55-64": 0.035,
+    "65 up": 0.0278
+   },
+   "65 up": {
+    "under 35": NaN,
+    "35-44": 0.0609,
+    "45-54": 0.063,
+    "55-64": 0.0472,
+    "65 up": 0.0343
+   }
+  },
+  "n": {
+   "under 35": {
+    "under 35": 58510.0,
+    "35-44": 28262.0,
+    "45-54": 3351.0,
+    "55-64": 72.0,
+    "65 up": NaN
+   },
+   "35-44": {
+    "under 35": 17002.0,
+    "35-44": 20751.0,
+    "45-54": 15219.0,
+    "55-64": 4005.0,
+    "65 up": 17.0
+   },
+   "45-54": {
+    "under 35": 2555.0,
+    "35-44": 9023.0,
+    "45-54": 20568.0,
+    "55-64": 13059.0,
+    "65 up": 2380.0
+   },
+   "55-64": {
+    "under 35": 294.0,
+    "35-44": 1515.0,
+    "45-54": 6772.0,
+    "55-64": 6306.0,
+    "65 up": 2306.0
+   },
+   "65 up": {
+    "under 35": NaN,
+    "35-44": 115.0,
+    "45-54": 460.0,
+    "55-64": 1017.0,
+    "65 up": 700.0
+   }
+  }
+ },
+ "cold forecast over warm forecast": [
+  2.364,
+  2.1208,
+  2.6048
+ ],
+ "warm forecast, same complaint temperature and month": [
+  -0.0171,
+  -0.0215,
+  -0.0096
+ ],
+ "seasons": {
+  "2024": [
+   0.0817,
+   0.0349
+  ],
+  "2025": [
+   0.0882,
+   0.0371
+  ]
+ },
+ "boroughs": {
+  "BRONX": [
+   0.0826,
+   0.0322,
+   68459
+  ],
+  "BROOKLYN": [
+   0.0964,
+   0.0465,
+   62883
+  ],
+  "MANHATTAN": [
+   0.0779,
+   0.0347,
+   47394
+  ],
+  "QUEENS": [
+   0.0746,
+   0.0241,
+   32906
+  ],
+  "STATEN ISLAND": [
+   0.1512,
+   0.0476,
+   2617
+  ]
+ },
+ "water, cold and warm forecast": [
+  0.1201,
+  0.1658,
+  41258
+ ],
+ "filed again after 'not required'": {
+  "cold": [
+   0.1252,
+   1078
+  ],
+  "warm": [
+   0.0341,
+   1380
+  ]
+ },
+ "claims": {
+  "1": [
+   true,
+   [
+    2.364,
+    2.1208,
+    2.6048
+   ]
+  ],
+  "2": [
+   true,
+   [
+    -0.0171,
+    -0.0215,
+    -0.0096
+   ]
+  ],
+  "3": [
+   true,
+   2.2405405405405405
+  ],
+  "4": [
+   true,
+   0.7243667068757539
+  ],
+  "5": [
+   true,
+   [
+    0.003765575790770916,
+    0.7086489342962833
+   ]
+  ],
+  "6": [
+   true,
+   [
+    2.0011607839454495,
+    0.8542460048370152
+   ]
+  ],
+  "7": [
+   true,
+   4
+  ],
+  "8": [
+   true,
+   3.671554252199414
+  ],
+  "9": [
+   true,
+   [
+    0.179,
+    0.074,
+    0.2816
+   ]
+  ]
+ }
+}
