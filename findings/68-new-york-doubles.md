@@ -37,7 +37,7 @@ Two more things turned up:
 ## What this does not show
 
 - **No sign of fraud.** These look like uploads done twice. We don't know that any state report used the doubled numbers.
-- Some copies differ a little. In five other quarters of the fraud file every district is there twice with partly different numbers, which looks like a correction added without taking the old rows out. In the youth file for 2016, the counts for Black and white youth are swapped between the two copies.
+- Some copies differ a little. In six other quarters of the fraud file every district is there twice with different numbers, which looks like a correction added without taking the old rows out. A sum over the file counts both. In the youth file for 2016, the counts for Black and white youth are swapped between the two copies.
 - Turnstile counters are running totals. Riders worked out from the difference between two readings are not doubled, but counts and averages of rows are.
 - We looked only for repeats and gaps. A number can be wrong in other ways.
 
