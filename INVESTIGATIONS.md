@@ -1,10 +1,12 @@
 # Investigations: what we checked in public records
 
-Started December 27, 2026, with Stamford and Connecticut.
+Started December 27, 2026, with Connecticut.
 
 Every check is listed, also the ones that turned up nothing. "Mismatch" means two public records do not agree, or a file is wrong. It never means fraud.
 
 ## December 27, 2026
+
+Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team, the two railroad errors to the MTA's. Answers will be added here.
 
 | Checked | Result |
 |---|---|
