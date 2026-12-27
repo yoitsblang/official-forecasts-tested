@@ -21,6 +21,6 @@
 
 **Rules.** Virginia: [five days, five more with identification](https://law.lis.virginia.gov/vacode/title3.2/chapter65/section3.2-6546/). Dallas: [city page](https://dallascityhall.com/departments/dallas-animal-services/Pages/pet-laws.aspx). Your shelter's number may be different, and may have changed.
 
-Data: open shelter records of Dallas, Austin, Long Beach, San Jose, Louisville, Norfolk, Montgomery County (MD) and Sonoma County. Code: `code/lostdog.py`, `code/lostdog_break.py`. Plan: `plans/lost-dogs.md`.
+Data: open shelter records of Dallas, Austin, Long Beach, San Jose, Louisville, Norfolk, Montgomery County (MD) and Sonoma County. Code: `code/augur/lostdog.py`, `code/augur/lostdog_break.py`. Plan: `plans/lost-dogs.md`.
 
-**Second count.** Somebody else counted the same question again from the raw files, with their own plan and program and without seeing our numbers. The jump came on the same day in all eight places. The shares agree within about a point, except in San Jose, where their count first included puppies listed apart (4 points or more higher; the same once these were left out), and in Austin, where theirs ran three weeks longer (2 to 10 points lower).
+**Second count.** A different AI system (Gemini) counted the same question again from the raw files, with its own plan and program and without seeing our numbers. The jump came on the same day in all eight places. The shares agree within about a point, except in San Jose, where its count first included puppies listed apart (4 points or more higher; the same once these were left out), and in Austin, where its count ran three weeks longer (2 to 10 points lower).
