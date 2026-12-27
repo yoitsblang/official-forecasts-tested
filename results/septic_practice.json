@@ -1,0 +1,87 @@
+{
+ "inspections": 11647,
+ "with three years after": 11647,
+ "overall": {
+  "Unsatisfactory": 0.5542,
+  "Satisfactory": 0.2994,
+  "Concerns": 0.1368,
+  "Action Not Achieved": 0.0096
+ },
+ "overall unsatisfactory": [
+  0.5542,
+  0.5425,
+  0.565
+ ],
+ "drain field unsatisfactory": [
+  0.2504,
+  0.2407,
+  0.2594
+ ],
+ "by age of the permit: n, field bad, overall unsatisfactory": {
+  "(0.0, 10.0]": [
+   1633,
+   0.0808,
+   0.2866
+  ],
+  "(10.0, 20.0]": [
+   3802,
+   0.1163,
+   0.4437
+  ],
+  "(20.0, 30.0]": [
+   1703,
+   0.2308,
+   0.6019
+  ],
+  "(30.0, 60.0]": [
+   77,
+   0.2597,
+   0.6753
+  ],
+  "none on record": [
+   4431,
+   0.4351,
+   0.7271
+  ]
+ },
+ "replaced from day 90 to 3 years": {
+  "Concerns": [
+   1573,
+   0.0318,
+   0.0234,
+   0.0402
+  ],
+  "Satisfactory": [
+   3467,
+   0.0107,
+   0.0077,
+   0.0141
+  ]
+ },
+ "bad field: replaced within 3 years": [
+  2916,
+  0.511,
+  0.4902,
+  0.5304
+ ],
+ "of these within 180 days": 0.8094,
+ "bad field: no permit of any kind within 3 years": [
+  0.3495,
+  0.3323,
+  0.3675
+ ],
+ "January-April minus July-November: field": [
+  0.0387,
+  0.0094,
+  0.0637
+ ],
+ "same: tank": [
+  0.0006,
+  -0.0213,
+  0.0215
+ ],
+ "bad field, not replaced, inspected again: field not unsatisfactory": [
+  89,
+  0.652
+ ]
+}

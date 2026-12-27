@@ -1,0 +1,499 @@
+{
+ "part": "exam",
+ "tests": 1077290,
+ "first": 1000889,
+ "known": 920371,
+ "away": 39475,
+ "away_pct": 4.29,
+ "arrive100": 8.15,
+ "away_within100": 79.11,
+ "curve": {
+  "0-10": [
+   15971,
+   81.97
+  ],
+  "11-25": [
+   17649,
+   48.2
+  ],
+  "26-50": [
+   18561,
+   29.98
+  ],
+  "51-100": [
+   22812,
+   17.84
+  ],
+  "101-150": [
+   15536,
+   10.76
+  ],
+  "151-200": [
+   12343,
+   7.37
+  ],
+  "201-300": [
+   18738,
+   5.4
+  ],
+  "301-500": [
+   28168,
+   3.37
+  ],
+  "501-1000": [
+   49614,
+   2.02
+  ],
+  "1001-5000": [
+   205568,
+   0.8
+  ],
+  "5001-99999": [
+   515411,
+   0.2
+  ]
+ },
+ "m80": 62.3,
+ "m90": 132.9,
+ "m95": 270.1,
+ "makes": {
+  "LEXUS": {
+   "n": 588,
+   "pct": 2.55,
+   "m90": 32.8
+  },
+  "TOYOTA": {
+   "n": 3488,
+   "pct": 3.12,
+   "m90": 30.1
+  },
+  "LINCOLN": {
+   "n": 262,
+   "pct": 6.87,
+   "m90": 62.9
+  },
+  "MAZDA": {
+   "n": 858,
+   "pct": 6.88,
+   "m90": 57.8
+  },
+  "INFINITI": {
+   "n": 437,
+   "pct": 8.01,
+   "m90": 92.6
+  },
+  "SUBARU": {
+   "n": 1182,
+   "pct": 8.97,
+   "m90": 76.9
+  },
+  "VOLVO": {
+   "n": 320,
+   "pct": 10.0,
+   "m90": 100.3
+  },
+  "RAM": {
+   "n": 722,
+   "pct": 10.94,
+   "m90": 85.8
+  },
+  "NISSAN": {
+   "n": 2771,
+   "pct": 11.4,
+   "m90": 99.3
+  },
+  "MERCEDES-BENZ": {
+   "n": 683,
+   "pct": 12.59,
+   "m90": 111.2
+  },
+  "FORD": {
+   "n": 5001,
+   "pct": 12.84,
+   "m90": 108.2
+  },
+  "JEEP": {
+   "n": 2345,
+   "pct": 13.26,
+   "m90": 112.2
+  },
+  "CHRYSLER": {
+   "n": 589,
+   "pct": 14.6,
+   "m90": 126.9
+  },
+  "DODGE": {
+   "n": 1407,
+   "pct": 14.71,
+   "m90": 117.0
+  },
+  "HONDA": {
+   "n": 5638,
+   "pct": 15.4,
+   "m90": 137.6
+  },
+  "LAND ROVER": {
+   "n": 230,
+   "pct": 15.65,
+   "m90": 142.8
+  },
+  "ACURA": {
+   "n": 911,
+   "pct": 16.36,
+   "m90": 149.4
+  },
+  "VOLKSWAGEN": {
+   "n": 800,
+   "pct": 19.5,
+   "m90": 232.5
+  },
+  "KIA": {
+   "n": 866,
+   "pct": 19.75,
+   "m90": 216.5
+  },
+  "BMW": {
+   "n": 1000,
+   "pct": 20.9,
+   "m90": 222.1
+  },
+  "HYUNDAI": {
+   "n": 1819,
+   "pct": 21.44,
+   "m90": 264.8
+  },
+  "AUDI": {
+   "n": 580,
+   "pct": 22.76,
+   "m90": 299.4
+  },
+  "CADILLAC": {
+   "n": 451,
+   "pct": 26.83,
+   "m90": 209.5
+  },
+  "GMC": {
+   "n": 848,
+   "pct": 27.12,
+   "m90": 222.9
+  },
+  "BUICK": {
+   "n": 416,
+   "pct": 28.12,
+   "m90": 188.3
+  },
+  "CHEVROLET": {
+   "n": 3662,
+   "pct": 29.33,
+   "m90": 228.4
+  }
+ },
+ "gm": {
+  "n": 5377,
+  "pct": 28.68,
+  "m90": 220.6,
+  "evap_open": 96.45,
+  "cat_open": 5.73,
+  "o2_open": 23.45,
+  "far": 0.97
+ },
+ "toyota": {
+  "n": 4076,
+  "pct": 3.04,
+  "m90": 30.7,
+  "evap_open": 17.32,
+  "cat_open": 3.36,
+  "o2_open": 5.03,
+  "far": 0.13
+ },
+ "hyundai_kia": {
+  "n": 2685,
+  "pct": 20.89,
+  "m90": 233.5,
+  "evap_open": 34.97,
+  "cat_open": 10.58,
+  "o2_open": 7.34,
+  "far": 1.1
+ },
+ "others": {
+  "n": 29676,
+  "pct": 14.35,
+  "m90": 128.4,
+  "evap_open": 39.33,
+  "cat_open": 9.99,
+  "o2_open": 11.39,
+  "far": 0.58
+ },
+ "models": {
+  "ACURA MDX": [
+   275,
+   21.45
+  ],
+  "BMW 3 SERIES": [
+   283,
+   16.25
+  ],
+  "CHEVROLET CRUZE": [
+   253,
+   27.27
+  ],
+  "CHEVROLET EQUINOX": [
+   401,
+   32.42
+  ],
+  "CHEVROLET EXPRESS": [
+   508,
+   26.38
+  ],
+  "CHEVROLET MALIBU": [
+   296,
+   28.38
+  ],
+  "CHEVROLET SILVERADO": [
+   595,
+   26.39
+  ],
+  "CHRYSLER TOWN & COUNTRY": [
+   259,
+   12.74
+  ],
+  "DODGE GRAND CARAVAN": [
+   465,
+   12.47
+  ],
+  "FORD ECONOLINE": [
+   372,
+   14.52
+  ],
+  "FORD ESCAPE": [
+   588,
+   14.29
+  ],
+  "FORD EXPLORER": [
+   660,
+   16.97
+  ],
+  "FORD F-150": [
+   824,
+   13.47
+  ],
+  "FORD FOCUS": [
+   287,
+   14.29
+  ],
+  "FORD FUSION": [
+   296,
+   12.16
+  ],
+  "FORD TRANSIT VAN": [
+   324,
+   11.11
+  ],
+  "HONDA ACCORD": [
+   1484,
+   16.11
+  ],
+  "HONDA CIVIC": [
+   1302,
+   19.35
+  ],
+  "HONDA CR-V": [
+   1342,
+   9.69
+  ],
+  "HONDA ODYSSEY": [
+   621,
+   16.1
+  ],
+  "HONDA PILOT": [
+   513,
+   14.62
+  ],
+  "HYUNDAI ELANTRA": [
+   476,
+   30.88
+  ],
+  "HYUNDAI SONATA": [
+   542,
+   25.28
+  ],
+  "JEEP GRAND CHEROKEE": [
+   768,
+   13.93
+  ],
+  "JEEP WRANGLER": [
+   530,
+   14.15
+  ],
+  "MAZDA MAZDA3": [
+   268,
+   6.34
+  ],
+  "NISSAN ALTIMA": [
+   569,
+   11.25
+  ],
+  "NISSAN ROGUE": [
+   538,
+   10.78
+  ],
+  "NISSAN SENTRA": [
+   427,
+   16.39
+  ],
+  "RAM 1500": [
+   384,
+   12.76
+  ],
+  "SUBARU FORESTER": [
+   369,
+   9.49
+  ],
+  "SUBARU OUTBACK": [
+   280,
+   8.93
+  ],
+  "TOYOTA CAMRY": [
+   773,
+   3.23
+  ],
+  "TOYOTA COROLLA": [
+   531,
+   3.01
+  ],
+  "TOYOTA RAV4": [
+   648,
+   2.31
+  ],
+  "TOYOTA SIENNA": [
+   336,
+   3.57
+  ],
+  "TOYOTA TACOMA": [
+   261,
+   4.6
+  ],
+  "VOLKSWAGEN JETTA": [
+   311,
+   17.04
+  ]
+ },
+ "starts_100_200": {
+  "0-2": [
+   806,
+   22.7
+  ],
+  "3-4": [
+   1984,
+   13.36
+  ],
+  "5-6": [
+   2820,
+   9.4
+  ],
+  "7-14": [
+   11337,
+   8.12
+  ],
+  "15-30": [
+   8320,
+   7.67
+  ],
+  "31+": [
+   2612,
+   11.83
+  ]
+ },
+ "starts_200_400": {
+  "0-4": [
+   572,
+   16.78
+  ],
+  "7-20": [
+   13182,
+   4.11
+  ]
+ },
+ "computer_fail": {
+  "n": 66718,
+  "not_ready": 72.63,
+  "light_off": 89.28,
+  "no_code": 89.3
+ },
+ "rule_300_10": 2.4,
+ "rule_100": 9.26,
+ "claims": {
+  "1 after 51-100 miles at least 15% are still turned away": [
+   17.84,
+   true
+  ],
+  "2 nine of ten ready at 110-165 miles, all cars": [
+   132.9,
+   true
+  ],
+  "3 Toyota and Lexus: nine of ten ready within 60 miles": [
+   30.7,
+   true
+  ],
+  "4 General Motors: nine of ten ready only at 170-290 miles": [
+   220.6,
+   true
+  ],
+  "5 at 50-150 miles GM is turned away at least 6 times as often as Toyota and Lexus": [
+   9.43,
+   true
+  ],
+  "6 the four GM makes are the four worst": [
+   [
+    "CADILLAC",
+    "GMC",
+    "BUICK",
+    "CHEVROLET"
+   ],
+   true
+  ],
+  "7 order of makes stays (rank correlation 0.88 or more)": [
+   0.964,
+   true
+  ],
+  "8 miles needed per make within a factor 1.35 for at least 75% of makes": [
+   0.923,
+   true
+  ],
+  "9 Hyundai Sonata and Elantra both 22% or more at 50-150 miles": [
+   [
+    [
+     542,
+     25.28
+    ],
+    [
+     476,
+     30.88
+    ]
+   ],
+   true
+  ],
+  "10 at 101-200 miles, 0-2 starts are turned away at least twice as often as 7-14 starts": [
+   2.8,
+   true
+  ],
+  "11 at 201-400 miles, 0-4 starts at least twice as often as 7-20 starts": [
+   4.08,
+   true
+  ],
+  "12 fuel-vapor test open at 50-150 miles: GM 90% or more, Toyota and Lexus 25% or less": [
+   [
+    96.45,
+    17.32
+   ],
+   true
+  ],
+  "13 of first tests that fail the computer check, 65% or more were not ready, and 85% or more of these had no warning light": [
+   [
+    72.63,
+    89.28
+   ],
+   true
+  ]
+ }
+}
