@@ -1,0 +1,164 @@
+{
+ "years": {
+  "2020": {
+   "rows": 862010,
+   "shown": 29423882565.29,
+   "second_rows": 331,
+   "vouchers": 181,
+   "usd": 13851068.49,
+   "largest_voucher": 7808278.0
+  },
+  "2021": {
+   "rows": 827679,
+   "shown": 31352589060.34,
+   "second_rows": 119,
+   "vouchers": 79,
+   "usd": 1889815.65,
+   "largest_voucher": 200000.0
+  },
+  "2022": {
+   "rows": 843036,
+   "shown": 32684641053.08,
+   "second_rows": 325,
+   "vouchers": 238,
+   "usd": 6952629.04,
+   "largest_voucher": 1150233.0
+  },
+  "2023": {
+   "rows": 862896,
+   "shown": 35188992321.54,
+   "second_rows": 491,
+   "vouchers": 319,
+   "usd": 35309605.52,
+   "largest_voucher": 11726221.0
+  },
+  "2024": {
+   "rows": 871073,
+   "shown": 36102765850.96,
+   "second_rows": 309,
+   "vouchers": 204,
+   "usd": 32825521.91,
+   "largest_voucher": 12861259.75
+  },
+  "2025": {
+   "rows": 881646,
+   "shown": 37989308737.69,
+   "second_rows": 304,
+   "vouchers": 200,
+   "usd": 6795222.9,
+   "largest_voucher": 1100659.91
+  },
+  "2026": {
+   "rows": 839029,
+   "shown": 39833025521.0,
+   "second_rows": 363,
+   "vouchers": 227,
+   "usd": 12656868.42,
+   "largest_voucher": 1263975.4
+  }
+ },
+ "matches": [
+  {
+   "year": 2022,
+   "line": "Dairy Farmer-Ag Sustainability",
+   "agency": "Dept. of Agriculture",
+   "shown": 1020418.66,
+   "doubles": 20418.66,
+   "without": 1000000.0
+  },
+  {
+   "year": 2023,
+   "line": "After School Programs",
+   "agency": "State Dept of Education",
+   "shown": 5483646.0,
+   "doubles": 4687.5,
+   "without": 5478958.5
+  },
+  {
+   "year": 2023,
+   "line": "Community Care Coordination",
+   "agency": "Dept. of Children and Families",
+   "shown": 10279685.0,
+   "doubles": 2083103.0,
+   "without": 8196582.0
+  },
+  {
+   "year": 2023,
+   "line": "Dairy Farmer-Ag Sustainability",
+   "agency": "Dept. of Agriculture",
+   "shown": 1060758.73,
+   "doubles": 60758.74,
+   "without": 999999.99
+  },
+  {
+   "year": 2023,
+   "line": "Elderly Rntl Regstry & Conslrs",
+   "agency": "Department of Housing",
+   "shown": 988270.0,
+   "doubles": 7400.0,
+   "without": 980870.0
+  },
+  {
+   "year": 2023,
+   "line": "Regional Behavioral Health Con",
+   "agency": "Dept. of Children and Families",
+   "shown": 2144815.0,
+   "doubles": 424699.0,
+   "without": 1720116.0
+  },
+  {
+   "year": 2024,
+   "line": "Behavioral Services Program",
+   "agency": "Department of Development Serv",
+   "shown": 10652318.04,
+   "doubles": 614507.83,
+   "without": 10037810.21
+  },
+  {
+   "year": 2024,
+   "line": "Dairy Farmer-Ag Sustainability",
+   "agency": "Dept. of Agriculture",
+   "shown": 1006340.04,
+   "doubles": 6340.05,
+   "without": 999999.99
+  },
+  {
+   "year": 2024,
+   "line": "Provider Bonuses",
+   "agency": "Department of Development Serv",
+   "shown": 50085274.41,
+   "doubles": 85274.99,
+   "without": 49999999.42
+  }
+ ],
+ "lines": {
+  "2022": {
+   "with_doubles": 46,
+   "agree_as_shown": 0,
+   "agree_without_doubles": 1,
+   "clean": 245,
+   "clean_agree": 98
+  },
+  "2023": {
+   "with_doubles": 51,
+   "agree_as_shown": 0,
+   "agree_without_doubles": 5,
+   "clean": 254,
+   "clean_agree": 101
+  },
+  "2024": {
+   "with_doubles": 41,
+   "agree_as_shown": 0,
+   "agree_without_doubles": 3,
+   "clean": 276,
+   "clean_agree": 115
+  }
+ },
+ "all": {
+  "rows": 5987369,
+  "shown": 242575205109.9,
+  "second_rows": 2242,
+  "vouchers": 1448,
+  "usd": 110280731.93
+ }
+}

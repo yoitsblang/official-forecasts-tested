@@ -3,16 +3,16 @@ and which are far behind the update rhythm they promise. No forecast. Rules: res
 
   python -m augur.ctportal list | batches | rows | big | verify | report
 """
-import sys, json, io, time, hashlib
+import os, sys, json, io, time, hashlib
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from .paths import DATA
 import pandas as pd, requests
 
-D = DATA / "ctportal"; D.mkdir(parents=True, exist_ok=True)
-OUT = Path("research/ctportal"); S = requests.Session(); S.headers["User-Agent"] = "ResearchClient/1.0"
-B = "https://data.ct.gov"
+NY = os.environ.get("AUGUR_PORTAL") == "ny"      # the same scan for New York State (F374)
+D = Path("AUGUR_DATA/nyportal" if NY else "AUGUR_DATA/ctportal"); D.mkdir(parents=True, exist_ok=True)
+OUT = Path("research/nyportal" if NY else "research/ctportal"); S = requests.Session(); S.headers["User-Agent"] = "ResearchClient/1.0"
+HOST = "data.ny.gov" if NY else "data.ct.gov"; B = "https://" + HOST
 MAX_ROWS = 60000
 
 
@@ -30,7 +30,7 @@ def get(u, tries=4, **k):
 def listing():
     out, off = [], 0
     while True:
-        r = get("https://api.us.socrata.com/api/catalog/v1", params=dict(domains="data.ct.gov", search_context="data.ct.gov", only="datasets", limit=100, offset=off)).json()["results"]
+        r = get("https://api.us.socrata.com/api/catalog/v1", params=dict(domains=HOST, search_context=HOST, only="datasets", limit=100, offset=off)).json()["results"]
         if not r: break
         for x in r:
             q, c = x["resource"], x.get("classification", {})
