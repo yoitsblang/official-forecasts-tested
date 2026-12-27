@@ -1,0 +1,703 @@
+{
+ "2025": {
+  "offers": 441358,
+  "companies": 52982,
+  "spread": {
+   "cells": 1058,
+   "companies": 7568,
+   "top_over_bottom_pct": 22.9,
+   "naive_pct": 31.4
+  },
+  "last": {
+   "companies": 6117,
+   "order": 0.699,
+   "corr": 0.739,
+   "groups": {
+    "lowest tenth": {
+     "n": 611,
+     "last_pct": -11.2,
+     "now_pct": -8.3,
+     "above": 0.085
+    },
+    "lowest quarter": {
+     "n": 1529,
+     "last_pct": -8.4,
+     "now_pct": -6.5,
+     "above": 0.082
+    },
+    "middle half": {
+     "n": 3058,
+     "last_pct": -2.8,
+     "now_pct": -3.3,
+     "above": 0.268
+    },
+    "top quarter": {
+     "n": 1530,
+     "last_pct": 8.6,
+     "now_pct": 6.5,
+     "above": 0.825
+    },
+    "top tenth": {
+     "n": 612,
+     "last_pct": 15.9,
+     "now_pct": 11.8,
+     "above": 0.917
+    }
+   }
+  },
+  "last_without_level": {
+   "companies": 6755,
+   "order": 0.834,
+   "corr": 0.832,
+   "groups": {
+    "lowest tenth": {
+     "n": 675,
+     "last_pct": -24.4,
+     "now_pct": -20.7,
+     "above": 0.03
+    },
+    "lowest quarter": {
+     "n": 1688,
+     "last_pct": -17.8,
+     "now_pct": -16.3,
+     "above": 0.041
+    },
+    "middle half": {
+     "n": 3378,
+     "last_pct": -3.3,
+     "now_pct": -3.8,
+     "above": 0.367
+    },
+    "top quarter": {
+     "n": 1689,
+     "last_pct": 22.3,
+     "now_pct": 19.6,
+     "above": 0.941
+    },
+    "top tenth": {
+     "n": 676,
+     "last_pct": 33.4,
+     "now_pct": 28.6,
+     "above": 0.97
+    }
+   }
+  },
+  "last_20_offers": {
+   "companies": 1589,
+   "order": 0.857,
+   "corr": 0.895,
+   "groups": {
+    "lowest tenth": {
+     "n": 158,
+     "last_pct": -10.4,
+     "now_pct": -8.9,
+     "above": 0.038
+    },
+    "lowest quarter": {
+     "n": 397,
+     "last_pct": -8.0,
+     "now_pct": -7.1,
+     "above": 0.038
+    },
+    "middle half": {
+     "n": 794,
+     "last_pct": -1.7,
+     "now_pct": -2.2,
+     "above": 0.341
+    },
+    "top quarter": {
+     "n": 398,
+     "last_pct": 10.2,
+     "now_pct": 9.2,
+     "above": 0.965
+    },
+    "top tenth": {
+     "n": 159,
+     "last_pct": 18.1,
+     "now_pct": 16.9,
+     "above": 0.994
+    }
+   }
+  },
+  "carry": {
+   "n": 3608,
+   "companies": 1477,
+   "order": 0.608,
+   "top_quarter_pct": 8.9,
+   "top_above": 0.81,
+   "low_quarter_pct": -7.6,
+   "low_above": 0.135
+  },
+  "carry_without_level": {
+   "n": 4667,
+   "companies": 1852,
+   "order": 0.552,
+   "top_quarter_pct": 20.1,
+   "top_above": 0.868,
+   "low_quarter_pct": -11.0,
+   "low_above": 0.266
+  },
+  "spread_without_level": {
+   "cells": 1035,
+   "companies": 10892,
+   "top_over_bottom_pct": 49.4,
+   "naive_pct": 70.0
+  },
+  "same_title": {
+   "companies": 2901,
+   "order": 0.716,
+   "corr": 0.796,
+   "groups": {
+    "lowest tenth": {
+     "n": 290,
+     "last_pct": -18.0,
+     "now_pct": -14.1,
+     "above": 0.076
+    },
+    "lowest quarter": {
+     "n": 725,
+     "last_pct": -13.4,
+     "now_pct": -10.4,
+     "above": 0.121
+    },
+    "middle half": {
+     "n": 1450,
+     "last_pct": -0.8,
+     "now_pct": -1.3,
+     "above": 0.432
+    },
+    "top quarter": {
+     "n": 726,
+     "last_pct": 14.1,
+     "now_pct": 11.7,
+     "above": 0.869
+    },
+    "top tenth": {
+     "n": 291,
+     "last_pct": 25.2,
+     "now_pct": 21.8,
+     "above": 0.962
+    }
+   }
+  },
+  "new_people": {
+   "companies": 4267,
+   "order": 0.791,
+   "corr": 0.788,
+   "groups": {
+    "lowest tenth": {
+     "n": 426,
+     "last_pct": -25.5,
+     "now_pct": -20.5,
+     "above": 0.042
+    },
+    "lowest quarter": {
+     "n": 1066,
+     "last_pct": -18.6,
+     "now_pct": -15.1,
+     "above": 0.058
+    },
+    "middle half": {
+     "n": 2134,
+     "last_pct": -4.1,
+     "now_pct": -2.7,
+     "above": 0.369
+    },
+    "top quarter": {
+     "n": 1067,
+     "last_pct": 21.9,
+     "now_pct": 20.4,
+     "above": 0.905
+    },
+    "top tenth": {
+     "n": 427,
+     "last_pct": 33.2,
+     "now_pct": 30.9,
+     "above": 0.967
+    }
+   }
+  },
+  "guess": {
+   "offers": 343988,
+   "company_known": 0.918,
+   "title_known": 0.45,
+   "job, place, level": {
+    "mean_error": 0.124,
+    "middle_error": 0.076,
+    "within_10": 0.569,
+    "mean_error_each_company": 0.111
+   },
+   "and company": {
+    "mean_error": 0.119,
+    "middle_error": 0.09,
+    "within_10": 0.528,
+    "mean_error_each_company": 0.113
+   },
+   "and company in this cell": {
+    "mean_error": 0.103,
+    "middle_error": 0.072,
+    "within_10": 0.609,
+    "mean_error_each_company": 0.109
+   },
+   "and same title": {
+    "mean_error": 0.109,
+    "middle_error": 0.076,
+    "within_10": 0.584,
+    "mean_error_each_company": 0.111
+   },
+   "known companies, each once": {
+    "job, place, level": 0.109,
+    "and company": 0.112,
+    "and company in this cell": 0.106,
+    "and same title": 0.109
+   }
+  },
+  "guess_without_level": {
+   "offers": 380572,
+   "company_known": 0.913,
+   "title_known": 0.434,
+   "job, place, level": {
+    "mean_error": 0.216,
+    "middle_error": 0.178,
+    "within_10": 0.302,
+    "mean_error_each_company": 0.224
+   },
+   "and company": {
+    "mean_error": 0.183,
+    "middle_error": 0.148,
+    "within_10": 0.336,
+    "mean_error_each_company": 0.212
+   },
+   "and company in this cell": {
+    "mean_error": 0.167,
+    "middle_error": 0.127,
+    "within_10": 0.403,
+    "mean_error_each_company": 0.206
+   },
+   "and same title": {
+    "mean_error": 0.153,
+    "middle_error": 0.11,
+    "within_10": 0.454,
+    "mean_error_each_company": 0.205
+   },
+   "known companies, each once": {
+    "job, place, level": 0.21,
+    "and company": 0.189,
+    "and company in this cell": 0.178,
+    "and same title": 0.176
+   }
+  },
+  "floor": {
+   "offers": 0.394,
+   "each_company": 0.37,
+   "dependent": 0.627,
+   "other": 0.325,
+   "sent_to_clients": 0.638,
+   "order": 0.868,
+   "companies": 4552,
+   "half_or_more_last_year": {
+    "n": 1850,
+    "now": 0.783
+   },
+   "under_a_tenth_last_year": {
+    "n": 1411,
+    "now": 0.076
+   },
+   "above_floor_middle_pct": 4.9
+  }
+ },
+ "2026": {
+  "offers": 486104,
+  "companies": 55614,
+  "spread": {
+   "cells": 1269,
+   "companies": 8171,
+   "top_over_bottom_pct": 21.6,
+   "naive_pct": 31.2
+  },
+  "last": {
+   "companies": 5849,
+   "order": 0.679,
+   "corr": 0.731,
+   "groups": {
+    "lowest tenth": {
+     "n": 584,
+     "last_pct": -10.8,
+     "now_pct": -7.6,
+     "above": 0.087
+    },
+    "lowest quarter": {
+     "n": 1462,
+     "last_pct": -7.8,
+     "now_pct": -6.1,
+     "above": 0.083
+    },
+    "middle half": {
+     "n": 2924,
+     "last_pct": -2.8,
+     "now_pct": -3.2,
+     "above": 0.272
+    },
+    "top quarter": {
+     "n": 1463,
+     "last_pct": 8.7,
+     "now_pct": 6.1,
+     "above": 0.81
+    },
+    "top tenth": {
+     "n": 585,
+     "last_pct": 15.8,
+     "now_pct": 11.4,
+     "above": 0.899
+    }
+   }
+  },
+  "last_without_level": {
+   "companies": 6488,
+   "order": 0.8,
+   "corr": 0.811,
+   "groups": {
+    "lowest tenth": {
+     "n": 648,
+     "last_pct": -24.0,
+     "now_pct": -17.8,
+     "above": 0.039
+    },
+    "lowest quarter": {
+     "n": 1622,
+     "last_pct": -17.9,
+     "now_pct": -13.7,
+     "above": 0.06
+    },
+    "middle half": {
+     "n": 3244,
+     "last_pct": -2.8,
+     "now_pct": -3.1,
+     "above": 0.395
+    },
+    "top quarter": {
+     "n": 1622,
+     "last_pct": 21.6,
+     "now_pct": 17.4,
+     "above": 0.93
+    },
+    "top tenth": {
+     "n": 649,
+     "last_pct": 33.3,
+     "now_pct": 25.5,
+     "above": 0.965
+    }
+   }
+  },
+  "last_20_offers": {
+   "companies": 1573,
+   "order": 0.822,
+   "corr": 0.837,
+   "groups": {
+    "lowest tenth": {
+     "n": 157,
+     "last_pct": -10.4,
+     "now_pct": -8.6,
+     "above": 0.064
+    },
+    "lowest quarter": {
+     "n": 393,
+     "last_pct": -7.6,
+     "now_pct": -6.4,
+     "above": 0.046
+    },
+    "middle half": {
+     "n": 786,
+     "last_pct": -1.9,
+     "now_pct": -2.2,
+     "above": 0.34
+    },
+    "top quarter": {
+     "n": 394,
+     "last_pct": 10.1,
+     "now_pct": 8.8,
+     "above": 0.944
+    },
+    "top tenth": {
+     "n": 158,
+     "last_pct": 17.8,
+     "now_pct": 16.1,
+     "above": 0.994
+    }
+   }
+  },
+  "carry": {
+   "n": 4402,
+   "companies": 1784,
+   "order": 0.574,
+   "top_quarter_pct": 9.1,
+   "top_above": 0.813,
+   "low_quarter_pct": -6.7,
+   "low_above": 0.165
+  },
+  "carry_without_level": {
+   "n": 5588,
+   "companies": 2212,
+   "order": 0.537,
+   "top_quarter_pct": 17.8,
+   "top_above": 0.856,
+   "low_quarter_pct": -10.4,
+   "low_above": 0.273
+  },
+  "spread_without_level": {
+   "cells": 1183,
+   "companies": 12211,
+   "top_over_bottom_pct": 46.2,
+   "naive_pct": 67.4
+  },
+  "same_title": {
+   "companies": 2678,
+   "order": 0.681,
+   "corr": 0.773,
+   "groups": {
+    "lowest tenth": {
+     "n": 267,
+     "last_pct": -18.5,
+     "now_pct": -12.7,
+     "above": 0.075
+    },
+    "lowest quarter": {
+     "n": 669,
+     "last_pct": -13.3,
+     "now_pct": -9.4,
+     "above": 0.133
+    },
+    "middle half": {
+     "n": 1339,
+     "last_pct": -0.6,
+     "now_pct": -1.2,
+     "above": 0.432
+    },
+    "top quarter": {
+     "n": 670,
+     "last_pct": 14.9,
+     "now_pct": 11.1,
+     "above": 0.873
+    },
+    "top tenth": {
+     "n": 268,
+     "last_pct": 28.1,
+     "now_pct": 22.8,
+     "above": 0.959
+    }
+   }
+  },
+  "new_people": {
+   "companies": 3995,
+   "order": 0.748,
+   "corr": 0.76,
+   "groups": {
+    "lowest tenth": {
+     "n": 399,
+     "last_pct": -24.3,
+     "now_pct": -17.0,
+     "above": 0.055
+    },
+    "lowest quarter": {
+     "n": 998,
+     "last_pct": -18.4,
+     "now_pct": -12.9,
+     "above": 0.07
+    },
+    "middle half": {
+     "n": 1998,
+     "last_pct": -2.9,
+     "now_pct": -3.2,
+     "above": 0.394
+    },
+    "top quarter": {
+     "n": 999,
+     "last_pct": 22.0,
+     "now_pct": 16.8,
+     "above": 0.919
+    },
+    "top tenth": {
+     "n": 400,
+     "last_pct": 35.2,
+     "now_pct": 24.1,
+     "above": 0.963
+    }
+   }
+  },
+  "guess": {
+   "offers": 359875,
+   "company_known": 0.901,
+   "title_known": 0.426,
+   "job, place, level": {
+    "mean_error": 0.141,
+    "middle_error": 0.091,
+    "within_10": 0.514,
+    "mean_error_each_company": 0.121
+   },
+   "and company": {
+    "mean_error": 0.13,
+    "middle_error": 0.095,
+    "within_10": 0.5,
+    "mean_error_each_company": 0.122
+   },
+   "and company in this cell": {
+    "mean_error": 0.119,
+    "middle_error": 0.08,
+    "within_10": 0.566,
+    "mean_error_each_company": 0.119
+   },
+   "and same title": {
+    "mean_error": 0.119,
+    "middle_error": 0.083,
+    "within_10": 0.554,
+    "mean_error_each_company": 0.12
+   },
+   "known companies, each once": {
+    "job, place, level": 0.117,
+    "and company": 0.119,
+    "and company in this cell": 0.114,
+    "and same title": 0.117
+   }
+  },
+  "guess_without_level": {
+   "offers": 402068,
+   "company_known": 0.897,
+   "title_known": 0.409,
+   "job, place, level": {
+    "mean_error": 0.224,
+    "middle_error": 0.183,
+    "within_10": 0.294,
+    "mean_error_each_company": 0.223
+   },
+   "and company": {
+    "mean_error": 0.192,
+    "middle_error": 0.155,
+    "within_10": 0.319,
+    "mean_error_each_company": 0.216
+   },
+   "and company in this cell": {
+    "mean_error": 0.18,
+    "middle_error": 0.14,
+    "within_10": 0.368,
+    "mean_error_each_company": 0.212
+   },
+   "and same title": {
+    "mean_error": 0.166,
+    "middle_error": 0.12,
+    "within_10": 0.421,
+    "mean_error_each_company": 0.211
+   },
+   "known companies, each once": {
+    "job, place, level": 0.212,
+    "and company": 0.199,
+    "and company in this cell": 0.192,
+    "and same title": 0.19
+   }
+  },
+  "floor": {
+   "offers": 0.392,
+   "each_company": 0.373,
+   "dependent": 0.622,
+   "other": 0.321,
+   "sent_to_clients": 0.637,
+   "order": 0.854,
+   "companies": 4422,
+   "half_or_more_last_year": {
+    "n": 1843,
+    "now": 0.765
+   },
+   "under_a_tenth_last_year": {
+    "n": 1330,
+    "now": 0.091
+   },
+   "above_floor_middle_pct": 4.7
+  }
+ },
+ "two years": {
+  "companies": 5844,
+  "order": 0.631,
+  "corr": 0.677,
+  "groups": {
+   "lowest tenth": {
+    "n": 584,
+    "last_pct": -11.2,
+    "now_pct": -6.8,
+    "above": 0.101
+   },
+   "lowest quarter": {
+    "n": 1461,
+    "last_pct": -8.3,
+    "now_pct": -6.0,
+    "above": 0.101
+   },
+   "middle half": {
+    "n": 2922,
+    "last_pct": -2.7,
+    "now_pct": -3.2,
+    "above": 0.266
+   },
+   "top quarter": {
+    "n": 1461,
+    "last_pct": 8.7,
+    "now_pct": 5.7,
+    "above": 0.791
+   },
+   "top tenth": {
+    "n": 585,
+    "last_pct": 16.1,
+    "now_pct": 11.2,
+    "above": 0.891
+   }
+  }
+ },
+ "two years, without level": {
+  "companies": 6486,
+  "order": 0.785,
+  "corr": 0.789,
+  "groups": {
+   "lowest tenth": {
+    "n": 648,
+    "last_pct": -24.2,
+    "now_pct": -16.7,
+    "above": 0.035
+   },
+   "lowest quarter": {
+    "n": 1621,
+    "last_pct": -17.6,
+    "now_pct": -13.2,
+    "above": 0.067
+   },
+   "middle half": {
+    "n": 3243,
+    "last_pct": -2.7,
+    "now_pct": -3.1,
+    "above": 0.397
+   },
+   "top quarter": {
+    "n": 1622,
+    "last_pct": 22.5,
+    "now_pct": 17.0,
+    "above": 0.927
+   },
+   "top tenth": {
+    "n": 649,
+    "last_pct": 33.7,
+    "now_pct": 24.3,
+    "above": 0.972
+   }
+  }
+ },
+ "claims": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true,
+  "9": true,
+  "10": true,
+  "11": true
+ }
+}
