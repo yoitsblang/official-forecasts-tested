@@ -14,6 +14,11 @@ Reported by e-mail the same day: the errors in the state's files to Connecticut'
 | All 643 files on the state's open-data site: whole blocks entered twice | **20 files have them** ([finding 65](findings/65-doubled-files.md)) |
 | The state's payment file, 6 million rows, fiscal 2020 to 2026: is any bill in it twice? | **1,448 bills are**, $110.3 million. Where the Comptroller's printed books can be compared exactly, the money was booked once ([finding 66](findings/66-checkbook-doubles.md)) |
 | Do state agencies keep purchases just under the new $25,000 quote line? | **Not shown.** More orders just below it than before, but not clearly more than at amounts that mean nothing |
+| The federal file of Medicaid payments to providers, 238 million rows | **$20.28 trillion of its $21.8 trillion are blanks** counted as dollars ([finding 67](findings/67-medicaid-blanks.md)). Others had seen the rows, not what they are |
+| Medicaid money for care after a provider was banned, 2018 to 2024 | **$7.9 million, 12 providers**, nationwide. Connecticut: none (finding 67) |
+| Medicaid money for care after a provider number was shut off | **$224.9 million, 361 numbers**. Much of it is probably old numbers on the bills of working clinics (finding 67) |
+| Medicaid drugs ordered by banned prescribers | **Almost none:** $4,562 in seven years |
+| Medicaid money for care before a provider number existed | $1.5 billion, but **no finding**: states moved old records to new numbers |
 | Police traffic stops, 2015 | **Half a year is missing** from the public file, April to September. The state's own report counts 586,849 stops for October 2014 to September 2015, the file 249,400 |
 | Prison population by quarter | **Copied numbers:** the quarter to September 30, 2019 repeats all 14 populations of the quarter before |
 | State's list of its own property (used for payments to towns) | **Every property is in it twice**; no sign that payments used this file |
