@@ -6,7 +6,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 ## December 27, 2026
 
-Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team, the two railroad errors to the MTA's. Answers will be added here.
+Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team, the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team. Answers will be added here.
 
 | Checked | Result |
 |---|---|
