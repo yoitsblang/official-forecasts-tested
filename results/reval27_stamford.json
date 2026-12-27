@@ -1,0 +1,337 @@
+{
+ "groups": [
+  {
+   "type": "condo",
+   "n": 67,
+   "told": -3.0,
+   "was": -10.8
+  },
+  {
+   "type": "condo",
+   "n": 112,
+   "told": -3.8,
+   "was": -10.8
+  },
+  {
+   "type": "condo",
+   "n": 182,
+   "told": -3.8,
+   "was": -10.9
+  },
+  {
+   "type": "condo",
+   "n": 108,
+   "told": -4.6,
+   "was": -10.9
+  },
+  {
+   "type": "multi",
+   "n": 198,
+   "told": 5.9,
+   "was": 4.7
+  },
+  {
+   "type": "multi",
+   "n": 407,
+   "told": 3.7,
+   "was": 3.9
+  },
+  {
+   "type": "multi",
+   "n": 201,
+   "told": 7.5,
+   "was": 5.8
+  },
+  {
+   "type": "multi",
+   "n": 112,
+   "told": 5.6,
+   "was": 6.8
+  },
+  {
+   "type": "multi",
+   "n": 99,
+   "told": 4.3,
+   "was": 2.1
+  },
+  {
+   "type": "multi",
+   "n": 557,
+   "told": 8.4,
+   "was": 6.4
+  },
+  {
+   "type": "multi",
+   "n": 159,
+   "told": 5.1,
+   "was": 3.2
+  },
+  {
+   "type": "multi",
+   "n": 426,
+   "told": 5.9,
+   "was": 6.6
+  },
+  {
+   "type": "multi",
+   "n": 314,
+   "told": 7.1,
+   "was": 6.7
+  },
+  {
+   "type": "multi",
+   "n": 117,
+   "told": 5.5,
+   "was": 3.8
+  },
+  {
+   "type": "multi",
+   "n": 139,
+   "told": 5.8,
+   "was": 6.6
+  },
+  {
+   "type": "multi",
+   "n": 74,
+   "told": 6.3,
+   "was": 12.2
+  },
+  {
+   "type": "single",
+   "n": 679,
+   "told": -0.3,
+   "was": -1.5
+  },
+  {
+   "type": "single",
+   "n": 353,
+   "told": 1.1,
+   "was": -1.8
+  },
+  {
+   "type": "single",
+   "n": 84,
+   "told": -1.0,
+   "was": 1.1
+  },
+  {
+   "type": "single",
+   "n": 195,
+   "told": 1.1,
+   "was": -2.4
+  },
+  {
+   "type": "single",
+   "n": 407,
+   "told": -0.4,
+   "was": -2.7
+  },
+  {
+   "type": "single",
+   "n": 655,
+   "told": -0.5,
+   "was": -1.6
+  },
+  {
+   "type": "single",
+   "n": 743,
+   "told": -1.3,
+   "was": -1.3
+  },
+  {
+   "type": "single",
+   "n": 1408,
+   "told": -1.1,
+   "was": -1.4
+  },
+  {
+   "type": "single",
+   "n": 1639,
+   "told": 0.7,
+   "was": 0.9
+  },
+  {
+   "type": "single",
+   "n": 865,
+   "told": -2.3,
+   "was": -2.6
+  },
+  {
+   "type": "single",
+   "n": 72,
+   "told": -0.7,
+   "was": -2.5
+  },
+  {
+   "type": "single",
+   "n": 1655,
+   "told": 0.2,
+   "was": 0.8
+  },
+  {
+   "type": "single",
+   "n": 861,
+   "told": -0.1,
+   "was": 2.6
+  },
+  {
+   "type": "single",
+   "n": 1208,
+   "told": 0.2,
+   "was": -0.6
+  },
+  {
+   "type": "single",
+   "n": 333,
+   "told": 0.6,
+   "was": 1.9
+  },
+  {
+   "type": "single",
+   "n": 375,
+   "told": 1.7,
+   "was": 2.6
+  },
+  {
+   "type": "single",
+   "n": 251,
+   "told": -0.4,
+   "was": -2.5
+  },
+  {
+   "type": "single",
+   "n": 269,
+   "told": 0.1,
+   "was": 2.5
+  },
+  {
+   "type": "single",
+   "n": 591,
+   "told": -0.2,
+   "was": -1.2
+  },
+  {
+   "type": "single",
+   "n": 418,
+   "told": 0.3,
+   "was": 2.0
+  },
+  {
+   "type": "single",
+   "n": 81,
+   "told": 0.1,
+   "was": 0.3
+  },
+  {
+   "type": "single",
+   "n": 1090,
+   "told": -1.5,
+   "was": -1.3
+  },
+  {
+   "type": "single",
+   "n": 157,
+   "told": -1.0,
+   "was": 2.3
+  },
+  {
+   "type": "single",
+   "n": 90,
+   "told": 3.5,
+   "was": 7.6
+  },
+  {
+   "type": "single",
+   "n": 71,
+   "told": 1.0,
+   "was": -1.3
+  },
+  {
+   "type": "single",
+   "n": 289,
+   "told": 3.2,
+   "was": 3.6
+  },
+  {
+   "type": "single",
+   "n": 562,
+   "told": -0.1,
+   "was": 3.8
+  },
+  {
+   "type": "single",
+   "n": 184,
+   "told": 0.5,
+   "was": 3.3
+  },
+  {
+   "type": "single",
+   "n": 90,
+   "told": -7.3,
+   "was": -10.4
+  },
+  {
+   "type": "single",
+   "n": 318,
+   "told": -1.7,
+   "was": -7.6
+  },
+  {
+   "type": "single",
+   "n": 108,
+   "told": 1.2,
+   "was": 9.8
+  },
+  {
+   "type": "single",
+   "n": 198,
+   "told": -0.3,
+   "was": 9.2
+  },
+  {
+   "type": "single",
+   "n": 359,
+   "told": -0.5,
+   "was": -5.0
+  },
+  {
+   "type": "single",
+   "n": 65,
+   "told": -2.0,
+   "was": 6.0
+  }
+ ],
+ "types_2022": {
+  "condo": {
+   "n": 1290,
+   "told": -3.3,
+   "was": -10.9
+  },
+  "multi": {
+   "n": 2864,
+   "told": 6.1,
+   "was": 6.0
+  },
+  "single": {
+   "n": 17102,
+   "told": -0.2,
+   "was": -0.4
+  }
+ },
+ "types_2027": {
+  "condo": {
+   "n": 11715,
+   "told": 2.1
+  },
+  "multi": {
+   "n": 3101,
+   "told": 3.6
+  },
+  "single": {
+   "n": 18605,
+   "told": -1.2
+  }
+ },
+ "right_side": 40,
+ "of": 50
+}
