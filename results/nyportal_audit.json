@@ -1,0 +1,836 @@
+{
+ "checked": "2026-12-27",
+ "files": [
+  {
+   "id": "487n-fp4r",
+   "name": "City University of New York (CUNY) Enrollment Trends by College: Beginning Fall 1990",
+   "office": "City University of New York",
+   "downloads": 6368,
+   "rows": 3250,
+   "full_records_once": 3052,
+   "added_up": "head_count",
+   "periods": 35,
+   "doubled": [
+    {
+     "fall_term": "Fall 2019",
+     "rows": 297,
+     "records": 99,
+     "exact": 1.0,
+     "shown": 813726,
+     "real": 271242
+    }
+   ]
+  },
+  {
+   "id": "366h-mnau",
+   "name": "City University of New York (CUNY) University Enrollment Trends: Beginning Fall 1990",
+   "office": "City University of New York",
+   "downloads": 3272,
+   "rows": 185,
+   "full_records_once": 175,
+   "added_up": "head_count",
+   "periods": 35,
+   "doubled": [
+    {
+     "fall_term": "Fall 2019",
+     "rows": 15,
+     "records": 5,
+     "exact": 1.0,
+     "shown": 813726,
+     "real": 271242
+    }
+   ]
+  },
+  {
+   "id": "h2wd-9xfe",
+   "name": "Automobile Insurance Company Complaint Rankings: Beginning 2009",
+   "office": "New York State Department of Financial Services",
+   "downloads": 8348,
+   "rows": 2589,
+   "full_records_once": 2461,
+   "added_up": "total_complaints",
+   "periods": 16,
+   "doubled": [
+    {
+     "filing_year": "2024",
+     "rows": 256,
+     "records": 128,
+     "exact": 1.0,
+     "shown": 10302,
+     "real": 5151
+    }
+   ]
+  },
+  {
+   "id": "uubd-eei2",
+   "name": "Public Assistance and Supplemental Nutrition Assistance (SNAP) Program Fraud Prevention Performance Measures:  Beginning 2013",
+   "office": "New York State Office of Temporary and Disability Assistance (OTDA)",
+   "downloads": 9052,
+   "rows": 3886,
+   "full_records_once": 3249,
+   "added_up": "feds_total_investigated",
+   "periods": 51,
+   "doubled": [
+    {
+     "year": "2017",
+     "quarter": "3",
+     "rows": 174,
+     "records": 58,
+     "exact": 0.994,
+     "shown": 179214.0,
+     "real": 59738.0
+    },
+    {
+     "year": "2021",
+     "quarter": "3",
+     "rows": 116,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 4310.0,
+     "real": 2155.0
+    },
+    {
+     "year": "2022",
+     "quarter": "4",
+     "rows": 116,
+     "records": 58,
+     "exact": 0.983,
+     "shown": 7606.0,
+     "real": 3803.0
+    },
+    {
+     "year": "2024",
+     "quarter": "2",
+     "rows": 116,
+     "records": 58,
+     "exact": 0.983,
+     "shown": 14476.0,
+     "real": 7238.0
+    },
+    {
+     "year": "2026",
+     "quarter": "1",
+     "rows": 290,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 60315.0,
+     "real": 12063.0
+    },
+    {
+     "year": "2026",
+     "quarter": "2",
+     "rows": 116,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 28906.0,
+     "real": 14453.0
+    }
+   ]
+  },
+  {
+   "id": "4x9s-7y8g",
+   "name": "Public Assistance Case Closings by Reason for Closing:  Beginning 2006",
+   "office": "New York State Office of Temporary and Disability Assistance (OTDA)",
+   "downloads": 5063,
+   "rows": 15312,
+   "full_records_once": 14500,
+   "added_up": "ta_finance",
+   "periods": 249,
+   "doubled": [
+    {
+     "year": "2017",
+     "month": "August",
+     "rows": 116,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 10676.0,
+     "real": 5338.0
+    },
+    {
+     "year": "2017",
+     "month": "July",
+     "rows": 116,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 10398.0,
+     "real": 5199.0
+    },
+    {
+     "year": "2020",
+     "month": "December",
+     "rows": 174,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 13146.0,
+     "real": 4382.0
+    },
+    {
+     "year": "2020",
+     "month": "November",
+     "rows": 174,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 13173.0,
+     "real": 4391.0
+    },
+    {
+     "year": "2020",
+     "month": "October",
+     "rows": 174,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 12804.0,
+     "real": 4268.0
+    },
+    {
+     "year": "2021",
+     "month": "February",
+     "rows": 174,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 11424.0,
+     "real": 3808.0
+    },
+    {
+     "year": "2021",
+     "month": "January",
+     "rows": 174,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 10983.0,
+     "real": 3661.0
+    },
+    {
+     "year": "2021",
+     "month": "March",
+     "rows": 174,
+     "records": 58,
+     "exact": 1.0,
+     "shown": 14217.0,
+     "real": 4739.0
+    }
+   ]
+  },
+  {
+   "id": "9vgs-jnha",
+   "name": "Youth Admission and Discharge Demographics:  Beginning 2003",
+   "office": "Office of Children and Family Services (OCFS)",
+   "downloads": 2968,
+   "rows": 64365,
+   "full_records_once": 61011,
+   "added_up": "number",
+   "periods": 22,
+   "doubled": [
+    {
+     "year": "2016",
+     "rows": 7068,
+     "records": 3534,
+     "exact": 0.949,
+     "shown": 15152,
+     "real": 7576
+    }
+   ]
+  },
+  {
+   "id": "vpv5-zd4k",
+   "name": "Annual Enplanements in NYS Airports: Beginning 1997",
+   "office": "New York State Department of Transportation",
+   "downloads": 4607,
+   "rows": 1452,
+   "full_records_once": 502,
+   "added_up": "enplanements",
+   "periods": 28,
+   "doubled": [
+    {
+     "year": "1997",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 98438388,
+     "real": 32812796
+    },
+    {
+     "year": "1998",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 99524442,
+     "real": 33174814
+    },
+    {
+     "year": "1999",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 104339580,
+     "real": 34779860
+    },
+    {
+     "year": "2000",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 110886540,
+     "real": 36962180
+    },
+    {
+     "year": "2001",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 100930428,
+     "real": 33643476
+    },
+    {
+     "year": "2002",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 98756889,
+     "real": 32918963
+    },
+    {
+     "year": "2003",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 103635696,
+     "real": 34545232
+    },
+    {
+     "year": "2004",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 117492969,
+     "real": 39164323
+    },
+    {
+     "year": "2005",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 125839011,
+     "real": 41946337
+    },
+    {
+     "year": "2006",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 127799400,
+     "real": 42599800
+    },
+    {
+     "year": "2007",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 136246959,
+     "real": 45415653
+    },
+    {
+     "year": "2008",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 133484466,
+     "real": 44494822
+    },
+    {
+     "year": "2009",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 127647756,
+     "real": 42549252
+    },
+    {
+     "year": "2010",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 130787817,
+     "real": 43595939
+    },
+    {
+     "year": "2011",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 132403731,
+     "real": 44134577
+    },
+    {
+     "year": "2012",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 136791204,
+     "real": 45597068
+    },
+    {
+     "year": "2013",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 139445235,
+     "real": 46481745
+    },
+    {
+     "year": "2014",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 142800840,
+     "real": 47600280
+    },
+    {
+     "year": "2015",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 149617749,
+     "real": 49872583
+    },
+    {
+     "year": "2016",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 155543118,
+     "real": 51847706
+    },
+    {
+     "year": "2017",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 156596454,
+     "real": 52198818
+    },
+    {
+     "year": "2018",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 163778355,
+     "real": 54592785
+    },
+    {
+     "year": "2019",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 166378824,
+     "real": 55459608
+    },
+    {
+     "year": "2020",
+     "rows": 48,
+     "records": 16,
+     "exact": 1.0,
+     "shown": 45660777,
+     "real": 15220259
+    },
+    {
+     "year": "2021",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 85624494,
+     "real": 28541498
+    },
+    {
+     "year": "2022",
+     "rows": 54,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 147642195,
+     "real": 49214065
+    },
+    {
+     "year": "2023",
+     "rows": 36,
+     "records": 18,
+     "exact": 1.0,
+     "shown": 111312828,
+     "real": 55656414
+    }
+   ]
+  },
+  {
+   "id": "9hjt-526f",
+   "name": "MTA LIRR Elevator and Escalator Availability: Beginning 2019",
+   "office": "Metropolitan Transportation Authority",
+   "downloads": 1760,
+   "rows": 1559,
+   "full_records_once": 1307,
+   "added_up": null,
+   "periods": 94,
+   "doubled": [
+    {
+     "rundate": "2021-01-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-02-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-03-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-04-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-05-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-06-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-07-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-08-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-09-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-10-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-11-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2021-12-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2022-01-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2022-02-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2022-03-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2022-04-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2022-05-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    },
+    {
+     "rundate": "2022-06-01T00:00:00.000",
+     "rows": 28,
+     "records": 14,
+     "exact": 1.0
+    }
+   ]
+  },
+  {
+   "id": "2x8p-pewm",
+   "name": "New York Power Authority (NYPA) Electric Supply Rates - Business Customers: Beginning 2012",
+   "office": "New York Power Authority",
+   "downloads": 5103,
+   "rows": 916,
+   "full_records_once": 878,
+   "added_up": null,
+   "periods": 54,
+   "doubled": [
+    {
+     "data_as_of": "2019-10-31T00:00:00.000",
+     "rows": 36,
+     "records": 18,
+     "exact": 1.0
+    },
+    {
+     "data_as_of": "2025-04-30T00:00:00.000",
+     "rows": 34,
+     "records": 17,
+     "exact": 1.0
+    }
+   ]
+  },
+  {
+   "id": "qcf2-zajk",
+   "name": "Oil and Gas Annual Production: 1985 - 2000",
+   "office": "New York State Department of Environmental Conservation Division of Mineral Resources",
+   "downloads": 7626,
+   "rows": 101765,
+   "full_records_once": 95357,
+   "added_up": "gas_mcf",
+   "periods": 16,
+   "doubled": [
+    {
+     "reporting_year": "1993",
+     "rows": 13054,
+     "records": 6527,
+     "exact": 0.982,
+     "shown": 43638328.0,
+     "real": 21819164.0
+    }
+   ]
+  }
+ ],
+ "complaint_years_that_are_copies": [
+  {
+   "years": [
+    "2015",
+    "2016"
+   ],
+   "records": [
+    158,
+    158
+   ],
+   "identical": 158
+  }
+ ],
+ "thruway": [
+  {
+   "id": "u86z-3xmg",
+   "day": "2018-05-30",
+   "rows": 241034,
+   "once": 120517,
+   "vehicles_shown": 927818,
+   "vehicles_once": 463909,
+   "other_file": {}
+  },
+  {
+   "id": "u86z-3xmg",
+   "day": "2018-05-31",
+   "rows": 246162,
+   "once": 123081,
+   "vehicles_shown": 951652,
+   "vehicles_once": 475826,
+   "other_file": {}
+  },
+  {
+   "id": "u86z-3xmg",
+   "first": "2018-04-18",
+   "last": "2018-06-30",
+   "days": 74,
+   "days_missing": []
+  },
+  {
+   "id": "r8tn-bjyq",
+   "day": "2020-03-21",
+   "rows": 75412,
+   "once": 37706,
+   "vehicles_shown": 364198,
+   "vehicles_once": 182099,
+   "other_file": {}
+  },
+  {
+   "id": "r8tn-bjyq",
+   "day": "2020-09-22",
+   "rows": 117576,
+   "once": 58788,
+   "vehicles_shown": 739042,
+   "vehicles_once": 369521,
+   "other_file": {
+    "rd33-n4tx": 369521
+   }
+  },
+  {
+   "id": "r8tn-bjyq",
+   "first": "2020-01-01",
+   "last": "2020-12-13",
+   "days": 291,
+   "days_missing": [
+    "2020-03-01",
+    "2020-03-20",
+    "2020-10-06",
+    "2020-10-08",
+    "2020-10-09",
+    "2020-10-10",
+    "2020-10-11",
+    "2020-10-12",
+    "2020-10-14",
+    "2020-10-16",
+    "2020-10-18",
+    "2020-10-21",
+    "2020-10-22",
+    "2020-10-25",
+    "2020-10-27",
+    "2020-10-28",
+    "2020-10-31",
+    "2020-11-01",
+    "2020-11-03",
+    "2020-11-04",
+    "2020-11-05",
+    "2020-11-06",
+    "2020-11-07",
+    "2020-11-09",
+    "2020-11-10",
+    "2020-11-11",
+    "2020-11-12",
+    "2020-11-13",
+    "2020-11-14",
+    "2020-11-15",
+    "2020-11-16",
+    "2020-11-17",
+    "2020-11-18",
+    "2020-11-19",
+    "2020-11-20",
+    "2020-11-21",
+    "2020-11-22",
+    "2020-11-23",
+    "2020-11-24",
+    "2020-11-25",
+    "2020-11-26",
+    "2020-11-27",
+    "2020-11-28",
+    "2020-11-29",
+    "2020-11-30",
+    "2020-12-01",
+    "2020-12-02",
+    "2020-12-03",
+    "2020-12-04",
+    "2020-12-05",
+    "2020-12-06",
+    "2020-12-07",
+    "2020-12-08",
+    "2020-12-09",
+    "2020-12-10",
+    "2020-12-11",
+    "2020-12-12"
+   ]
+  },
+  {
+   "id": "rd33-n4tx",
+   "day": "2020-09-13",
+   "rows": 166280,
+   "once": 83140,
+   "vehicles_shown": 592482,
+   "vehicles_once": 296241,
+   "other_file": {
+    "r8tn-bjyq": 296241
+   }
+  },
+  {
+   "id": "rd33-n4tx",
+   "day": "2020-09-14",
+   "rows": 210518,
+   "once": 105259,
+   "vehicles_shown": 724276,
+   "vehicles_once": 362138,
+   "other_file": {
+    "r8tn-bjyq": 362138
+   }
+  },
+  {
+   "id": "rd33-n4tx",
+   "day": "2020-09-15",
+   "rows": 213076,
+   "once": 106538,
+   "vehicles_shown": 734920,
+   "vehicles_once": 367460,
+   "other_file": {
+    "r8tn-bjyq": 367460
+   }
+  },
+  {
+   "id": "rd33-n4tx",
+   "day": "2020-09-16",
+   "rows": 216880,
+   "once": 108440,
+   "vehicles_shown": 753172,
+   "vehicles_once": 376586,
+   "other_file": {
+    "r8tn-bjyq": 376586
+   }
+  },
+  {
+   "id": "rd33-n4tx",
+   "day": "2020-09-17",
+   "rows": 222586,
+   "once": 111293,
+   "vehicles_shown": 783876,
+   "vehicles_once": 391938,
+   "other_file": {
+    "r8tn-bjyq": 391938
+   }
+  },
+  {
+   "id": "rd33-n4tx",
+   "day": "2020-09-18",
+   "rows": 235038,
+   "once": 117519,
+   "vehicles_shown": 869712,
+   "vehicles_once": 434856,
+   "other_file": {
+    "r8tn-bjyq": 434856
+   }
+  },
+  {
+   "id": "rd33-n4tx",
+   "day": "2020-09-19",
+   "rows": 183996,
+   "once": 91998,
+   "vehicles_shown": 702798,
+   "vehicles_once": 351399,
+   "other_file": {
+    "r8tn-bjyq": 351399
+   }
+  },
+  {
+   "id": "rd33-n4tx",
+   "first": "2020-04-01",
+   "last": "2020-09-30",
+   "days": 183,
+   "days_missing": []
+  }
+ ]
+}
