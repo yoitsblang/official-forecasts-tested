@@ -1,0 +1,300 @@
+{
+ "blocks": [
+  {
+   "id": "nahi-zqrt",
+   "name": "Traffic Stops - Racial Profiling Prohibition Project",
+   "what": "traffic stops by police, all of 2018",
+   "col": "recordcount",
+   "rows": 1016722,
+   "uniq": 508361,
+   "shown": 1016762,
+   "once": 508381,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "nahi-zqrt",
+   "name": "Traffic Stops - Racial Profiling Prohibition Project",
+   "what": "traffic stops, Stamford police, 2018",
+   "col": "recordcount",
+   "rows": 31010,
+   "uniq": 15505,
+   "shown": 31010,
+   "once": 15505,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "meyk-xprb",
+   "name": "State Real Property",
+   "what": "state real property, assessed value",
+   "col": "total_assessment",
+   "rows": 13626,
+   "uniq": 6813,
+   "shown": 24593286588,
+   "once": 12296643294,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "pzq4-rqam",
+   "name": "Children Entering DCF Placement:  Annual Trend by Race/Ethnicity",
+   "what": "children entering state care, fiscal 2017 (by race)",
+   "col": "total_entry",
+   "rows": 128,
+   "uniq": 64,
+   "shown": 4650,
+   "once": 2325,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "dwa8-rgn8",
+   "name": "Children Entering DCF Placement: Annual Trend by Age Group",
+   "what": "children entering state care, fiscal 2017 (by age)",
+   "col": "total_entry",
+   "rows": 154,
+   "uniq": 77,
+   "shown": 4650,
+   "once": 2325,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "sjxh-skrh",
+   "name": "Children Entering DCF Placement: Annual Trend by Gender",
+   "what": "children entering state care, fiscal 2017 (by gender)",
+   "col": "total_entry",
+   "rows": 68,
+   "uniq": 34,
+   "shown": 4650,
+   "once": 2325,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "8j4j-nxky",
+   "name": "Discharged Children With Permanency Maintained 12 Months:  Annual Trend By Age Group",
+   "what": "discharged children, fiscal 2017 (by age)",
+   "col": "total",
+   "rows": 138,
+   "uniq": 69,
+   "shown": 4242,
+   "once": 2121,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "cu87-7qvx",
+   "name": "Discharged Children With Permanency Maintained 12 Months:  Annual Trend By Gender",
+   "what": "discharged children, fiscal 2017 (by gender)",
+   "col": "total",
+   "rows": 68,
+   "uniq": 34,
+   "shown": 4242,
+   "once": 2121,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "2s8m-2xqm",
+   "name": "Discharged Children With Permanency Maintained 12 Months:  Annual Trend By Race/Ethnicity",
+   "what": "discharged children, fiscal 2017 (by race)",
+   "col": "total",
+   "rows": 128,
+   "uniq": 64,
+   "shown": 4242,
+   "once": 2121,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "csij-ajuj",
+   "name": "Adoptions by SFY, DCF Office, Age at Adoption and Length of Stay",
+   "what": "adoptions, fiscal 2013 (by age)",
+   "col": "total_adoptions",
+   "rows": 110,
+   "uniq": 55,
+   "shown": 1100,
+   "once": 550,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "n8x6-s299",
+   "name": "Correctional Facility Daily Population Count By Facility",
+   "what": "people in state prisons, December 15, 2016",
+   "col": "total_facility_population_count",
+   "rows": 34,
+   "uniq": 17,
+   "shown": 29572,
+   "once": 14786,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "n8x6-s299",
+   "name": "Correctional Facility Daily Population Count By Facility",
+   "what": "people in state prisons, June 15, 2017",
+   "col": "total_facility_population_count",
+   "rows": 34,
+   "uniq": 17,
+   "shown": 28830,
+   "once": 14415,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "f8ar-pgu4",
+   "name": "Department of Correction Quarterly Average Facility Population",
+   "what": "average prison population, quarter to September 30, 2019",
+   "col": "average_inmate_population",
+   "rows": 28,
+   "uniq": 14,
+   "shown": 26148,
+   "once": 13074,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "um73-fxm4",
+   "name": "Sentenced Inmates in Correctional Facilities",
+   "what": "sentenced inmates, February 18, 2022",
+   "col": null,
+   "rows": 28200,
+   "uniq": 5640,
+   "least": 5,
+   "most": 5
+  },
+  {
+   "id": "um73-fxm4",
+   "name": "Sentenced Inmates in Correctional Facilities",
+   "what": "sentenced inmates, August 24, 2025",
+   "col": null,
+   "rows": 14184,
+   "uniq": 7092,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "b674-jy6w",
+   "name": "Accused Pre-Trial Inmates in Correctional Facilities",
+   "what": "pre-trial inmates, February 18, 2022",
+   "col": null,
+   "rows": 19665,
+   "uniq": 3933,
+   "least": 5,
+   "most": 5
+  },
+  {
+   "id": "ekim-wqrr",
+   "name": "COVID-19 Vaccinations by Census Tract - ARCHIVED",
+   "what": "COVID-19 vaccinations by census tract, July 14, 2022",
+   "col": null,
+   "rows": 2489,
+   "uniq": 829,
+   "least": 3,
+   "most": 4
+  },
+  {
+   "id": "vjim-iz5e",
+   "name": "COVID-19 Vaccinations by Age Group - ARCHIVED",
+   "what": "COVID-19 vaccinations by age, August 12, 2021",
+   "col": null,
+   "rows": 20,
+   "uniq": 10,
+   "least": 2,
+   "most": 2
+  },
+  {
+   "id": "ybkg-w5x2",
+   "name": "COVID-19 Vaccinations by Race/Ethnicity - ARCHIVE",
+   "what": "COVID-19 vaccinations by race, October 20, 2021",
+   "col": null,
+   "rows": 228,
+   "uniq": 12,
+   "least": 19,
+   "most": 19
+  },
+  {
+   "id": "iygb-ftks",
+   "name": "COVID-19 Vaccinations in Nursing Homes by Facility - ARCHIVE",
+   "what": "COVID-19 vaccinations in nursing homes, one week of March 2023",
+   "col": null,
+   "rows": 805,
+   "uniq": 209,
+   "least": 1,
+   "most": 4
+  },
+  {
+   "id": "a56x-q36a",
+   "name": "COVID-19 Cases and Deaths in Nursing Homes by Facility - ARCHIVE",
+   "what": "COVID-19 in nursing homes, week to July 13, 2022",
+   "col": null,
+   "rows": 363,
+   "uniq": 184,
+   "least": 1,
+   "most": 2
+  }
+ ],
+ "marriages": [
+  {
+   ":created_at": "2025-05-29T18:08:42.576Z",
+   "n": "1048575"
+  },
+  {
+   ":created_at": "2025-05-29T18:12:01.347Z",
+   "n": "757935"
+  },
+  {
+   ":created_at": "2025-10-06T12:47:59.912Z",
+   "n": "757935"
+  },
+  {
+   ":created_at": "2026-11-23T20:18:59.740Z",
+   "n": "757935"
+  }
+ ],
+ "housing": [
+  {
+   ":created_at": "2026-12-09T12:56:11.503Z",
+   "n": "597",
+   "cost": "9405803823",
+   "units": "29425"
+  },
+  {
+   ":created_at": "2026-09-03T14:06:22.114Z",
+   "n": "555",
+   "cost": "8718083274",
+   "units": "26951"
+  }
+ ],
+ "stops": {
+  "first": "2013-10",
+  "last": "2018-12",
+  "empty_months": [
+   "2015-04",
+   "2015-05",
+   "2015-06",
+   "2015-07",
+   "2015-08",
+   "2015-09"
+  ],
+  "oct2014_sep2015": 249400,
+  "state_report_oct2014_sep2015": 586849
+ },
+ "prison_quarters": {
+  "quarters_equal_to_the_one_before": [
+   [
+    "2019-06-30",
+    "2019-09-30",
+    14
+   ]
+  ],
+  "mean_of_daily_file": {
+   "2019-06-30": 13073,
+   "2019-09-30": 12985
+  }
+ },
+ "checked": "2026-12-27"
+}

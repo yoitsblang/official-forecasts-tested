@@ -1,0 +1,25 @@
+# Investigations: what we checked in public records
+
+Started December 27, 2026, with Stamford and Connecticut.
+
+Every check is listed, also the ones that turned up nothing. "Mismatch" means two public records do not agree, or a file is wrong. It never means fraud.
+
+## December 27, 2026
+
+| Checked | Result |
+|---|---|
+| Metro-North's on-time share against its own list of late trains | **Mismatch.** Substitute buses count as on-time trains ([finding 64](findings/64-railroad-buses.md)) |
+| All 643 files on the state's open-data site: whole blocks entered twice | **20 files have them** ([finding 65](findings/65-doubled-files.md)) |
+| Police traffic stops, 2015 | **Half a year is missing** from the public file, April to September. The state's own report counts 586,849 stops for October 2014 to September 2015, the file 249,400 |
+| Prison population by quarter | **Copied numbers:** the quarter to September 30, 2019 repeats all 14 populations of the quarter before |
+| State's list of its own property (used for payments to towns) | **Every property is in it twice**; no sign that payments used this file |
+| Spending-cap file, town codes | **Error:** in fiscal 2026 nine towns carry another town's code (New London/New Milford/Newington, South Windsor/Southbury/Southington, West Hartford/West Haven/Westbrook). Names and budgets are right |
+| Were towns over the spending cap paid too much? | **No.** The penalty applies to a different grant, paid only from money left over. In March 2025 the legislature's analysts wrote that the cap had never been enforced. Over the official limit by the towns' own forms: 15 in fiscal 2024, 7 in 2025, 71 in 2026 (penalty suspended that year) |
+| Tax on property sales in Stamford: 0.42% instead of 0.75% on apartments in 2025-26 | **Probably lawful.** Sales in enterprise zones and of affordable housing are exempt. The statewide gap ($3.7 to 5.1 million a year, 8.0 in 2021-22) fits the legislature's own estimate of about $4 million. Stamford was about 30% of it in 2021-22 and 2025-26 |
+| A "$126 million" tax break for crumbling foundations in a 2024 report | **Our reading error** (table text shifted in the PDF). The report says $100,000 |
+| Stamford's federal audits | **Late, and known.** Early every year 2016 to 2020; then 305, 547 and 434 days late for 2022, 2023 and 2024. The one for 2025 was due March 31, 2026 and is not in the federal database. Local papers have covered the delays. The state got the 2025 financial audit on October 8, 2026 |
+| State tables of late town audits, September 2026 | **No mismatch.** Hidden text in the PDF looked like one; the printed page is consistent |
+| State aid to towns: do the parts add up to the total, 2025 to 2027 | **Yes**, all 771 rows |
+| State aid: payments against the plan, revenue-sharing grant | **Same** for every town |
+| Affordable-housing list | The column is still called "2010 census" though 2023 uses the 2020 count. Label only; share for Stamford went from 15.55% to 13.93% through the new count |
+| City website (stamfordct.gov) | Refuses automated reading, so not read |
