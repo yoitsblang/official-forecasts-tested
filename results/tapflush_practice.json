@@ -1,0 +1,246 @@
+{
+ "rows": 30273,
+ "facts": {
+  "kits": 30226,
+  "any_lead": 0.3329,
+  "worse": 0.0646,
+  "better": 0.2478,
+  "mean_first": 6.3259,
+  "mean_flush": 1.5781,
+  "median": [
+   0.0,
+   0.0
+  ],
+  "over5": {
+   "first": 0.094,
+   "flush": 0.0611,
+   "only_flush": 0.021,
+   "only_first": 0.0539,
+   "share_of_high_missed_by_first": 0.3436
+  },
+  "over10": {
+   "first": 0.0433,
+   "flush": 0.0336,
+   "only_flush": 0.0216,
+   "only_first": 0.0313,
+   "share_of_high_missed_by_first": 0.6427
+  },
+  "over15": {
+   "first": 0.0287,
+   "flush": 0.0221,
+   "only_flush": 0.0166,
+   "only_first": 0.0233,
+   "share_of_high_missed_by_first": 0.7526
+  },
+  "copper fell": {
+   "kits": 25730,
+   "worse": 0.0602,
+   "better": 0.2607
+  },
+  "copper rose": {
+   "kits": 739,
+   "worse": 0.2192,
+   "better": 0.2341
+  }
+ },
+ "years": {
+  "2014": {
+   "kits": 948,
+   "worse": 0.116,
+   "better": 0.3291
+  },
+  "2015": {
+   "kits": 1040,
+   "worse": 0.0837,
+   "better": 0.3067
+  },
+  "2016": {
+   "kits": 5247,
+   "worse": 0.0625,
+   "better": 0.2508
+  },
+  "2017": {
+   "kits": 3597,
+   "worse": 0.0523,
+   "better": 0.2449
+  },
+  "2018": {
+   "kits": 3942,
+   "worse": 0.0545,
+   "better": 0.2397
+  },
+  "2019": {
+   "kits": 4207,
+   "worse": 0.0549,
+   "better": 0.2386
+  },
+  "2020": {
+   "kits": 3407,
+   "worse": 0.0652,
+   "better": 0.2445
+  },
+  "2021": {
+   "kits": 3678,
+   "worse": 0.0759,
+   "better": 0.2341
+  },
+  "2022": {
+   "kits": 4160,
+   "worse": 0.0702,
+   "better": 0.245
+  }
+ },
+ "boro": {
+  "ASTORIA": {
+   "kits": 391,
+   "worse": 0.0793,
+   "better": 0.2916
+  },
+  "BRONX": {
+   "kits": 1178,
+   "worse": 0.0594,
+   "better": 0.2054
+  },
+  "BROOKLYN": {
+   "kits": 7282,
+   "worse": 0.0796,
+   "better": 0.2737
+  },
+  "Bronx": {
+   "kits": 709,
+   "worse": 0.079,
+   "better": 0.2271
+  },
+  "Brooklyn": {
+   "kits": 3868,
+   "worse": 0.0706,
+   "better": 0.2306
+  },
+  "FOREST HILLS": {
+   "kits": 241,
+   "worse": 0.1162,
+   "better": 0.2656
+  },
+  "Manhattan": {
+   "kits": 3356,
+   "worse": 0.0441,
+   "better": 0.2065
+  },
+  "NEW YORK": {
+   "kits": 5994,
+   "worse": 0.0247,
+   "better": 0.2209
+  },
+  "QUEENS": {
+   "kits": 919,
+   "worse": 0.0794,
+   "better": 0.2753
+  },
+  "Queens": {
+   "kits": 3007,
+   "worse": 0.0961,
+   "better": 0.297
+  },
+  "RIDGEWOOD": {
+   "kits": 275,
+   "worse": 0.0764,
+   "better": 0.4727
+  },
+  "STATEN ISLAND": {
+   "kits": 667,
+   "worse": 0.0585,
+   "better": 0.2429
+  },
+  "Staten Island": {
+   "kits": 315,
+   "worse": 0.0794,
+   "better": 0.2444
+  }
+ },
+ "worse_ci": [
+  0.0569,
+  0.0741
+ ],
+ "three": {
+  "kits": 660,
+  "first": 52.9333,
+  "flush": 12.0379,
+  "five": 3.3227,
+  "when_worse": {
+   "kits": 251,
+   "first": 6.6813,
+   "flush": 24.2988,
+   "five": 4.0239,
+   "five_ge5": 0.1753,
+   "flush_ge5": 0.9243
+  }
+ },
+ "place": {
+  "top": {
+   "kits": 2238,
+   "zips": 34,
+   "worse": 0.1287,
+   "better": 0.3128,
+   "first": 13.025,
+   "flush": 2.8727,
+   "flush5": 0.1345,
+   "calmed5": 0.0424
+  },
+  "low": {
+   "kits": 2182,
+   "zips": 25,
+   "worse": 0.0266,
+   "better": 0.1783,
+   "first": 1.1673,
+   "flush": 0.3648,
+   "flush5": 0.016,
+   "calmed5": 0.0055
+  },
+  "all": {
+   "kits": 11245,
+   "zips": 181,
+   "worse": 0.0705,
+   "better": 0.2413,
+   "first": 4.6906,
+   "flush": 1.5153,
+   "flush5": 0.065,
+   "calmed5": 0.0236
+  }
+ },
+ "zips": [
+  "10304",
+  "10310",
+  "10455",
+  "10465",
+  "10470",
+  "11104",
+  "11105",
+  "11203",
+  "11207",
+  "11209",
+  "11216",
+  "11221",
+  "11225",
+  "11228",
+  "11229",
+  "11230",
+  "11233",
+  "11234",
+  "11356",
+  "11358",
+  "11363",
+  "11369",
+  "11375",
+  "11378",
+  "11379",
+  "11417",
+  "11418",
+  "11421",
+  "11422",
+  "11423",
+  "11426",
+  "11428",
+  "11429",
+  "11693"
+ ]
+}
