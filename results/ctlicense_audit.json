@@ -1,0 +1,28 @@
+{
+ "all": [
+  59091221,
+  353
+ ],
+ "biller_in_connecticut": [
+  2388959,
+  90
+ ],
+ "biller_in_connecticut_by_enrollment": {
+  "Connecticut and others": [
+   97982,
+   11
+  ],
+  "Connecticut only": [
+   204690,
+   6
+  ],
+  "no state": [
+   283328,
+   16
+  ],
+  "other states only": [
+   1802959,
+   64
+  ]
+ }
+}

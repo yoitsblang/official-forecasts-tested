@@ -6,7 +6,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 ## December 27, 2026
 
-Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team, the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team. Answers will be added here.
+Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team, the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team, the blanks in the Medicaid file to the federal health department, and the repeats in New York's files to the seven offices they belong to. Answers will be added here.
 
 | Checked | Result |
 |---|---|
@@ -14,10 +14,16 @@ Reported by e-mail the same day: the errors in the state's files to Connecticut'
 | All 643 files on the state's open-data site: whole blocks entered twice | **20 files have them** ([finding 65](findings/65-doubled-files.md)) |
 | The state's payment file, 6 million rows, fiscal 2020 to 2026: is any bill in it twice? | **1,448 bills are**, $110.3 million. Where the Comptroller's printed books can be compared exactly, the money was booked once ([finding 66](findings/66-checkbook-doubles.md)) |
 | Do state agencies keep purchases just under the new $25,000 quote line? | **Not shown.** More orders just below it than before, but not clearly more than at amounts that mean nothing |
+| Medicaid money after Medicare threw a provider out, 2018 to 2024 | **$41.9 million, 207 providers**, more than a month after the date. Falls by 66% in a year, against 89% after a federal ban ([finding 69](findings/69-revoked-by-medicare.md)) |
+| Are they still on the states' Medicaid lists? | **644 of 1,766** thrown out for a felony, billing abuse or false information were, half a year later (finding 69) |
 | New York State's open-data site: whole blocks entered more than once, more than 960 of 1,039 files read | **18 files have them**, among them CUNY students, fraud checks in welfare and food stamps, airports and the Thruway ([finding 68](findings/68-new-york-doubles.md)) |
 | New York's complaints about auto insurers, 2015 and 2016 | **The same numbers for all 158 companies.** One year is a copy of the other (finding 68) |
 | New York's subway turnstile files, 2014 to 2022 | **21 whole weeks missing**, 18 in twice (finding 68) |
 | New York's hourly Thruway file for 2020 | **57 days missing** up to December 13 (finding 68) |
+| Connecticut: Medicaid money for care by people whose health license had ended, 2018 to 2024 | **Next to nothing.** A plain match gives $59 million for 353 people. Almost all of them had moved and worked in another state. Left over: about $205,000 for 6 people, mostly with trainee or temporary permits |
+| Connecticut towns' own ledgers, 2014 to 2019 (unaudited), 683 town-years | **86 are off by more than 10%** between debits and credits. West Hartford's 2015 and 2016 are the same 5,271 lines, so one year is a copy |
+| Stamford's ledger, 2014 to 2019 | **Balances within 13 cents** every year, on about $3 billion of entries |
+| Town spending 2020 to 2023 | Stamford, New Haven, Middletown and the City of Groton are missing for 2023. A plain sum counts every dollar three times, since totals stand among the rows. The file says so in its labels |
 | The federal file of Medicaid payments to providers, 238 million rows | **$20.28 trillion of its $21.8 trillion are blanks** counted as dollars ([finding 67](findings/67-medicaid-blanks.md)). Others had seen the rows, not what they are |
 | Medicaid money for care after a provider was banned, 2018 to 2024 | **$7.9 million, 12 providers**, nationwide. Connecticut: none (finding 67) |
 | Medicaid money for care after a provider number was shut off | **$224.9 million, 361 numbers**. Much of it is probably old numbers on the bills of working clinics (finding 67) |

@@ -1,0 +1,312 @@
+{
+ "all_numbers": 4417,
+ "date_not_backwards": 2783,
+ "revoked_numbers": {
+  "all other": {
+   "not_on_ban_list": 822,
+   "on_ban_list": 28
+  },
+  "banned or ended elsewhere": {
+   "not_on_ban_list": 356,
+   "on_ban_list": 208
+  },
+  "billing abuse or false information": {
+   "not_on_ban_list": 203,
+   "on_ban_list": 17
+  },
+  "felony": {
+   "not_on_ban_list": 1642,
+   "on_ban_list": 815
+  },
+  "not licensed": {
+   "not_on_ban_list": 279,
+   "on_ban_list": 47
+  }
+ },
+ "windows": {
+  "31 days or more after": {
+   "not_on_ban_list": {
+    "all other": {
+     "paid": 14498880,
+     "numbers_with_money": 61,
+     "billed_by_them": 13245917
+    },
+    "banned or ended elsewhere": {
+     "paid": 778112,
+     "numbers_with_money": 3,
+     "billed_by_them": 709147
+    },
+    "billing abuse or false information": {
+     "paid": 2487381,
+     "numbers_with_money": 17,
+     "billed_by_them": 2487381
+    },
+    "felony": {
+     "paid": 22316052,
+     "numbers_with_money": 109,
+     "billed_by_them": 17033657
+    },
+    "not licensed": {
+     "paid": 1863356,
+     "numbers_with_money": 11,
+     "billed_by_them": 435686
+    }
+   },
+   "on_ban_list": {
+    "all other": {
+     "paid": 877463,
+     "numbers_with_money": 4,
+     "billed_by_them": 14117
+    },
+    "banned or ended elsewhere": {
+     "paid": 9,
+     "numbers_with_money": 1,
+     "billed_by_them": 9
+    },
+    "felony": {
+     "paid": 1412565,
+     "numbers_with_money": 35,
+     "billed_by_them": 292097
+    },
+    "not licensed": {
+     "paid": 0,
+     "numbers_with_money": 0,
+     "billed_by_them": 0
+    }
+   }
+  },
+  "366 days or more after": {
+   "not_on_ban_list": {
+    "all other": {
+     "paid": 4582591,
+     "numbers_with_money": 25,
+     "billed_by_them": 3968859
+    },
+    "banned or ended elsewhere": {
+     "paid": 67978,
+     "numbers_with_money": 1,
+     "billed_by_them": 0
+    },
+    "billing abuse or false information": {
+     "paid": 144061,
+     "numbers_with_money": 2,
+     "billed_by_them": 144061
+    },
+    "felony": {
+     "paid": 13340522,
+     "numbers_with_money": 53,
+     "billed_by_them": 8617918
+    },
+    "not licensed": {
+     "paid": 734603,
+     "numbers_with_money": 4,
+     "billed_by_them": 391566
+    }
+   },
+   "on_ban_list": {
+    "all other": {
+     "paid": 615398,
+     "numbers_with_money": 1,
+     "billed_by_them": 0
+    },
+    "felony": {
+     "paid": 238028,
+     "numbers_with_money": 14,
+     "billed_by_them": 123777
+    }
+   }
+  },
+  "year before (whole)": {
+   "not_on_ban_list": {
+    "all other": {
+     "paid": 14739175,
+     "numbers_with_money": 103,
+     "billed_by_them": 12410659
+    },
+    "banned or ended elsewhere": {
+     "paid": 131508010,
+     "numbers_with_money": 33,
+     "billed_by_them": 129061265
+    },
+    "billing abuse or false information": {
+     "paid": 5627767,
+     "numbers_with_money": 31,
+     "billed_by_them": 5608982
+    },
+    "felony": {
+     "paid": 22362242,
+     "numbers_with_money": 169,
+     "billed_by_them": 20124832
+    },
+    "not licensed": {
+     "paid": 6801943,
+     "numbers_with_money": 59,
+     "billed_by_them": 393419
+    }
+   },
+   "on_ban_list": {
+    "all other": {
+     "paid": 3694001,
+     "numbers_with_money": 11,
+     "billed_by_them": 2931587
+    },
+    "banned or ended elsewhere": {
+     "paid": 822115,
+     "numbers_with_money": 9,
+     "billed_by_them": 476572
+    },
+    "felony": {
+     "paid": 13117755,
+     "numbers_with_money": 103,
+     "billed_by_them": 4973187
+    },
+    "not licensed": {
+     "paid": 462653,
+     "numbers_with_money": 8,
+     "billed_by_them": 16766
+    }
+   }
+  },
+  "days 31 to 396 after (whole)": {
+   "not_on_ban_list": {
+    "all other": {
+     "paid": 7387399,
+     "numbers_with_money": 36,
+     "billed_by_them": 6701519
+    },
+    "banned or ended elsewhere": {
+     "paid": 710134,
+     "numbers_with_money": 2,
+     "billed_by_them": 709147
+    },
+    "billing abuse or false information": {
+     "paid": 1301841,
+     "numbers_with_money": 9,
+     "billed_by_them": 1301841
+    },
+    "felony": {
+     "paid": 8004447,
+     "numbers_with_money": 73,
+     "billed_by_them": 7456550
+    },
+    "not licensed": {
+     "paid": 1078369,
+     "numbers_with_money": 9,
+     "billed_by_them": 60537
+    }
+   },
+   "on_ban_list": {
+    "all other": {
+     "paid": 274463,
+     "numbers_with_money": 3,
+     "billed_by_them": 12359
+    },
+    "felony": {
+     "paid": 873430,
+     "numbers_with_money": 28,
+     "billed_by_them": 115581
+    },
+    "not licensed": {
+     "paid": 0,
+     "numbers_with_money": 0,
+     "billed_by_them": 0
+    }
+   }
+  }
+ },
+ "page": {
+  "after_31_days": {
+   "paid": 41943781,
+   "numbers_with_money": 207,
+   "billed_by_the_number": 33911788,
+   "largest_number": 4648498
+  },
+  "after_366_days": {
+   "paid": 18869755,
+   "numbers_with_money": 87,
+   "billed_by_the_number": 13122405,
+   "largest_number": 4441206
+  },
+  "year_before": {
+   "paid": 181229719,
+   "numbers_with_money": 406,
+   "billed_by_the_number": 167599157,
+   "largest_number": 128878050,
+   "without_the_largest_of_the_year_before": 52351669
+  },
+  "year_after": {
+   "paid": 18482190,
+   "numbers_with_money": 130,
+   "billed_by_the_number": 16229594,
+   "largest_number": 3054838,
+   "without_the_largest_of_the_year_before": 17773043
+  },
+  "before_the_notice_could_exist": {
+   "paid": 4972376,
+   "numbers": 18
+  },
+  "still_listed_after_180_days": {
+   "eligible": 1766,
+   "listed": 786,
+   "states_that_hardly_ever_close": [
+    "CA",
+    "LA",
+    "SC",
+    "WV"
+   ],
+   "listed_without_those": 644,
+   "by_state": {
+    "CA": 217,
+    "LA": 121,
+    "VA": 99,
+    "TX": 79,
+    "RI": 72,
+    "PA": 67,
+    "MI": 66,
+    "TN": 63,
+    "ID": 60,
+    "PR": 53,
+    "MS": 48,
+    "SC": 36,
+    "FL": 32,
+    "OH": 32,
+    "NY": 32,
+    "GA": 29,
+    "MD": 26,
+    "AZ": 20,
+    "NJ": 20,
+    "IL": 19,
+    "AL": 15,
+    "KS": 15,
+    "MN": 14,
+    "IN": 14,
+    "NE": 13,
+    "MO": 13,
+    "CT": 12,
+    "WA": 12,
+    "WI": 11,
+    "CO": 11,
+    "IA": 11,
+    "WV": 10,
+    "OK": 10,
+    "UT": 8,
+    "NC": 7,
+    "DC": 6,
+    "MT": 6,
+    "NV": 6,
+    "DE": 5,
+    "ND": 4,
+    "MA": 4,
+    "HI": 3,
+    "AR": 3,
+    "KY": 3,
+    "ME": 2,
+    "AK": 1,
+    "NH": 1,
+    "SD": 1,
+    "VT": 1,
+    "WY": 1
+   }
+  }
+ }
+}

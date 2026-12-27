@@ -1,0 +1,122 @@
+{
+ "checked": "2026-12-27",
+ "town_years": 683,
+ "towns_by_year": {
+  "2014": 151,
+  "2015": 118,
+  "2016": 103,
+  "2017": 82,
+  "2018": 123,
+  "2019": 106
+ },
+ "balanced_within_1_percent": 364,
+ "off_over_1": 319,
+ "off_over_10": 86,
+ "off_over_10_by_year": {
+  "2014": 15,
+  "2015": 18,
+  "2016": 13,
+  "2017": 11,
+  "2018": 19,
+  "2019": 10
+ },
+ "pairs": [
+  {
+   "town": "Preston",
+   "years": [
+    "2014",
+    "2015"
+   ],
+   "rows": 56,
+   "all_rows_identical": false
+  },
+  {
+   "town": "Sherman",
+   "years": [
+    "2018",
+    "2019"
+   ],
+   "rows": 449,
+   "all_rows_identical": false
+  },
+  {
+   "town": "West Hartford",
+   "years": [
+    "2015",
+    "2016"
+   ],
+   "rows": 5271,
+   "all_rows_identical": true
+  }
+ ],
+ "stamford": [
+  {
+   "fiscalyear": "2014",
+   "municipality": "Stamford",
+   "n": 4443,
+   "d": 3000315489.89,
+   "c": -3000315490.02,
+   "off": 0.0
+  },
+  {
+   "fiscalyear": "2015",
+   "municipality": "Stamford",
+   "n": 4713,
+   "d": 3045858901.41,
+   "c": -3045858901.41,
+   "off": 0.0
+  },
+  {
+   "fiscalyear": "2016",
+   "municipality": "Stamford",
+   "n": 5018,
+   "d": 3100584899.86,
+   "c": -3100584899.86,
+   "off": 0.0
+  },
+  {
+   "fiscalyear": "2017",
+   "municipality": "Stamford",
+   "n": 4981,
+   "d": 3251400586.52,
+   "c": -3251400586.52,
+   "off": 0.0
+  },
+  {
+   "fiscalyear": "2018",
+   "municipality": "Stamford",
+   "n": 4984,
+   "d": 3388577309.46,
+   "c": -3388577309.46,
+   "off": 0.0
+  },
+  {
+   "fiscalyear": "2019",
+   "municipality": "Stamford",
+   "n": 5004,
+   "d": 3462213785.3,
+   "c": -3462213785.33,
+   "off": 0.0
+  }
+ ],
+ "newer_file": {
+  "rows": 17632,
+  "towns": {
+   "2020": 144,
+   "2021": 144,
+   "2022": 160,
+   "2023": 160
+  },
+  "in_2022_not_2023": [
+   "GROTON (CITY)",
+   "MIDDLETOWN",
+   "NEW HAVEN",
+   "STAMFORD"
+  ],
+  "stamford_total": {
+   "2022": "599317100",
+   "2021": "572163863",
+   "2020": "564371787"
+  }
+ }
+}
