@@ -1,0 +1,128 @@
+{
+ "months": 90,
+ "with_many_buses": 8,
+ "buses": 6277,
+ "left_out": [
+  -0.02,
+  -0.07,
+  0.05
+ ],
+ "miss_with_buses": 0.02,
+ "miss_trains_only": 0.22,
+ "rows": [
+  {
+   "mon": "2025-04",
+   "line": "New Haven",
+   "timetable": 8432,
+   "bus": 340,
+   "days": 30,
+   "scheduled": 8169,
+   "otp": 0.982,
+   "bad": 148,
+   "with_buses": 0.9819,
+   "trains_only": 0.9811
+  },
+  {
+   "mon": "2026-04",
+   "line": "New Haven",
+   "timetable": 8528,
+   "bus": 512,
+   "days": 30,
+   "scheduled": 8526,
+   "otp": 0.983,
+   "bad": 147,
+   "with_buses": 0.9828,
+   "trains_only": 0.9817
+  },
+  {
+   "mon": "2026-05",
+   "line": "New Haven",
+   "timetable": 8576,
+   "bus": 660,
+   "days": 31,
+   "scheduled": 8571,
+   "otp": 0.983,
+   "bad": 148,
+   "with_buses": 0.9827,
+   "trains_only": 0.9813
+  },
+  {
+   "mon": "2026-06",
+   "line": "New Haven",
+   "timetable": 8382,
+   "bus": 204,
+   "days": 30,
+   "scheduled": 8390,
+   "otp": 0.959,
+   "bad": 345,
+   "with_buses": 0.9589,
+   "trains_only": 0.9579
+  },
+  {
+   "mon": "2026-09",
+   "line": "New Haven",
+   "timetable": 8817,
+   "bus": 1182,
+   "days": 30,
+   "scheduled": 8829,
+   "otp": 0.978,
+   "bad": 191,
+   "with_buses": 0.9784,
+   "trains_only": 0.975
+  },
+  {
+   "mon": "2026-10",
+   "line": "Harlem",
+   "timetable": 6199,
+   "bus": 424,
+   "days": 31,
+   "scheduled": 6577,
+   "otp": 0.978,
+   "bad": 146,
+   "with_buses": 0.9778,
+   "trains_only": 0.9763
+  },
+  {
+   "mon": "2026-10",
+   "line": "New Haven",
+   "timetable": 9052,
+   "bus": 1228,
+   "days": 31,
+   "scheduled": 9134,
+   "otp": 0.984,
+   "bad": 148,
+   "with_buses": 0.9838,
+   "trains_only": 0.9813
+  },
+  {
+   "mon": "2026-11",
+   "line": "Harlem",
+   "timetable": 6108,
+   "bus": 929,
+   "days": 30,
+   "scheduled": 6117,
+   "otp": 0.956,
+   "bad": 271,
+   "with_buses": 0.9557,
+   "trains_only": 0.9478
+  },
+  {
+   "mon": "2026-11",
+   "line": "New Haven",
+   "timetable": 8532,
+   "bus": 1138,
+   "days": 30,
+   "scheduled": 8573,
+   "otp": 0.969,
+   "bad": 265,
+   "with_buses": 0.9691,
+   "trains_only": 0.9644
+  }
+ ],
+ "clocks": {
+  "rows": 7536,
+  "within_10_minutes": 0,
+  "four_hours": 4634,
+  "five_hours": 2877
+ }
+}
