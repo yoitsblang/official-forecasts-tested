@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**New York schools held $811 million more in savings than the law allows**](findings/92-school-savings.md) 242 districts were over the 4% limit in June 2025, and 213 of them still raised taxes. One district's card says 4% where its own auditor found 25.8%.
 - [**Same town, same $5 million: $7,161 of interest one year, $238,882 two years later**](findings/91-idle-cash.md) Most New York towns and schools get a fair rate on their cash. 68 still earn almost nothing. Over three years, low rates cost at least $132 million statewide.
 - [**California is holding $48.7 million in unclaimed property in the names of governments**](findings/90-unclaimed-government.md) $35.2 million has one owner and no claim pending. For its own agencies the state doesn't even need a claim.
 - [**A 2005 federal earmark for a Middletown parking garage was still unspent. The city now plans a deck on city bonds**](findings/89-old-earmarks.md) $7.4 million, the same number in the lists of 2015, 2021 and 2024. Stamford has $1.5 million for a footbridge.

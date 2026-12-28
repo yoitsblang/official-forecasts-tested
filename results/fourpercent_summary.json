@@ -1,0 +1,111 @@
+{
+ "2022": {
+  "districts": 668,
+  "told_fine": 445,
+  "fine_but_over": 92,
+  "fine_but_over5": 70,
+  "fine_but_over8": 31,
+  "exactly4": 352,
+  "told_over": 223,
+  "over": 301,
+  "over5": 272,
+  "money_over": 729.7,
+  "money_over_told_fine": 136.6,
+  "above": 237,
+  "below": 83,
+  "mid_said": 4.0,
+  "mid_had": 4.0
+ },
+ "2023": {
+  "districts": 667,
+  "told_fine": 449,
+  "fine_but_over": 79,
+  "fine_but_over5": 60,
+  "fine_but_over8": 31,
+  "exactly4": 352,
+  "told_over": 218,
+  "over": 280,
+  "over5": 250,
+  "money_over": 858.1,
+  "money_over_told_fine": 148.9,
+  "above": 220,
+  "below": 88,
+  "mid_said": 4.0,
+  "mid_had": 4.0
+ },
+ "2024": {
+  "districts": 664,
+  "told_fine": 468,
+  "fine_but_over": 71,
+  "fine_but_over5": 56,
+  "fine_but_over8": 30,
+  "exactly4": 355,
+  "told_over": 196,
+  "over": 251,
+  "over5": 226,
+  "money_over": 900.0,
+  "money_over_told_fine": 196.1,
+  "above": 193,
+  "below": 94,
+  "mid_said": 4.0,
+  "mid_had": 4.0
+ },
+ "2025": {
+  "districts": 662,
+  "told_fine": 490,
+  "fine_but_over": 81,
+  "fine_but_over5": 57,
+  "fine_but_over8": 26,
+  "exactly4": 394,
+  "told_over": 172,
+  "over": 242,
+  "over5": 211,
+  "money_over": 811.2,
+  "money_over_told_fine": 163.7,
+  "above": 203,
+  "below": 87,
+  "mid_said": 4.0,
+  "mid_had": 4.0
+ },
+ "all4": {
+  "districts": 657,
+  "over_all_four": 185,
+  "fine_but_over_all_four": 15
+ },
+ "times_fine_but_over": {
+  "0": 485,
+  "1": 99,
+  "2": 49,
+  "3": 22,
+  "4": 15
+ },
+ "repeats": {
+  "2022": {
+   "repeated_but_books_differ": 28,
+   "over_limit_but_card_says_fine": 12,
+   "money_over": 19.2
+  },
+  "2023": {
+   "repeated_but_books_differ": 28,
+   "over_limit_but_card_says_fine": 11,
+   "money_over": 29.5
+  },
+  "2024": {
+   "repeated_but_books_differ": 26,
+   "over_limit_but_card_says_fine": 10,
+   "money_over": 30.4
+  },
+  "2025": {
+   "repeated_but_books_differ": 31,
+   "over_limit_but_card_says_fine": 11,
+   "money_over": 22.7
+  }
+ },
+ "taxes_2025_26": {
+  "over_limit": 242,
+  "raised_levy": 213,
+  "raise_sum": 90.4,
+  "excess_covers_raise": 180,
+  "money_over_of_raisers": 631.7
+ }
+}
