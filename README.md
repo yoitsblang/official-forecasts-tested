@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**A 2005 federal earmark for a Middletown parking garage was still unspent. The city now plans a deck on city bonds**](findings/89-old-earmarks.md) $7.4 million, the same number in the lists of 2015, 2021 and 2024. Stamford has $1.5 million for a footbridge.
+- [**Opioid settlement money: 102 of 168 Connecticut towns report a balance that doesn't add up**](findings/88-opioid-balances.md) Half report less than their own reports add up to, half more. The state's printed total skips two towns.
 - [**The federal PFAS limit is 4.0. In 17 of 28 Connecticut water reports, customers read that there's no standard**](findings/87-water-reports.md) Six reports name the limit. Four have mistakes in the numbers, and one of them prints lead a thousand times too low, by all signs.
 - [**The PFAS limit is 4, and any result under 4 counts as zero. Whose water passes only on paper?**](findings/86-pfas-hidden.md) For 476 water systems serving 22 million people, EPA's data can't show which side they're on. In California, where labs look closer, about half of such wells were really at 4 or more.
 - [**Who wins a lemon law case in Connecticut?**](findings/85-lemon-law.md) We read all 369 published decisions: 298 buyers got a refund or another car. In 145 the maker didn't fight, and all 145 won.

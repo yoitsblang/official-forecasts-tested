@@ -1,0 +1,648 @@
+{
+ "as_of": {
+  "2015": "December 18, 2015",
+  "2021": "October 1, 2021",
+  "2024": "October 1, 2024"
+ },
+ "totals": {
+  "2015": {
+   "us_lines": 6352,
+   "us_left": 5307937861,
+   "ct_lines": 114,
+   "ct_left": 137276460.02,
+   "ct_rank": 13,
+   "of": 57,
+   "ct_nearly_untouched": 43,
+   "ct_nearly_untouched_left": 82622708.18
+  },
+  "2021": {
+   "us_lines": 3488,
+   "us_left": 1986668622,
+   "ct_lines": 82,
+   "ct_left": 41173048.92,
+   "ct_rank": 20,
+   "of": 61,
+   "ct_nearly_untouched": 11,
+   "ct_nearly_untouched_left": 12833739.32
+  },
+  "2024": {
+   "us_lines": 2732,
+   "us_left": 1427525764,
+   "ct_lines": 68,
+   "ct_left": 29465350.87,
+   "ct_rank": 17,
+   "of": 60,
+   "ct_nearly_untouched": [
+    [
+     "CT073",
+     "Construct high-speed rail crossing to bike and pedestrian trails-Enfield, CT",
+     "3445074.0",
+     "3120804.06"
+    ],
+    [
+     "CT103",
+     "Construct Shoreline Greenway Trail, Madison.",
+     "801180.0",
+     "743608.27"
+    ],
+    [
+     "CT119",
+     "Construct walking bridge and trail connecting Mill River Revitalization Project with west side of river in Stamford.",
+     "1502213.0",
+     "1502213.0"
+    ],
+    [
+     "CT125",
+     "Replace existing parking garage in Middletown, with 4-story, handicapped accessible parking garage.",
+     "8011800.0",
+     "7397240.0"
+    ]
+   ],
+   "ct_nearly_untouched_left": 12763865.33,
+   "ct_leftover_lines": 30,
+   "ct_leftover": 5244313.91
+  }
+ },
+ "over_90_percent_unused": {
+  "lines": 221,
+  "left": 227247209.88,
+  "top5": [
+   [
+    "Mississippi",
+    "MS150",
+    "Transportation Improvements for Port Connector Road, Claiborne County",
+    9065370.0
+   ],
+   [
+    "New York",
+    "NY314",
+    "Transportation parking facility serving the Harlem Hospital Complex",
+    8011800.0
+   ],
+   [
+    "Connecticut",
+    "CT125",
+    "Replace existing parking garage in Middletown, with 4-story, handicapped accessible parking garage.",
+    7397240.0
+   ],
+   [
+    "Massachusetts",
+    "MA190",
+    "Northern Avenue Bridge rehabilitation in Boston",
+    6008850.0
+   ],
+   [
+    "South Carolina",
+    "SC084",
+    "SCSU Transportation Center, Orangeburg",
+    5150564.46
+   ]
+  ]
+ },
+ "connecticut": [
+  {
+   "id": "CT125",
+   "text": "Replace existing parking garage in Middletown, with 4-story, handicapped accessible parking garage.",
+   "given": 8011800.0,
+   "left_2024": 7397240.0,
+   "left_2015": 7397240.0,
+   "left_2021": 7397240.0
+  },
+  {
+   "id": "CT073",
+   "text": "Construct high-speed rail crossing to bike and pedestrian trails-Enfield, CT",
+   "given": 3445074.0,
+   "left_2024": 3120804.06,
+   "left_2015": 3165074.0,
+   "left_2021": 2849874.0
+  },
+  {
+   "id": "CT018",
+   "text": "Construct Greenmanville Ave. streetscape extension, including feasibility study, in towns of Groton, Stonington and Mystic",
+   "given": 6458126.0,
+   "left_2024": 2137980.17,
+   "left_2015": 1979651.76,
+   "left_2021": 2137980.17
+  },
+  {
+   "id": "CT004",
+   "text": "Hartford: For improved access to Connecticut River as in I-91 Mitigation Project",
+   "given": 4756462.0,
+   "left_2024": 1502607.24,
+   "left_2015": 2211574.39,
+   "left_2021": 1502607.24
+  },
+  {
+   "id": "CT119",
+   "text": "Construct walking bridge and trail connecting Mill River Revitalization Project with west side of river in Stamford.",
+   "given": 1502213.0,
+   "left_2024": 1502213.0,
+   "left_2015": 1502213.0,
+   "left_2021": 1502213.0
+  },
+  {
+   "id": "CT070",
+   "text": "Broad Street Reconstruction Project in New Britain",
+   "given": 2002950.0,
+   "left_2024": 944979.4,
+   "left_2015": 203150.0,
+   "left_2021": 944979.4
+  },
+  {
+   "id": "CT072",
+   "text": "Construct New arterial roadway from Barnum Avenue north to proposed Lake Success Business Park in Bridgeport, CT",
+   "given": 8011800.0,
+   "left_2024": 908505.32,
+   "left_2015": 7231800.0,
+   "left_2021": 812600.0
+  },
+  {
+   "id": "CT103",
+   "text": "Construct Shoreline Greenway Trail, Madison.",
+   "given": 801180.0,
+   "left_2024": 743608.27,
+   "left_2015": 665180.0,
+   "left_2021": 743608.27
+  },
+  {
+   "id": "CT121",
+   "text": "Reconfigure four rail underpasses in Stamford, Connecticut to accommodate commuter and commercial traffic.",
+   "given": 7010325.0,
+   "left_2024": 711024.85,
+   "left_2015": 3060914.6,
+   "left_2021": 711024.85
+  },
+  {
+   "id": "CT108",
+   "text": "Upgrade Mark Twain Drive, Hartford",
+   "given": 1752581.0,
+   "left_2024": 614779.02,
+   "left_2015": 187191.2,
+   "left_2021": 614779.02
+  },
+  {
+   "id": "CT127",
+   "text": "Creation of a greenway path along the Naugatuck River in Waterbury",
+   "given": 4005900.0,
+   "left_2024": 571686.37,
+   "left_2015": 3741900.0,
+   "left_2021": 1212700.15
+  },
+  {
+   "id": "CT013",
+   "text": "Realign and extend Hart Street in New Britain",
+   "given": 3075299.0,
+   "left_2024": 550891.26,
+   "left_2015": 260785.0,
+   "left_2021": 550891.26
+  },
+  {
+   "id": "CT112",
+   "text": "Planning, design, engineering, and improvements converting Route 34 highway between I- 95 and Park Street with corresponding site recovery in New Haven.",
+   "given": 5007375.0,
+   "left_2024": 531268.11,
+   "left_2015": 759375.0,
+   "left_2021": 507874.89
+  },
+  {
+   "id": "CT036",
+   "text": "DEVELOP WINSTED, WINCHESTER, AND TORRINGTON RAIL TRAIL, LINKAGE TO EXISTING TRAILS IN NEIGHBORING TOWNS",
+   "given": 1537649.0,
+   "left_2024": 490629.23,
+   "left_2015": 490629.23,
+   "left_2021": 490629.23
+  },
+  {
+   "id": "CT020",
+   "text": "Replace bridges over Harbor Brook, Meriden",
+   "given": 5035801.0,
+   "left_2024": 427035.0,
+   "left_2015": 440417.75,
+   "left_2021": 1494130.55
+  },
+  {
+   "id": "CT130",
+   "text": "Construct Farmington Canal Greenway, City of New Haven and City of Hamden",
+   "given": 3755532.0,
+   "left_2024": 380906.24,
+   "left_2015": 2291659.67,
+   "left_2021": 380906.24
+  },
+  {
+   "id": "CT110",
+   "text": "Construct Farmington Canal Greenway enhancements in New Haven, Connecticut and connect Greenway to waterfront at Longwharf Pier",
+   "given": 3505163.0,
+   "left_2024": 355512.47,
+   "left_2015": 3505163.0,
+   "left_2021": 355512.47
+  },
+  {
+   "id": "CT082",
+   "text": "Undertake road improvements associated with Coltsville Area Redevelopment, Hartford",
+   "given": 1602360.0,
+   "left_2024": 328913.58,
+   "left_2015": 716867.2,
+   "left_2021": 162520.0
+  },
+  {
+   "id": "CT071",
+   "text": "Construct Valley Service Road Extension, North Haven.",
+   "given": 1602360.0,
+   "left_2024": 321486.23,
+   "left_2015": 1350360.0,
+   "left_2021": 162520.0
+  },
+  {
+   "id": "CT126",
+   "text": "Acquire and develop Rails- to-Trails project in park next to Willimantic River in Windham",
+   "given": 2002950.0,
+   "left_2024": 307063.92,
+   "left_2015": 203150.0,
+   "left_2021": 307063.92
+  },
+  {
+   "id": "CT113",
+   "text": "Construct terminal facilities in Bridgeport for high-speed ferry",
+   "given": 3004425.0,
+   "left_2024": 304725.0,
+   "left_2015": 3004425.0,
+   "left_2021": 304725.0
+  },
+  {
+   "id": "CT122",
+   "text": "Upgrade Storrs Road in Mansfield, Connecticut and accompanying streetscape to improve safety and mitigate congestion.",
+   "given": 2503688.0,
+   "left_2024": 253937.6,
+   "left_2015": 253937.6,
+   "left_2021": 253937.6
+  },
+  {
+   "id": "CT100",
+   "text": "Widen Route 34, Derby",
+   "given": 2403540.0,
+   "left_2024": 243780.0,
+   "left_2015": 803540.0,
+   "left_2021": 243780.0
+  },
+  {
+   "id": "CT064",
+   "text": "Improve Route 1 between East Avenue and Belden Avenue, Norwalk, CT",
+   "given": 1602360.0,
+   "left_2024": 223047.43,
+   "left_2015": 1446360.0,
+   "left_2021": 223047.43
+  },
+  {
+   "id": "CT016",
+   "text": "Reconstruct Broad Street in New Britain",
+   "given": 2460238.0,
+   "left_2024": 221990.9,
+   "left_2015": 221990.9,
+   "left_2021": 221990.9
+  },
+  {
+   "id": "CT132",
+   "text": "Construct and expand roads to relieve congestion on Route 6 between Commerce Road and I-84 in Newtown",
+   "given": 2002950.0,
+   "left_2024": 217399.5,
+   "left_2015": 2002950.0,
+   "left_2021": 217399.5
+  },
+  {
+   "id": "CT167",
+   "text": "Fall Mountain Water Road Paving, Plymouth, CT",
+   "given": 490000.0,
+   "left_2024": 215011.03,
+   "left_2015": null,
+   "left_2021": 54019.05
+  },
+  {
+   "id": "CT084",
+   "text": "Upgrade Mark Twain Drive, Hartford",
+   "given": 1602360.0,
+   "left_2024": 208856.75,
+   "left_2015": 208856.75,
+   "left_2021": 208856.75
+  },
+  {
+   "id": "CT077",
+   "text": "Construct Farmington Canal Greenway, City of New Haven and Hamden",
+   "given": 2002950.0,
+   "left_2024": 203150.0,
+   "left_2015": 661526.0,
+   "left_2021": 203150.0
+  },
+  {
+   "id": "CT116",
+   "text": "Design and widen Route 34 in Derby",
+   "given": 2002950.0,
+   "left_2024": 203149.96,
+   "left_2015": 2002950.0,
+   "left_2021": 91149.96
+  },
+  {
+   "id": "CT123",
+   "text": "Improve roads for Norwalk- Center--West Avenue Corridor Municipal Development Plan area and the Academy Street Extension Project in Norwalk.",
+   "given": 2002950.0,
+   "left_2024": 203149.96,
+   "left_2015": 211064.3,
+   "left_2021": 203149.96
+  },
+  {
+   "id": "CT117",
+   "text": "Streetscape and pedestrian- oriented improvements to and around Campbell Avenue in West Haven.",
+   "given": 2002950.0,
+   "left_2024": 203149.96,
+   "left_2015": 203149.96,
+   "left_2021": 203149.96
+  },
+  {
+   "id": "CT114",
+   "text": "Restructure and widen Seaview Avenue in Bridgeport, to accommodate future developments.",
+   "given": 2002950.0,
+   "left_2024": 203149.96,
+   "left_2015": 2002950.0,
+   "left_2021": 203149.96
+  },
+  {
+   "id": "CT124",
+   "text": "Construct improvements and upgrades to riverwalk in Ansonia.",
+   "given": 2002950.0,
+   "left_2024": 203149.96,
+   "left_2015": 779310.0,
+   "left_2021": 203149.96
+  },
+  {
+   "id": "CT075",
+   "text": "Relocation of Edmond Road in Newtown and construction of additional turning lanes at Rte 6 and Commerce and Edmond Rds.",
+   "given": 1602360.0,
+   "left_2024": 162520.0,
+   "left_2015": 814360.0,
+   "left_2021": 162520.0
+  },
+  {
+   "id": "CT079",
+   "text": "Construct UCONN Storrs Campus-Hillside Road",
+   "given": 1602360.0,
+   "left_2024": 162520.0,
+   "left_2015": 162520.0,
+   "left_2021": 162520.0
+  },
+  {
+   "id": "CT074",
+   "text": "Construct Shoreline Greenway Trail, Guilford, Branford, East Haven",
+   "given": 1602360.0,
+   "left_2024": 162520.0,
+   "left_2015": 1120605.26,
+   "left_2021": 603097.82
+  },
+  {
+   "id": "CT096",
+   "text": "Reconstruct and widen Homer St. and Chase Ave. in Waterbury from Waterville Ave. to Nottingham Terrace",
+   "given": 1602360.0,
+   "left_2024": 162520.0,
+   "left_2015": 162520.0,
+   "left_2021": 162520.0
+  },
+  {
+   "id": "CT171",
+   "text": "Pedestrian Plaza Improvements at the Connecticut Science Center in Hartford, CT",
+   "given": 656600.0,
+   "left_2024": 153783.34,
+   "left_2015": null,
+   "left_2021": 153783.34
+  },
+  {
+   "id": "CT128",
+   "text": "Design and construct Quinnipiac River Linear Trail in Meriden",
+   "given": 1001475.0,
+   "left_2024": 140005.01,
+   "left_2015": 140005.01,
+   "left_2021": 140005.01
+  },
+  {
+   "id": "CT067",
+   "text": "Reconstruction and conversion of Union Station in North Canaan to establish a transportation museum",
+   "given": 1366012.0,
+   "left_2024": 138548.0,
+   "left_2015": 138548.0,
+   "left_2021": 138548.0
+  },
+  {
+   "id": "CT094",
+   "text": "Street and streetscape improvements along Campbell Ave., West Haven.",
+   "given": 1201770.0,
+   "left_2024": 124920.17,
+   "left_2015": 121890.0,
+   "left_2021": 124920.17
+  },
+  {
+   "id": "CT088",
+   "text": "Reconstruction of State Route 111 from Purdy Hill Road to Fan Hill Road, Monroe, CT",
+   "given": 1201770.0,
+   "left_2024": 121890.0,
+   "left_2015": 1201770.0,
+   "left_2021": 121890.0
+  },
+  {
+   "id": "CT038",
+   "text": "Extend Farmington Canal Rail Trail in Hamden and New Haven",
+   "given": 1537649.0,
+   "left_2024": 116703.48,
+   "left_2015": 116703.47,
+   "left_2021": 116703.48
+  },
+  {
+   "id": "CT142",
+   "text": "Reconstruct and widen Homer St. and Chase Ave. in Waterbury from Waterville Avenue to Nottingham Terrace.",
+   "given": 1001475.0,
+   "left_2024": 101575.0,
+   "left_2015": 101575.0,
+   "left_2021": 101575.0
+  },
+  {
+   "id": "CT140",
+   "text": "Widen Route 34, Derby",
+   "given": 1001475.0,
+   "left_2024": 101574.98,
+   "left_2015": 1001475.0,
+   "left_2021": 213574.98
+  },
+  {
+   "id": "CT141",
+   "text": "Construct and Widen Stamford Rail Underpass and Road Realignment Project.",
+   "given": 1001475.0,
+   "left_2024": 101574.98,
+   "left_2015": 1001475.0,
+   "left_2021": 101574.98
+  },
+  {
+   "id": "CT078",
+   "text": "Construct Quinnipiac Linear Trail, Wallingford",
+   "given": 801180.0,
+   "left_2024": 81259.0,
+   "left_2015": 81259.0,
+   "left_2021": 81259.0
+  },
+  {
+   "id": "CT076",
+   "text": "Construct and Widen Stamford Rail Underpass and Road Realignment Project.",
+   "given": 801180.0,
+   "left_2024": 81259.0,
+   "left_2015": 801180.0,
+   "left_2021": 81259.0
+  },
+  {
+   "id": "CT101",
+   "text": "Widen Route 67, Seymour",
+   "given": 801180.0,
+   "left_2024": 81259.0,
+   "left_2015": 641180.0,
+   "left_2021": 81259.0
+  },
+  {
+   "id": "CT144",
+   "text": "Street and streetscape improvements along Campbell Ave., West Haven.",
+   "given": 751106.0,
+   "left_2024": 76182.04,
+   "left_2015": 76182.04,
+   "left_2021": 76182.04
+  },
+  {
+   "id": "CT145",
+   "text": "Construct New Arterial Roadway from Boston Avenue North to proposed Lake Success Business Park in Bridgeport",
+   "given": 751106.0,
+   "left_2024": 76181.21,
+   "left_2015": 751106.0,
+   "left_2021": 76181.21
+  },
+  {
+   "id": "CT166",
+   "text": "Depot Street Bridge Revitalization, Beacon Falls, CT",
+   "given": 1568000.0,
+   "left_2024": 74600.28,
+   "left_2015": null,
+   "left_2021": 74600.28
+  },
+  {
+   "id": "CT066",
+   "text": "Reconstructoin of Lakeville Center to improve pedestrian and vehicle safety at the intersection of Routes 41 and 44",
+   "given": 717056.0,
+   "left_2024": 72727.2,
+   "left_2015": 632056.0,
+   "left_2021": 72727.2
+  },
+  {
+   "id": "CT147",
+   "text": "Construct UCONN Storrs Campus-Hillside Road",
+   "given": 500738.0,
+   "left_2024": 50578.0,
+   "left_2015": 50578.0,
+   "left_2021": 50578.0
+  },
+  {
+   "id": "CT087",
+   "text": "Construct trail to extend the Pequonnock Valley rail- trail through Trumbull and into Bridgeport, CT.",
+   "given": 400590.0,
+   "left_2024": 40630.0,
+   "left_2015": 40630.0,
+   "left_2021": 40630.0
+  },
+  {
+   "id": "CT148",
+   "text": "Construct Shoreline Greenway Trail, Guilford, Banford, East Haven.",
+   "given": 250369.0,
+   "left_2024": 25393.77,
+   "left_2015": 250369.0,
+   "left_2021": 250369.0
+  },
+  {
+   "id": "CT135",
+   "text": "Extend Rails-to-Trails project from Southington to Chesire",
+   "given": 250369.0,
+   "left_2024": 25393.77,
+   "left_2015": 95084.34,
+   "left_2021": 25393.77
+  },
+  {
+   "id": "CT024",
+   "text": "Construct bicycle and pedestrian walkway, Town of East Hartford",
+   "given": 922590.0,
+   "left_2024": 22198.49,
+   "left_2015": null,
+   "left_2021": 22198.49
+  },
+  {
+   "id": "CT056",
+   "text": "Coltsville Corridor Development, Connecticut",
+   "given": 2951784.0,
+   "left_2024": 17805.68,
+   "left_2015": null,
+   "left_2021": null
+  },
+  {
+   "id": "CT090",
+   "text": "Construct Putnam curb cuts.",
+   "given": 80118.0,
+   "left_2024": 10213.7,
+   "left_2015": 8126.0,
+   "left_2021": 10213.7
+  },
+  {
+   "id": "CT172",
+   "text": "Redevelopment of Front Street and Constitution Way in Hartford, CT",
+   "given": 1313200.0,
+   "left_2024": 9769.25,
+   "left_2015": null,
+   "left_2021": 9769.25
+  },
+  {
+   "id": "CT169",
+   "text": "Naugatuck River Greenway Design Study, CT",
+   "given": 147000.0,
+   "left_2024": 7350.0,
+   "left_2015": null,
+   "left_2021": 7350.0
+  },
+  {
+   "id": "CT050",
+   "text": "Coltsville Corridor Redevelopment Project, Connecticut",
+   "given": 1000000.0,
+   "left_2024": 2738.94,
+   "left_2015": 2738.94,
+   "left_2021": null
+  },
+  {
+   "id": "CT173",
+   "text": "Torrington Gateway, CT",
+   "given": 235200.0,
+   "left_2024": 2374.19,
+   "left_2015": null,
+   "left_2021": 2374.19
+  },
+  {
+   "id": "nan",
+   "text": "I-84/Route 2 East Hartford, operational improvements, Connecticut (flyover access)",
+   "given": 745124.76,
+   "left_2024": 0.24,
+   "left_2015": null,
+   "left_2021": null
+  },
+  {
+   "id": "CT017",
+   "text": "Construct I-95 interchange, New Haven",
+   "given": 19989440.0,
+   "left_2024": 0.2,
+   "left_2015": 0.2,
+   "left_2021": 0.2
+  },
+  {
+   "id": "nan",
+   "text": "I-84/Route 2 East Hartford Connecticut, operational improvements (flyover access)",
+   "given": 705314.0,
+   "left_2024": 0.2,
+   "left_2015": null,
+   "left_2021": null
+  }
+ ]
+}

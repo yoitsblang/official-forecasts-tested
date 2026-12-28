@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-28",
+ "totals": {
+  "2024": {
+   "towns": 169,
+   "town_lines": {
+    "received": 11846811.51,
+    "spent": 2447622.67,
+    "left": 15477611.71
+   },
+   "printed": {
+    "received": 11846811.51,
+    "spent": 2447622.67,
+    "left": 14878614.55
+   },
+   "difference": [
+    0.0,
+    0.0,
+    598997.16
+   ]
+  },
+  "2025": {
+   "towns": 169,
+   "town_lines": {
+    "received": 7156742.58,
+    "spent": 4481622.82,
+    "left": 17980936.04
+   },
+   "printed": {
+    "received": 7156742.58,
+    "spent": 4481622.82,
+    "left": 17980936.04
+   },
+   "difference": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "2026": {
+   "towns": 168,
+   "town_lines": {
+    "received": 5348702.93,
+    "spent": 5248162.31,
+    "left": 18164674.62
+   },
+   "printed": {
+    "received": 5348702.93,
+    "spent": 5248156.17,
+    "left": 17936470.83
+   },
+   "difference": [
+    0.0,
+    6.14,
+    228203.79
+   ],
+   "spent_on_other_uses": 27280.6
+  }
+ },
+ "pairs": {
+  "2024 to 2025": {
+   "towns": 169,
+   "off": 98,
+   "short": 57,
+   "short_sum": -2101363.37,
+   "over": 41,
+   "over_sum": 1928693.38,
+   "largest_short": [
+    [
+     "Naugatuck",
+     -218054.05
+    ],
+    [
+     "Watertown",
+     -140694.01
+    ],
+    [
+     "West Haven",
+     -136279.74
+    ],
+    [
+     "Norwalk",
+     -116174.91
+    ],
+    [
+     "Farmington",
+     -89727.41
+    ],
+    [
+     "Fairfield",
+     -87734.57
+    ],
+    [
+     "New Britain",
+     -86352.8
+    ],
+    [
+     "Danbury",
+     -84341.83
+    ],
+    [
+     "East Hartford",
+     -78062.17
+    ],
+    [
+     "Guilford",
+     -77400.0
+    ],
+    [
+     "Prospect",
+     -67555.97
+    ],
+    [
+     "Montville",
+     -61737.89
+    ]
+   ],
+   "largest_over": [
+    [
+     "New Haven",
+     540137.22
+    ],
+    [
+     "Waterford",
+     205914.6
+    ],
+    [
+     "Meriden",
+     158272.13
+    ],
+    [
+     "Torrington",
+     122787.06
+    ],
+    [
+     "New Milford",
+     93864.13
+    ],
+    [
+     "New London",
+     85725.74
+    ],
+    [
+     "Seymour",
+     56357.3
+    ],
+    [
+     "Windsor",
+     52057.42
+    ],
+    [
+     "Clinton",
+     49026.51
+    ],
+    [
+     "Colchester",
+     48599.82
+    ],
+    [
+     "Wolcott",
+     39406.33
+    ],
+    [
+     "Bristol",
+     36092.87
+    ]
+   ]
+  },
+  "2025 to 2026": {
+   "towns": 168,
+   "off": 68,
+   "short": 33,
+   "short_sum": -1310793.27,
+   "over": 35,
+   "over_sum": 1430115.29,
+   "largest_short": [
+    [
+     "New London",
+     -210406.32
+    ],
+    [
+     "Waterford",
+     -205914.6
+    ],
+    [
+     "Avon",
+     -177253.62
+    ],
+    [
+     "New Haven",
+     -122579.91
+    ],
+    [
+     "West Haven",
+     -98086.65
+    ],
+    [
+     "Watertown",
+     -80857.21
+    ],
+    [
+     "West Hartford",
+     -69082.4
+    ],
+    [
+     "Greenwich",
+     -66645.97
+    ],
+    [
+     "Colchester",
+     -50296.5
+    ],
+    [
+     "Thompson",
+     -34341.93
+    ],
+    [
+     "Ridgefield",
+     -28308.14
+    ],
+    [
+     "Vernon",
+     -16877.39
+    ]
+   ],
+   "largest_over": [
+    [
+     "New Britain",
+     271812.1
+    ],
+    [
+     "Naugatuck",
+     218054.05
+    ],
+    [
+     "Farmington",
+     146638.38
+    ],
+    [
+     "Plymouth",
+     82832.1
+    ],
+    [
+     "Woodbury",
+     82808.27
+    ],
+    [
+     "Guilford",
+     81000.0
+    ],
+    [
+     "Manchester",
+     77260.9
+    ],
+    [
+     "Prospect",
+     68877.28
+    ],
+    [
+     "Plainfield",
+     60000.0
+    ],
+    [
+     "Montville",
+     43697.95
+    ],
+    [
+     "Torrington",
+     38220.79
+    ],
+    [
+     "Branford",
+     37929.85
+    ]
+   ]
+  },
+  "2024 to 2026": {
+   "towns": 168,
+   "off": 102,
+   "short": 53,
+   "short_sum": -2023473.04,
+   "over": 49,
+   "over_sum": 2042557.17,
+   "largest_short": [
+    [
+     "West Haven",
+     -234366.39
+    ],
+    [
+     "Watertown",
+     -221551.22
+    ],
+    [
+     "Avon",
+     -174318.75
+    ],
+    [
+     "New London",
+     -124680.58
+    ],
+    [
+     "Norwalk",
+     -112957.33
+    ],
+    [
+     "West Hartford",
+     -99841.94
+    ],
+    [
+     "Greenwich",
+     -96577.19
+    ],
+    [
+     "Fairfield",
+     -87734.57
+    ],
+    [
+     "Danbury",
+     -84341.83
+    ],
+    [
+     "East Hartford",
+     -78062.17
+    ],
+    [
+     "Ledyard",
+     -66280.74
+    ],
+    [
+     "Milford",
+     -62067.38
+    ]
+   ],
+   "largest_over": [
+    [
+     "New Haven",
+     417557.31
+    ],
+    [
+     "New Britain",
+     185459.3
+    ],
+    [
+     "Torrington",
+     161007.85
+    ],
+    [
+     "Meriden",
+     158272.13
+    ],
+    [
+     "New Milford",
+     101764.13
+    ],
+    [
+     "Woodbury",
+     82808.27
+    ],
+    [
+     "Plainfield",
+     60000.0
+    ],
+    [
+     "Manchester",
+     59607.66
+    ],
+    [
+     "Farmington",
+     56910.97
+    ],
+    [
+     "Seymour",
+     56357.3
+    ],
+    [
+     "Newtown",
+     52670.09
+    ],
+    [
+     "Clinton",
+     50555.92
+    ]
+   ]
+  }
+ },
+ "nothing_spent_in_three_years": {
+  "towns": [
+   "Andover",
+   "Avon",
+   "Bethlehem",
+   "Bolton",
+   "Branford",
+   "Canterbury",
+   "Chaplin",
+   "East Haddam",
+   "Franklin",
+   "Middlebury",
+   "Preston",
+   "Redding",
+   "Salisbury",
+   "Sharon",
+   "Thomaston",
+   "Voluntown",
+   "Watertown"
+  ],
+  "left": 786530.8
+ },
+ "largest_balances_2026": [
+  [
+   "New Haven",
+   1321429.02
+  ],
+  [
+   "Hartford",
+   979264.9
+  ],
+  [
+   "Waterbury",
+   670657.24
+  ],
+  [
+   "Norwalk",
+   513488.38
+  ],
+  [
+   "Greenwich",
+   464343.27
+  ],
+  [
+   "Fairfield",
+   455257.89
+  ],
+  [
+   "Meriden",
+   416839.8
+  ],
+  [
+   "Milford",
+   393185.67
+  ],
+  [
+   "Manchester",
+   348381.67
+  ],
+  [
+   "Bridgeport",
+   339084.0
+  ]
+ ]
+}
