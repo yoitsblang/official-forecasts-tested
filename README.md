@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**415 water pollution permits have two different months on file with nearly the same numbers**](findings/75-copied-pollution-reports.md) Nine years of EPA's river pollution reports. In about half of the copies every number is the same, and 47 of the later reports came in before their month was over. Nobody is shown to have made up numbers.
 - [**UConn's hospital posted one Aetna price, $3,519, for 422 kinds of scans. In Aetna's own file only PET scans cost that**](findings/74-uconn-scan-prices.md) A chest X-ray, a mammogram and a brain MRI all show the same price in a file the law requires so people can compare. Nobody is shown to have been charged it.
 - [**Connecticut counts 2,562 more new homes for 2025 than the Census Bureau, mostly in towns listed as reporting every month**](findings/73-housing-permits.md) Nine in ten of them are in larger buildings. Which count is right is open.
 - [**One in five Connecticut schools isn't listed under its own address in the state's 9-1-1 address file**](findings/72-911-addresses.md) The same goes for 19% of child care centers, three hospitals, and apartment buildings in Stamford with more than 5,000 homes. Houses are fine.

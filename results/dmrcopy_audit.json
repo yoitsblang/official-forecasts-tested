@@ -1,0 +1,126 @@
+{
+ "source": "EPA ECHO, npdes_dmrs_fy2018 to fy2026",
+ "rule": "90% or more of the numbers with three or more digits the same, 8 or more of them, at least 5 different numbers",
+ "pairs": 463,
+ "permits": 415,
+ "every_number_the_same": 238,
+ "neighbouring_months": 403,
+ "flow_there_but_different": 32,
+ "later_report_in_before_month_was_over": 47,
+ "public_pairs": 255,
+ "public_permits": 231,
+ "named_pairs": 188,
+ "named_permits": 173,
+ "named_later_report_in_before_month_was_over": 25,
+ "by_year": [
+  {
+   "year": 2018,
+   "pairs": 59,
+   "permits": 59,
+   "neighbours": 49,
+   "later_report_in_before_month_was_over": 8
+  },
+  {
+   "year": 2019,
+   "pairs": 48,
+   "permits": 47,
+   "neighbours": 40,
+   "later_report_in_before_month_was_over": 13
+  },
+  {
+   "year": 2020,
+   "pairs": 48,
+   "permits": 43,
+   "neighbours": 42,
+   "later_report_in_before_month_was_over": 5
+  },
+  {
+   "year": 2021,
+   "pairs": 53,
+   "permits": 48,
+   "neighbours": 44,
+   "later_report_in_before_month_was_over": 2
+  },
+  {
+   "year": 2022,
+   "pairs": 45,
+   "permits": 45,
+   "neighbours": 35,
+   "later_report_in_before_month_was_over": 2
+  },
+  {
+   "year": 2023,
+   "pairs": 45,
+   "permits": 45,
+   "neighbours": 39,
+   "later_report_in_before_month_was_over": 4
+  },
+  {
+   "year": 2024,
+   "pairs": 42,
+   "permits": 41,
+   "neighbours": 35,
+   "later_report_in_before_month_was_over": 2
+  },
+  {
+   "year": 2025,
+   "pairs": 69,
+   "permits": 67,
+   "neighbours": 68,
+   "later_report_in_before_month_was_over": 7
+  },
+  {
+   "year": 2026,
+   "pairs": 54,
+   "permits": 50,
+   "neighbours": 51,
+   "later_report_in_before_month_was_over": 4
+  }
+ ],
+ "by_state": {
+  "TX": 66,
+  "AL": 25,
+  "KY": 25,
+  "CO": 22,
+  "IA": 21,
+  "IL": 21,
+  "WV": 21,
+  "NY": 19,
+  "PA": 16,
+  "FL": 15,
+  "GA": 15,
+  "IN": 14,
+  "MO": 14,
+  "MS": 11,
+  "TN": 10,
+  "CT": 10,
+  "CA": 9,
+  "MT": 8,
+  "MA": 7,
+  "ID": 7,
+  "NJ": 6,
+  "MD": 6,
+  "OR": 6,
+  "OK": 4,
+  "WI": 4,
+  "AR": 4,
+  "LA": 3,
+  "SD": 3,
+  "ME": 3,
+  "MI": 2,
+  "UT": 2,
+  "WA": 2,
+  "NM": 2,
+  "VI": 2,
+  "WY": 1,
+  "KS": 1,
+  "ND": 1,
+  "AK": 1,
+  "SC": 1,
+  "DE": 1,
+  "OH": 1,
+  "HI": 1,
+  "PR": 1,
+  "NC": 1
+ }
+}
