@@ -23,7 +23,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team (the copied West Hartford year and the wrong town codes too), the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team, the blanks in the Medicaid file to the federal health department, the repeats in New York's files to the seven offices they belong to, the film tax credit listed twice to the state's film office, the gaps in the charity register to the Department of Consumer Protection, the question about open job checks to the Department of Economic and Community Development, and the missing house numbers to the state's 9-1-1 mapping office. Answers will be added here.
 
-**Answers so far.** December 28: the state's film office confirmed the double film tax credit and will correct the file. EPA opened a case for the copied pollution reports. Consumer Protection passed the charity questions to its enforcement unit.
+**Answers so far.** December 28: the state's film office confirmed the double film tax credit and will correct the file. EPA opened a case for the copied pollution reports. The state's environment department looked at the copied 2019 report from Bridgeport and will ask the plant for a corrected one. Consumer Protection passed the charity questions to its enforcement unit.
 
 | Checked | Result |
 |---|---|

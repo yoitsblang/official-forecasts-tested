@@ -45,7 +45,7 @@ It would be easy to catch: compare each new file with all the others before the 
 - **Which home is wrong is worked out, not proven.** Homes sometimes give all their staff new numbers. For the Indiana and California homes there's no later quarter yet, so there it's less sure.
 - Not that the hours of the real home are right. We only know they are its own.
 - 47 is a minimum. Homes that report in whole or quarter hours aren't counted, because their days can match by chance.
-- For the pairs before mid-2025 we haven't checked whose workers they are.
+- For older pairs it's less complete. Worker files start in 2020, so the 12 pairs from 2017 to 2019 can't be checked. Of the 30 pairs from late 2020 to 2024, 25 show the same picture: one home knows at least half of the hours' workers from the quarter before or after, the other less than a fifth. In 5 it isn't clear.
 - A home can't fix it afterwards. The [manual](https://www.cms.gov/files/document/pbj-policy-manual-v2-8-august-2026.pdf) says nothing is accepted after the deadline, "There are no exceptions."
 
 We found no earlier report of this. The government's inspectors [wrote in June 2026](https://oig.hhs.gov/documents/audit/11717/A-09-24-02005.pdf) that the checks on this file don't work well enough, from a sample of nurses. If you know of an earlier report, please open an issue.
