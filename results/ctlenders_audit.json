@@ -1,0 +1,119 @@
+{
+ "question": "Closing on file in Connecticut's business register within 12 (24) months of the first lien on file since 2023",
+ "first_count": {
+  "firms_cash_advance": 621,
+  "firms_bank": 9799,
+  "share_12m_raw": {
+   "0": 0.0165,
+   "1": 0.161
+  },
+  "share_12m_matched": [
+   0.161,
+   0.0182
+  ],
+  "by_owners": [
+   0.0564,
+   0.0075
+  ],
+  "by_state": [
+   0.1047,
+   0.0106
+  ],
+  "ratio_range": [
+   6.8,
+   11.5
+  ],
+  "firms_24m": {
+   "0": 6707,
+   "1": 420
+  },
+  "share_24m_matched": [
+   0.3429,
+   0.0494
+  ],
+  "two_or_more_lenders": [
+   5,
+   34
+  ],
+  "one_lender": [
+   95,
+   587
+  ]
+ },
+ "second_count": {
+  "firms_cash_advance": 609,
+  "firms_bank": 9846,
+  "closed_12m": [
+   107,
+   174
+  ],
+  "share_12m_matched": [
+   0.1757,
+   0.0194
+  ],
+  "ratio": [
+   9.1,
+   7.1,
+   11.6
+  ],
+  "firms_24m": [
+   415,
+   6744
+  ],
+  "closed_24m": [
+   153,
+   323
+  ],
+  "share_24m_matched": [
+   0.3687,
+   0.0523
+  ],
+  "ratio_24m": [
+   7.1,
+   5.9,
+   8.4
+  ],
+  "by_owners": [
+   0.0624,
+   0.008
+  ],
+  "by_state": [
+   0.1133,
+   0.0114
+  ],
+  "against_equipment_lenders": [
+   0.176,
+   0.035
+  ],
+  "against_standin_liens": [
+   0.176,
+   0.091
+  ],
+  "no_yearly_report_for_15_months_on_the_lien_day": {
+   "cash_advance": 0.24,
+   "stand_in": 0.171,
+   "equipment": 0.09,
+   "bank": 0.053
+  },
+  "ratio_with_that_in_the_matching": [
+   2.7,
+   2.1,
+   3.7
+  ],
+  "only_firms_up_to_date": [
+   0.082,
+   0.0088
+  ],
+  "closing_on_file_in_the_year_before_the_lien": 0.11,
+  "in_the_year_after": 0.119,
+  "two_or_more_lenders": [
+   6,
+   39
+  ],
+  "one_lender": [
+   101,
+   570
+  ],
+  "without_three_largest_lenders_ratio": 8.5
+ }
+}
