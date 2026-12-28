@@ -1,0 +1,31 @@
+{
+ "snapshot": "2026-12-28",
+ "deadline": "2027-01-28",
+ "requests": 6193,
+ "open_usd": 180113471.85,
+ "untouched_requests": 2404,
+ "untouched_usd": 56145300.93,
+ "untouched_applicants": 1794,
+ "ten_largest_share": 0.393,
+ "up_to_10000": 4575,
+ "one_year_earlier": {
+  "2022": {
+   "open_a_month_before": 135210238.34,
+   "paid_later_share": 0.479,
+   "untouched": 99724787.89,
+   "untouched_paid_later_share": 0.599
+  },
+  "2023": {
+   "open_a_month_before": 68447846.46,
+   "paid_later_share": 0.492,
+   "untouched": 48410068.24,
+   "untouched_paid_later_share": 0.659
+  },
+  "2024": {
+   "open_a_month_before": 107779624.07,
+   "paid_later_share": 0.437,
+   "untouched": 69865795.02,
+   "untouched_paid_later_share": 0.617
+  }
+ }
+}
