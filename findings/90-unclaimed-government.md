@@ -25,7 +25,7 @@ For the federal government and other states the shortcut doesn't apply. They hav
 
 Connecticut's public bodies have 57 records there, worth about $125,000, when the finds of both counts are put together. **$79,000 of it is five checks made out to the "Commissioner of Revenue Services"**, the title of Connecticut's tax chief, from the failed First Republic Bank. New Canaan's schools have $10,000, Waterbury $10,512, Stamford $53. We've sent the list to the state Treasurer's office.
 
-**Answer, December 28:** the Treasurer's office will have the check it saw in its own name looked into, and passes the rest on to the state agencies. For the towns, it will try to find the right contacts, because each town has to file its own claim. We then sent all 57 records: 23 of them are made out to the Treasurer, $3,601 together. The office sent the list on to every agency on it except UConn, which isn't one of theirs. We wrote to UConn directly.
+**Answer, December 28:** the Treasurer's office will have the check it saw in its own name looked into, and passes the rest on to the state agencies. For the towns, it will try to find the right contacts, because each town has to file its own claim. We then sent all 57 records: 23 of them are made out to the Treasurer, $3,601 together. The office sent the list on to every agency on it except UConn, so we wrote to UConn directly.
 
 ## What this doesn't show
 
