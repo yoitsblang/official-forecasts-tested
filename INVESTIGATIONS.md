@@ -6,7 +6,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 ## December 27, 2026
 
-Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team, the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team, the blanks in the Medicaid file to the federal health department, the repeats in New York's files to the seven offices they belong to, the film tax credit listed twice to the state's film office, and the gaps in the charity register to the Department of Consumer Protection. Answers will be added here.
+Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team, the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team, the blanks in the Medicaid file to the federal health department, the repeats in New York's files to the seven offices they belong to, the film tax credit listed twice to the state's film office, the gaps in the charity register to the Department of Consumer Protection, and the question about open job checks to the Department of Economic and Community Development. Answers will be added here.
 
 | Checked | Result |
 |---|---|
@@ -14,6 +14,11 @@ Reported by e-mail the same day: the errors in the state's files to Connecticut'
 | All 643 files on the state's open-data site: whole blocks entered twice | **20 files have them** ([finding 65](findings/65-doubled-files.md)) |
 | The state's payment file, 6 million rows, fiscal 2020 to 2026: is any bill in it twice? | **1,448 bills are**, $110.3 million. Where the Comptroller's printed books can be compared exactly, the money was booked once ([finding 66](findings/66-checkbook-doubles.md)) |
 | Do state agencies keep purchases just under the new $25,000 quote line? | **Not shown.** More orders just below it than before, but not clearly more than at amounts that mean nothing |
+| Connecticut's grants and loans to small businesses for jobs: was it checked whether the jobs came? | **355 awards from before 2019, $62.5 million, are still "pending"** ([finding 71](findings/71-open-job-checks.md)) |
+| School building awards, 381: is the grant the state's share times the cost? | **Yes**, but for finished projects, where the real cost counts, and one open award that is $1.5 million higher than its cost and share give |
+| State money for town roads and buildings (LoCIP), 2024 to 2026 | **Adds up** for all 179 towns and districts. In three towns the money carried over is not last year's rest, $82,268 together |
+| Town pension plans, 850 yearly rows, 2020 to 2023 | **Add up**, every one |
+| Does every child care center get the [yearly unannounced visit](https://www.cga.ct.gov/current/pub/chap_368a.htm) the law asks for? | **Mostly yes.** Of 1,335 programs, 28 have none on file in the last 12 months, and most of those are explained. In 2025, 79 of 1,253 had none in the calendar year, usually because it came early in 2026 |
 | Connecticut's register of hired charity fundraisers, 5,899 money reports | **In half of them the charity kept 32% or less**, in 22% nothing or a loss. Legal ([finding 70](findings/70-paid-fundraisers.md)) |
 | The same register: ended campaigns without figures | **456 of 5,889 are blank**, another 308 show zero raised (finding 70) |
 | Connecticut's list of film tax credits, 710 credits, $2.05 billion | **One credit of $12,650,539 is in it twice.** The state's [2025 annual report](https://portal.ct.gov/-/media/decd/research-publications/annual-report/fy-2025-annual-report-final.pdf) fits to the dollar when it counts once. So the money was given once, and the file is wrong |

@@ -1,0 +1,350 @@
+{
+ "checked": "2026-12-27",
+ "awards": 2204,
+ "usd": 1413515020,
+ "by_status": {
+  "closed": [
+   65,
+   11276847
+  ],
+  "met": [
+   1067,
+   746082670
+  ],
+  "not met": [
+   485,
+   156947012
+  ],
+  "other": [
+   76,
+   53691695
+  ],
+  "pending": [
+   511,
+   445516796
+  ]
+ },
+ "A": {
+  "checked": 1617,
+  "usd": 914306529,
+  "missed": 550,
+  "missed_share": 0.3401,
+  "missed_usd": 168223859,
+  "missed_usd_share": 0.184,
+  "closed": 65
+ },
+ "B": {
+  "as_the_state_without_closed": {
+   "awards": 1550,
+   "promised": 84726,
+   "counted": 88808,
+   "share": 1.0482,
+   "capped": 0.9227,
+   "middle": 1.0,
+   "missing": 6546,
+   "extra": 10628
+  },
+  "met": {
+   "awards": 1065,
+   "promised": 70143,
+   "counted": 78305,
+   "share": 1.1164,
+   "capped": 0.9653,
+   "middle": 1.0963,
+   "missing": 2436,
+   "extra": 10598
+  },
+  "not_met": {
+   "awards": 485,
+   "promised": 14583,
+   "counted": 10503,
+   "share": 0.7202,
+   "capped": 0.7182,
+   "middle": 0.6667,
+   "missing": 4110,
+   "extra": 30
+  },
+  "closed_as_zero": {
+   "awards": 1613,
+   "promised": 85444,
+   "counted": 88808,
+   "share": 1.0394,
+   "capped": 0.915,
+   "middle": 1.0,
+   "missing": 7264,
+   "extra": 10628
+  }
+ },
+ "met_below_promise": {
+  "awards": 25,
+  "usd": 131397201,
+  "forgiven": 63812500,
+  "promised": 9536,
+  "counted": 7100
+ },
+ "pending_signed_before_2019": {
+  "awards": 431,
+  "usd": 342850515,
+  "before_2017": 209,
+  "usd_before_2017": 176704058
+ },
+ "by_program": {
+  "large program": {
+   "checked": 143,
+   "usd": 679492566,
+   "missed": 23,
+   "missed_share": 0.1608,
+   "missed_usd": 80572512,
+   "missed_usd_share": 0.1186,
+   "closed": 2,
+   "jobs": {
+    "awards": 141,
+    "promised": 61281,
+    "counted": 63405,
+    "share": 1.0347,
+    "capped": 0.9243,
+    "middle": 1.0316,
+    "missing": 4638,
+    "extra": 6762
+   }
+  },
+  "small business program": {
+   "checked": 1474,
+   "usd": 234813963,
+   "missed": 527,
+   "missed_share": 0.3575,
+   "missed_usd": 87651347,
+   "missed_usd_share": 0.3733,
+   "closed": 63,
+   "jobs": {
+    "awards": 1409,
+    "promised": 23445,
+    "counted": 25403,
+    "share": 1.0835,
+    "capped": 0.9186,
+    "middle": 1.0,
+    "missing": 1908,
+    "extra": 3866
+   }
+  }
+ },
+ "by_size": {
+  "(0.0, 100000.0]": {
+   "checked": 853,
+   "usd": 59950509,
+   "missed": 283,
+   "missed_share": 0.3318,
+   "missed_usd": 20231270,
+   "missed_usd_share": 0.3375,
+   "closed": 32,
+   "jobs": {
+    "awards": 819,
+    "promised": 11996,
+    "counted": 13350,
+    "share": 1.1129,
+    "capped": 0.9368,
+    "middle": 1.0,
+    "missing": 758,
+    "extra": 2112
+   }
+  },
+  "(100000.0, 300000.0]": {
+   "checked": 374,
+   "usd": 78963582,
+   "missed": 149,
+   "missed_share": 0.3984,
+   "missed_usd": 30652342,
+   "missed_usd_share": 0.3882,
+   "closed": 22,
+   "jobs": {
+    "awards": 352,
+    "promised": 5421,
+    "counted": 5554,
+    "share": 1.0245,
+    "capped": 0.8773,
+    "middle": 1.0,
+    "missing": 665,
+    "extra": 798
+   }
+  },
+  "(300000.0, 1000000.0]": {
+   "checked": 289,
+   "usd": 119755842,
+   "missed": 104,
+   "missed_share": 0.3599,
+   "missed_usd": 39590247,
+   "missed_usd_share": 0.3306,
+   "closed": 11,
+   "jobs": {
+    "awards": 278,
+    "promised": 8921,
+    "counted": 9621,
+    "share": 1.0785,
+    "capped": 0.9185,
+    "middle": 1.0025,
+    "missing": 727,
+    "extra": 1427
+   }
+  },
+  "(1000000.0, 5000000.0]": {
+   "checked": 67,
+   "usd": 185352300,
+   "missed": 10,
+   "missed_share": 0.1493,
+   "missed_usd": 22750000,
+   "missed_usd_share": 0.1227,
+   "closed": 0,
+   "jobs": {
+    "awards": 67,
+    "promised": 18215,
+    "counted": 19439,
+    "share": 1.0672,
+    "capped": 0.9535,
+    "middle": 1.0317,
+    "missing": 847,
+    "extra": 2071
+   }
+  },
+  "(5000000.0, 1000000000.0]": {
+   "checked": 34,
+   "usd": 470284296,
+   "missed": 4,
+   "missed_share": 0.1176,
+   "missed_usd": 55000000,
+   "missed_usd_share": 0.117,
+   "closed": 0,
+   "jobs": {
+    "awards": 34,
+    "promised": 40173,
+    "counted": 40844,
+    "share": 1.0167,
+    "capped": 0.9117,
+    "middle": 1.0277,
+    "missing": 3549,
+    "extra": 4220
+   }
+  }
+ },
+ "one_per_company": {
+  "checked": 1533,
+  "usd": 869896771,
+  "missed": 535,
+  "missed_share": 0.349,
+  "missed_usd": 166672029,
+  "missed_usd_share": 0.1916,
+  "closed": 65,
+  "jobs": {
+   "awards": 1466,
+   "promised": 78608,
+   "counted": 82277,
+   "share": 1.0467,
+   "capped": 0.9173,
+   "middle": 1.0,
+   "missing": 6499,
+   "extra": 10168
+  },
+  "jobs_closed_zero": {
+   "awards": 1529,
+   "promised": 79326,
+   "counted": 82277,
+   "share": 1.0372,
+   "capped": 0.909,
+   "middle": 1.0,
+   "missing": 7217,
+   "extra": 10168
+  }
+ },
+ "extra_from_top20": 5615,
+ "small_business_pending": {
+  "signed_before_2015": [
+   35,
+   5911930
+  ],
+  "signed_before_2016": [
+   69,
+   12261891
+  ],
+  "signed_before_2017": [
+   168,
+   29236977
+  ],
+  "signed_before_2018": [
+   295,
+   52059653
+  ],
+  "signed_before_2019": [
+   355,
+   62468434
+  ],
+  "signed_before_2020": [
+   392,
+   69807455
+  ]
+ },
+ "small_business_by_year": {
+  "2012": {
+   "met": 238,
+   "not met": 122,
+   "closed": 27,
+   "pending": 14,
+   "other": 8
+  },
+  "2013": {
+   "met": 234,
+   "not met": 129,
+   "closed": 24,
+   "pending": 7,
+   "other": 1
+  },
+  "2014": {
+   "met": 168,
+   "not met": 81,
+   "pending": 14,
+   "closed": 3,
+   "other": 1
+  },
+  "2015": {
+   "met": 142,
+   "not met": 70,
+   "pending": 34,
+   "closed": 6,
+   "other": 4
+  },
+  "2016": {
+   "pending": 99,
+   "met": 85,
+   "not met": 31,
+   "other": 2
+  },
+  "2017": {
+   "pending": 127,
+   "met": 54,
+   "not met": 22,
+   "other": 4,
+   "closed": 2
+  },
+  "2018": {
+   "pending": 60,
+   "met": 19,
+   "other": 13,
+   "not met": 7,
+   "closed": 1
+  },
+  "2019": {
+   "pending": 37,
+   "met": 6,
+   "not met": 2
+  },
+  "2020": {
+   "pending": 10,
+   "met": 1
+  },
+  "2021": {
+   "pending": 4
+  }
+ },
+ "signed_2016_2018": {
+  "awards": 526,
+  "pending": 286
+ }
+}

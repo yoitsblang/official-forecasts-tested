@@ -1,0 +1,516 @@
+{
+ "checked": "2026-12-27",
+ "visits": 70738,
+ "visit_rows_without_date": 4240,
+ "active": {
+  "Family Child Care Home": 1754,
+  "Child Care Center": 1371,
+  "Youth Camp": 513,
+  "Child Care Center Exempt": 94,
+  "Group Child Care Home": 28,
+  "Youth Camp Exempt": 13
+ },
+ "now": {
+  "licensed": 1335,
+  "strict": {
+   "never": 4,
+   "none_in_12_months": 34,
+   "none_in_13_months": 16,
+   "none_in_15_months": 12,
+   "none_in_18_months": 9,
+   "none_in_24_months": 8
+  },
+  "generous": {
+   "never": 4,
+   "none_in_12_months": 28,
+   "none_in_13_months": 16,
+   "none_in_15_months": 12,
+   "none_in_18_months": 9,
+   "none_in_24_months": 8
+  },
+  "full_only": {
+   "never": 4,
+   "none_in_12_months": 39,
+   "none_in_13_months": 18,
+   "none_in_15_months": 15,
+   "none_in_18_months": 9,
+   "none_in_24_months": 8
+  }
+ },
+ "sixty_days_back": {
+  "licensed": 1324,
+  "strict": {
+   "never": 4,
+   "none_in_12_months": 43,
+   "none_in_13_months": 19,
+   "none_in_15_months": 13,
+   "none_in_18_months": 10,
+   "none_in_24_months": 9
+  },
+  "generous": {
+   "never": 4,
+   "none_in_12_months": 41,
+   "none_in_13_months": 18,
+   "none_in_15_months": 12,
+   "none_in_18_months": 9,
+   "none_in_24_months": 8
+  },
+  "full_only": {
+   "never": 4,
+   "none_in_12_months": 54,
+   "none_in_13_months": 27,
+   "none_in_15_months": 15,
+   "none_in_18_months": 11,
+   "none_in_24_months": 10
+  }
+ },
+ "by_type": {
+  "Child Care Center": {
+   "licensed": 1299,
+   "strict": {
+    "never": 3,
+    "none_in_12_months": 41,
+    "none_in_13_months": 18,
+    "none_in_15_months": 12,
+    "none_in_18_months": 9,
+    "none_in_24_months": 8
+   },
+   "generous": {
+    "never": 3,
+    "none_in_12_months": 39,
+    "none_in_13_months": 17,
+    "none_in_15_months": 11,
+    "none_in_18_months": 8,
+    "none_in_24_months": 7
+   },
+   "full_only": {
+    "never": 3,
+    "none_in_12_months": 52,
+    "none_in_13_months": 26,
+    "none_in_15_months": 14,
+    "none_in_18_months": 10,
+    "none_in_24_months": 9
+   }
+  },
+  "Group Child Care Home": {
+   "licensed": 25,
+   "strict": {
+    "never": 1,
+    "none_in_12_months": 2,
+    "none_in_13_months": 1,
+    "none_in_15_months": 1,
+    "none_in_18_months": 1,
+    "none_in_24_months": 1
+   },
+   "generous": {
+    "never": 1,
+    "none_in_12_months": 2,
+    "none_in_13_months": 1,
+    "none_in_15_months": 1,
+    "none_in_18_months": 1,
+    "none_in_24_months": 1
+   },
+   "full_only": {
+    "never": 1,
+    "none_in_12_months": 2,
+    "none_in_13_months": 1,
+    "none_in_15_months": 1,
+    "none_in_18_months": 1,
+    "none_in_24_months": 1
+   }
+  },
+  "Family Child Care Home": {
+   "licensed": 1579,
+   "strict": {
+    "never": 27,
+    "none_in_12_months": 121,
+    "none_in_13_months": 102,
+    "none_in_15_months": 84,
+    "none_in_18_months": 70,
+    "none_in_24_months": 50
+   },
+   "generous": {
+    "never": 25,
+    "none_in_12_months": 118,
+    "none_in_13_months": 100,
+    "none_in_15_months": 83,
+    "none_in_18_months": 69,
+    "none_in_24_months": 49
+   },
+   "full_only": {
+    "never": 27,
+    "none_in_12_months": 129,
+    "none_in_13_months": 110,
+    "none_in_15_months": 92,
+    "none_in_18_months": 77,
+    "none_in_24_months": 52
+   }
+  }
+ },
+ "years": {
+  "2012": {
+   "licensed": 2394,
+   "still_active": 788,
+   "strict": 1357,
+   "strict_active": 265,
+   "generous": 1296,
+   "generous_active": 230
+  },
+  "2013": {
+   "licensed": 2348,
+   "still_active": 807,
+   "strict": 1449,
+   "strict_active": 303,
+   "generous": 1395,
+   "generous_active": 277
+  },
+  "2014": {
+   "licensed": 1436,
+   "still_active": 832,
+   "strict": 279,
+   "strict_active": 170,
+   "generous": 249,
+   "generous_active": 154
+  },
+  "2015": {
+   "licensed": 1433,
+   "still_active": 852,
+   "strict": 47,
+   "strict_active": 19,
+   "generous": 44,
+   "generous_active": 18
+  },
+  "2016": {
+   "licensed": 1402,
+   "still_active": 884,
+   "strict": 13,
+   "strict_active": 3,
+   "generous": 13,
+   "generous_active": 3
+  },
+  "2017": {
+   "licensed": 1380,
+   "still_active": 917,
+   "strict": 17,
+   "strict_active": 10,
+   "generous": 17,
+   "generous_active": 10
+  },
+  "2018": {
+   "licensed": 1338,
+   "still_active": 948,
+   "strict": 16,
+   "strict_active": 6,
+   "generous": 16,
+   "generous_active": 6
+  },
+  "2019": {
+   "licensed": 1356,
+   "still_active": 993,
+   "strict": 15,
+   "strict_active": 10,
+   "generous": 14,
+   "generous_active": 9
+  },
+  "2020": {
+   "licensed": 1344,
+   "still_active": 1039,
+   "strict": 197,
+   "strict_active": 125,
+   "generous": 192,
+   "generous_active": 122
+  },
+  "2021": {
+   "licensed": 1355,
+   "still_active": 1076,
+   "strict": 468,
+   "strict_active": 348,
+   "generous": 428,
+   "generous_active": 314
+  },
+  "2022": {
+   "licensed": 1327,
+   "still_active": 1101,
+   "strict": 50,
+   "strict_active": 28,
+   "generous": 49,
+   "generous_active": 27
+  },
+  "2023": {
+   "licensed": 1315,
+   "still_active": 1141,
+   "strict": 40,
+   "strict_active": 35,
+   "generous": 34,
+   "generous_active": 30
+  },
+  "2024": {
+   "licensed": 1314,
+   "still_active": 1193,
+   "strict": 95,
+   "strict_active": 87,
+   "generous": 80,
+   "generous_active": 73
+  },
+  "2025": {
+   "licensed": 1305,
+   "still_active": 1253,
+   "strict": 103,
+   "strict_active": 92,
+   "generous": 89,
+   "generous_active": 79
+  },
+  "2026": {
+   "licensed": 1341,
+   "still_active": 1341,
+   "strict": 36,
+   "strict_active": 36,
+   "generous": 30,
+   "generous_active": 30
+  }
+ },
+ "years_family": {
+  "2012": {
+   "licensed": 3295,
+   "still_active": 567,
+   "strict": 2090,
+   "strict_active": 271,
+   "generous": 2028,
+   "generous_active": 259
+  },
+  "2013": {
+   "licensed": 3124,
+   "still_active": 598,
+   "strict": 2200,
+   "strict_active": 357,
+   "generous": 2161,
+   "generous_active": 348
+  },
+  "2014": {
+   "licensed": 2232,
+   "still_active": 643,
+   "strict": 1132,
+   "strict_active": 293,
+   "generous": 1101,
+   "generous_active": 284
+  },
+  "2015": {
+   "licensed": 2119,
+   "still_active": 695,
+   "strict": 137,
+   "strict_active": 30,
+   "generous": 125,
+   "generous_active": 29
+  },
+  "2016": {
+   "licensed": 2025,
+   "still_active": 738,
+   "strict": 113,
+   "strict_active": 30,
+   "generous": 106,
+   "generous_active": 27
+  },
+  "2017": {
+   "licensed": 2026,
+   "still_active": 781,
+   "strict": 167,
+   "strict_active": 35,
+   "generous": 161,
+   "generous_active": 34
+  },
+  "2018": {
+   "licensed": 1845,
+   "still_active": 822,
+   "strict": 155,
+   "strict_active": 42,
+   "generous": 153,
+   "generous_active": 42
+  },
+  "2019": {
+   "licensed": 1767,
+   "still_active": 877,
+   "strict": 139,
+   "strict_active": 36,
+   "generous": 136,
+   "generous_active": 36
+  },
+  "2020": {
+   "licensed": 1790,
+   "still_active": 959,
+   "strict": 481,
+   "strict_active": 193,
+   "generous": 476,
+   "generous_active": 191
+  },
+  "2021": {
+   "licensed": 1798,
+   "still_active": 1047,
+   "strict": 871,
+   "strict_active": 451,
+   "generous": 860,
+   "generous_active": 445
+  },
+  "2022": {
+   "licensed": 1689,
+   "still_active": 1120,
+   "strict": 367,
+   "strict_active": 206,
+   "generous": 358,
+   "generous_active": 205
+  },
+  "2023": {
+   "licensed": 1690,
+   "still_active": 1216,
+   "strict": 153,
+   "strict_active": 81,
+   "generous": 152,
+   "generous_active": 81
+  },
+  "2024": {
+   "licensed": 1658,
+   "still_active": 1330,
+   "strict": 170,
+   "strict_active": 113,
+   "generous": 163,
+   "generous_active": 108
+  },
+  "2025": {
+   "licensed": 1639,
+   "still_active": 1464,
+   "strict": 244,
+   "strict_active": 186,
+   "generous": 237,
+   "generous_active": 180
+  },
+  "2026": {
+   "licensed": 1620,
+   "still_active": 1620,
+   "strict": 128,
+   "strict_active": 128,
+   "generous": 126,
+   "generous_active": 126
+  }
+ },
+ "stamford_years": {
+  "2012": {
+   "licensed": 89,
+   "still_active": 34,
+   "strict": 61,
+   "strict_active": 17,
+   "generous": 55,
+   "generous_active": 15
+  },
+  "2013": {
+   "licensed": 87,
+   "still_active": 36,
+   "strict": 54,
+   "strict_active": 16,
+   "generous": 53,
+   "generous_active": 15
+  },
+  "2014": {
+   "licensed": 53,
+   "still_active": 36,
+   "strict": 14,
+   "strict_active": 10,
+   "generous": 13,
+   "generous_active": 10
+  },
+  "2015": {
+   "licensed": 56,
+   "still_active": 38,
+   "strict": 0,
+   "strict_active": 0,
+   "generous": 0,
+   "generous_active": 0
+  },
+  "2016": {
+   "licensed": 56,
+   "still_active": 39,
+   "strict": 0,
+   "strict_active": 0,
+   "generous": 0,
+   "generous_active": 0
+  },
+  "2017": {
+   "licensed": 56,
+   "still_active": 42,
+   "strict": 3,
+   "strict_active": 3,
+   "generous": 3,
+   "generous_active": 3
+  },
+  "2018": {
+   "licensed": 55,
+   "still_active": 43,
+   "strict": 0,
+   "strict_active": 0,
+   "generous": 0,
+   "generous_active": 0
+  },
+  "2019": {
+   "licensed": 58,
+   "still_active": 48,
+   "strict": 2,
+   "strict_active": 2,
+   "generous": 1,
+   "generous_active": 1
+  },
+  "2020": {
+   "licensed": 61,
+   "still_active": 52,
+   "strict": 9,
+   "strict_active": 8,
+   "generous": 8,
+   "generous_active": 8
+  },
+  "2021": {
+   "licensed": 62,
+   "still_active": 54,
+   "strict": 15,
+   "strict_active": 13,
+   "generous": 14,
+   "generous_active": 12
+  },
+  "2022": {
+   "licensed": 65,
+   "still_active": 56,
+   "strict": 1,
+   "strict_active": 1,
+   "generous": 1,
+   "generous_active": 1
+  },
+  "2023": {
+   "licensed": 65,
+   "still_active": 57,
+   "strict": 0,
+   "strict_active": 0,
+   "generous": 0,
+   "generous_active": 0
+  },
+  "2024": {
+   "licensed": 68,
+   "still_active": 63,
+   "strict": 4,
+   "strict_active": 4,
+   "generous": 4,
+   "generous_active": 4
+  },
+  "2025": {
+   "licensed": 66,
+   "still_active": 65,
+   "strict": 1,
+   "strict_active": 1,
+   "generous": 1,
+   "generous_active": 1
+  },
+  "2026": {
+   "licensed": 67,
+   "still_active": 67,
+   "strict": 3,
+   "strict_active": 3,
+   "generous": 1,
+   "generous_active": 1
+  }
+ }
+}
