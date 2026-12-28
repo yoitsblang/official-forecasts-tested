@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**The federal PFAS limit is 4.0. In 17 of 28 Connecticut water reports, customers read that there's no standard**](findings/87-water-reports.md) Six reports name the limit. Four have mistakes in the numbers, and one of them prints lead a thousand times too low, by all signs.
 - [**The PFAS limit is 4, and any result under 4 counts as zero. Whose water passes only on paper?**](findings/86-pfas-hidden.md) For 476 water systems serving 22 million people, EPA's data can't show which side they're on. In California, where labs look closer, about half of such wells were really at 4 or more.
 - [**Who wins a lemon law case in Connecticut?**](findings/85-lemon-law.md) We read all 369 published decisions: 298 buyers got a refund or another car. In 145 the maker didn't fight, and all 145 won.
 - [**Who spent millions in recovery money and has no federal audit on file for it?**](findings/84-recovery-money-no-audit.md) 44 cities and counties are far behind, with $858 million spent since their newest audit. York, Pennsylvania handed in 2020 in November 2026. With a sealed forecast.

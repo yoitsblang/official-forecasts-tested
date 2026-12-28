@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-28",
+ "unit": "parts per trillion, as printed in the newest report found",
+ "systems": 33,
+ "read": 28,
+ "counts": {
+  "says there is no EPA or health standard": 17,
+  "only says the tests help decide on future standards": 4,
+  "names the limit of 4.0": 6,
+  "other": 1
+ },
+ "not_read": [
+  "Bristol",
+  "Manchester",
+  "Cromwell Fire District",
+  "Bethel",
+  "one private company's system"
+ ],
+ "table": [
+  {
+   "system": "Avon",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "ND-7",
+   "PFOS": "ND-8",
+   "epa_round": "over"
+  },
+  {
+   "system": "Collinsville",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "ND-7",
+   "PFOS": "ND-8",
+   "epa_round": "over"
+  },
+  {
+   "system": "Western",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "ND-8",
+   "PFOS": "ND-6",
+   "epa_round": "over"
+  },
+  {
+   "system": "Unionville",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "ND-5.1",
+   "PFOS": "ND-5.3",
+   "epa_round": "over"
+  },
+  {
+   "system": "Guilford",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "ND-7.8",
+   "PFOS": "ND-12",
+   "epa_round": "over"
+  },
+  {
+   "system": "Crystal",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "5.5-9.9",
+   "PFOS": "4.5-6.8",
+   "epa_round": "over"
+  },
+  {
+   "system": "Noroton (Darien)",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 2.0, ND-6",
+   "PFOS": "not listed",
+   "epa_round": "can't tell"
+  },
+  {
+   "system": "Greenwich",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 4.8, 4.5-5.3",
+   "PFOS": "average under 2, ND-4",
+   "epa_round": "over"
+  },
+  {
+   "system": "New Canaan",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 3, ND-6",
+   "PFOS": "not listed",
+   "epa_round": "can't tell"
+  },
+  {
+   "system": "New Milford",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 4, ND-5",
+   "PFOS": "average 4, ND-6",
+   "epa_round": "over"
+  },
+  {
+   "system": "Newtown",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 7, 5-9",
+   "PFOS": "average 5, 2-7",
+   "epa_round": "over"
+  },
+  {
+   "system": "Ridgefield",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 5, 4-6",
+   "PFOS": "average 3, 2-5",
+   "epa_round": "over"
+  },
+  {
+   "system": "Simsbury",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 3, ND-4",
+   "PFOS": "average 2, ND-4",
+   "epa_round": "can't tell"
+  },
+  {
+   "system": "Stamford",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average under 2, ND-4.3",
+   "PFOS": "not listed",
+   "epa_round": "can't tell"
+  },
+  {
+   "system": "Valley",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 3, ND-8.1",
+   "PFOS": "average under 2, ND-6.9",
+   "epa_round": "over"
+  },
+  {
+   "system": "Woodrich Village",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "average 5.6, 4.9-6.3",
+   "PFOS": "average 5.6, 4.9-6.2",
+   "epa_round": "over"
+  },
+  {
+   "system": "Meriden",
+   "federal_limit": "says there is no EPA or health standard",
+   "PFOA": "printed as PFNA",
+   "PFOS": "printed as PFPeS",
+   "epa_round": "over"
+  },
+  {
+   "system": "Colchester",
+   "federal_limit": "only says the tests help decide on future standards",
+   "PFOA": "0.00287 \"mg/L\"",
+   "PFOS": "0.00385 \"mg/L\"",
+   "epa_round": "over"
+  },
+  {
+   "system": "East Lyme",
+   "federal_limit": "only says the tests help decide on future standards",
+   "PFOA": "ND-9.2",
+   "PFOS": "ND-7.2",
+   "epa_round": "over"
+  },
+  {
+   "system": "Norwich",
+   "federal_limit": "only says the tests help decide on future standards",
+   "PFOA": "printed as ND, the 4.3 stands at PFNA",
+   "PFOS": "ND-6",
+   "epa_round": "over"
+  },
+  {
+   "system": "Southington",
+   "federal_limit": "only says the tests help decide on future standards",
+   "PFOA": "ND-6.68",
+   "PFOS": "ND-6.84",
+   "epa_round": "over"
+  },
+  {
+   "system": "Danbury",
+   "federal_limit": "names the limit of 4.0",
+   "PFOA": "4.1-5.0",
+   "PFOS": "not listed",
+   "epa_round": "over"
+  },
+  {
+   "system": "Hazardville",
+   "federal_limit": "names the limit of 4.0",
+   "PFOA": "ND-8.6",
+   "PFOS": "ND-5.4",
+   "epa_round": "over"
+  },
+  {
+   "system": "Norwalk First District",
+   "federal_limit": "names the limit of 4.0",
+   "PFOA": "surface average 5.4, wells average 8.9",
+   "PFOS": "surface average 3.4, wells average 13.4",
+   "epa_round": "over"
+  },
+  {
+   "system": "Putnam",
+   "federal_limit": "names the limit of 4.0",
+   "PFOA": "6.4",
+   "PFOS": "7.5",
+   "epa_round": "over"
+  },
+  {
+   "system": "Regional Water Authority (New Haven)",
+   "federal_limit": "names the limit of 4.0",
+   "PFOA": "average 0.76, ND-7.1",
+   "PFOS": "average 1.4, ND-10.7",
+   "epa_round": "over"
+  },
+  {
+   "system": "Wallingford",
+   "federal_limit": "names the limit of 4.0",
+   "PFOA": "ND",
+   "PFOS": "ND-14.3",
+   "epa_round": "over"
+  },
+  {
+   "system": "University of Connecticut",
+   "federal_limit": "names new EPA standards, no number",
+   "PFOA": "no result printed",
+   "PFOS": "no result printed",
+   "epa_round": "over"
+  }
+ ],
+ "mistakes": [
+  "Meriden: six PFAS names wrong (2025 report)",
+  "Colchester: PFAS in mg/L instead of ug/L; lead in ppb with a number that fits ppm",
+  "Norwich: PFOA 4.3 printed as PFNA",
+  "Southington: lead 0.0143 'ppb' in the 2023, 2024 and 2025 reports; older reports 3.4 and 2.5 ppb"
+ ],
+ "smaller_slips": [
+  "Unionville: Connecticut level for PFBA printed as 12 (1800 elsewhere)",
+  "Western: PFBA range to 5 but highest result 3",
+  "Simsbury: Connecticut level for PFOA printed as 12 (16 elsewhere)",
+  "Valley: PFPeA highest 4.1, EPA's file has 6.8",
+  "Danbury: 'GenX Chemicals' followed by the names of three other substances"
+ ]
+}
