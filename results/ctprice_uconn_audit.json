@@ -1,0 +1,24 @@
+{
+ "rows": 517,
+ "codes": 422,
+ "above_list": 439,
+ "over_5x_list": 204,
+ "cash_lower": 490,
+ "in_aetna_file": 297,
+ "same": 4,
+ "aetna_share": 236,
+ "aetna_other_dollar": 57,
+ "middle_ratio": 5.57,
+ "over_5x_aetna": 159,
+ "codes_same": 4,
+ "codes_contradicted": 229,
+ "codes_not_in_aetna": 189,
+ "of_ours_with_3519_in_aetna": [
+  "78608",
+  "78814",
+  "78815",
+  "78816"
+ ],
+ "other_rows_in_both": 1306,
+ "other_rows_same": 1298
+}
