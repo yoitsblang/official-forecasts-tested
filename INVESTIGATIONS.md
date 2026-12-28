@@ -20,6 +20,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team (the copied West Hartford year and the wrong town codes too), the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team, the blanks in the Medicaid file to the federal health department, the repeats in New York's files to the seven offices they belong to, the film tax credit listed twice to the state's film office, the gaps in the charity register to the Department of Consumer Protection, the question about open job checks to the Department of Economic and Community Development, and the missing house numbers to the state's 9-1-1 mapping office. Answers will be added here.
 
+**Answers so far.** December 28: the state's film office confirmed the double film tax credit and will correct the file. EPA opened a case for the copied pollution reports. Consumer Protection passed the charity questions to its enforcement unit.
+
 | Checked | Result |
 |---|---|
 | Schools, hospitals and big apartment buildings in the state's 9-1-1 address file | **Gap.** 21% of schools and 19% of child care centers aren't there under their own number: [finding 72](findings/72-911-addresses.md) |
@@ -44,7 +46,7 @@ Reported by e-mail the same day: the errors in the state's files to Connecticut'
 | Do New York's public authorities hire contractors who are [banned from public work](https://apps.labor.ny.gov/EDList/searchPage.do)? | **None found.** 93 banned firms against 372,009 purchase lines, 2017 to 2024. Ten had such contracts, all from before their ban |
 | Connecticut's register of hired charity fundraisers, 5,899 money reports | **In half of them the charity kept 32% or less**, in 22% nothing or a loss. Legal ([finding 70](findings/70-paid-fundraisers.md)) |
 | The same register: ended campaigns without figures | **456 of 5,889 are blank**, another 308 show zero raised (finding 70) |
-| Connecticut's list of film tax credits, 710 credits, $2.05 billion | **One credit of $12,650,539 is in it twice.** The state's [2025 annual report](https://portal.ct.gov/-/media/decd/research-publications/annual-report/fy-2025-annual-report-final.pdf) fits to the dollar when it counts once. So the money was given once, and the file is wrong |
+| Connecticut's list of film tax credits, 710 credits, $2.05 billion | **One credit of $12,650,539 is in it twice. The state will correct it** in the next update (answer of December 28, 2026). The state's [2025 annual report](https://portal.ct.gov/-/media/decd/research-publications/annual-report/fy-2025-annual-report-final.pdf) fits to the dollar when it counts once. So the money was given once, and the file is wrong |
 | Medicaid money after Medicare threw a provider out, 2018 to 2024 | **$41.9 million, 207 providers**, more than a month after the date. Falls by 66% in a year, against 89% after a federal ban ([finding 69](findings/69-revoked-by-medicare.md)) |
 | Are they still on the states' Medicaid lists? | **644 of 1,766** thrown out for a felony, billing abuse or false information were, half a year later (finding 69) |
 | New York State's open-data site: whole blocks entered more than once, more than 960 of 1,039 files read | **18 files have them**, among them CUNY students, fraud checks in welfare and food stamps, airports and the Thruway ([finding 68](findings/68-new-york-doubles.md)) |
