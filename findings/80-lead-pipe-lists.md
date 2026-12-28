@@ -19,6 +19,8 @@ The state [wrote to all systems in September 2024](https://portal.ct.gov/dph/-/m
 
 The closed cases fit that. 18 Connecticut systems got a federal order, handed in their list between September 2025 and April 2026, and their cases were closed by EPA. Most systems that came in earlier, without an order, are still open. We didn't find one that the state closed because the list had come in. That's what the file shows. We don't know how the two offices split the work.
 
+**Answer from the state (December 28, 2026).** The lead and copper office at Connecticut's health department wrote back the same day. For now EPA sends out these violations and EPA closes them. The state only passes on the dates when a list came in and when it was complete. So the open cases are EPA's to close. The office asked for our dates to check whether we read them correctly, and its supervisor will look at the rest next week.
+
 ## What this doesn't show
 
 - **It doesn't show that the violations were wrong.** 307 of the 315 came in after October 16, 2024. Late is a violation. The question is why it's still open.
