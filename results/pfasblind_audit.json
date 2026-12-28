@@ -1,0 +1,44 @@
+{
+ "places": 53408,
+ "full": 51893,
+ "systems_full": 10128,
+ "PFOA": {
+  "systems": 10128,
+  "over": {
+   "L": 472,
+   "S": 307
+  },
+  "over_all": 779,
+  "cant_tell": 566
+ },
+ "PFOS": {
+  "systems": 10127,
+  "over": {
+   "L": 523,
+   "S": 352
+  },
+  "over_all": 875,
+  "cant_tell": 493
+ },
+ "either": {
+  "systems": 10128,
+  "over": 1127,
+  "over_people": 54316137.0,
+  "cant_tell": 476,
+  "cant_tell_people": 22171650.0,
+  "pop_missing": 0,
+  "seen_but_clearly_under": 81,
+  "nothing_seen": 8444
+ },
+ "CT": {
+  "systems": 63,
+  "over": 28,
+  "cant_tell": [
+   "CT0330011",
+   "CT0350011",
+   "CT0900011",
+   "CT1280021",
+   "CT1350011"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "PFOA ground": {
+  "level": -0.7577,
+  "spread": 1.3629,
+  "change": 0.3308,
+  "places": 19331,
+  "nll": 5187.7
+ },
+ "PFOA surface": {
+  "level": -0.316,
+  "spread": 1.0564,
+  "change": 0.3463,
+  "places": 6816,
+  "nll": 2465.7
+ },
+ "PFOS ground": {
+  "level": -1.0968,
+  "spread": 1.6125,
+  "change": 0.3663,
+  "places": 19331,
+  "nll": 5720.4
+ },
+ "PFOS surface": {
+  "level": -0.7397,
+  "spread": 1.3626,
+  "change": 0.3952,
+  "places": 6816,
+  "nll": 2620.6
+ }
+}

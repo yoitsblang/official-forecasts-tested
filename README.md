@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**The PFAS limit is 4, and any result under 4 counts as zero. Whose water passes only on paper?**](findings/86-pfas-hidden.md) For 476 water systems serving 22 million people, EPA's data can't show which side they're on. In California, where labs look closer, about half of such wells were really at 4 or more.
 - [**Who wins a lemon law case in Connecticut?**](findings/85-lemon-law.md) We read all 369 published decisions: 298 buyers got a refund or another car. In 145 the maker didn't fight, and all 145 won.
 - [**Who spent millions in recovery money and has no federal audit on file for it?**](findings/84-recovery-money-no-audit.md) 44 cities and counties are far behind, with $858 million spent since their newest audit. York, Pennsylvania handed in 2020 in November 2026. With a sealed forecast.
 - [**Three days before the deadline: how much pandemic recovery money will go unspent?**](findings/83-recovery-money-deadline.md) $26 billion was left in March 2026, and at the old pace about $7 billion would be left on December 31. We think it will be about $1 billion, and sealed that.

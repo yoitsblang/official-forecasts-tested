@@ -1,0 +1,59 @@
+{
+ "all_sets": 11084,
+ "tested": 632,
+ "wells": 371,
+ "unclear": 42,
+ "truly_at_or_over": 306,
+ "model_expected": 287.0,
+ "model_90": [
+  275,
+  299
+ ],
+ "brier_model": 0.1361,
+ "brier_flat": 0.2507,
+ "middle_true_average": 3.97,
+ "by_seen": {
+  "1": {
+   "sets": 221,
+   "truly": 23,
+   "model": 38.6
+  },
+  "2": {
+   "sets": 225,
+   "truly": 115,
+   "model": 99.3
+  },
+  "3": {
+   "sets": 186,
+   "truly": 168,
+   "model": 149.1
+  }
+ },
+ "by_chance": {
+  "(-1.0, 0.02]": {
+   "sets": 147,
+   "truly": 3,
+   "model": 0.8
+  },
+  "(0.02, 0.1]": {
+   "sets": 82,
+   "truly": 18,
+   "model": 4.4
+  },
+  "(0.1, 0.3]": {
+   "sets": 63,
+   "truly": 25,
+   "model": 12.2
+  },
+  "(0.3, 0.6]": {
+   "sets": 84,
+   "truly": 42,
+   "model": 36.2
+  },
+  "(0.6, 1.0]": {
+   "sets": 256,
+   "truly": 218,
+   "model": 233.5
+  }
+ }
+}
