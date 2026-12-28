@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**For 33 of Connecticut's 254 high hazard dams the records show no inspection after 2022**](findings/79-overdue-dams.md) The rule is every two years. Eight of them got a notice in January 2023. It may be missing paperwork, so we're asking the state.
 - [**One in six Connecticut firms with a cash advance lien has a closing on file a year later**](findings/78-quick-cash-closings.md) For similar firms with a bank lien it's one in 50. Many were in trouble before the lien, so it doesn't show that the money did it.
 - [**Some nursing homes are rated on another home's staff**](findings/77-copied-staffing.md) 47 pairs of homes have the same nurse and aide hours on nearly every day of a quarter. An Indiana home went from one staffing star to three that way. It looks like the wrong file being sent in.
 - [**At 123 public sewage plants, the average flow and the highest day are the same number, month after month**](findings/76-flow-average-is-highest.md) At one of them the plant's own forms show up to 1.4 million gallons on the highest day, twice what the federal file has. It looks like a mix-up.

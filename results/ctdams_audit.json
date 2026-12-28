@@ -1,0 +1,59 @@
+{
+ "high": 254,
+ "no_date": 5,
+ "overdue": 33,
+ "before_2020": 12,
+ "owner": {
+  "Local Government": 16,
+  "Private": 11,
+  "State": 5,
+  "Public Utility": 1
+ },
+ "condition": {
+  "Satisfactory": 15,
+  "Fair": 10,
+  "Poor": 8
+ },
+ "on_2026_list": 0,
+ "on_2025_list": 6,
+ "on_neither": 27,
+ "plan_date": {
+  "none": 13,
+  "before_2020": 158,
+  "before_2024": 220
+ },
+ "by_year": {
+  "2012": 1,
+  "2013": 1,
+  "2015": 2,
+  "2016": 1,
+  "2017": 3,
+  "2018": 3,
+  "2019": 1,
+  "2020": 2,
+  "2021": 11,
+  "2022": 8,
+  "2023": 27,
+  "2024": 110,
+  "2025": 78,
+  "2026": 1
+ },
+ "neighbors": {
+  "CT": {
+   "high": 254,
+   "overdue": 33
+  },
+  "MA": {
+   "high": 301,
+   "overdue": 14
+  },
+  "NJ": {
+   "high": 224,
+   "overdue": 5
+  },
+  "NY": {
+   "high": 355,
+   "overdue": 6
+  }
+ }
+}

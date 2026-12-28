@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Connecticut's 254 high hazard dams: inspected every two years, as the rule says? | **For 33 the records show nothing after 2022**, for 12 nothing since before 2020. That's about the records; an inspection may exist and not be typed in ([finding 79](findings/79-overdue-dams.md)) |
 | Connecticut firms with a lien from a cash advance company, 2023 to 2025: do they last? | **18% have a closing on file within a year, against 2%** of similar firms with a bank lien. Many were behind on state paperwork before, so the cause isn't shown ([finding 78](findings/78-quick-cash-closings.md)) |
 | Nursing homes' [daily staffing reports](https://data.cms.gov/quality-of-care/payroll-based-journal-daily-nurse-staffing), 2017 to June 2026: the same hours twice | **Within one home next to nothing. Between two homes, 47 pairs**, 28 of them the same on every day of the quarter. In the five latest pairs one home's workers are its own and the other's show up from nowhere. The federal staffing office was told the same day ([finding 77](findings/77-copied-staffing.md)) |
 | Hospitals' yearly [cost reports](https://data.cms.gov/provider-compliance/cost-report/hospital-provider-cost-report) to Medicare, 86,212 of them, 2011 to 2024: is one hospital's report on file for another? | **Clean.** Sister hospitals share a balance sheet, and none has another one's charity care figures. One state hospital gave the same $39,508,472 for unpaid care five years in a row |
