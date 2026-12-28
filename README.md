@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Connecticut counts 2,562 more new homes for 2025 than the Census Bureau, mostly in towns listed as reporting every month**](findings/73-housing-permits.md) Nine in ten of them are in larger buildings. Which count is right is open.
 - [**One in five Connecticut schools isn't listed under its own address in the state's 9-1-1 address file**](findings/72-911-addresses.md) The same goes for 19% of child care centers, three hospitals, and apartment buildings in Stamford with more than 5,000 homes. Houses are fine.
 - [**Connecticut paid small businesses to keep and add jobs. For 355 awards from before 2019 the check is still "pending"**](findings/71-open-job-checks.md) $62.5 million, in the state's own list. Of the awards signed from 2016 to 2018, more than half have no result. When the state does check, one in three misses.
 - [**When a hired fundraiser asks for a charity, the middle campaign leaves it 32 cents of the dollar**](findings/70-paid-fundraisers.md) 5,899 reports in Connecticut's own register. In 22% the charity got nothing or lost money. In 6 of 10 campaigns the contract promised it 1% or nothing. All legal, and often nationwide campaigns.

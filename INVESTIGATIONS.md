@@ -4,6 +4,12 @@ Started December 27, 2026, with Connecticut.
 
 Every check is listed, also the ones that turned up nothing. "Mismatch" means two public records do not agree, or a file is wrong. It never means fraud.
 
+## December 28, 2026
+
+| Checked | Result |
+|---|---|
+| New homes allowed by town in 2025: the state's survey against the Census Bureau's file | **Mismatch.** 9,834 against 7,272, and 92% of the gap is in towns the federal file lists as reporting all year. Which one is right is open ([finding 73](findings/73-housing-permits.md)) |
+
 ## December 27, 2026
 
 Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team (the copied West Hartford year and the wrong town codes too), the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team, the blanks in the Medicaid file to the federal health department, the repeats in New York's files to the seven offices they belong to, the film tax credit listed twice to the state's film office, the gaps in the charity register to the Department of Consumer Protection, the question about open job checks to the Department of Economic and Community Development, and the missing house numbers to the state's 9-1-1 mapping office. Answers will be added here.

@@ -1,0 +1,306 @@
+{
+ "years": {
+  "2018": {
+   "federal": 4812,
+   "state": 4975,
+   "gap": 163,
+   "gap_share": 0.033,
+   "by_months_reported": {
+    "all": {
+     "towns": 138,
+     "federal": 3806,
+     "state": 3829,
+     "gap": 23
+    },
+    "none": {
+     "towns": 16,
+     "federal": 559,
+     "state": 740,
+     "gap": 181
+    },
+    "some": {
+     "towns": 15,
+     "federal": 447,
+     "state": 406,
+     "gap": -41
+    }
+   },
+   "gap_in_5plus_buildings": 259,
+   "gap_in_smaller": -96,
+   "full_reporters_50_or_more_short": 1,
+   "full_reporters_50_or_more_over": 1,
+   "full_reporters_equal": 116,
+   "state_source": "U.S. Census Bureau & DECD"
+  },
+  "2019": {
+   "federal": 5853,
+   "state": 5968,
+   "gap": 115,
+   "gap_share": 0.019,
+   "by_months_reported": {
+    "all": {
+     "towns": 151,
+     "federal": 5217,
+     "state": 5130,
+     "gap": -87
+    },
+    "none": {
+     "towns": 18,
+     "federal": 636,
+     "state": 838,
+     "gap": 202
+    }
+   },
+   "gap_in_5plus_buildings": 188,
+   "gap_in_smaller": -73,
+   "full_reporters_50_or_more_short": 0,
+   "full_reporters_50_or_more_over": 0,
+   "full_reporters_equal": 124,
+   "state_source": "U.S. Census Bureau & DECD"
+  },
+  "2020": {
+   "federal": 5471,
+   "state": 5632,
+   "gap": 161,
+   "gap_share": 0.029,
+   "by_months_reported": {
+    "all": {
+     "towns": 129,
+     "federal": 4177,
+     "state": 4372,
+     "gap": 195
+    },
+    "none": {
+     "towns": 25,
+     "federal": 713,
+     "state": 682,
+     "gap": -31
+    },
+    "some": {
+     "towns": 15,
+     "federal": 581,
+     "state": 578,
+     "gap": -3
+    }
+   },
+   "gap_in_5plus_buildings": 200,
+   "gap_in_smaller": -39,
+   "full_reporters_50_or_more_short": 2,
+   "full_reporters_50_or_more_over": 0,
+   "full_reporters_equal": 104,
+   "state_source": "U.S. Census Bureau & DECD"
+  },
+  "2021": {
+   "federal": 4646,
+   "state": 5039,
+   "gap": 393,
+   "gap_share": 0.078,
+   "by_months_reported": {
+    "all": {
+     "towns": 140,
+     "federal": 3643,
+     "state": 3779,
+     "gap": 136
+    },
+    "none": {
+     "towns": 29,
+     "federal": 1003,
+     "state": 1260,
+     "gap": 257
+    }
+   },
+   "gap_in_5plus_buildings": 402,
+   "gap_in_smaller": -9,
+   "full_reporters_50_or_more_short": 0,
+   "full_reporters_50_or_more_over": 0,
+   "full_reporters_equal": 109,
+   "state_source": "U.S. Census Bureau & DECD"
+  },
+  "2022": {
+   "federal": 5925,
+   "state": 6570,
+   "gap": 645,
+   "gap_share": 0.098,
+   "by_months_reported": {
+    "all": {
+     "towns": 143,
+     "federal": 5292,
+     "state": 6081,
+     "gap": 789
+    },
+    "none": {
+     "towns": 26,
+     "federal": 633,
+     "state": 489,
+     "gap": -144
+    }
+   },
+   "gap_in_5plus_buildings": 763,
+   "gap_in_smaller": -118,
+   "full_reporters_50_or_more_short": 9,
+   "full_reporters_50_or_more_over": 4,
+   "full_reporters_equal": 54,
+   "state_source": "DECD"
+  },
+  "2023": {
+   "federal": 6271,
+   "state": 8357,
+   "gap": 2086,
+   "gap_share": 0.25,
+   "by_months_reported": {
+    "all": {
+     "towns": 143,
+     "federal": 5839,
+     "state": 6965,
+     "gap": 1126
+    },
+    "none": {
+     "towns": 20,
+     "federal": 368,
+     "state": 1236,
+     "gap": 868
+    },
+    "some": {
+     "towns": 6,
+     "federal": 64,
+     "state": 156,
+     "gap": 92
+    }
+   },
+   "gap_in_5plus_buildings": 2006,
+   "gap_in_smaller": 80,
+   "full_reporters_50_or_more_short": 6,
+   "full_reporters_50_or_more_over": 3,
+   "full_reporters_equal": 62,
+   "state_source": "DECD"
+  },
+  "2024": {
+   "federal": 5923,
+   "state": 6840,
+   "gap": 917,
+   "gap_share": 0.134,
+   "by_months_reported": {
+    "all": {
+     "towns": 141,
+     "federal": 5245,
+     "state": 6132,
+     "gap": 887
+    },
+    "some": {
+     "towns": 7,
+     "federal": 227,
+     "state": 243,
+     "gap": 16
+    },
+    "none": {
+     "towns": 21,
+     "federal": 451,
+     "state": 465,
+     "gap": 14
+    }
+   },
+   "gap_in_5plus_buildings": 849,
+   "gap_in_smaller": 68,
+   "full_reporters_50_or_more_short": 7,
+   "full_reporters_50_or_more_over": 3,
+   "full_reporters_equal": 58,
+   "state_source": "DECD"
+  },
+  "2025": {
+   "federal": 7272,
+   "state": 9834,
+   "gap": 2562,
+   "gap_share": 0.261,
+   "by_months_reported": {
+    "all": {
+     "towns": 146,
+     "federal": 6728,
+     "state": 9080,
+     "gap": 2352
+    },
+    "some": {
+     "towns": 8,
+     "federal": 143,
+     "state": 357,
+     "gap": 214
+    },
+    "none": {
+     "towns": 15,
+     "federal": 401,
+     "state": 397,
+     "gap": -4
+    }
+   },
+   "gap_in_5plus_buildings": 2320,
+   "gap_in_smaller": 242,
+   "full_reporters_50_or_more_short": 16,
+   "full_reporters_50_or_more_over": 0,
+   "full_reporters_equal": 56,
+   "state_source": "DECD"
+  }
+ },
+ "stamford": {
+  "state": {
+   "1990": 464,
+   "1991": 237,
+   "1992": 77,
+   "1993": 391,
+   "1994": 190,
+   "1995": 522,
+   "1996": 300,
+   "1997": 199,
+   "1998": 222,
+   "1999": 451,
+   "2000": 571,
+   "2001": 394,
+   "2002": 219,
+   "2003": 96,
+   "2004": 290,
+   "2005": 258,
+   "2006": 247,
+   "2007": 631,
+   "2008": 684,
+   "2009": 35,
+   "2010": 152,
+   "2011": 207,
+   "2012": 564,
+   "2013": 801,
+   "2014": 391,
+   "2015": 639,
+   "2016": 720,
+   "2017": 148,
+   "2018": 124,
+   "2019": 1140,
+   "2020": 312,
+   "2021": 55,
+   "2022": 283,
+   "2023": 423,
+   "2024": 132,
+   "2025": 1564
+  },
+  "jan_nov_2026_federal": 81,
+  "months_reported_2026": 11,
+  "in_5plus_2026": 0,
+  "share_of_state_2025": 0.159,
+  "any_town_any_year_higher": 0
+ },
+ "west_hartford": {
+  "federal": {
+   "2023": 31,
+   "2024": 177,
+   "2025": 1
+  },
+  "jan_nov_2026": 0,
+  "months_2026": 7,
+  "state": {
+   "2023": 23,
+   "2024": 225,
+   "2025": 295
+  }
+ },
+ "jan_nov_2026": {
+  "federal": 5277,
+  "towns_with_11_months": 88,
+  "towns_with_0": 59
+ }
+}
