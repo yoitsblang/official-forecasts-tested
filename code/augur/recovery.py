@@ -110,7 +110,7 @@ def chart(out="public_repo/findings/img/recovery-money.png"):
     for x in (a, b):
         x.tick_params(length=0)
         for s in ("top", "right", "left", "bottom"): x.spines[s].set_visible(False)
-    fig.text(.012, .012, "Source: U.S. Treasury, reports through March 31, 2026, the newest ones public on December 28, 2026. Faster than the average of the last four quarters.", color="#777", fontsize=9.5); fig.subplots_adjust(left=.03, right=.985, top=.86, bottom=.15); fig.savefig(out, dpi=140)
+    fig.text(.012, .012, "Source: U.S. Treasury, reports through March 31, 2026, the newest ones public on December 28, 2026. Faster than the average of the last four quarters.", color="#777", fontsize=9.5); fig.subplots_adjust(left=.03, right=.985, top=.86, bottom=.15); fig.savefig(out, dpi=138)
 
 
 def seal():
