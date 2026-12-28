@@ -1,0 +1,49 @@
+{
+ "paid_through": "2026-09-30",
+ "nothing_left": 593,
+ "ten_percent_or_more_left": 226,
+ "by_end_date": {
+  "until 2026-06-02": {
+   "grants": 89,
+   "promised": 241017700.0,
+   "paid": 233309240.1,
+   "left": 7708459.9
+  },
+  "2026-06-03 to 2026-09-30": {
+   "grants": 656,
+   "promised": 2175272205.06,
+   "paid": 2075543666.87,
+   "left": 99728538.19
+  },
+  "2026-10-01 to 2026-12-27": {
+   "grants": 186,
+   "promised": 1063124541.31,
+   "paid": 1016811714.03,
+   "left": 46312827.28
+  },
+  "later": {
+   "grants": 295,
+   "promised": 1510296500.0,
+   "paid": 1302685682.04,
+   "left": 207610817.96
+  }
+ },
+ "all": {
+  "grants": 1226,
+  "promised": 4989710946.37,
+  "paid": 4628350303.04,
+  "left": 361360643.33
+ },
+ "Connecticut": {
+  "grants": 23,
+  "promised": 60365997.0,
+  "paid": 57609183.5,
+  "left": 2756813.5
+ },
+ "ten largest leftovers": {
+  "grants": 10,
+  "promised": 497558315.0,
+  "paid": 321411938.75,
+  "left": 176146376.25
+ }
+}

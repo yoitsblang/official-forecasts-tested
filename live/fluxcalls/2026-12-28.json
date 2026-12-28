@@ -1,0 +1,35 @@
+{
+ "sealed_utc": "2026-12-28 22:53:13",
+ "report": "2026-12-28",
+ "unit": "solar flux units, Penticton noon reading",
+ "rows": [
+  {
+   "day": "2026-12-29",
+   "ahead": 1,
+   "official": 110,
+   "today": 105,
+   "ours": 110.3,
+   "lo": 104.1,
+   "hi": 112.6
+  },
+  {
+   "day": "2026-12-30",
+   "ahead": 2,
+   "official": 115,
+   "today": 105,
+   "ours": 113.0,
+   "lo": 106.1,
+   "hi": 118.8
+  },
+  {
+   "day": "2026-12-31",
+   "ahead": 3,
+   "official": 115,
+   "today": 105,
+   "ours": 112.6,
+   "lo": 105.9,
+   "hi": 121.3
+  }
+ ],
+ "sha256": "a59ece42cb9213042ad2920c499452748fdb39e8d4cc084efc02d882c7d9897a"
+}

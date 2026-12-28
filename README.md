@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Twenty cities have pandemic grant money left and haven't been paid a cent of it in two years**](findings/94-block-grants-left.md) Newark's $3.1 million runs out on January 26, 2027. In the whole country $361 million of $4.99 billion is left.
 - [**$56 million approved for school and library internet is still untouched, and the deadline is January 28**](findings/93-school-internet-deadline.md) 2,404 requests haven't been paid a cent. One extension of 120 days is automatic if you ask by February 12.
 - [**New York schools held $811 million more in savings than the law allows**](findings/92-school-savings.md) 242 districts were over the 4% limit in June 2025, and 213 of them still raised taxes. One district's card says 4% where its own auditor found 25.8%.
 - [**Same town, same $5 million: $7,161 of interest one year, $238,882 two years later**](findings/91-idle-cash.md) Most New York towns and schools get a fair rate on their cash. 68 still earn almost nothing. Over three years, low rates cost at least $132 million statewide.
