@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Two years of EPA's monthly pollution reports: sewage plants where the average flow is also the highest day | **123 public plants in 2025, 118 in 2026**, most of them small and in Illinois. At Marmet, West Virginia, the plant's own forms have other numbers ([finding 76](findings/76-flow-average-is-highest.md)) |
 | Nine years of EPA's [monthly pollution reports](https://echo.epa.gov/tools/data-downloads): months that are copies of each other | **Copies on file.** 463 pairs at 415 permits, 41 to 67 permits every year. One is Bridgeport's East Side sewage plant, July and August 2019 ([finding 75](findings/75-copied-pollution-reports.md)) |
 | Aetna's scan prices in the UConn hospital's price file, against Aetna's own file | **The hospital's file looks wrong.** $3,519 on 422 imaging codes. In Aetna's file only PET scans have that price, and 229 of the others have a different one. Outside imaging the two files agree on 1,298 of 1,306 lines ([finding 74](findings/74-uconn-scan-prices.md)) |
 | 1.19 million [property sales](https://data.ct.gov/d/5mzw-sjtu) in the state's file: doubles, copied years, ratios that don't fit | **Clean.** 577 sales have a date outside their own year. Nothing else stood out |

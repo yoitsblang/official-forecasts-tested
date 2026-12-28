@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**At 123 public sewage plants, the average flow and the highest day are the same number, month after month**](findings/76-flow-average-is-highest.md) At one of them the plant's own forms show up to 1.4 million gallons on the highest day, twice what the federal file has. It looks like a mix-up.
 - [**415 water pollution permits have two different months on file with nearly the same numbers**](findings/75-copied-pollution-reports.md) Nine years of EPA's river pollution reports. In about half of the copies every number is the same, and 47 of the later reports came in before their month was over. Nobody is shown to have made up numbers.
 - [**UConn's hospital posted one Aetna price, $3,519, for 422 kinds of scans. In Aetna's own file only PET scans cost that**](findings/74-uconn-scan-prices.md) A chest X-ray, a mammogram and a brain MRI all show the same price in a file the law requires so people can compare. Nobody is shown to have been charged it.
 - [**Connecticut counts 2,562 more new homes for 2025 than the Census Bureau, mostly in towns listed as reporting every month**](findings/73-housing-permits.md) Nine in ten of them are in larger buildings. Which count is right is open.

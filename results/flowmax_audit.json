@@ -1,0 +1,71 @@
+{
+ "source": "EPA ECHO, npdes_dmrs_fy2025 and fy2026, flow (50050), public sewage plants, flow listed as measured without a stop or daily, 6 or more months",
+ "rule": "monthly average exactly equal to the highest day in 90% or more of the months, and at least half as many different values as months",
+ "2025": {
+  "plants": 4398,
+  "equal": 123,
+  "never_equal": 4041,
+  "by_state": {
+   "IL": 93,
+   "NE": 18,
+   "WV": 7,
+   "NY": 2,
+   "ID": 1,
+   "KY": 1,
+   "TN": 1
+  },
+  "illinois_plants": 769,
+  "illinois_under_100000_gallons": [
+   71,
+   278
+  ],
+  "illinois_1_million_or_more": [
+   0,
+   178
+  ],
+  "lagoon_permit_ILG580": [
+   49,
+   196
+  ]
+ },
+ "2026": {
+  "plants": 4409,
+  "equal": 118,
+  "never_equal": 4072,
+  "by_state": {
+   "IL": 86,
+   "NE": 22,
+   "WV": 5,
+   "NY": 2,
+   "ID": 1,
+   "KY": 1,
+   "TN": 1
+  },
+  "illinois_plants": 754,
+  "illinois_under_100000_gallons": [
+   72,
+   285
+  ],
+  "illinois_1_million_or_more": [
+   0,
+   170
+  ],
+  "lagoon_permit_ILG580": [
+   43,
+   186
+  ]
+ },
+ "again": [
+  93,
+  116
+ ],
+ "either_year": 148,
+ "named": 144,
+ "marmet": {
+  "own_average_three_months_at_450000_from": "2023-09",
+  "federal_average_three_months_at_450000_from": null,
+  "months_own_highest_day_above_federal": 12,
+  "own_highest": 1.385,
+  "federal_highest": 0.704
+ }
+}
