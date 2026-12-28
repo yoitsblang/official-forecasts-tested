@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Who spent millions in recovery money and has no federal audit on file for it?**](findings/84-recovery-money-no-audit.md) 44 cities and counties are far behind, with $858 million spent since their newest audit. York, Pennsylvania handed in 2020 in November 2026. With a sealed forecast.
 - [**Three days before the deadline: how much pandemic recovery money will go unspent?**](findings/83-recovery-money-deadline.md) $26 billion was left in March 2026, and at the old pace about $7 billion would be left on December 31. We think it will be about $1 billion, and sealed that.
 - [**Stamford's audits of its federal money came in 10 to 18 months late for three years, and the next one is still missing**](findings/82-stamford-federal-audits.md) For COVID disaster money the city couldn't show records for 36 of 40 labor items the auditors picked. With a forecast of when the missing one arrives.
 - [**The Connecticut town with the most new companies in 2026 is Glastonbury. 85% of them have the same address**](findings/81-one-address.md) One mailbox office moves a whole town to number 1, and makes up more than half of the Hartford region's 2024 lead.

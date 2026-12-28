@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Recovery money and federal audits, 1,943 cities, towns and counties | **44 are far behind**, and spent $858 million since their newest audit on file. None in Connecticut ([finding 84](findings/84-recovery-money-no-audit.md)) |
 | Pandemic recovery money that must be spent by December 31, 2026 | $26.4 billion was left on March 31. **At the old pace about $7 billion would go unspent**; our sealed forecast is $0.3 to $4 billion. Stamford had $10.3 million left ([finding 83](findings/83-recovery-money-deadline.md)) |
 | Stamford's yearly audits of its federal money | **10, 18 and 14 months late** for 2022, 2023 and 2024, and 2025 isn't in. For COVID disaster money the city couldn't show records for 36 of 40 labor items ([finding 82](findings/82-stamford-federal-audits.md)) |
 | Are Connecticut's towns worse than others at handing these audits in? | No. Against other cities and towns they're about average. Our first count said yes, because most other places on the list are school districts |

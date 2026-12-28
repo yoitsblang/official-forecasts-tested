@@ -1,0 +1,1138 @@
+{
+ "recipients": 2000,
+ "judged": 1607,
+ "years": 2928,
+ "missing_recipients": 170,
+ "missing_years": 196,
+ "missing_usd": 4966930049,
+ "by_year": [
+  {
+   "fye": "06",
+   "year": 2023,
+   "needed": 750,
+   "missing": 11
+  },
+  {
+   "fye": "06",
+   "year": 2024,
+   "needed": 743,
+   "missing": 26
+  },
+  {
+   "fye": "06",
+   "year": 2025,
+   "needed": 721,
+   "missing": 68
+  },
+  {
+   "fye": "09",
+   "year": 2025,
+   "needed": 283,
+   "missing": 24
+  },
+  {
+   "fye": "12",
+   "year": 2025,
+   "needed": 431,
+   "missing": 67
+  }
+ ],
+ "no_report_since_2021": [
+  {
+   "name": "State Of New Mexico",
+   "st": "NM",
+   "award": 1751537740.02
+  },
+  {
+   "name": "Hialeah Gardens City, Florida",
+   "st": "FL",
+   "award": 11757038.0
+  },
+  {
+   "name": "City Of Greer, South Carolina",
+   "st": "SC",
+   "award": 16614546.48
+  },
+  {
+   "name": "Saline County, Arkansas",
+   "st": "AR",
+   "award": 23781952.0
+  },
+  {
+   "name": "York, Pennsylvania",
+   "st": "PA",
+   "award": 35304707.0
+  },
+  {
+   "name": "Garfield County, Oklahoma",
+   "st": "OK",
+   "award": 11687570.74
+  },
+  {
+   "name": "East Cleveland, Ohio",
+   "st": "OH",
+   "award": 26639320.0
+  },
+  {
+   "name": "Jefferson County, Arkansas",
+   "st": "AR",
+   "award": 12979779.0
+  },
+  {
+   "name": "Municipality Of Saipan, Northern Mariana Islands",
+   "st": "MP",
+   "award": 14241407.0
+  }
+ ],
+ "far_behind": [
+  {
+   "id": "RCP-035953",
+   "name": "County Of Tulsa, Oklahoma",
+   "st": "OK",
+   "award": 126313668.89,
+   "spent": 106117652.64,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 16729833.609999992,
+   "spent_since": 53125627.32
+  },
+  {
+   "id": "RCP-035998",
+   "name": "Municipality Of Anchorage, Alaska",
+   "st": "AK",
+   "award": 103317366.0,
+   "spent": 102852451.32000001,
+   "fye": "12",
+   "last": "2023-12",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 1401137.9300000072,
+   "spent_since": 4734671.63000001
+  },
+  {
+   "id": "RCP-040399",
+   "name": "County Of Plymouth, Massachusetts",
+   "st": "MA",
+   "award": 101237378.0,
+   "spent": 100327971.43,
+   "fye": "06",
+   "last": "2022-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 55038474.26,
+   "spent_since": 97654552.18
+  },
+  {
+   "id": "RCP-039423",
+   "name": "Lynn, Massachusetts",
+   "st": "MA",
+   "award": 75134915.32,
+   "spent": 64446569.99,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 12750940.09,
+   "spent_since": 48768668.46
+  },
+  {
+   "id": "RCP-038615",
+   "name": "Paterson, New Jersey",
+   "st": "NJ",
+   "award": 64668166.0,
+   "spent": 48607183.2,
+   "fye": "12",
+   "last": "2023-12",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 5408089.1,
+   "spent_since": 37254352.47
+  },
+  {
+   "id": "RCP-036120",
+   "name": "Rockingham County, New Hampshire",
+   "st": "NH",
+   "award": 60168997.0,
+   "spent": 59795743.94,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 13994713.02,
+   "spent_since": 54457561.879999995
+  },
+  {
+   "id": "RCP-035977",
+   "name": "Cleveland County, Oklahoma",
+   "st": "OK",
+   "award": 55166390.0,
+   "spent": 49110130.02,
+   "fye": "06",
+   "last": "2022-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 20616296.69,
+   "spent_since": 48910130.02
+  },
+  {
+   "id": "RCP-036234",
+   "name": "Benton County, Arkansas",
+   "st": "AR",
+   "award": 54219867.0,
+   "spent": 52199366.57,
+   "fye": "12",
+   "last": "2021-12",
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 43589056.480000004,
+   "spent_since": 45651890.5
+  },
+  {
+   "id": "RCP-038634",
+   "name": "Harrisburg, Pennsylvania",
+   "st": "PA",
+   "award": 47073625.0,
+   "spent": 47073625.0,
+   "fye": "12",
+   "last": "2023-12",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 1678292.4200000018,
+   "spent_since": 1678292.4200000018
+  },
+  {
+   "id": "RCP-035906",
+   "name": "Hinds County, Mississippi",
+   "st": "MS",
+   "award": 45032202.0,
+   "spent": 42642092.27,
+   "fye": "09",
+   "last": "2022-09",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 17296431.770000003,
+   "spent_since": 23997570.160000004
+  },
+  {
+   "id": "RCP-038874",
+   "name": "Cranston, Rhode Island",
+   "st": "RI",
+   "award": 42592330.15,
+   "spent": 42592330.15,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 9447242.0,
+   "spent_since": 15044926.149999999
+  },
+  {
+   "id": "RCP-038918",
+   "name": "Mount Vernon, New York",
+   "st": "NY",
+   "award": 41108657.0,
+   "spent": 37228522.59,
+   "fye": "12",
+   "last": "2021-12",
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 26255765.049999997,
+   "spent_since": 30630550.260000005
+  },
+  {
+   "id": "RCP-039136",
+   "name": "Cleveland Heights, Ohio",
+   "st": "OH",
+   "award": 38817062.0,
+   "spent": 26041561.330000002,
+   "fye": "12",
+   "last": "2023-12",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 6397558.5200000005,
+   "spent_since": 18423521.78
+  },
+  {
+   "id": "RCP-037341",
+   "name": "Woonsocket, Rhode Island",
+   "st": "RI",
+   "award": 36388236.33,
+   "spent": 34008226.17,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 4558878.459999999,
+   "spent_since": 26595489.450000003
+  },
+  {
+   "id": "RCP-037587",
+   "name": "East St Louis, Illinois",
+   "st": "IL",
+   "award": 36379844.0,
+   "spent": 33087835.38,
+   "fye": "12",
+   "last": "2022-12",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 25468495.28,
+   "spent_since": 28140554.9
+  },
+  {
+   "id": "RCP-037528",
+   "name": "York, Pennsylvania",
+   "st": "PA",
+   "award": 35304707.0,
+   "spent": 25637703.9,
+   "fye": "12",
+   "last": null,
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 10176969.24,
+   "spent_since": 23367845.22
+  },
+  {
+   "id": "RCP-037517",
+   "name": "Brockton, Massachusetts",
+   "st": "MA",
+   "award": 34590793.0,
+   "spent": 33469738.09,
+   "fye": "06",
+   "last": "2021-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 16751279.73,
+   "spent_since": 25917037.36
+  },
+  {
+   "id": "RCP-036707",
+   "name": "Chester, Pennsylvania",
+   "st": "PA",
+   "award": 30357628.0,
+   "spent": 22864135.72,
+   "fye": "12",
+   "last": "2023-12",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 8483603.75,
+   "spent_since": 11440226.77
+  },
+  {
+   "id": "RCP-039976",
+   "name": "East Cleveland, Ohio",
+   "st": "OH",
+   "award": 26639320.0,
+   "spent": 21102340.02,
+   "fye": "12",
+   "last": null,
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 11891856.61,
+   "spent_since": 12833539.84
+  },
+  {
+   "id": "RCP-040062",
+   "name": "Faulkner County, Arkansas",
+   "st": "AR",
+   "award": 24475383.0,
+   "spent": 16855623.59,
+   "fye": "12",
+   "last": "2022-12",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 8933569.34,
+   "spent_since": 14168824.07
+  },
+  {
+   "id": "RCP-036813",
+   "name": "Saline County, Arkansas",
+   "st": "AR",
+   "award": 23781952.0,
+   "spent": 18842965.64,
+   "fye": "12",
+   "last": null,
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 7789244.09,
+   "spent_since": 18842965.64
+  },
+  {
+   "id": "RCP-039014",
+   "name": "Manassas Park, Virginia",
+   "st": "VA",
+   "award": 21528613.0,
+   "spent": 20557636.330000002,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 4396848.499999999,
+   "spent_since": 12517233.96
+  },
+  {
+   "id": "RCP-039593",
+   "name": "Wicomico County, Maryland",
+   "st": "MD",
+   "award": 20124834.0,
+   "spent": 20124834.0,
+   "fye": "06",
+   "last": "2022-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 15587386.17,
+   "spent_since": 19282719.52
+  },
+  {
+   "id": "RCP-040530",
+   "name": "Davis, California",
+   "st": "CA",
+   "award": 19730600.0,
+   "spent": 19730600.0,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 10944737.309999999,
+   "spent_since": 10944737.309999999
+  },
+  {
+   "id": "RCP-039440",
+   "name": "Weymouth Town, Massachusetts",
+   "st": "MA",
+   "award": 17804215.0,
+   "spent": 15943502.809999999,
+   "fye": "06",
+   "last": "2022-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 6227504.4,
+   "spent_since": 13515917.62
+  },
+  {
+   "id": "RCP-014706",
+   "name": "City Of Greer, South Carolina",
+   "st": "SC",
+   "award": 16614546.48,
+   "spent": 16614546.48,
+   "fye": "06",
+   "last": null,
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 8897378.0,
+   "spent_since": 14572225.48
+  },
+  {
+   "id": "RCP-037235",
+   "name": "Ithaca, New York",
+   "st": "NY",
+   "award": 16092137.0,
+   "spent": 14922553.04,
+   "fye": "12",
+   "last": "2021-12",
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 10559460.760000002,
+   "spent_since": 14073566.25
+  },
+  {
+   "id": "RCP-039487",
+   "name": "Pine Bluff, Arkansas",
+   "st": "AR",
+   "award": 16044400.0,
+   "spent": 16044400.0,
+   "fye": "12",
+   "last": "2022-12",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 3892891.1999999993,
+   "spent_since": 3892891.1999999993
+  },
+  {
+   "id": "RCP-037948",
+   "name": "Clearfield County, Pennsylvania",
+   "st": "PA",
+   "award": 15394355.0,
+   "spent": 15394355.0,
+   "fye": "12",
+   "last": "2023-12",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 1850275.8800000008,
+   "spent_since": 1850275.8800000008
+  },
+  {
+   "id": "RCP-037182",
+   "name": "Apple Valley, California",
+   "st": "CA",
+   "award": 14883978.0,
+   "spent": 14883978.0,
+   "fye": "06",
+   "last": "2022-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 7407989.0,
+   "spent_since": 7407989.0
+  },
+  {
+   "id": "RCP-037110",
+   "name": "Coryell County, Texas",
+   "st": "TX",
+   "award": 14752591.0,
+   "spent": 14752591.0,
+   "fye": "09",
+   "last": "2022-09",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 10000000.0,
+   "spent_since": 10000000.0
+  },
+  {
+   "id": "RCP-037755",
+   "name": "Lonoke County, Arkansas",
+   "st": "AR",
+   "award": 14239414.0,
+   "spent": 5869888.52,
+   "fye": "12",
+   "last": "2021-12",
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 3889565.46,
+   "spent_since": 4594846.85
+  },
+  {
+   "id": "RCP-038148",
+   "name": "El Centro, California",
+   "st": "CA",
+   "award": 14095734.0,
+   "spent": 13974913.07,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 1956397.51,
+   "spent_since": 11995374.91
+  },
+  {
+   "id": "RCP-025668",
+   "name": "East Point, Georgia",
+   "st": "GA",
+   "award": 13023592.0,
+   "spent": 11184241.280000001,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 4011105.3200000003,
+   "spent_since": 6323130.6000000015
+  },
+  {
+   "id": "RCP-037797",
+   "name": "Jefferson County, Arkansas",
+   "st": "AR",
+   "award": 12979779.0,
+   "spent": 12979779.0,
+   "fye": "12",
+   "last": null,
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 7005282.01,
+   "spent_since": 7005282.01
+  },
+  {
+   "id": "RCP-039958",
+   "name": "Walker County, Alabama",
+   "st": "AL",
+   "award": 12338210.0,
+   "spent": 12338210.0,
+   "fye": "09",
+   "last": "2021-09",
+   "years": [
+    2022,
+    2023,
+    2024
+   ],
+   "spent_to_2024": 9110306.330000002,
+   "spent_since": 9167681.780000001
+  },
+  {
+   "id": "RCP-053250",
+   "name": "Laurel County, Kentucky",
+   "st": "KY",
+   "award": 11812212.0,
+   "spent": 11812212.0,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 5122727.68,
+   "spent_since": 8792260.95
+  },
+  {
+   "id": "RCP-037458",
+   "name": "Garfield County, Oklahoma",
+   "st": "OK",
+   "award": 11687570.74,
+   "spent": 7591155.8100000005,
+   "fye": "06",
+   "last": null,
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 2827247.32,
+   "spent_since": 7436438.48
+  },
+  {
+   "id": "RCP-037361",
+   "name": "Roswell, Georgia",
+   "st": "GA",
+   "award": 11374757.0,
+   "spent": 10875328.33,
+   "fye": "06",
+   "last": "2022-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 2832100.31,
+   "spent_since": 10875328.33
+  },
+  {
+   "id": "RCP-039918",
+   "name": "Burien, Washington",
+   "st": "WA",
+   "award": 10806859.0,
+   "spent": 10806859.0,
+   "fye": "12",
+   "last": "2023-12",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 10000000.0,
+   "spent_since": 10000000.0
+  },
+  {
+   "id": "RCP-031529",
+   "name": "Watertown, Massachusetts",
+   "st": "MA",
+   "award": 10742412.62,
+   "spent": 6022824.9,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 3939077.0,
+   "spent_since": 6021990.15
+  },
+  {
+   "id": "RCP-014696",
+   "name": "City Of Easley, South Carolina",
+   "st": "SC",
+   "award": 10635938.36,
+   "spent": 10635938.36,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 2019113.54,
+   "spent_since": 8852806.73
+  },
+  {
+   "id": "RCP-014401",
+   "name": "La Vergne City, Tennessee",
+   "st": "TN",
+   "award": 10597418.01,
+   "spent": 10597418.01,
+   "fye": "06",
+   "last": "2021-06",
+   "years": [
+    2023,
+    2024
+   ],
+   "spent_to_2024": 7483851.930000001,
+   "spent_since": 9996121.42
+  },
+  {
+   "id": "RCP-040626",
+   "name": "Coventry, Rhode Island",
+   "st": "RI",
+   "award": 10407636.95,
+   "spent": 9069318.79,
+   "fye": "06",
+   "last": "2023-06",
+   "years": [
+    2024
+   ],
+   "spent_to_2024": 4598592.93,
+   "spent_since": 7142120.969999999
+  }
+ ],
+ "gap_year": [
+  {
+   "name": "San Jacinto City, California",
+   "st": "CA",
+   "years": [
+    2023
+   ],
+   "last": "2025-06"
+  },
+  {
+   "name": "Madison County, Kentucky",
+   "st": "KY",
+   "years": [
+    2023
+   ],
+   "last": "2024-06"
+  },
+  {
+   "name": "Effingham County, Georgia",
+   "st": "GA",
+   "years": [
+    2024
+   ],
+   "last": "2025-06"
+  },
+  {
+   "name": "Menifee, California",
+   "st": "CA",
+   "years": [
+    2023
+   ],
+   "last": "2025-06"
+  },
+  {
+   "name": "Frederick County, Virginia",
+   "st": "VA",
+   "years": [
+    2024
+   ],
+   "last": "2025-06"
+  },
+  {
+   "name": "Payne County, Oklahoma",
+   "st": "OK",
+   "years": [
+    2023
+   ],
+   "last": "2024-06"
+  },
+  {
+   "name": "Holyoke, Massachusetts",
+   "st": "MA",
+   "years": [
+    2024
+   ],
+   "last": "2025-12"
+  }
+ ],
+ "unsure": [
+  "Harrison County, Mississippi",
+  "Belleville, Illinois"
+ ],
+ "states": [
+  {
+   "st": "AK",
+   "recipients": 6,
+   "missing": 1,
+   "usd": 3333534
+  },
+  {
+   "st": "AL",
+   "recipients": 33,
+   "missing": 9,
+   "usd": 44286569
+  },
+  {
+   "st": "AR",
+   "recipients": 13,
+   "missing": 5,
+   "usd": 32917970
+  },
+  {
+   "st": "AS",
+   "recipients": 1,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "AZ",
+   "recipients": 33,
+   "missing": 1,
+   "usd": 399306133
+  },
+  {
+   "st": "CA",
+   "recipients": 177,
+   "missing": 13,
+   "usd": 112357291
+  },
+  {
+   "st": "CO",
+   "recipients": 19,
+   "missing": 2,
+   "usd": 3842859
+  },
+  {
+   "st": "CT",
+   "recipients": 30,
+   "missing": 3,
+   "usd": 48978756
+  },
+  {
+   "st": "DC",
+   "recipients": 1,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "DE",
+   "recipients": 7,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "FL",
+   "recipients": 99,
+   "missing": 3,
+   "usd": 16743992
+  },
+  {
+   "st": "GA",
+   "recipients": 64,
+   "missing": 7,
+   "usd": 54674043
+  },
+  {
+   "st": "GU",
+   "recipients": 1,
+   "missing": 1,
+   "usd": 62984739
+  },
+  {
+   "st": "HI",
+   "recipients": 5,
+   "missing": 2,
+   "usd": 22754670
+  },
+  {
+   "st": "IA",
+   "recipients": 20,
+   "missing": 1,
+   "usd": 4180648
+  },
+  {
+   "st": "ID",
+   "recipients": 12,
+   "missing": 1,
+   "usd": 3941464
+  },
+  {
+   "st": "IL",
+   "recipients": 20,
+   "missing": 4,
+   "usd": 22209704
+  },
+  {
+   "st": "IN",
+   "recipients": 36,
+   "missing": 3,
+   "usd": 25228021
+  },
+  {
+   "st": "KS",
+   "recipients": 12,
+   "missing": 1,
+   "usd": 1616260
+  },
+  {
+   "st": "KY",
+   "recipients": 23,
+   "missing": 3,
+   "usd": 27360431
+  },
+  {
+   "st": "LA",
+   "recipients": 17,
+   "missing": 1,
+   "usd": 9135919
+  },
+  {
+   "st": "MA",
+   "recipients": 50,
+   "missing": 15,
+   "usd": 235237135
+  },
+  {
+   "st": "MD",
+   "recipients": 33,
+   "missing": 2,
+   "usd": 11927544
+  },
+  {
+   "st": "ME",
+   "recipients": 14,
+   "missing": 3,
+   "usd": 10705629
+  },
+  {
+   "st": "MI",
+   "recipients": 49,
+   "missing": 1,
+   "usd": 12176517
+  },
+  {
+   "st": "MN",
+   "recipients": 15,
+   "missing": 1,
+   "usd": 19552739
+  },
+  {
+   "st": "MO",
+   "recipients": 23,
+   "missing": 4,
+   "usd": 113009643
+  },
+  {
+   "st": "MP",
+   "recipients": 1,
+   "missing": 1,
+   "usd": 41244111
+  },
+  {
+   "st": "MS",
+   "recipients": 16,
+   "missing": 5,
+   "usd": 564763922
+  },
+  {
+   "st": "MT",
+   "recipients": 12,
+   "missing": 3,
+   "usd": 197046462
+  },
+  {
+   "st": "NC",
+   "recipients": 74,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "ND",
+   "recipients": 5,
+   "missing": 3,
+   "usd": 222482485
+  },
+  {
+   "st": "NE",
+   "recipients": 6,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "NH",
+   "recipients": 8,
+   "missing": 1,
+   "usd": 49802369
+  },
+  {
+   "st": "NJ",
+   "recipients": 34,
+   "missing": 4,
+   "usd": 55639604
+  },
+  {
+   "st": "NM",
+   "recipients": 16,
+   "missing": 1,
+   "usd": 888170763
+  },
+  {
+   "st": "NV",
+   "recipients": 17,
+   "missing": 1,
+   "usd": 579226401
+  },
+  {
+   "st": "NY",
+   "recipients": 66,
+   "missing": 6,
+   "usd": 20653972
+  },
+  {
+   "st": "OH",
+   "recipients": 57,
+   "missing": 10,
+   "usd": 87314875
+  },
+  {
+   "st": "OK",
+   "recipients": 22,
+   "missing": 7,
+   "usd": 108513590
+  },
+  {
+   "st": "OR",
+   "recipients": 25,
+   "missing": 1,
+   "usd": 3732997
+  },
+  {
+   "st": "PA",
+   "recipients": 39,
+   "missing": 13,
+   "usd": 492527635
+  },
+  {
+   "st": "PR",
+   "recipients": 36,
+   "missing": 1,
+   "usd": 1314057
+  },
+  {
+   "st": "RI",
+   "recipients": 8,
+   "missing": 4,
+   "usd": 46758848
+  },
+  {
+   "st": "SC",
+   "recipients": 37,
+   "missing": 2,
+   "usd": 22478443
+  },
+  {
+   "st": "SD",
+   "recipients": 3,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "TN",
+   "recipients": 42,
+   "missing": 2,
+   "usd": 16988880
+  },
+  {
+   "st": "TX",
+   "recipients": 112,
+   "missing": 4,
+   "usd": 117093017
+  },
+  {
+   "st": "UT",
+   "recipients": 13,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "VA",
+   "recipients": 58,
+   "missing": 3,
+   "usd": 22286372
+  },
+  {
+   "st": "VI",
+   "recipients": 1,
+   "missing": 1,
+   "usd": 70425119
+  },
+  {
+   "st": "VT",
+   "recipients": 2,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "WA",
+   "recipients": 27,
+   "missing": 7,
+   "usd": 40774776
+  },
+  {
+   "st": "WI",
+   "recipients": 35,
+   "missing": 0,
+   "usd": 0
+  },
+  {
+   "st": "WV",
+   "recipients": 18,
+   "missing": 3,
+   "usd": 19229141
+  },
+  {
+   "st": "WY",
+   "recipients": 4,
+   "missing": 0,
+   "usd": 0
+  }
+ ]
+}
