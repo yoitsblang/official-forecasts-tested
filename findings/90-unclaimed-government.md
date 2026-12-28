@@ -25,6 +25,8 @@ For the federal government and other states the shortcut doesn't apply. They hav
 
 Connecticut's public bodies have 57 records there, worth about $125,000, when the finds of both counts are put together. **$79,000 of it is five checks made out to the "Commissioner of Revenue Services"**, the title of Connecticut's tax chief, from the failed First Republic Bank. New Canaan's schools have $10,000, Waterbury $10,512, Stamford $53. We've sent the list to the state Treasurer's office.
 
+**Answer, December 28:** the Treasurer's office will have the check it saw in its own name looked into, and passes the rest on to the state agencies. For the towns, it will try to find the right contacts, because each town has to file its own claim. We then sent all 57 records: 23 of them are made out to the Treasurer, $3,601 together.
+
 ## What this doesn't show
 
 - **It isn't waste or fraud, and it isn't all free money.** More than half of the part with no claim pending is cashier's checks, money orders and similar. Somebody bought them to pay the agency, and may have paid another way when they weren't cashed. Without those, $17.2 million is left: bills, refunds, insurance payments and vendor checks.
