@@ -10,6 +10,7 @@
 - A chest X-ray has a list price of $290, or $578 on a second line. The cash price is $174, or $346.80. The Aetna price is $3,519 on both.
 - **In Aetna's file this hospital gets $3,519 for PET scans only.** Four of the 422 codes are PET scans, so for those the price fits.
 - **For 229 other codes Aetna's file says something else.** 52 are $1,176, nearly all MRIs. 177 are 65.9% of the bill, such as a chest X-ray, a mammogram or a head CT. The last 189 codes have no price of their own there.
+- **We found it nowhere else.** We ran the same check on 95 other US hospitals' files from a random draw. None had one flat price across all its X-rays. (52 of the 215 files we drew couldn't be used.)
 - On the middle line we could compare, the posted price is 5.6 times Aetna's figure.
 - Outside imaging there are 1,306 more lines of this kind that both files price. On 1,298 they agree to the dollar. So this looks like the same contract, with one price copied onto the wrong lines.
 - Three sister plans in the hospital's file have the same pattern on the same 517 lines, at $3,167, $3,255 and $3,273.
