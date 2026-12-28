@@ -26,7 +26,7 @@ The state's 9-1-1 mapping office [says](https://portal.ct.gov/despp/division-of-
 - An official address can be a mailing address or a driveway.
 - Our reader can be wrong in single cases. Condo complexes are hard to read, so we don't use them for any claim.
 
-We sent the lists to the state's 9-1-1 mapping office. Its answer will be added here.
+We wrote to the state's 9-1-1 mapping office on December 27, 2026. Its answer will be added here. The [list](../results/ct911_list.csv) has the schools, hospitals and large apartment buildings. It's a list to check, not a list of errors. We leave the child care centers out of it.
 
 ## How we checked
 
