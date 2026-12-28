@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Lead pipe inventories: who in Connecticut never sent one? | EPA's file lists 318 of 950 water systems. **315 of them have a hand-in date in the same file**, half by February 2025 ([finding 80](findings/80-lead-pipe-lists.md)) |
+| Lead test results in water reports, copied from one period to the next? | Clean. The repeats are one sample filed under two overlapping periods, mostly in Missouri and Nebraska |
 | Connecticut's 254 high hazard dams: inspected every two years, as the rule says? | **For 33 the records show nothing after 2022**, for 12 nothing since before 2020. That's about the records; an inspection may exist and not be typed in ([finding 79](findings/79-overdue-dams.md)) |
 | Connecticut firms with a lien from a cash advance company, 2023 to 2025: do they last? | **18% have a closing on file within a year, against 2%** of similar firms with a bank lien. Many were behind on state paperwork before, so the cause isn't shown ([finding 78](findings/78-quick-cash-closings.md)) |
 | Nursing homes' [daily staffing reports](https://data.cms.gov/quality-of-care/payroll-based-journal-daily-nurse-staffing), 2017 to June 2026: the same hours twice | **Within one home next to nothing. Between two homes, 47 pairs**, 28 of them the same on every day of the quarter. In the five latest pairs one home's workers are its own and the other's show up from nowhere. The federal staffing office was told the same day ([finding 77](findings/77-copied-staffing.md)) |

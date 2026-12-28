@@ -1,0 +1,131 @@
+{
+ "systems": 950,
+ "open": 318,
+ "percent": 33.5,
+ "with_date": 315,
+ "on_time": 8,
+ "late": 307,
+ "median": "2025-02-26",
+ "by_mid_2025": 286,
+ "people": 62994,
+ "schools": 86,
+ "closed": 17,
+ "by_month": {
+  "2024-10": 43,
+  "2024-11": 19,
+  "2024-12": 45,
+  "2025-01": 29,
+  "2025-02": 26,
+  "2025-03": 54,
+  "2025-04": 44,
+  "2025-05": 15,
+  "2025-06": 11,
+  "2025-07": 14,
+  "2025-08": 5,
+  "2025-09": 1,
+  "2025-10": 4,
+  "2025-11": 3,
+  "2025-12": 1,
+  "2026-07": 1
+ },
+ "top": {
+  "VI": {
+   "systems": 171,
+   "open": 109,
+   "percent": 63.7,
+   "open_with_date": 0
+  },
+  "PR": {
+   "systems": 454,
+   "open": 236,
+   "percent": 52.0,
+   "open_with_date": 0
+  },
+  "CT": {
+   "systems": 950,
+   "open": 318,
+   "percent": 33.5,
+   "open_with_date": 315
+  },
+  "CA": {
+   "systems": 4242,
+   "open": 721,
+   "percent": 17.0,
+   "open_with_date": 491
+  },
+  "OK": {
+   "systems": 964,
+   "open": 111,
+   "percent": 11.5,
+   "open_with_date": 2
+  },
+  "NM": {
+   "systems": 683,
+   "open": 59,
+   "percent": 8.6,
+   "open_with_date": 4
+  },
+  "10": {
+   "systems": 115,
+   "open": 9,
+   "percent": 7.8,
+   "open_with_date": 8
+  },
+  "AR": {
+   "systems": 683,
+   "open": 44,
+   "percent": 6.4,
+   "open_with_date": 0
+  }
+ },
+ "closing_date_equals_hand_in_date": {
+  "AZ": {
+   "closed": 225,
+   "share": 0.72
+  },
+  "IL": {
+   "closed": 233,
+   "share": 0.59
+  },
+  "LA": {
+   "closed": 168,
+   "share": 0.24
+  },
+  "MD": {
+   "closed": 329,
+   "share": 0.99
+  },
+  "MS": {
+   "closed": 220,
+   "share": 0.93
+  },
+  "NC": {
+   "closed": 352,
+   "share": 1.0
+  },
+  "NM": {
+   "closed": 155,
+   "share": 1.0
+  },
+  "OK": {
+   "closed": 400,
+   "share": 0.41
+  },
+  "TX": {
+   "closed": 1036,
+   "share": 0.34
+  },
+  "WI": {
+   "closed": 190,
+   "share": 0.26
+  }
+ },
+ "reporting_violation": {
+  "open": 307,
+  "with_date": 304
+ },
+ "rest_of_country": {
+  "open": 1203,
+  "with_date": 120
+ }
+}
