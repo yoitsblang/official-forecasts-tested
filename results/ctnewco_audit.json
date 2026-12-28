@@ -1,0 +1,383 @@
+{
+ "published_2024": {
+  "capitol": 10447,
+  "western": 8536
+ },
+ "register_read": "2026-12-28",
+ "busy_addresses": 4,
+ "years": {
+  "2018": {
+   "all": {
+    "capitol": 4144,
+    "western": 4411,
+    "lead": -267,
+    "state": 17063,
+    "share_capitol": 24.3,
+    "share_western": 25.9,
+    "starts_capitol": 6752,
+    "starts_western": 7371
+   },
+   "without_one": {
+    "capitol": 3973,
+    "western": 4411,
+    "lead": -438,
+    "state": 16892,
+    "share_capitol": 23.5,
+    "share_western": 26.1,
+    "starts_capitol": 6562,
+    "starts_western": 7371
+   },
+   "without_busy": {
+    "capitol": 3970,
+    "western": 4411,
+    "lead": -441,
+    "state": 16886,
+    "share_capitol": 23.5,
+    "share_western": 26.1,
+    "starts_capitol": 6558,
+    "starts_western": 7371
+   },
+   "one_net": 171,
+   "one_new": 190,
+   "busy_new": 197,
+   "stops_state": 11350
+  },
+  "2019": {
+   "all": {
+    "capitol": 3915,
+    "western": 3824,
+    "lead": 91,
+    "state": 15616,
+    "share_capitol": 25.1,
+    "share_western": 24.5,
+    "starts_capitol": 7301,
+    "starts_western": 7674
+   },
+   "without_one": {
+    "capitol": 3605,
+    "western": 3824,
+    "lead": -219,
+    "state": 15306,
+    "share_capitol": 23.6,
+    "share_western": 25.0,
+    "starts_capitol": 6969,
+    "starts_western": 7674
+   },
+   "without_busy": {
+    "capitol": 3601,
+    "western": 3824,
+    "lead": -223,
+    "state": 15301,
+    "share_capitol": 23.5,
+    "share_western": 25.0,
+    "starts_capitol": 6965,
+    "starts_western": 7674
+   },
+   "one_net": 310,
+   "one_new": 332,
+   "busy_new": 337,
+   "stops_state": 14447
+  },
+  "2020": {
+   "all": {
+    "capitol": 5913,
+    "western": 5391,
+    "lead": 522,
+    "state": 23156,
+    "share_capitol": 25.5,
+    "share_western": 23.3,
+    "starts_capitol": 8389,
+    "starts_western": 8089
+   },
+   "without_one": {
+    "capitol": 5488,
+    "western": 5391,
+    "lead": 97,
+    "state": 22731,
+    "share_capitol": 24.1,
+    "share_western": 23.7,
+    "starts_capitol": 7918,
+    "starts_western": 8089
+   },
+   "without_busy": {
+    "capitol": 5482,
+    "western": 5391,
+    "lead": 91,
+    "state": 22719,
+    "share_capitol": 24.1,
+    "share_western": 23.7,
+    "starts_capitol": 7912,
+    "starts_western": 8089
+   },
+   "one_net": 425,
+   "one_new": 471,
+   "busy_new": 483,
+   "stops_state": 10530
+  },
+  "2021": {
+   "all": {
+    "capitol": 8119,
+    "western": 6554,
+    "lead": 1565,
+    "state": 30534,
+    "share_capitol": 26.6,
+    "share_western": 21.5,
+    "starts_capitol": 11091,
+    "starts_western": 9719
+   },
+   "without_one": {
+    "capitol": 7501,
+    "western": 6554,
+    "lead": 947,
+    "state": 29916,
+    "share_capitol": 25.1,
+    "share_western": 21.9,
+    "starts_capitol": 10409,
+    "starts_western": 9719
+   },
+   "without_busy": {
+    "capitol": 7487,
+    "western": 6554,
+    "lead": 933,
+    "state": 29898,
+    "share_capitol": 25.0,
+    "share_western": 21.9,
+    "starts_capitol": 10393,
+    "starts_western": 9719
+   },
+   "one_net": 618,
+   "one_new": 682,
+   "busy_new": 703,
+   "stops_state": 12528
+  },
+  "2022": {
+   "all": {
+    "capitol": 8419,
+    "western": 6417,
+    "lead": 2002,
+    "state": 31216,
+    "share_capitol": 27.0,
+    "share_western": 20.6,
+    "starts_capitol": 11492,
+    "starts_western": 9641
+   },
+   "without_one": {
+    "capitol": 7639,
+    "western": 6417,
+    "lead": 1222,
+    "state": 30436,
+    "share_capitol": 25.1,
+    "share_western": 21.1,
+    "starts_capitol": 10613,
+    "starts_western": 9641
+   },
+   "without_busy": {
+    "capitol": 7614,
+    "western": 6417,
+    "lead": 1197,
+    "state": 30411,
+    "share_capitol": 25.0,
+    "share_western": 21.1,
+    "starts_capitol": 10587,
+    "starts_western": 9641
+   },
+   "one_net": 780,
+   "one_new": 879,
+   "busy_new": 905,
+   "stops_state": 13923
+  },
+  "2023": {
+   "all": {
+    "capitol": 10223,
+    "western": 8573,
+    "lead": 1650,
+    "state": 38681,
+    "share_capitol": 26.4,
+    "share_western": 22.2,
+    "starts_capitol": 12617,
+    "starts_western": 10522
+   },
+   "without_one": {
+    "capitol": 9263,
+    "western": 8573,
+    "lead": 690,
+    "state": 37721,
+    "share_capitol": 24.6,
+    "share_western": 22.7,
+    "starts_capitol": 11516,
+    "starts_western": 10522
+   },
+   "without_busy": {
+    "capitol": 8882,
+    "western": 8573,
+    "lead": 309,
+    "state": 37337,
+    "share_capitol": 23.8,
+    "share_western": 23.0,
+    "starts_capitol": 11127,
+    "starts_western": 10522
+   },
+   "one_net": 960,
+   "one_new": 1101,
+   "busy_new": 1493,
+   "stops_state": 15011
+  },
+  "2024": {
+   "all": {
+    "capitol": 10334,
+    "western": 8572,
+    "lead": 1762,
+    "state": 38728,
+    "share_capitol": 26.7,
+    "share_western": 22.1,
+    "starts_capitol": 12472,
+    "starts_western": 10144
+   },
+   "without_one": {
+    "capitol": 9281,
+    "western": 8572,
+    "lead": 709,
+    "state": 37675,
+    "share_capitol": 24.6,
+    "share_western": 22.8,
+    "starts_capitol": 11227,
+    "starts_western": 10144
+   },
+   "without_busy": {
+    "capitol": 9040,
+    "western": 8572,
+    "lead": 468,
+    "state": 37293,
+    "share_capitol": 24.2,
+    "share_western": 23.0,
+    "starts_capitol": 10954,
+    "starts_western": 10144
+   },
+   "one_net": 1053,
+   "one_new": 1245,
+   "busy_new": 1664,
+   "stops_state": 15083
+  },
+  "2025": {
+   "all": {
+    "capitol": 12221,
+    "western": 9919,
+    "lead": 2302,
+    "state": 46056,
+    "share_capitol": 26.5,
+    "share_western": 21.5,
+    "starts_capitol": 13611,
+    "starts_western": 10741
+   },
+   "without_one": {
+    "capitol": 10688,
+    "western": 9919,
+    "lead": 769,
+    "state": 44523,
+    "share_capitol": 24.0,
+    "share_western": 22.3,
+    "starts_capitol": 11894,
+    "starts_western": 10741
+   },
+   "without_busy": {
+    "capitol": 10335,
+    "western": 9919,
+    "lead": 416,
+    "state": 43877,
+    "share_capitol": 23.6,
+    "share_western": 22.6,
+    "starts_capitol": 11509,
+    "starts_western": 10741
+   },
+   "one_net": 1533,
+   "one_new": 1717,
+   "busy_new": 2430,
+   "stops_state": 13698
+  },
+  "2026": {
+   "all": {
+    "capitol": 12585,
+    "western": 9256,
+    "lead": 3329,
+    "state": 43865,
+    "share_capitol": 28.7,
+    "share_western": 21.1,
+    "starts_capitol": 15076,
+    "starts_western": 11101
+   },
+   "without_one": {
+    "capitol": 10169,
+    "western": 9256,
+    "lead": 913,
+    "state": 41449,
+    "share_capitol": 24.5,
+    "share_western": 22.3,
+    "starts_capitol": 12415,
+    "starts_western": 11101
+   },
+   "without_busy": {
+    "capitol": 9750,
+    "western": 9256,
+    "lead": 494,
+    "state": 40719,
+    "share_capitol": 23.9,
+    "share_western": 22.7,
+    "starts_capitol": 11943,
+    "starts_western": 11101
+   },
+   "one_net": 2416,
+   "one_new": 2661,
+   "busy_new": 3498,
+   "stops_state": 14872
+  }
+ },
+ "lead_2024_if_busy_means": {
+  "20": {
+   "addresses": 76,
+   "capitol": 8774,
+   "western": 8256,
+   "lead": 518
+  },
+  "50": {
+   "addresses": 13,
+   "capitol": 8904,
+   "western": 8584,
+   "lead": 320
+  },
+  "100": {
+   "addresses": 4,
+   "capitol": 9040,
+   "western": 8572,
+   "lead": 468
+  }
+ },
+ "towns_2026": {
+  "first": {
+   "GLASTONBURY": 3181,
+   "STAMFORD": 2660,
+   "BRIDGEPORT": 2495,
+   "HARTFORD": 2015,
+   "NEW HAVEN": 1775,
+   "WATERBURY": 1717
+  },
+  "without": {
+   "STAMFORD": 2660,
+   "BRIDGEPORT": 2495,
+   "HARTFORD": 2015,
+   "NEW HAVEN": 1775,
+   "WATERBURY": 1717,
+   "DANBURY": 1609
+  },
+  "town_rank_without": 25,
+  "town_without": 472,
+  "one": 2709,
+  "share_town": 85.2,
+  "share_state": 5.43,
+  "next_addresses": [
+   375,
+   291,
+   190,
+   78
+  ]
+ }
+}

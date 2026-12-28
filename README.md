@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**The Connecticut town with the most new companies in 2026 is Glastonbury. 85% of them have the same address**](findings/81-one-address.md) One mailbox office moves a whole town to number 1, and makes up more than half of the Hartford region's 2024 lead.
 - [**EPA's file says 318 Connecticut water systems still owe their list of lead pipes. The same file shows a hand-in date for 315**](findings/80-lead-pipe-lists.md) 86 of them are schools or day cares. The state collects the lists, EPA owns the violations.
 - [**For 33 of Connecticut's 254 high hazard dams the records show no inspection after 2022**](findings/79-overdue-dams.md) The rule is every two years. Eight of them got a notice in January 2023. It may be missing paperwork, so we're asking the state.
 - [**One in six Connecticut firms with a cash advance lien has a closing on file a year later**](findings/78-quick-cash-closings.md) For similar firms with a bank lien it's one in 50. Many were in trouble before the lien, so it doesn't show that the money did it.

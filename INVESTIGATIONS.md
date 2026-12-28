@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Which Connecticut town gets the most new companies? | On paper Glastonbury, with 3,181 in 2026. **About 2,710 have one address**, a mailbox office. Without it Stamford is first ([finding 81](findings/81-one-address.md)) |
 | Lead pipe inventories: who in Connecticut never sent one? | EPA's file lists 318 of 950 water systems. **315 of them have a hand-in date in the same file**, half by February 2025 ([finding 80](findings/80-lead-pipe-lists.md)) |
 | Lead test results in water reports, copied from one period to the next? | Clean. The repeats are one sample filed under two overlapping periods, mostly in Missouri and Nebraska |
 | Connecticut's 254 high hazard dams: inspected every two years, as the rule says? | **For 33 the records show nothing after 2022**, for 12 nothing since before 2020. That's about the records; an inspection may exist and not be typed in ([finding 79](findings/79-overdue-dams.md)) |
