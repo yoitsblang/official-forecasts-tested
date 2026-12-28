@@ -1,0 +1,369 @@
+{
+ "quarters_looked_at": 38,
+ "rule": "8 nurse columns the same on the same date; odd day = two of RN, LPN, aide hours not a multiple of 0.25",
+ "pairs_20_odd_days": 65,
+ "of_these_every_day": 26,
+ "pairs_80_percent_of_days": 47,
+ "every_day": 28,
+ "homes": 83,
+ "quarters_with_one": 23,
+ "by_year": {
+  "2017": 9,
+  "2018": 2,
+  "2019": 1,
+  "2020": 1,
+  "2021": 4,
+  "2022": 4,
+  "2023": 12,
+  "2024": 9,
+  "2025": 2,
+  "2026": 3
+ },
+ "more_than_10_residents_apart": 32,
+ "five_latest": {
+  "Nebraska": {
+   "quarter": "2026Q1",
+   "rows": [
+    3958,
+    3958
+   ],
+   "rows_same_day_job_hours": 3917,
+   "workers": [
+    253,
+    253
+   ],
+   "known": {
+    "first home, hours by workers also there in 2025Q4": 0.751,
+    "first home, hours by workers also there in 2026Q2": 0.647,
+    "second home, hours by workers also there in 2025Q4": 0.016,
+    "second home, hours by workers also there in 2026Q2": 0.003
+   },
+   "stars_second_home": {
+    "202507": {
+     "staffing": "3",
+     "overall": "3",
+     "hours": 4.11
+    },
+    "202509": {
+     "staffing": "3",
+     "overall": "3",
+     "hours": 4.11
+    },
+    "202510": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 4.66
+    },
+    "202603": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 4.3
+    },
+    "202605": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 4.21
+    },
+    "202607": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 3.13
+    },
+    "202608": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 3.13
+    },
+    "202609": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 3.13
+    },
+    "202610": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 4.47
+    },
+    "202611": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 4.47
+    }
+   }
+  },
+  "Indiana": {
+   "quarter": "2026Q2",
+   "rows": [
+    3223,
+    3092
+   ],
+   "rows_same_day_job_hours": 2872,
+   "workers": [
+    94,
+    86
+   ],
+   "known": {
+    "first home, hours by workers also there in 2026Q1": 0.871,
+    "second home, hours by workers also there in 2026Q1": 0.032
+   },
+   "stars_second_home": {
+    "202507": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 3.46
+    },
+    "202509": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 3.46
+    },
+    "202510": {
+     "staffing": "3",
+     "overall": "2",
+     "hours": 3.42
+    },
+    "202603": {
+     "staffing": "2",
+     "overall": "2",
+     "hours": 3.26
+    },
+    "202605": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 3.2
+    },
+    "202607": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 3.19
+    },
+    "202608": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 3.19
+    },
+    "202609": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 3.19
+    },
+    "202610": {
+     "staffing": "3",
+     "overall": "3",
+     "hours": 5.01
+    },
+    "202611": {
+     "staffing": "3",
+     "overall": "3",
+     "hours": 5.01
+    }
+   }
+  },
+  "California": {
+   "quarter": "2026Q2",
+   "rows": [
+    5458,
+    5303
+   ],
+   "rows_same_day_job_hours": 5153,
+   "workers": [
+    152,
+    146
+   ],
+   "known": {
+    "first home, hours by workers also there in 2026Q1": 0.902,
+    "second home, hours by workers also there in 2026Q1": 0.029
+   },
+   "stars_second_home": {
+    "202507": {
+     "staffing": "3",
+     "overall": "1",
+     "hours": 4.09
+    },
+    "202509": {
+     "staffing": "3",
+     "overall": "1",
+     "hours": 4.09
+    },
+    "202510": {
+     "staffing": "2",
+     "overall": "1",
+     "hours": 4.12
+    },
+    "202603": {
+     "staffing": "2",
+     "overall": "1",
+     "hours": 3.88
+    },
+    "202605": {
+     "staffing": "2",
+     "overall": "1",
+     "hours": 4.05
+    },
+    "202607": {
+     "staffing": "2",
+     "overall": "1",
+     "hours": 4.07
+    },
+    "202608": {
+     "staffing": "2",
+     "overall": "1",
+     "hours": 4.07
+    },
+    "202609": {
+     "staffing": "2",
+     "overall": "1",
+     "hours": 4.07
+    },
+    "202610": {
+     "staffing": "3",
+     "overall": "1",
+     "hours": 5.57
+    },
+    "202611": {
+     "staffing": "3",
+     "overall": "1",
+     "hours": 5.57
+    }
+   }
+  },
+  "Washington": {
+   "quarter": "2025Q4",
+   "rows": [
+    3750,
+    3744
+   ],
+   "rows_same_day_job_hours": 3656,
+   "workers": [
+    107,
+    107
+   ],
+   "known": {
+    "first home, hours by workers also there in 2025Q3": 0.918,
+    "first home, hours by workers also there in 2026Q1": 0.971,
+    "second home, hours by workers also there in 2025Q3": 0.037,
+    "second home, hours by workers also there in 2026Q1": 0.058
+   },
+   "stars_second_home": {
+    "202507": {
+     "staffing": "4",
+     "overall": "4",
+     "hours": 5.38
+    },
+    "202509": {
+     "staffing": "4",
+     "overall": "4",
+     "hours": 5.38
+    },
+    "202510": {
+     "staffing": "5",
+     "overall": "5",
+     "hours": 5.77
+    },
+    "202603": {
+     "staffing": "4",
+     "overall": "4",
+     "hours": 5.55
+    },
+    "202605": {
+     "staffing": "4",
+     "overall": "4",
+     "hours": 7.48
+    },
+    "202607": {
+     "staffing": "3",
+     "overall": "4",
+     "hours": 5.43
+    },
+    "202608": {
+     "staffing": "1",
+     "overall": "3",
+     "hours": null
+    },
+    "202609": {
+     "staffing": "1",
+     "overall": "3",
+     "hours": null
+    },
+    "202610": {
+     "staffing": "1",
+     "overall": "3",
+     "hours": null
+    },
+    "202611": {
+     "staffing": "2",
+     "overall": "4",
+     "hours": 4.72
+    }
+   }
+  },
+  "Arizona and Utah": {
+   "quarter": "2025Q3",
+   "rows": [
+    2629,
+    2408
+   ],
+   "rows_same_day_job_hours": 2186,
+   "workers": [
+    82,
+    84
+   ],
+   "known": {
+    "first home, hours by workers also there in 2025Q4": 0.915,
+    "second home, hours by workers also there in 2025Q4": 0.034
+   },
+   "stars_second_home": {
+    "202507": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 1.99
+    },
+    "202509": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 1.99
+    },
+    "202510": {
+     "staffing": "4",
+     "overall": "2",
+     "hours": 3.39
+    },
+    "202603": {
+     "staffing": "1",
+     "overall": "1",
+     "hours": 2.83
+    },
+    "202605": {
+     "staffing": "2",
+     "overall": "3",
+     "hours": 3.38
+    },
+    "202607": {
+     "staffing": "3",
+     "overall": "3",
+     "hours": 3.51
+    },
+    "202608": {
+     "staffing": "3",
+     "overall": "3",
+     "hours": 3.51
+    },
+    "202609": {
+     "staffing": "3",
+     "overall": "3",
+     "hours": 3.51
+    },
+    "202610": {
+     "staffing": "2",
+     "overall": "5",
+     "hours": 3.51
+    },
+    "202611": {
+     "staffing": "2",
+     "overall": "5",
+     "hours": 3.51
+    }
+   }
+  }
+ }
+}
