@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-28",
+ "source": "New York State Comptroller, account-level data of local governments",
+ "years": {
+  "2022": {
+   "governments": 1801,
+   "counted": 1688,
+   "reported_no_interest": 60,
+   "over_three_times": 53,
+   "bill_pct": 1.07,
+   "middle_rel": 0.254,
+   "middle_yield_pct": 0.13,
+   "under_half": 1323,
+   "asleep": 499,
+   "asleep_low_cash_million": 3978.1,
+   "asleep_earned_million": 2.73,
+   "asleep_yield_pct": 0.06,
+   "asleep_at_bill_million": 41.73,
+   "asleep_at_half_bill_million": 18.35,
+   "all_at_half_bill_million": 48.2,
+   "asleep_by_kind": {
+    "Cities": [
+     11,
+     57
+    ],
+    "Counties": [
+     5,
+     54
+    ],
+    "School districts": [
+     122,
+     664
+    ],
+    "Towns": [
+     302,
+     630
+    ],
+    "Villages": [
+     59,
+     283
+    ]
+   },
+   "top_counties": {
+    "Chautauqua": 27,
+    "Oneida": 25,
+    "Jefferson": 21
+   }
+  },
+  "2023": {
+   "governments": 1821,
+   "counted": 1798,
+   "reported_no_interest": 22,
+   "over_three_times": 1,
+   "bill_pct": 4.46,
+   "middle_rel": 0.492,
+   "middle_yield_pct": 2.16,
+   "under_half": 910,
+   "asleep": 260,
+   "asleep_low_cash_million": 1028.5,
+   "asleep_earned_million": 2.21,
+   "asleep_yield_pct": 0.2,
+   "asleep_at_bill_million": 43.9,
+   "asleep_at_half_bill_million": 19.98,
+   "all_at_half_bill_million": 83.1,
+   "asleep_by_kind": {
+    "Cities": [
+     2,
+     56
+    ],
+    "Counties": [
+     0,
+     57
+    ],
+    "School districts": [
+     47,
+     670
+    ],
+    "Towns": [
+     126,
+     678
+    ],
+    "Villages": [
+     85,
+     337
+    ]
+   },
+   "top_counties": {
+    "Jefferson": 21,
+    "Oneida": 21,
+    "Allegany": 10
+   }
+  },
+  "2024": {
+   "governments": 1807,
+   "counted": 1801,
+   "reported_no_interest": 2,
+   "over_three_times": 4,
+   "bill_pct": 5.13,
+   "middle_rel": 0.774,
+   "middle_yield_pct": 3.96,
+   "under_half": 439,
+   "asleep": 117,
+   "asleep_low_cash_million": 330.8,
+   "asleep_earned_million": 0.7,
+   "asleep_yield_pct": 0.19,
+   "asleep_at_bill_million": 16.93,
+   "asleep_at_half_bill_million": 7.82,
+   "all_at_half_bill_million": 33.9,
+   "asleep_by_kind": {
+    "Cities": [
+     0,
+     57
+    ],
+    "Counties": [
+     0,
+     57
+    ],
+    "School districts": [
+     22,
+     672
+    ],
+    "Towns": [
+     61,
+     674
+    ],
+    "Villages": [
+     34,
+     341
+    ]
+   },
+   "top_counties": {
+    "Oneida": 15,
+    "Jefferson": 8,
+    "Allegany": 5
+   }
+  },
+  "2025": {
+   "governments": 1765,
+   "counted": 1754,
+   "reported_no_interest": 3,
+   "over_three_times": 8,
+   "bill_pct": 4.31,
+   "middle_rel": 0.886,
+   "middle_yield_pct": 3.82,
+   "under_half": 299,
+   "asleep": 68,
+   "asleep_low_cash_million": 211.1,
+   "asleep_earned_million": 0.4,
+   "asleep_yield_pct": 0.16,
+   "asleep_at_bill_million": 9.06,
+   "asleep_at_half_bill_million": 4.17,
+   "all_at_half_bill_million": 15.5,
+   "asleep_by_kind": {
+    "Cities": [
+     0,
+     52
+    ],
+    "Counties": [
+     0,
+     56
+    ],
+    "School districts": [
+     10,
+     673
+    ],
+    "Towns": [
+     36,
+     644
+    ],
+    "Villages": [
+     22,
+     329
+    ]
+   },
+   "top_counties": {
+    "Oneida": 11,
+    "Cattaraugus": 5,
+    "Allegany": 3
+   }
+  }
+ },
+ "asleep_all_four_years": 33,
+ "asleep_2024_seen_2025": [
+  117,
+  107,
+  63,
+  0.41
+ ]
+}
