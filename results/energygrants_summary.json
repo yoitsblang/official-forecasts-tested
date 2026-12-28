@@ -1,0 +1,174 @@
+{
+ "all": {
+  "grants": 391,
+  "promised": 233081381.68,
+  "paid": 100136195.56,
+  "never_paid": 148,
+  "never_paid_promised": 46175870.0
+ },
+ "signed_january_9_to_17_2025": {
+  "grants": 72,
+  "promised": 21500680.0,
+  "paid": 68447.6,
+  "never_paid": 71,
+  "never_paid_promised": 21425560.0
+ },
+ "signed_before": {
+  "grants": 319,
+  "promised": 211580701.68,
+  "paid": 100067747.96,
+  "never_paid": 77,
+  "never_paid_promised": 24750310.0
+ },
+ "signed_september_to_december_2024": {
+  "grants": 91,
+  "promised": 34285950.0,
+  "paid": 14602331.95,
+  "never_paid": 32,
+  "never_paid_promised": 11659470.0
+ },
+ "first_signed": "2025-01-09",
+ "last_signed": "2025-01-17",
+ "january_ends_dec_31_2026": {
+  "grants": 69,
+  "promised": 20610440.0,
+  "paid": 68447.6,
+  "never_paid": 68,
+  "never_paid_promised": 20535320.0
+ },
+ "january_other_ends": [
+  "2027-01-06",
+  "2027-01-31",
+  "2027-01-31"
+ ],
+ "start_january_1_2025": {
+  "signed_december_2024": {
+   "grants": 10,
+   "promised": 2275450.0,
+   "paid": 622871.71,
+   "never_paid": 5,
+   "never_paid_promised": 825730.0
+  },
+  "signed_january_2025": {
+   "grants": 69,
+   "promised": 20610440.0,
+   "paid": 68447.6,
+   "never_paid": 68,
+   "never_paid_promised": 20535320.0
+  }
+ },
+ "ends_december_28_to_31_2026": {
+  "grants": 95,
+  "promised": 36622730.0,
+  "paid": 6807204.59,
+  "never_paid": 76,
+  "never_paid_promised": 21714930.0
+ },
+ "ended_before": {
+  "grants": 163,
+  "promised": 67983621.68,
+  "paid": 46306020.01,
+  "never_paid": 30,
+  "never_paid_promised": 6115580.0
+ },
+ "by_month": {
+  "2023-09": {
+   "grants": 16,
+   "promised": 21871424.7,
+   "paid": 16326477.22,
+   "never_paid": 1,
+   "never_paid_promised": 76900.0
+  },
+  "2023-11": {
+   "grants": 19,
+   "promised": 31785650.0,
+   "paid": 13433206.76,
+   "never_paid": 2,
+   "never_paid_promised": 732070.0
+  },
+  "2023-12": {
+   "grants": 28,
+   "promised": 19220527.66,
+   "paid": 11719461.67,
+   "never_paid": 4,
+   "never_paid_promised": 407210.0
+  },
+  "2024-01": {
+   "grants": 13,
+   "promised": 7117458.0,
+   "paid": 4316151.07,
+   "never_paid": 1,
+   "never_paid_promised": 158860.0
+  },
+  "2024-02": {
+   "grants": 33,
+   "promised": 23144342.32,
+   "paid": 12897589.24,
+   "never_paid": 2,
+   "never_paid_promised": 86260.0
+  },
+  "2024-03": {
+   "grants": 21,
+   "promised": 13346260.0,
+   "paid": 4499480.59,
+   "never_paid": 6,
+   "never_paid_promised": 1025290.0
+  },
+  "2024-04": {
+   "grants": 18,
+   "promised": 12309779.0,
+   "paid": 3577272.69,
+   "never_paid": 5,
+   "never_paid_promised": 3915640.0
+  },
+  "2024-05": {
+   "grants": 16,
+   "promised": 13538250.0,
+   "paid": 6281392.32,
+   "never_paid": 2,
+   "never_paid_promised": 245500.0
+  },
+  "2024-06": {
+   "grants": 23,
+   "promised": 10195600.0,
+   "paid": 5750948.95,
+   "never_paid": 8,
+   "never_paid_promised": 1266310.0
+  },
+  "2024-07": {
+   "grants": 19,
+   "promised": 7263480.0,
+   "paid": 2762766.92,
+   "never_paid": 3,
+   "never_paid_promised": 1242700.0
+  },
+  "2024-08": {
+   "grants": 22,
+   "promised": 17501980.0,
+   "paid": 3900668.58,
+   "never_paid": 11,
+   "never_paid_promised": 3934100.0
+  },
+  "2024-09": {
+   "grants": 60,
+   "promised": 24697370.0,
+   "paid": 12671462.8,
+   "never_paid": 16,
+   "never_paid_promised": 5332380.0
+  },
+  "2024-12": {
+   "grants": 31,
+   "promised": 9588580.0,
+   "paid": 1930869.15,
+   "never_paid": 16,
+   "never_paid_promised": 6327090.0
+  },
+  "2025-01": {
+   "grants": 72,
+   "promised": 21500680.0,
+   "paid": 68447.6,
+   "never_paid": 71,
+   "never_paid_promised": 21425560.0
+  }
+ }
+}
