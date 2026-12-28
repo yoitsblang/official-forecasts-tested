@@ -56,6 +56,6 @@ We first looked for the same home sending the same week twice and found next to 
 
 **Second count.** A separate AI helper got only the rules, not our results, and counted the four quarters from July 2025 to June 2026 again. It found the same five pairs, with the same number of matching lines. In four of them every nurse line of one home is there at the other, in the fifth 3,177 of 3,178. It also came up with the test for staff who vanish and come back. Across five quarters and about 20 billion possible matches it found no single matching day that wasn't part of a longer run. It found one more pair in Georgia that our rule leaves out: 87 of 90 days the same, but mostly round hours.
 
-We don't name the homes. The [list](../results/pbjcopy_pairs_public.csv) has the state, quarter, residents and hours of the 47 pairs.
+We don't name the homes here. The federal office that collects these files got the names of the five newest pairs on December 28, 2026. An answer will be added here. The [list](../results/pbjcopy_pairs_public.csv) has the state, quarter, residents and hours of the 47 pairs.
 
 Code: [`pbjcopy.py`](../code/augur/pbjcopy.py), [`pbjstaff.py`](../code/augur/pbjstaff.py), [`pbjcopyout.py`](../code/augur/pbjcopyout.py). Rules and results: [plan](../plans/copied-staffing.md). Numbers: [`pbjcopy_audit.json`](../results/pbjcopy_audit.json).
