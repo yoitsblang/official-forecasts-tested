@@ -9,6 +9,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 | Checked | Result |
 |---|---|
 | New homes allowed by town in 2025: the state's survey against the Census Bureau's file | **Mismatch.** 9,834 against 7,272, and 92% of the gap is in towns the federal file lists as reporting all year. Which one is right is open ([finding 73](findings/73-housing-permits.md)) |
+| How many housing applications did towns get in 2025? ([state file](https://data.ct.gov/d/aqvk-nwva)) | **The total can't be used.** It says 9,005, but 17 towns make up 7,233 of it, and they counted different things. Five of them, Darien for one, give the same number for applications and for homes. Hebron lists 1,196 applications for 4 homes |
+| Stamford's [move-in certificates](https://data.ct.gov/d/q8xx-smjq): 310 homes in 2024, 2 in 2025 | **Not shown to be wrong.** The big building we had in mind for 2025 took in its first residents in September 2024 |
 
 ## December 27, 2026
 
