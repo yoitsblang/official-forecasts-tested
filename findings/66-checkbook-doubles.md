@@ -2,6 +2,8 @@
 
 **Found December 27, 2026.** Connecticut shows the payments it makes in a public file, the [state ledger on data.ct.gov](https://data.ct.gov/d/ajdm-rvz7). For fiscal 2020 to 2026, 1,448 bills have lines in it twice, $110.3 million in all. Where the state's printed books can be compared exactly, the money was booked once. So the public file, not the spending, looks wrong. A web search found no earlier report of it.
 
+**The state's answer, December 28, 2026.** The Comptroller's office confirmed that the state paid once. In these cases one payment was split into two transfers, and the file shows the full amount on both rows instead of the share of each. The office is looking into ways to make this clearer, maybe with a note in the description. Until then, adding up the file still counts these payments twice.
+
 ![Payments listed twice by year, and one budget line against the state's books](img/checkbook-doubles.png)
 
 ## What repeats
@@ -40,9 +42,9 @@ The Comptroller prints what was spent on each budget line. We compared the file 
 
 ## What this does not show
 
-- **It is not proof of fraud or of double payment.** It also can't rule out that a second transfer went out somewhere and came back: the books would look the same.
+- **It is not fraud and not double payment.** We wrote on December 27 that we couldn't rule out a second transfer that came back. The state's answer settles that.
 - **The books prove it only for these nine lines, about 3% of the dollars.** The other 129 lines with second rows match neither way, because most budget lines also hold pay or bookkeeping entries that are not in this file. Of the lines without second rows, about four in ten match. Other funds and the years 2020, 2021, 2025 and 2026 were not compared. There we only see the same pattern.
-- **We don't know the cause.** A transfer that failed and was sent again would look like this. "Giro - EFT" is also used for some 27,000 rows a year that are listed once.
+- **The cause** (a payment split in two) is the state's explanation. It fits the rows we looked at. We couldn't check it for all 1,448 bills, because the file doesn't show the two shares. "Giro - EFT" is also used for some 27,000 rows a year that are listed once.
 
 **If you use the file:** when a voucher line appears twice with the same amount and day, and one of the two is "Giro - EFT", count it once, or at least look twice.
 

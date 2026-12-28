@@ -1,0 +1,405 @@
+{
+ "awards": 329790143800.75995,
+ "spent": 303404167358.82,
+ "left": 26385976441.969997,
+ "left_states": 18237620825.489998,
+ "left_local": 7726819812.900002,
+ "left_by_quarter": {
+  "2024-12-31": 76577576728.4,
+  "2025-03-31": 61069461440.11,
+  "2025-06-30": 51099430667.24999,
+  "2025-09-30": 42538887793.45999,
+  "2025-12-31": 35209033974.27,
+  "2026-03-31": 26385976441.969997
+ },
+ "pace": {
+  "1": 8224029485.109997,
+  "2": 7761500795.294996,
+  "3": 7075199725.529996,
+  "4": 6668627591.607498
+ },
+ "pace_states": 4736126356.304997,
+ "states_behind": 22,
+ "states_done": 4,
+ "test": [
+  {
+   "start": "2025-03-31",
+   "ahead": 1,
+   "n": 1,
+   "said": 48853034453.63,
+   "was": 48158250918.6
+  },
+  {
+   "start": "2025-03-31",
+   "ahead": 2,
+   "n": 1,
+   "said": 40436963142.77999,
+   "was": 39592408547.72
+  },
+  {
+   "start": "2025-03-31",
+   "ahead": 3,
+   "n": 1,
+   "said": 33199642249.059998,
+   "was": 32303626445.61
+  },
+  {
+   "start": "2025-06-30",
+   "ahead": 1,
+   "n": 1,
+   "said": 38673081978.15999,
+   "was": 39592408547.72
+  },
+  {
+   "start": "2025-06-30",
+   "ahead": 2,
+   "n": 1,
+   "said": 30705042238.26,
+   "was": 32303626445.61
+  },
+  {
+   "start": "2025-06-30",
+   "ahead": 3,
+   "n": 1,
+   "said": 23511041553.099995,
+   "was": 25382911859.819996
+  },
+  {
+   "start": "2025-09-30",
+   "ahead": 1,
+   "n": 1,
+   "said": 31216788617.43999,
+   "was": 32303626445.61
+  },
+  {
+   "start": "2025-09-30",
+   "ahead": 2,
+   "n": 1,
+   "said": 23718147159.049995,
+   "was": 25382911859.819996
+  },
+  {
+   "start": "2025-12-31",
+   "ahead": 1,
+   "n": 1,
+   "said": 25257420518.5,
+   "was": 25382911859.819996
+  },
+  {
+   "start": "2025-06-30",
+   "ahead": 1,
+   "n": 2,
+   "said": 38958368489.02999,
+   "was": 39592408547.72
+  },
+  {
+   "start": "2025-06-30",
+   "ahead": 2,
+   "n": 2,
+   "said": 31009841293.909996,
+   "was": 32303626445.61
+  },
+  {
+   "start": "2025-06-30",
+   "ahead": 3,
+   "n": 2,
+   "said": 23981691685.309998,
+   "was": 25382911859.819996
+  },
+  {
+   "start": "2025-09-30",
+   "ahead": 1,
+   "n": 2,
+   "said": 30873541193.374992,
+   "was": 32303626445.61
+  },
+  {
+   "start": "2025-09-30",
+   "ahead": 2,
+   "n": 2,
+   "said": 23170582805.469994,
+   "was": 25382911859.819996
+  },
+  {
+   "start": "2025-12-31",
+   "ahead": 1,
+   "n": 2,
+   "said": 24628612838.964996,
+   "was": 25382911859.819996
+  }
+ ],
+ "top": [
+  {
+   "name": "State Of New Jersey",
+   "type": "State/DC",
+   "state": "New Jersey",
+   "alloc": 6244539630.2,
+   "left": 2222068116.1,
+   "a_quarter": 310783044.6,
+   "at_pace": 1289718982.3,
+   "faster": 2.38
+  },
+  {
+   "name": "State Of Tennessee",
+   "type": "State/DC",
+   "state": "Tennessee",
+   "alloc": 3725929134.18,
+   "left": 1611449722.56,
+   "a_quarter": 242048374.41,
+   "at_pace": 885304599.33,
+   "faster": 2.22
+  },
+  {
+   "name": "State Of Florida",
+   "type": "State/DC",
+   "state": "Florida",
+   "alloc": 8807833784.25,
+   "left": 1808173119.72,
+   "a_quarter": 428849792.74,
+   "at_pace": 521623741.51,
+   "faster": 1.41
+  },
+  {
+   "name": "State Of Georgia",
+   "type": "State/DC",
+   "state": "Georgia",
+   "alloc": 4853511033.91,
+   "left": 1198322616.79,
+   "a_quarter": 226450538.99,
+   "at_pace": 518970999.82,
+   "faster": 1.76
+  },
+  {
+   "name": "State Of Oklahoma",
+   "type": "State/DC",
+   "state": "Oklahoma",
+   "alloc": 1870417575.7,
+   "left": 736692103.1,
+   "a_quarter": 155751141.51,
+   "at_pace": 269438678.57,
+   "faster": 1.58
+  },
+  {
+   "name": "State of Virginia",
+   "type": "State/DC",
+   "state": "Virginia",
+   "alloc": 4293727162.2,
+   "left": 591392950.73,
+   "a_quarter": 126306369.85,
+   "at_pace": 212473841.19,
+   "faster": 1.56
+  },
+  {
+   "name": "State Of Louisiana",
+   "type": "State/DC",
+   "state": "Louisiana",
+   "alloc": 3011136886.6,
+   "left": 420013043.17,
+   "a_quarter": 80143311.81,
+   "at_pace": 179583107.74,
+   "faster": 1.75
+  },
+  {
+   "name": "State Of Idaho",
+   "type": "State/DC",
+   "state": "Idaho",
+   "alloc": 1094018353.4,
+   "left": 297959436.51,
+   "a_quarter": 47126753.57,
+   "at_pace": 156579175.79,
+   "faster": 2.11
+  },
+  {
+   "name": "Commonwealth Of Kentucky",
+   "type": "State/DC",
+   "state": "Kentucky",
+   "alloc": 2184055242.86,
+   "left": 318193666.96,
+   "a_quarter": 54705096.26,
+   "at_pace": 154078378.17,
+   "faster": 1.94
+  },
+  {
+   "name": "Suffolk County, New York",
+   "type": "Local Government",
+   "state": "New York",
+   "alloc": 286812434.0,
+   "left": 172461208.9,
+   "a_quarter": 7006676.26,
+   "at_pace": 151441180.11,
+   "faster": 8.2
+  },
+  {
+   "name": "State Of Michigan",
+   "type": "State/DC",
+   "state": "Michigan",
+   "alloc": 6540417626.7,
+   "left": 1172004918.57,
+   "a_quarter": 350614486.36,
+   "at_pace": 120161459.5,
+   "faster": 1.11
+  },
+  {
+   "name": "Government Of Guam",
+   "type": "Territorial Government",
+   "state": "Guam",
+   "alloc": 603843132.0,
+   "left": 122172661.71,
+   "a_quarter": 7251191.9,
+   "at_pace": 100419086.02,
+   "faster": 5.62
+  },
+  {
+   "name": "Commonwealth Of Pennsylvania",
+   "type": "State/DC",
+   "state": "Pennsylvania",
+   "alloc": 7291328098.4,
+   "left": 330975669.62,
+   "a_quarter": 78732538.14,
+   "at_pace": 94778055.19,
+   "faster": 1.4
+  },
+  {
+   "name": "State Of Nevada",
+   "type": "State/DC",
+   "state": "Nevada",
+   "alloc": 2738837228.7,
+   "left": 492800964.17,
+   "a_quarter": 134237863.14,
+   "at_pace": 90087374.74,
+   "faster": 1.22
+  },
+  {
+   "name": "State of Iowa",
+   "type": "State/DC",
+   "state": "Iowa",
+   "alloc": 1481368055.3,
+   "left": 271586704.48,
+   "a_quarter": 65586053.5,
+   "at_pace": 74828543.97,
+   "faster": 1.38
+  }
+ ],
+ "ct": [
+  {
+   "name": "State of Connecticut",
+   "type": "State/DC",
+   "state": "Connecticut",
+   "alloc": 2812288081.6,
+   "left": 181404563.65,
+   "a_quarter": 62200346.58,
+   "at_pace": 0.0,
+   "faster": 0.97
+  },
+  {
+   "name": "New Haven, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 115807159.59,
+   "left": 22899853.0,
+   "a_quarter": 6625980.15,
+   "at_pace": 3021912.56,
+   "faster": 1.15
+  },
+  {
+   "name": "Stamford, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 49056682.71,
+   "left": 10261019.94,
+   "a_quarter": 1699619.53,
+   "at_pace": 5162161.36,
+   "faster": 2.01
+  },
+  {
+   "name": "West Hartford, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 37234783.09,
+   "left": 8964263.87,
+   "a_quarter": 2180310.8,
+   "at_pace": 2423331.49,
+   "faster": 1.37
+  },
+  {
+   "name": "Milford Town, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 29196724.91,
+   "left": 6855513.2,
+   "a_quarter": 300370.28,
+   "at_pace": 5954402.35,
+   "faster": 7.61
+  },
+  {
+   "name": "New Britain, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 56132092.86,
+   "left": 5097812.98,
+   "a_quarter": 2941646.38,
+   "at_pace": 0.0,
+   "faster": 0.58
+  },
+  {
+   "name": "Greenwich, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 31399117.31,
+   "left": 4227289.0,
+   "a_quarter": 0.0,
+   "at_pace": 4227289.0,
+   "faster": Infinity
+  },
+  {
+   "name": "West Haven, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 29008575.69,
+   "left": 3537699.35,
+   "a_quarter": 1094351.03,
+   "at_pace": 254646.27,
+   "faster": 1.08
+  },
+  {
+   "name": "Meriden, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 36342589.0,
+   "left": 2809406.0,
+   "a_quarter": 2155677.75,
+   "at_pace": 0.0,
+   "faster": 0.43
+  },
+  {
+   "name": "East Hartford, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 24561068.33,
+   "left": 1839972.61,
+   "a_quarter": 709640.97,
+   "at_pace": 0.0,
+   "faster": 0.86
+  },
+  {
+   "name": "Hamden, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 24140337.11,
+   "left": 1821896.88,
+   "a_quarter": 460582.34,
+   "at_pace": 440149.87,
+   "faster": 1.32
+  },
+  {
+   "name": "Fairfield, Connecticut",
+   "type": "Local Government",
+   "state": "Connecticut",
+   "alloc": 24830565.88,
+   "left": 1641665.39,
+   "a_quarter": 782710.93,
+   "at_pace": 0.0,
+   "faster": 0.7
+  }
+ ]
+}

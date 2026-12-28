@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Pandemic recovery money that must be spent by December 31, 2026 | $26.4 billion was left on March 31. **At the old pace about $7 billion would go unspent**; our sealed forecast is $0.3 to $4 billion. Stamford had $10.3 million left ([finding 83](findings/83-recovery-money-deadline.md)) |
 | Stamford's yearly audits of its federal money | **10, 18 and 14 months late** for 2022, 2023 and 2024, and 2025 isn't in. For COVID disaster money the city couldn't show records for 36 of 40 labor items ([finding 82](findings/82-stamford-federal-audits.md)) |
 | Are Connecticut's towns worse than others at handing these audits in? | No. Against other cities and towns they're about average. Our first count said yes, because most other places on the list are school districts |
 | Which Connecticut town gets the most new companies? | On paper Glastonbury, with 3,181 in 2026. **About 2,710 have one address**, a mailbox office. Without it Stamford is first ([finding 81](findings/81-one-address.md)) |
@@ -30,14 +31,14 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 Reported by e-mail the same day: the errors in the state's files to Connecticut's open-data team (the copied West Hartford year and the wrong town codes too), the payments listed twice to the Comptroller's accounts payable division, the two railroad errors to the MTA's open-data team, the blanks in the Medicaid file to the federal health department, the repeats in New York's files to the seven offices they belong to, the film tax credit listed twice to the state's film office, the gaps in the charity register to the Department of Consumer Protection, the question about open job checks to the Department of Economic and Community Development, and the missing house numbers to the state's 9-1-1 mapping office. Answers will be added here.
 
-**Answers so far.** December 28: the state's film office confirmed the double film tax credit and will correct the file. EPA opened a case for the copied pollution reports. The state's environment department looked at the copied 2019 report from Bridgeport and will ask the plant for a corrected one. Consumer Protection passed the charity questions to its enforcement unit.
+**Answers so far.** December 28: the state Comptroller's office explained the payments that are listed twice, and is looking into ways to make the file clearer. the state's film office confirmed the double film tax credit and will correct the file. EPA opened a case for the copied pollution reports. The state's environment department looked at the copied 2019 report from Bridgeport and will ask the plant for a corrected one. Consumer Protection passed the charity questions to its enforcement unit.
 
 | Checked | Result |
 |---|---|
 | Schools, hospitals and big apartment buildings in the state's 9-1-1 address file | **Gap.** 21% of schools and 19% of child care centers aren't there under their own number: [finding 72](findings/72-911-addresses.md) |
 | Metro-North's on-time share against its own list of late trains | **Mismatch.** Substitute buses count as on-time trains ([finding 64](findings/64-railroad-buses.md)) |
 | All 643 files on the state's open-data site: whole blocks entered twice | **20 files have them** ([finding 65](findings/65-doubled-files.md)) |
-| The state's payment file, 6 million rows, fiscal 2020 to 2026: is any bill in it twice? | **1,448 bills are**, $110.3 million. Where the Comptroller's printed books can be compared exactly, the money was booked once ([finding 66](findings/66-checkbook-doubles.md)) |
+| The state's payment file, 6 million rows, fiscal 2020 to 2026: is any bill in it twice? | **1,448 bills are**, $110.3 million. Where the Comptroller's printed books can be compared exactly, the money was booked once. The Comptroller's office confirmed it: one payment in two transfers, with the full amount on both rows ([finding 66](findings/66-checkbook-doubles.md)) |
 | Do state agencies keep purchases just under the new $25,000 quote line? | **Not shown.** More orders just below it than before, but not clearly more than at amounts that mean nothing |
 | Connecticut's grants and loans to small businesses for jobs: was it checked whether the jobs came? | **355 awards from before 2019, $62.5 million, are still "pending"** ([finding 71](findings/71-open-job-checks.md)) |
 | School building awards, 381: is the grant the state's share times the cost? | **Yes**, but for finished projects, where the real cost counts, and one open award that is $1.5 million higher than its cost and share give |
