@@ -1,0 +1,386 @@
+{
+ "control on": 1.0,
+ "control +5000": 5e-05,
+ "places": {
+  "Child Care Center": {
+   "testable": 1364,
+   "on": 1050,
+   "number_missing": 261,
+   "street_missing": 53,
+   "share_number_missing": 0.1913
+  },
+  "Child Care Center Exempt": {
+   "testable": 94,
+   "on": 71,
+   "number_missing": 22,
+   "street_missing": 1,
+   "share_number_missing": 0.234
+  },
+  "Family Child Care Home": {
+   "testable": 1750,
+   "on": 1608,
+   "number_missing": 94,
+   "street_missing": 48,
+   "share_number_missing": 0.0537
+  },
+  "Group Child Care Home": {
+   "testable": 28,
+   "on": 25,
+   "number_missing": 2,
+   "street_missing": 1,
+   "share_number_missing": 0.0714
+  },
+  "hospitals": {
+   "testable": 27,
+   "on": 24,
+   "number_missing": 3,
+   "street_missing": 0,
+   "share_number_missing": 0.1111
+  },
+  "schools": {
+   "testable": 1006,
+   "on": 771,
+   "number_missing": 214,
+   "street_missing": 21,
+   "share_number_missing": 0.2127
+  }
+ },
+ "home_addresses": {
+  "testable": 994317,
+  "on": 925667,
+  "number_missing": 32688,
+  "street_missing": 35962,
+  "share_number_missing": 0.0329
+ },
+ "apartment_buildings_20_or_more": {
+  "state": {
+   "testable": 1010,
+   "on": 888,
+   "number_missing": 104,
+   "street_missing": 18,
+   "share_number_missing": 0.103,
+   "homes": 66615,
+   "homes_number_missing": 11714
+  },
+  "by_town": {
+   "BLOOMFIELD": {
+    "testable": 11,
+    "on": 7,
+    "number_missing": 2,
+    "street_missing": 2,
+    "share_number_missing": 0.1818,
+    "homes": 885,
+    "homes_number_missing": 259
+   },
+   "BRIDGEPORT": {
+    "testable": 117,
+    "on": 114,
+    "number_missing": 3,
+    "street_missing": 0,
+    "share_number_missing": 0.0256,
+    "homes": 6385,
+    "homes_number_missing": 142
+   },
+   "BRISTOL": {
+    "testable": 37,
+    "on": 37,
+    "number_missing": 0,
+    "street_missing": 0,
+    "share_number_missing": 0.0,
+    "homes": 1727,
+    "homes_number_missing": 0
+   },
+   "EAST HARTFORD": {
+    "testable": 25,
+    "on": 24,
+    "number_missing": 1,
+    "street_missing": 0,
+    "share_number_missing": 0.04,
+    "homes": 1181,
+    "homes_number_missing": 80
+   },
+   "HAMDEN": {
+    "testable": 24,
+    "on": 23,
+    "number_missing": 1,
+    "street_missing": 0,
+    "share_number_missing": 0.0417,
+    "homes": 1533,
+    "homes_number_missing": 20
+   },
+   "HARTFORD": {
+    "testable": 104,
+    "on": 102,
+    "number_missing": 2,
+    "street_missing": 0,
+    "share_number_missing": 0.0192,
+    "homes": 5569,
+    "homes_number_missing": 145
+   },
+   "MANCHESTER": {
+    "testable": 23,
+    "on": 22,
+    "number_missing": 1,
+    "street_missing": 0,
+    "share_number_missing": 0.0435,
+    "homes": 1707,
+    "homes_number_missing": 128
+   },
+   "MERIDEN": {
+    "testable": 41,
+    "on": 38,
+    "number_missing": 3,
+    "street_missing": 0,
+    "share_number_missing": 0.0732,
+    "homes": 2946,
+    "homes_number_missing": 189
+   },
+   "MIDDLETOWN": {
+    "testable": 23,
+    "on": 20,
+    "number_missing": 3,
+    "street_missing": 0,
+    "share_number_missing": 0.1304,
+    "homes": 1274,
+    "homes_number_missing": 124
+   },
+   "MILFORD": {
+    "testable": 13,
+    "on": 9,
+    "number_missing": 4,
+    "street_missing": 0,
+    "share_number_missing": 0.3077,
+    "homes": 428,
+    "homes_number_missing": 133
+   },
+   "NEW BRITAIN": {
+    "testable": 48,
+    "on": 48,
+    "number_missing": 0,
+    "street_missing": 0,
+    "share_number_missing": 0.0,
+    "homes": 2400,
+    "homes_number_missing": 0
+   },
+   "NEW HAVEN": {
+    "testable": 140,
+    "on": 115,
+    "number_missing": 25,
+    "street_missing": 0,
+    "share_number_missing": 0.1786,
+    "homes": 9808,
+    "homes_number_missing": 2542
+   },
+   "NEW LONDON": {
+    "testable": 21,
+    "on": 16,
+    "number_missing": 5,
+    "street_missing": 0,
+    "share_number_missing": 0.2381,
+    "homes": 1285,
+    "homes_number_missing": 500
+   },
+   "NORWALK": {
+    "testable": 44,
+    "on": 36,
+    "number_missing": 8,
+    "street_missing": 0,
+    "share_number_missing": 0.1818,
+    "homes": 4218,
+    "homes_number_missing": 870
+   },
+   "NORWICH": {
+    "testable": 15,
+    "on": 12,
+    "number_missing": 0,
+    "street_missing": 3,
+    "share_number_missing": 0.0,
+    "homes": 876,
+    "homes_number_missing": 0
+   },
+   "STAMFORD": {
+    "testable": 98,
+    "on": 66,
+    "number_missing": 25,
+    "street_missing": 7,
+    "share_number_missing": 0.2551,
+    "homes": 13399,
+    "homes_number_missing": 5418
+   },
+   "WEST HARTFORD": {
+    "testable": 45,
+    "on": 33,
+    "number_missing": 12,
+    "street_missing": 0,
+    "share_number_missing": 0.2667,
+    "homes": 2283,
+    "homes_number_missing": 731
+   },
+   "WEST HAVEN": {
+    "testable": 52,
+    "on": 52,
+    "number_missing": 0,
+    "street_missing": 0,
+    "share_number_missing": 0.0,
+    "homes": 2084,
+    "homes_number_missing": 0
+   }
+  }
+ },
+ "schools_by_town": {
+  "Bridgeport": {
+   "testable": 47,
+   "on": 32,
+   "number_missing": 15,
+   "street_missing": 0,
+   "share_number_missing": 0.3191
+  },
+  "Bristol": {
+   "testable": 13,
+   "on": 10,
+   "number_missing": 3,
+   "street_missing": 0,
+   "share_number_missing": 0.2308
+  },
+  "Danbury": {
+   "testable": 21,
+   "on": 10,
+   "number_missing": 9,
+   "street_missing": 2,
+   "share_number_missing": 0.4286
+  },
+  "East Hartford": {
+   "testable": 16,
+   "on": 8,
+   "number_missing": 8,
+   "street_missing": 0,
+   "share_number_missing": 0.5
+  },
+  "Enfield": {
+   "testable": 10,
+   "on": 7,
+   "number_missing": 1,
+   "street_missing": 2,
+   "share_number_missing": 0.1
+  },
+  "Fairfield": {
+   "testable": 15,
+   "on": 13,
+   "number_missing": 2,
+   "street_missing": 0,
+   "share_number_missing": 0.1333
+  },
+  "Hamden": {
+   "testable": 12,
+   "on": 8,
+   "number_missing": 4,
+   "street_missing": 0,
+   "share_number_missing": 0.3333
+  },
+  "Hartford": {
+   "testable": 53,
+   "on": 50,
+   "number_missing": 3,
+   "street_missing": 0,
+   "share_number_missing": 0.0566
+  },
+  "Manchester": {
+   "testable": 13,
+   "on": 12,
+   "number_missing": 0,
+   "street_missing": 1,
+   "share_number_missing": 0.0
+  },
+  "Meriden": {
+   "testable": 14,
+   "on": 10,
+   "number_missing": 4,
+   "street_missing": 0,
+   "share_number_missing": 0.2857
+  },
+  "Middletown": {
+   "testable": 14,
+   "on": 6,
+   "number_missing": 6,
+   "street_missing": 2,
+   "share_number_missing": 0.4286
+  },
+  "Milford": {
+   "testable": 14,
+   "on": 12,
+   "number_missing": 2,
+   "street_missing": 0,
+   "share_number_missing": 0.1429
+  },
+  "New Britain": {
+   "testable": 13,
+   "on": 12,
+   "number_missing": 1,
+   "street_missing": 0,
+   "share_number_missing": 0.0769
+  },
+  "New Haven": {
+   "testable": 43,
+   "on": 39,
+   "number_missing": 4,
+   "street_missing": 0,
+   "share_number_missing": 0.093
+  },
+  "Norwalk": {
+   "testable": 23,
+   "on": 14,
+   "number_missing": 7,
+   "street_missing": 2,
+   "share_number_missing": 0.3043
+  },
+  "Norwich": {
+   "testable": 12,
+   "on": 10,
+   "number_missing": 2,
+   "street_missing": 0,
+   "share_number_missing": 0.1667
+  },
+  "Stamford": {
+   "testable": 24,
+   "on": 17,
+   "number_missing": 7,
+   "street_missing": 0,
+   "share_number_missing": 0.2917
+  },
+  "Stratford": {
+   "testable": 13,
+   "on": 4,
+   "number_missing": 8,
+   "street_missing": 1,
+   "share_number_missing": 0.6154
+  },
+  "Wallingford": {
+   "testable": 11,
+   "on": 6,
+   "number_missing": 5,
+   "street_missing": 0,
+   "share_number_missing": 0.4545
+  },
+  "Waterbury": {
+   "testable": 32,
+   "on": 18,
+   "number_missing": 14,
+   "street_missing": 0,
+   "share_number_missing": 0.4375
+  },
+  "West Hartford": {
+   "testable": 16,
+   "on": 14,
+   "number_missing": 2,
+   "street_missing": 0,
+   "share_number_missing": 0.125
+  },
+  "West Haven": {
+   "testable": 10,
+   "on": 8,
+   "number_missing": 2,
+   "street_missing": 0,
+   "share_number_missing": 0.2
+  }
+ }
+}
