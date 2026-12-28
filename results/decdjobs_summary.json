@@ -1,0 +1,123 @@
+{
+ "all": {
+  "contracts": 2204,
+  "money": 1408885020.0,
+  "jobs": 127938
+ },
+ "waiting": {
+  "contracts": 511,
+  "money": 441016796.0,
+  "jobs": 41414
+ },
+ "express_all": {
+  "contracts": 1913,
+  "money": 313199364.0,
+  "jobs": 31189
+ },
+ "express_waiting": {
+  "contracts": 406,
+  "money": 73432455.0,
+  "jobs": 6563
+ },
+ "express_waiting_past_36_months": {
+  "contracts": 406,
+  "money": 73432455.0,
+  "jobs": 6563
+ },
+ "express_waiting_over_5_years": {
+  "contracts": 403,
+  "money": 72732455.0,
+  "jobs": 6516
+ },
+ "express_waiting_over_8_years": {
+  "contracts": 299,
+  "money": 53549653.0,
+  "jobs": 4726
+ },
+ "express_waiting_over_10_years": {
+  "contracts": 73,
+  "money": 12898891.0,
+  "jobs": 961
+ },
+ "other_waiting": {
+  "contracts": 105,
+  "money": 367584341.0,
+  "jobs": 34851
+ },
+ "express_youngest_waiting": "2021-06-09",
+ "express_oldest_waiting": "2012-04-18",
+ "express_checked": {
+  "met": 948,
+  "not_met": 522
+ },
+ "since_june_2023": {
+  "lines_saved": 1000,
+  "found_again": 989,
+  "waiting_then": 278,
+  "still_waiting": 214,
+  "now_met": 44,
+  "now_not_met": 19
+ },
+ "express_by_year": {
+  "2012": {
+   "contracts": 149,
+   "waiting": 5,
+   "met": 90,
+   "not_met": 48
+  },
+  "2013": {
+   "contracts": 493,
+   "waiting": 11,
+   "met": 286,
+   "not_met": 193
+  },
+  "2014": {
+   "contracts": 308,
+   "waiting": 12,
+   "met": 185,
+   "not_met": 110
+  },
+  "2015": {
+   "contracts": 274,
+   "waiting": 17,
+   "met": 167,
+   "not_met": 86
+  },
+  "2016": {
+   "contracts": 206,
+   "waiting": 51,
+   "met": 111,
+   "not_met": 42
+  },
+  "2017": {
+   "contracts": 248,
+   "waiting": 173,
+   "met": 48,
+   "not_met": 22
+  },
+  "2018": {
+   "contracts": 142,
+   "waiting": 63,
+   "met": 47,
+   "not_met": 17
+  },
+  "2019": {
+   "contracts": 66,
+   "waiting": 49,
+   "met": 12,
+   "not_met": 4
+  },
+  "2020": {
+   "contracts": 21,
+   "waiting": 19,
+   "met": 2,
+   "not_met": 0
+  },
+  "2021": {
+   "contracts": 6,
+   "waiting": 6,
+   "met": 0,
+   "not_met": 0
+  }
+ }
+}

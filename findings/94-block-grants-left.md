@@ -42,6 +42,6 @@ A second counter, who got only the rules, started over from the public data. **I
 
 **A forecast to hold us to.** When the books show September 30, 2027, we expect about $140 million of the $4.99 billion to have never been paid out, somewhere between $80 and $210 million. We give it a 75% chance that $15 million or more of that is Illinois's. The second counter found seven large grants that have ended and still had 50 to 80% left a year before. Four of them kept more than a fifth of the whole grant.
 
-We're writing to the cities in the picture and to Illinois and Mississippi. Answers will be added here.
+We're writing to the cities in the picture and to Illinois and Mississippi. Answers will be added here. December 28: the city auditor of Alliance, Ohio has passed the note to the planning department and the people who run the grant, so they can check the balance before the September 2027 end date.
 
 [The totals](../results/cvgrants_summary.json), [every grant](../results/cvgrants_grants.csv), [the 64 without a payment in two years](../results/cvgrants_asleep.csv), the [rules](../plans/block-grants-left.md) and the [code](../code/augur/cvgrants.py) are here. If you see a mistake, please open an issue.

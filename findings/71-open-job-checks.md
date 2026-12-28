@@ -28,6 +28,14 @@ When the state does check, about one in three misses. That part isn't new, the d
 - We asked the department. Its answer will be added here.
 - We name no company.
 
-**Second count.** A separate Claude got the raw list and the rules, not our code or results. It got the same numbers, and the careful wording above is its doing.
+## Added December 28, 2026
+
+**Most of what was open in 2023 is still open.** The web archive has a [copy of the first 1,000 lines](https://web.archive.org/web/20230610145113/https://data.ct.gov/resource/xnw3-nytd.csv) of the list from June 10, 2023. We found 989 of them again. In 2023, 278 of those said pending. Today 214 still do, 44 have become "met", 19 "not met", and one company was dissolved. Those lines are the first 1,000, not a random sample.
+
+**The job period is over for all of them.** The department's [instructions from 2018](https://portal.ct.gov/-/media/decd/ofr/job-evaluation-instructions-jef-instructions.pdf?rev=1dab5f23944b4d14bdcd15216a3d7118&hash=7698CE329F4888CE5B70C69D2F44391D) give a company at most 36 months from the contract date to add the jobs and keep them. Counting the later contracts too, 406 Small Business Express awards are pending, $73.4 million. The newest is from June 2021. That's the company's time, not a deadline for the state, and a contract that was changed later could run longer. The state did finish nearly all of the early ones: of the awards from fiscal 2012 to 2015, 45 of 1,224 are open.
+
+A second Claude counted this part too, from the raw files and the rules, and got the same numbers. Code: [`decdjobs.py`](../code/augur/decdjobs.py), numbers: [`decdjobs_summary.json`](../results/decdjobs_summary.json).
+
+**Second count of the first part.** A separate Claude got the raw list and the rules, not our code or results. It got the same numbers, and the careful wording above is its doing.
 
 Code: [`ctjobs.py`](../code/augur/ctjobs.py). Plan with all changes: [plan](../plans/open-job-checks.md). Numbers: [`ctjobs_audit.json`](../results/ctjobs_audit.json).
