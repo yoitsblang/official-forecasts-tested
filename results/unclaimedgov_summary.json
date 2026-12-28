@@ -1,0 +1,178 @@
+{
+ "source": "California State Controller, all unclaimed property records, copy of December 23, 2026",
+ "unit": "[properties, dollars]",
+ "first_count_all_sizes": [
+  86440,
+  56869669.34
+ ],
+ "first_count_500_up": [
+  15098,
+  49860531.79
+ ],
+ "second_count_500_up": [
+  19947,
+  66829672.03
+ ],
+ "agreed_500_up": [
+  14671,
+  48727104.59
+ ],
+ "agreed_one_owner_no_pending_claim": [
+  11636,
+  35237802.08
+ ],
+ "agreed_and_not_a_bought_check": [
+  6214,
+  17235569.57
+ ],
+ "local_state_and_university": [
+  8865,
+  30543063.87
+ ],
+ "local_state_and_university_one_owner_no_claim": [
+  6829,
+  21773342.36
+ ],
+ "by_kind": {
+  "Federal agencies": {
+   "agreed": [
+    5440,
+    16971942.76
+   ],
+   "one_owner_no_claim": [
+    4486,
+    12431592.19
+   ],
+   "and_not_a_bought_check": [
+    2238,
+    5514229.57
+   ]
+  },
+  "Counties": {
+   "agreed": [
+    3019,
+    11302749.11
+   ],
+   "one_owner_no_claim": [
+    2294,
+    7875387.4
+   ],
+   "and_not_a_bought_check": [
+    964,
+    3241280.03
+   ]
+  },
+  "Cities and towns": {
+   "agreed": [
+    2194,
+    7542826.09
+   ],
+   "one_owner_no_claim": [
+    1742,
+    5493043.18
+   ],
+   "and_not_a_bought_check": [
+    1076,
+    2741937.96
+   ]
+  },
+  "California state agencies": {
+   "agreed": [
+    1171,
+    4305089.29
+   ],
+   "one_owner_no_claim": [
+    1020,
+    3752431.01
+   ],
+   "and_not_a_bought_check": [
+    760,
+    3029417.11
+   ]
+  },
+  "Public universities and colleges": {
+   "agreed": [
+    919,
+    3141482.29
+   ],
+   "one_owner_no_claim": [
+    433,
+    1178312.94
+   ],
+   "and_not_a_bought_check": [
+    356,
+    990987.47
+   ]
+  },
+  "School districts": {
+   "agreed": [
+    609,
+    2093241.76
+   ],
+   "one_owner_no_claim": [
+    497,
+    1561891.78
+   ],
+   "and_not_a_bought_check": [
+    267,
+    628032.07
+   ]
+  },
+  "Other states": {
+   "agreed": [
+    366,
+    1212097.96
+   ],
+   "one_owner_no_claim": [
+    321,
+    1032867.53
+   ],
+   "and_not_a_bought_check": [
+    44,
+    99109.0
+   ]
+  },
+  "Courts": {
+   "agreed": [
+    599,
+    954766.4
+   ],
+   "one_owner_no_claim": [
+    538,
+    871082.26
+   ],
+   "and_not_a_bought_check": [
+    301,
+    483932.71
+   ]
+  },
+  "Water and other districts": {
+   "agreed": [
+    247,
+    887888.1
+   ],
+   "one_owner_no_claim": [
+    209,
+    749701.87
+   ],
+   "and_not_a_bought_check": [
+    152,
+    347397.59
+   ]
+  },
+  "Housing authorities": {
+   "agreed": [
+    107,
+    315020.83
+   ],
+   "one_owner_no_claim": [
+    96,
+    291491.92
+   ],
+   "and_not_a_bought_check": [
+    56,
+    159246.06
+   ]
+  }
+ }
+}
