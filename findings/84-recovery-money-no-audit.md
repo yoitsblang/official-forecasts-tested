@@ -44,7 +44,7 @@ In the past, 40 to 61% of governments this far behind handed in something newer 
 
 ## How we checked
 
-The rules changed twice after our first look, and each change is written down in the plan. The numbers up to now were partly known when the rules were written, so this part is a description. The forecast was sealed before the outcome.
+The rules changed several times after our first look, and each change is written down in the plan. The numbers up to now were partly known when the rules were written, so this part is a description. The forecast was sealed before the outcome.
 
 **Second count.** A separate AI helper got the rules and the raw files, without our numbers. It found three places we had missed. We had taken the city of Benton's audits for Benton County's, for one. We fixed the matching for everybody and counted again. Now both counts have the same 44 names and the same $857.9 million.
 
