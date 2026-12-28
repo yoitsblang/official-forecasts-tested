@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Connecticut's [lemon law decisions](https://data.ct.gov/d/7v7b-aqz9), 369 from 2018 to 2026: do the refunds add up? | **Nearly always.** Six of 195 don't, by $10 to $2,500, and four of those help the buyer. 298 of 369 buyers won, and all 145 where the maker didn't fight ([finding 85](findings/85-lemon-law.md)) |
 | State building money (LoCIP) that Connecticut towns haven't used, [state list of December 9, 2026](https://portal.ct.gov/opm/igpp/grants/locip/locip-entitlement) | **$34.7 million is waiting.** $13.9 million was never asked for, $3.2 million of it Danbury's, more than five years of its share. $20.8 million is approved but not billed. An approval runs out after seven years: 20 are older ($1.4 million), 15 more reach that age by December 2027 ($1.4 million). A town can close an old project and get the leftover back into its balance. Stamford has used all of its money |
 | Recovery money and federal audits, 1,943 cities, towns and counties | **44 are far behind**, and spent $858 million since their newest audit on file. None in Connecticut ([finding 84](findings/84-recovery-money-no-audit.md)) |
 | Pandemic recovery money that must be spent by December 31, 2026 | $26.4 billion was left on March 31. **At the old pace about $7 billion would go unspent**; our sealed forecast is $0.3 to $4 billion. Stamford had $10.3 million left ([finding 83](findings/83-recovery-money-deadline.md)) |

@@ -1,0 +1,33 @@
+{
+ "files": 371,
+ "correction_letters": 2,
+ "decisions": 369,
+ "won": 298,
+ "lost": 71,
+ "lost_not_eligible": 17,
+ "maker_didnt_contest": 145,
+ "of_those_won": 145,
+ "contested": 224,
+ "contested_won": 153,
+ "since_2024": {
+  "decisions": 175,
+  "maker_didnt_contest": 90,
+  "won": 139
+ },
+ "contested_with_lawyer": 27,
+ "of_those_won_": 20,
+ "contested_without_lawyer": 197,
+ "of_those_won__": 133,
+ "bought_refunds": 195,
+ "read": 195,
+ "miles_counted_up_to": {
+  "the first repair visit": 73,
+  "nothing taken off": 61,
+  "a later repair visit": 48,
+  "something else": 11,
+  "the claim or the hearing": 2
+ },
+ "median_deduction": 2997.25,
+ "leased_refunds": 71,
+ "replacements": 32
+}
