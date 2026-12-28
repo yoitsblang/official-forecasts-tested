@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Stamford's yearly audits of its federal money | **10, 18 and 14 months late** for 2022, 2023 and 2024, and 2025 isn't in. For COVID disaster money the city couldn't show records for 36 of 40 labor items ([finding 82](findings/82-stamford-federal-audits.md)) |
+| Are Connecticut's towns worse than others at handing these audits in? | No. Against other cities and towns they're about average. Our first count said yes, because most other places on the list are school districts |
 | Which Connecticut town gets the most new companies? | On paper Glastonbury, with 3,181 in 2026. **About 2,710 have one address**, a mailbox office. Without it Stamford is first ([finding 81](findings/81-one-address.md)) |
 | Lead pipe inventories: who in Connecticut never sent one? | EPA's file lists 318 of 950 water systems. **315 of them have a hand-in date in the same file**, half by February 2025 ([finding 80](findings/80-lead-pipe-lists.md)) |
 | Lead test results in water reports, copied from one period to the next? | Clean. The repeats are one sample filed under two overlapping periods, mostly in Missouri and Nebraska |

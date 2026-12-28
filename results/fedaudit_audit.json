@@ -1,0 +1,289 @@
+{
+ "newest": "2026-12-27",
+ "late": {
+  "2016": {
+   "ct_n": 127,
+   "ct_late": 13.4,
+   "ct_half_year": 2.4,
+   "rest_n": 8880,
+   "rest_late": 8.2,
+   "rest_half_year": 4.2
+  },
+  "2017": {
+   "ct_n": 127,
+   "ct_late": 9.4,
+   "ct_half_year": 2.4,
+   "rest_n": 9110,
+   "rest_late": 7.9,
+   "rest_half_year": 3.6
+  },
+  "2018": {
+   "ct_n": 126,
+   "ct_late": 7.9,
+   "ct_half_year": 1.6,
+   "rest_n": 9134,
+   "rest_late": 7.5,
+   "rest_half_year": 3.2
+  },
+  "2019": {
+   "ct_n": 129,
+   "ct_late": 11.6,
+   "ct_half_year": 3.1,
+   "rest_n": 9329,
+   "rest_late": 9.1,
+   "rest_half_year": 3.6
+  },
+  "2020": {
+   "ct_n": 133,
+   "ct_late": 15.8,
+   "ct_half_year": 3.0,
+   "rest_n": 9801,
+   "rest_late": 15.4,
+   "rest_half_year": 4.9
+  },
+  "2021": {
+   "ct_n": 157,
+   "ct_late": 25.5,
+   "ct_half_year": 7.0,
+   "rest_n": 12261,
+   "rest_late": 24.0,
+   "rest_half_year": 8.3
+  },
+  "2022": {
+   "ct_n": 163,
+   "ct_late": 22.7,
+   "ct_half_year": 10.4,
+   "rest_n": 12786,
+   "rest_late": 14.9,
+   "rest_half_year": 6.3
+  },
+  "2023": {
+   "ct_n": 173,
+   "ct_late": 26.6,
+   "ct_half_year": 6.4,
+   "rest_n": 12767,
+   "rest_late": 16.4,
+   "rest_half_year": 7.0
+  },
+  "2024": {
+   "ct_n": 175,
+   "ct_late": 26.9,
+   "ct_half_year": 9.7,
+   "rest_n": 12340,
+   "rest_late": 14.4,
+   "rest_half_year": 6.1
+  }
+ },
+ "big_2024": {
+  "n": 704,
+  "later_than_stamford": 8
+ },
+ "stamford": [
+  {
+   "year": 2016,
+   "accepted": "2017-02-02",
+   "days_late": -57,
+   "federal": 28665553
+  },
+  {
+   "year": 2017,
+   "accepted": "2018-02-14",
+   "days_late": -45,
+   "federal": 25515990
+  },
+  {
+   "year": 2018,
+   "accepted": "2019-02-27",
+   "days_late": -32,
+   "federal": 26532813
+  },
+  {
+   "year": 2019,
+   "accepted": "2020-03-15",
+   "days_late": -16,
+   "federal": 22014484
+  },
+  {
+   "year": 2020,
+   "accepted": "2021-03-15",
+   "days_late": -16,
+   "federal": 17365273
+  },
+  {
+   "year": 2021,
+   "accepted": "2022-07-18",
+   "days_late": 109,
+   "federal": 25607466
+  },
+  {
+   "year": 2022,
+   "accepted": "2024-01-30",
+   "days_late": 305,
+   "federal": 46700388
+  },
+  {
+   "year": 2023,
+   "accepted": "2025-09-29",
+   "days_late": 547,
+   "federal": 50154755
+  },
+  {
+   "year": 2024,
+   "accepted": "2026-06-08",
+   "days_late": 434,
+   "federal": 55567912
+  }
+ ],
+ "missing_2025": [
+  {
+   "name": "CITY OF STAMFORD",
+   "last_year": 2024,
+   "federal": 55567912
+  },
+  {
+   "name": "City of Danbury, Connecticut",
+   "last_year": 2024,
+   "federal": 45412565
+  },
+  {
+   "name": "TOWN OF HAMDEN, CONNECTICUT",
+   "last_year": 2023,
+   "federal": 14578051
+  },
+  {
+   "name": "Town of Vernon, Connecticut",
+   "last_year": 2024,
+   "federal": 10327596
+  },
+  {
+   "name": "Town of Wethersfield, Connecticut",
+   "last_year": 2023,
+   "federal": 7664881
+  },
+  {
+   "name": "Town of Killingly, Connecticut",
+   "last_year": 2024,
+   "federal": 6480775
+  },
+  {
+   "name": "Town of Bloomfield, Connecticut",
+   "last_year": 2024,
+   "federal": 6368217
+  },
+  {
+   "name": "Town of Montville CT",
+   "last_year": 2024,
+   "federal": 5840638
+  },
+  {
+   "name": "Town of East Lyme, Connecticut",
+   "last_year": 2024,
+   "federal": 3866372
+  },
+  {
+   "name": "Town of Plymouth, Connecticut",
+   "last_year": 2024,
+   "federal": 3649389
+  },
+  {
+   "name": "Southeast Area Transit District",
+   "last_year": 2024,
+   "federal": 3447999
+  },
+  {
+   "name": "Town of Essex, Connecticut",
+   "last_year": 2024,
+   "federal": 3219735
+  },
+  {
+   "name": "TOWN OF WINDSOR LOCKS",
+   "last_year": 2024,
+   "federal": 2845957
+  }
+ ],
+ "ct_on_time": {
+  "2021": 103,
+  "2022": 119,
+  "2023": 119,
+  "2024": 123,
+  "2025": 119
+ },
+ "rates_us": {
+  "2022": {
+   "open": 2269,
+   "jan31": 61,
+   "mar31": 162,
+   "jun30": 248,
+   "ever": 477,
+   "next_on_time": 664
+  },
+  "2023": {
+   "open": 2475,
+   "jan31": 60,
+   "mar31": 151,
+   "jun30": 244,
+   "ever": 483,
+   "next_on_time": 646
+  },
+  "2024": {
+   "open": 2559,
+   "jan31": 89,
+   "mar31": 181,
+   "jun30": 272,
+   "ever": 373,
+   "next_on_time": 533
+  }
+ },
+ "rates_us_10m": {
+  "2022": {
+   "open": 296,
+   "jan31": 12,
+   "mar31": 37,
+   "jun30": 58,
+   "ever": 97,
+   "next_on_time": 101
+  },
+  "2023": {
+   "open": 342,
+   "jan31": 18,
+   "mar31": 37,
+   "jun30": 52,
+   "ever": 95,
+   "next_on_time": 128
+  },
+  "2024": {
+   "open": 283,
+   "jan31": 17,
+   "mar31": 42,
+   "jun30": 62,
+   "ever": 79,
+   "next_on_time": 107
+  }
+ },
+ "rates_ct": {
+  "2022": {
+   "open": 28,
+   "jan31": 5,
+   "mar31": 5,
+   "jun30": 8,
+   "ever": 11,
+   "next_on_time": 3
+  },
+  "2023": {
+   "open": 20,
+   "jan31": 0,
+   "mar31": 1,
+   "jun30": 2,
+   "ever": 7,
+   "next_on_time": 2
+  },
+  "2024": {
+   "open": 25,
+   "jan31": 4,
+   "mar31": 4,
+   "jun30": 6,
+   "ever": 8,
+   "next_on_time": 4
+  }
+ }
+}
