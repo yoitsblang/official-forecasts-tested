@@ -1,0 +1,71 @@
+{
+ "stopped_2026": {
+  "HOME housing grant": {
+   "grants": 637,
+   "promised": 1353494420.58,
+   "open_a_year_before": 97222281.3,
+   "lost": 15225956.94,
+   "lost_over_1000": 87
+  },
+  "city block grant": {
+   "grants": 1160,
+   "promised": 2278902908.21,
+   "open_a_year_before": 42816648.44,
+   "lost": 4003093.72,
+   "lost_over_1000": 67
+  },
+  "state block grant": {
+   "grants": 50,
+   "promised": 978466791.96,
+   "open_a_year_before": 123526709.05,
+   "lost": 2996611.04,
+   "lost_over_1000": 6
+  }
+ },
+ "stopped_2026_all": {
+  "grants": 1847,
+  "promised": 4610864120.75,
+  "open_a_year_before": 263565638.79,
+  "lost": 22225661.7,
+  "lost_over_1000": 160
+ },
+ "stops_2027": {
+  "HOME housing grant": {
+   "grants": 639,
+   "promised": 1250526754.54,
+   "left": 122965734.74,
+   "share": 0.0983,
+   "over_1000": 314
+  },
+  "city block grant": {
+   "grants": 1160,
+   "promised": 2312295188.52,
+   "left": 61488787.85,
+   "share": 0.0266,
+   "over_1000": 302
+  },
+  "state block grant": {
+   "grants": 50,
+   "promised": 1013695061.0,
+   "left": 103086684.06,
+   "share": 0.1017,
+   "over_1000": 41
+  }
+ },
+ "stops_2027_left_over_1000": {
+  "grants": 657,
+  "left": 287524125.34
+ },
+ "home_2018_with_40_percent_open": {
+  "grants": 67,
+  "lost_something": 33,
+  "open": 37075077.02,
+  "lost": 8923084.03
+ },
+ "no_payment_in_fiscal_2026_over_100000": {
+  "grants": 104,
+  "left": 38773047.44
+ },
+ "stamford_rank_home_2019": 2,
+ "places_home_2019": 639
+}
