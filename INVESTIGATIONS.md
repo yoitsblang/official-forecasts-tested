@@ -8,9 +8,11 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| How many of Connecticut's underground fuel tanks are at their age limit? | **110 steel tanks are past 30 years** on the state's list, and 500 to 683 of 3,834 tanks reach their limit by the end of 2029 ([finding 127](findings/127-fuel-tanks.md)) |
 | How much of Connecticut's Community Investment Fund has been spent? | **15% after four years**, $93 million of $619 million. Five completed projects had drawn nothing by September 1, 2026; one has been paid since ([finding 125](findings/125-community-investment-fund.md)) |
 | Do states check their biggest air polluters every two years, as EPA advises? | **Half of them nearly always.** New Mexico's record shows 21 of 120. Connecticut's 72% has an approved explanation. Two states' records stop last summer ([finding 126](findings/126-air-checks.md)) |
 | Does Connecticut renew the registration of contractors whose company the state itself has closed? | **Hardly ever.** 40 of 16,129 home improvement companies. The check at renewal works. Counted once |
+| Does Connecticut keep piles of old, unused permission to borrow? | **Hardly.** About $112 million of $7.2 billion hasn't moved since January 2021, mostly for fire training schools, court buildings in New Haven and college projects. Counted once |
 | Do finished school buildings wait for years for the state's last audit? | **No, not the newer ones.** Of 381 projects awarded since July 2019, nine look finished and still wait, with at most $2.9 million open. We had expected at least 30. Counted once |
 | Are Connecticut's small town grants used? | **Slowly.** 71 of 240 grants from 2020, 2022 and 2023, $25.3 million, show no payment. The state pays after the work, so that isn't lost money, and no town is shown to be late ([finding 123](findings/123-small-town-grants.md)) |
 | Do the batteries that Connecticut pays for run when the grid needs them? | **Yes, in the busiest hour of all four years.** Homes do nearly all of it. Most business batteries are still waiting, and the program says that the grid connection holds them up ([finding 124](findings/124-battery-hours.md)) |
