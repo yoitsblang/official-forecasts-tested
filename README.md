@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**76 of 169 Connecticut towns filed no state claim for unpaid business property tax in five years**](findings/115-town-tax-claims.md) The claim goes ahead of a bank's older one. Bridgeport filed about 4,670, Stamford six.
 - [**The government let its claims behind thousands of COVID loans run out, then filed them again**](findings/114-disaster-loan-claims.md) In Colorado about 2,500 businesses, with a middle gap of 178 days. Connecticut looks the same. The next claims end by June 30, 2027.
 - [**$197 million for road projects missed its deadline. Congress gave it one more year**](findings/113-road-projects.md) Connecticut had committed 35% of its 2023 money, against 86% nationwide. Up to $34 million there has until September 30, 2027.
 - [**Half of the local projects Congress put in HUD's budget haven't had a dollar yet**](findings/112-named-projects.md) 2,586 of 5,037, promised $3.57 billion. 912 of them have no grant on the public record, but the money should still be there.
