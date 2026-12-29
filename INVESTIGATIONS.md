@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Can anybody send mail in a Connecticut town's name? The public setting against it, 169 towns | **98 towns ask for nothing to be stopped.** 58 have no setting, 40 only watch. 64 have it fully on. It stops fakes from the exact address, not look-alikes ([finding 118](findings/118-town-mail.md)) |
 | Water and sewer projects in Connecticut that Congress named, 2022 to 2024: did the grants come? | **Ten of 37 have none on the public record, $18.5 million.** The state cancelled the largest, Durham's water main. Under EPA's rules its $3.4 million can be moved to another water project. The money doesn't run out ([finding 117](findings/117-water-projects.md)) |
 | Permits to put treated wastewater into Connecticut's rivers and the Sound, by end date | **106 of 150 are overdue by the federal rule, 71%. It was 53% three years ago.** The state signed 14 to 20 a year until 2021 and 5 to 9 a year since; about 30 are needed. An old permit stays in force ([finding 116](findings/116-river-permits.md)) |
 | Do Connecticut's towns pay their pension funds what their own actuaries ask for? 2020 to 2023 | Mostly. 10.5% of the yearly payments were short. Milford was short every year from 2016 to 2022, $20.9 million together, and has paid in full since. New Britain's police and fire funds were short in all four years, $5.3 million together, and we couldn't read its newest audits. Stamford paid in full each year. Counted once |
