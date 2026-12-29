@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Is a missing yearly report a sign that a business is closing? | **A weak one.** Silent firms close about twice as often, but nine in ten don't within a year. 4,220 formerly punctual firms are silent now ([finding 138](findings/138-closing-signs.md)) |
 | How often do our own first guesses come true? | **57 of 100; after a practice run 83.** Four of five misses were too bold ([finding 137](findings/137-own-guesses.md)) |
 | Do small businesses pay more with an outside power seller? | **About even over five years, all of it from 2023.** The other four years cost them $22.5 million extra ([finding 136](findings/136-shop-power.md)) |
 | Rent vouchers: does money for families sit unused at the housing agencies? | **No.** Connecticut's agencies spend about all they get. The rent paid per family rose 39% while the number of families rose 1.4%, January 2022 to December 2025 (counted once) |
