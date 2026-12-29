@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Four towns got a third of Connecticut's rise in phone company property tax, and nobody has said why**](findings/98-phone-tax-four-towns.md) Beacon Falls went from $8,796 to $785,713 in three years. The split between towns changed in 2024-25.
 - [**Stamford, Connecticut hasn't drawn a dollar of its federal housing grants for 2020 to 2026**](findings/96-stamford-home-money.md) $3.3 million is waiting, and what's left of the 2019 grant, $385,243, expires on September 30, 2027.
 - [**$5 billion was set aside in 2021 for people without a home. Five years later, 78 places haven't drawn a dollar of it**](findings/97-homeless-money-unpaid.md) Together they were given $305.9 million. The largest are Philadelphia, Milwaukee and Harris County, Texas.
 - [**72 cities, counties and states signed for federal energy money in January 2025. 71 of them hadn't been paid a dollar by the end of September 2026**](findings/95-energy-grants-january.md) Most of the grants end on December 31, 2026. Connecticut's energy department and Stamford are among them.

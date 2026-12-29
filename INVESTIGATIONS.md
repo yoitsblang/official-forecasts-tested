@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Connecticut's phone company property tax, which the state divides between the towns, 2005 to 2026 | **Four towns with 1.8% of the homes got a third of the rise since 2022-23. In 2024-25 the split changed: 113 towns lost $2.8 million and 56 gained $3.2 million.** The public files don't say why. The state office has been asked ([finding 98](findings/98-phone-tax-four-towns.md)) |
 | All grants of the 2021 infrastructure law signed July 2024 to March 2025: which programs stop in January 2025? | Two of the seven programs we could judge, both at the Department of Energy. **Nine states signed for $37.5 million for energy loan funds on January 13 to 15, 2025, and none was paid by September 30, 2026.** Virginia and Maryland say their awards are conditional ([finding 95](findings/95-energy-grants-january.md)) |
 | Stamford's yearly federal housing grants (HOME), against 643 places in the country | **Nothing paid out on the grants of 2020 to 2026, $3,296,964. Only 9 of the 643 places stand at zero for 2020 to 2024; on average 52% is paid.** $385,243 of the 2019 grant expires on September 30, 2027. Why isn't known ([finding 96](findings/96-stamford-home-money.md)) |
 | The $5 billion of 2021 for people without a home, all 654 grants | **31% paid out by September 30, 2026. 78 places with $305.9 million haven't been paid anything.** The money can be used until September 30, 2030 ([finding 97](findings/97-homeless-money-unpaid.md)) |
