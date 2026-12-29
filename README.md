@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Ten of Connecticut's 37 federal water projects have no grant yet**](findings/117-water-projects.md) $18.5 million. The largest one was cancelled by the state, and EPA's rules let its $3.4 million go to another water project.
 - [**Seven in ten of Connecticut's river discharge permits are overdue for renewal**](findings/116-river-permits.md) 53% three years ago, 71% now. Some power plants run on permits from 2001.
 - [**76 of 169 Connecticut towns filed no state claim for unpaid business property tax in five years**](findings/115-town-tax-claims.md) The claim goes ahead of a bank's older one. Bridgeport filed about 4,670, Stamford six.
 - [**The government let its claims behind thousands of COVID loans run out, then filed them again**](findings/114-disaster-loan-claims.md) In Colorado about 2,500 businesses, with a middle gap of 178 days. Connecticut looks the same. The next claims end by June 30, 2027.
