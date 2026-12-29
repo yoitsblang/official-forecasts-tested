@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Federal land in 18 counties doubled on paper, and the payments went up with it**](findings/111-double-acres.md) Seven were still at double in 2026. For five of them the Army Corps' own maps show about half as much land.
 - [**Five state websites still offer federal energy tax credits that have ended**](findings/110-ended-credits.md) Home solar and electric car credits stopped in 2025. Connecticut's tax department still says 2032.
 - [**A state-owned garage in Bridgeport isn't on the list the city is paid by**](findings/109-state-garage.md) By the state's own formula it would bring the city about $271,000 a year. The reason isn't known yet.
 - [**A Connecticut budget line that ran over runs over again the next year, until a new budget is written**](findings/108-budget-lines.md) 65% repeat inside a two-year budget, about 31% after a new one.
