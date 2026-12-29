@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Nearly one in four Connecticut business websites on the open map doesn't open**](findings/139-dead-websites.md) 63,298 addresses checked. 826 now show gambling or adult pages, restaurants most often.
 - [**A punctual business stops sending its yearly report. Is it closing?**](findings/138-closing-signs.md) Twice as likely as others, yet nine in ten don't close within a year. 4,220 Connecticut firms are silent right now.
 - [**We counted our own guesses: 57 of 100 come true unseen, 83 after a practice run**](findings/137-own-guesses.md) 940 written guesses with an outcome. Most misses were too bold. The correction we had planned failed its test.
 - [**Small businesses that left the utility for another power seller: one good year paid for four others**](findings/136-shop-power.md) Connecticut, 2021 to 2025. About even over five years, and only because of 2023. One seller took twice the utility's rate.

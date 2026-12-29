@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do the websites listed for Connecticut businesses still open? 63,298 addresses | **23% don't, and 826 now show gambling or adult pages.** Many of those firms have closed, so it isn't one in four businesses ([finding 139](findings/139-dead-websites.md)) |
 | Is a missing yearly report a sign that a business is closing? | **A weak one.** Silent firms close about twice as often, but nine in ten don't within a year. 4,220 formerly punctual firms are silent now ([finding 138](findings/138-closing-signs.md)) |
 | How often do our own first guesses come true? | **57 of 100; after a practice run 83.** Four of five misses were too bold ([finding 137](findings/137-own-guesses.md)) |
 | Do small businesses pay more with an outside power seller? | **About even over five years, all of it from 2023.** The other four years cost them $22.5 million extra ([finding 136](findings/136-shop-power.md)) |
