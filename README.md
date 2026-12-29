@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**California's water inspections stopped reaching EPA's national file 16 months ago. So did those of Iowa, Oregon and Wisconsin**](findings/129-quiet-files.md) California's own files show the inspections went on. EPA's page of known problems didn't mention it.
 - [**Seven finished school jobs in five Connecticut towns, up to $7.3 million in state money, and no payment on record**](findings/128-school-grants.md) Two of the towns explain in their own minutes how the paperwork got stuck.
 - [**Connecticut lists 110 steel fuel tanks past their 30-year limit, and one tank in eight reaches its limit by 2029**](findings/127-fuel-tanks.md) The state changed the rule in 2025. If you own or are buying a gas station, look up the date.
 - [**EPA's file shows a full air check at 21 of New Mexico's 120 big sites. In half of the states it's 95% or more**](findings/126-air-checks.md) And the records of Illinois and Oklahoma stop last summer, which looks like uploads that didn't arrive.

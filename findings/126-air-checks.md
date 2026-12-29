@@ -20,7 +20,7 @@ This may be the most useful thing in here. In EPA's file of December 20, 2026:
 | Illinois | 44 | 0 |
 | Oklahoma | 48.5 | 0 |
 
-Illinois had 17 to 25 in every month from January to June 2026, then 2 in July and none since. Oklahoma had 32 in June and none since. Other states' records run on into the fall. Two states stopping work in the same summer is unlikely. It looks more like uploads that didn't arrive, and Illinois has had [an upload problem before](https://www.epa.gov/system/files/documents/2026-12/srf-rd5-rev-il.pdf). EPA's list of [known data problems](https://echo.epa.gov/resources/echo-data/known-data-problems) didn't mention either on the day we looked. So Illinois's real share is probably higher than 42%.
+Illinois had 17 to 25 in every month from January to June 2026, then 2 in July and none since. Oklahoma had 32 in June and none since. Other states' records run on into the fall. Two states stopping work in the same summer is unlikely. It looks more like uploads that didn't arrive, and Illinois has had [an upload problem before](https://www.epa.gov/system/files/documents/2026-12/srf-rd5-rev-il.pdf). EPA's list of [known data problems](https://echo.epa.gov/resources/echo-data/known-data-problems) didn't mention either on the day we looked. So Illinois's real share is probably higher than 42%. We found four more states like this in [the water file](129-quiet-files.md).
 
 ## Connecticut has a different plan
 

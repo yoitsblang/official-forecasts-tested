@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do states' pollution inspections still reach EPA's public files? | **Six gaps.** Water inspections of California, Iowa, Oregon and Wisconsin and air checks of Illinois and Oklahoma stop. California's own files show that its inspections went on ([finding 129](findings/129-quiet-files.md)) |
 | Which of Connecticut's school building grants have never been paid? | **63 of 252**, but most of the money is Hartford's paused schools. Seven finished jobs in five towns, up to $7.3 million, show no payment ([finding 128](findings/128-school-grants.md)) |
 | How many of Connecticut's underground fuel tanks are at their age limit? | **110 steel tanks are past 30 years** on the state's list, and 500 to 683 of 3,834 tanks reach their limit by the end of 2029 ([finding 127](findings/127-fuel-tanks.md)) |
 | How much of Connecticut's Community Investment Fund has been spent? | **15% after four years**, $93 million of $619 million. Five completed projects had drawn nothing by September 1, 2026; one has been paid since ([finding 125](findings/125-community-investment-fund.md)) |
