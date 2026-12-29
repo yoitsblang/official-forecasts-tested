@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**A town can cut everyone's flood insurance bill. In Connecticut, most policies get no such discount**](findings/133-flood-discounts.md) 41% of policies have one, against 73% in the country. Six towns that once had it don't any more, Norwalk among them.
 - [**In 50 of Connecticut's 169 towns, the disaster plan has run out**](findings/132-disaster-plans.md) Without a valid one, a town can't get most federal money for flood and storm prevention. The northeast has been without since January 2021, Stamford's region since November 2026. Waterbury's region follows on January 19.
 - [**About 680 Connecticut nonprofits look one missed form away from losing their tax exemption**](findings/131-nonprofits-at-risk.md) About 420 of them have until May 17, 2027. For most, a short free online form would do. The same rule a year earlier: six in ten really lost it.
 - [**Connecticut has caught up on late nursing home inspections**](findings/130-nursing-home-inspections.md) Half the homes were overdue in 2023, 15% now. For months the federal files still said 41%, because the state's inspections arrived in one late batch.
