@@ -34,6 +34,12 @@ North Haven ($55 million) and Hamden ($53 million) filed none either.
 - **Some have started again.** Seven of the 76 filed in 2026: Windham 190, Cromwell 172, Simsbury 102, Ashford 57, Warren 18, Mansfield 7 and Hebron 2. That leaves 69 with none in six years.
 - **Many used to file.** Forty of the 76 have older claims in the file. Shelton has 804 from before 2021, Windsor 216. Thirty-two towns don't appear at all.
 
+## Does the claim work?
+
+**One town answered within the hour.** Wallingford's tax office wrote on December 29: "We have not found this tool to be effective." It says it has never seen an unpaid tax collected because of such a claim. So for Wallingford the zero is a choice.
+
+The state's file can't settle that, but it says something. A town has to file a discharge once the tax is paid in full. Of the 62,976 claims filed from 2011 to 2020, **33,142, or 53%, have a later filing**, in the middle case about eleven months after the first. The file doesn't name the kind, but a discharge is the likely one. It differs a lot by town: 90% in Newington, 85% in Shelton, 24% in Bridgeport, 11% in Norwalk. So in many towns about half or more of these bills seem to get settled after the claim. Whether the claim was the reason, we can't see.
+
 ## What we don't say
 
 - Not that a town lost money. The dollars are the tax billed, not the tax unpaid. A town may collect nearly all of it, and a few large companies that always pay can make up most of the bill.

@@ -41,6 +41,8 @@ Some public ones that were still at zero:
 
 Ten Connecticut projects have no public grant record. Four belong to public bodies: Meriden's senior center ($1,000,000), the Wallingford Housing Authority's 2 Wharton Brook Drive ($500,000), New Britain's school demolition ($350,000) and the Torrington Housing Authority's fire suppression system ($45,000).
 
+**Torrington answered on December 29, 2026: it turned the money down.** The time between the award and the money was "way too long". The repair couldn't wait, so the authority did it on its own, and work already done can't be paid from the grant. So "no public grant record" can also mean that a place gave up waiting.
+
 ## What we don't say
 
 - Not that the money is lost or wasted. For the 2022 projects, HUD can pay until 2030.
