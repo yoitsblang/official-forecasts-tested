@@ -4,6 +4,12 @@
 
 ![Federal energy block grants by the month they were signed](img/energy-grants-january.png)
 
+## The first answer (December 29, 2026)
+
+**Orange County, Florida ($807,430) looked into it and found the reason.** The county's comptroller found no record of the money coming in and asked the county's sustainability office, which wrote: "We have not received any funding, but just recently, on 12/16/26, received communication from DOE that they are finally ready to move forward with the next steps to finalize conditional awards."
+
+So this grant was signed as a conditional award, and it was waiting for the department. That fits the loan funds further down, where Virginia and Maryland said the same. It is one county's answer. We don't know yet whether all 71 were waiting for the same thing, or whether the December 31 end dates will be moved with the final papers. A place that hasn't heard from the department since December 16 may want to ask.
+
 ## What we found
 
 - **72 grants were signed between January 9 and January 17, 2025. By September 30, 2026, 71 of them hadn't been paid anything.** Together they were promised $21.4 million. The one exception is Petersburg, a small town in Alaska.
@@ -35,7 +41,7 @@ We looked at the other large programs of the same law for the same break. Of the
 - **Two of the nine say why.** These were "conditional" awards. Virginia [wrote in March 2025](https://apps.dlas.virginia.gov/User_db/frmView.aspx?ViewId=6559&s=7) that it still needed the approval of a federal officer. Maryland's [budget office wrote in 2026](https://mgaleg.maryland.gov/pubs/budgetfiscal/2027fy-budget-docs-operating-D13A13-Maryland-Energy-Administration.pdf) that "conditions need to be lifted by DOE before the awards can proceed".
 - The same word is used for the department's home energy rebates from that month, which is [known](https://naseo.org/Data/Sites/1/media/tknaseo/tribal-heehr-faqs_october-2026_final_10.13.2026.pdf). Former staff of the department [reported in April 2026](https://doealumninetwork.substack.com/p/the-does-partial-grant-retention) that most grants for training contractors weren't paid either.
 
-So the block grants above may be conditional too. We haven't seen a paper that says so for them. Who is holding things up, the department or the states, can't be told from the payment data. The loan funds have until the end of 2029, so nothing runs out there this week.
+So the block grants above may be conditional too. When we wrote this we had no paper that says so for them. Orange County has since confirmed it for its own (see the top). Who is holding things up, the department or the states, can't be told from the payment data. The loan funds have until the end of 2029, so nothing runs out there this week.
 
 A second counter confirmed the nine states and the amounts from each grant's own record, and found the two papers.
 

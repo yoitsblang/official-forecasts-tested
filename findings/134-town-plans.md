@@ -19,6 +19,8 @@ All six are marked "Waiver Required" in the list of December 28, 2026.
 
 A town has 60 days after adoption to tell OPM. So for four of the six this is normal, and they may still be about to write. Washington and Lisbon are past that. We don't know whether they told OPM.
 
+**The state office answered the same day.** It updates the list only when a town has sent its notice. Because a new plan comes only once in ten years or so, "some municipal staff may not be aware of this requirement". It can't follow every town's progress, since adopting a plan can take weeks, months or sometimes years. So the list does what it's meant to do, and the missing step is the town's notice.
+
 **It's a short e-mail, and it matters when a town applies for a grant.** An office that checks the list would see "Waiver Required" next to a town that may not need one.
 
 ## The other 16
