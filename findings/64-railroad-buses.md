@@ -1,5 +1,7 @@
 # Substitute buses are counted as trains that are on time, and the clock times are 4 or 5 hours off: two mistakes in Metro-North's public numbers
 
+**Update, December 29, 2026: the clock times are fixed.** We wrote to the MTA's open data team on December 27. Two days later they told us the times had been shifted and are now right. We downloaded the list again: of 8,205 entries that can be matched with a timetable, 8,185 now agree within ten minutes. The team has asked the owner of the on-time data how planned buses are counted; that part is still open. Thank you to the MTA's data team.
+
 **In plain words.** While counting late trains at Stamford we tried to add up the railroad's published on-time share from its own list of late trains and its timetables. Two things came out.
 
 **1. Buses in the train number, since at least April 2026.** When a branch is closed for works, buses run instead. The timetable marks them: numbers such as EB1902, headed "Waterbury (Bus)". The railroad's count of "trains scheduled" and "trains that actually ran" includes them. Its list of late trains does not: by its own note it holds only buses used "during unplanned circumstances". So a planned bus never shows up as late, and it lifts the share. Of 9,061 planned buses from January 2025 to December 20, 2026, none is in the list under its own number.
@@ -19,7 +21,7 @@ With the buses left in, our sum typically meets the published share to 0.02 poin
 
 **How big is it?** Small in points, larger seen from the other side: on the New Haven Line in November 2026 the published number says 3.1% of trains were not on time; among real trains it was 3.6%. On the Harlem Line 4.4% becomes 5.2%. It will last as long as the works do: [the state plans buses on the Waterbury branch until the end of May 2027](https://portal.ct.gov/dot/ctdot-press-releases/2026/substitute-busing-wbl-july-2026-through-may-2027).
 
-**2. Wrong clock times.** In the public list of late trains every departure and arrival time is 4 hours too early in summer and 5 hours in winter. The train that leaves Danbury at 6:48 AM is listed at 1:48 AM. It looks as if the shift from Greenwich time was taken off twice. We compared 7,536 entries from 2022 to 2026 with the timetables: 7,511 are off by just that, none is right. Day, train number, branch and minutes late are not touched. Anyone who sorts that list by hour gets wrong hours.
+**2. Wrong clock times (corrected by the MTA on December 29, 2026).** Until then, in the public list of late trains every departure and arrival time was 4 hours too early in summer and 5 hours in winter. The train that leaves Danbury at 6:48 AM is listed at 1:48 AM. It looks as if the shift from Greenwich time was taken off twice. We compared 7,536 entries from 2022 to 2026 with the timetables: 7,511 are off by just that, none is right. Day, train number, branch and minutes late are not touched. Anyone who sorts that list by hour gets wrong hours.
 
 **What would fix it.** Leave planned buses out of the base, or show them apart. Take the times of the list as they are in the timetable. One sentence in the notes to the data would already help.
 

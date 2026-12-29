@@ -4,6 +4,8 @@
 
 ![What four files show, and the real number](img/new-york-doubles.png)
 
+**Update, December 29, 2026.** The MTA's open data team has taken the repeats out of the Long Island Rail Road elevator file. We checked: every month is there once now. They also told us that the subway turnstile files are retired, because turnstile counts don't measure ridership well; for riders they point to the hourly ridership files. The other files in the table are as we found them on December 27, unless a line says otherwise.
+
 ## What is in there more than once
 
 | File | What repeats | File shows | Really |
@@ -17,7 +19,7 @@
 | [Closed welfare cases](https://data.ny.gov/d/4x9s-7y8g) | July and August 2017 twice, October 2020 to March 2021 three times | 13,146 closed for money reasons, December 2020 | 4,382 |
 | [Youth in state custody](https://data.ny.gov/d/9vgs-jnha) | 2016, twice | | |
 | [Oil and gas wells](https://data.ny.gov/d/qcf2-zajk) | 1993, twice | 43.6 billion cubic feet of gas | 21.8 billion |
-| [Elevators of the Long Island Rail Road](https://data.ny.gov/d/9hjt-526f) | January 2021 to June 2022, twice | percentages, no sum | |
+| [Elevators of the Long Island Rail Road](https://data.ny.gov/d/9hjt-526f) | January 2021 to June 2022, twice (**corrected December 29**) | percentages, no sum | |
 | [Power Authority rates](https://data.ny.gov/d/2x8p-pewm) | two dates (October 2019, April 2025), twice | prices, no sum | |
 | Subway turnstiles, [2015](https://data.ny.gov/d/ug6q-shqc), [2016](https://data.ny.gov/d/ekwu-khcy), [2018](https://data.ny.gov/d/bjcb-yee3), [2019](https://data.ny.gov/d/xfn5-qji9), [2020](https://data.ny.gov/d/py8k-a8wg) (five files) | 18 whole weeks, twice; 13 of them in 2020 | | |
 | Thruway trips by entrance and exit, [spring 2018](https://data.ny.gov/d/u86z-3xmg), [2020 by the hour](https://data.ny.gov/d/r8tn-bjyq), [April to September 2020](https://data.ny.gov/d/rd33-n4tx) (three files) | 11 whole days, twice | 739,042 vehicles on September 22, 2020 | 369,521 |
