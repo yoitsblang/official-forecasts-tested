@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Connecticut's Medicaid paid $243 for a tube of pain gel that other states got for $19**](findings/99-pain-gel-243-dollars.md) Ten over-the-counter products cost $4.4 million more than the federal average price plus fee. A $100 cap ended it in June 2025.
 - [**Four towns got a third of Connecticut's rise in phone company property tax, and nobody has said why**](findings/98-phone-tax-four-towns.md) Beacon Falls went from $8,796 to $785,713 in three years. The split between towns changed in 2024-25.
 - [**Stamford, Connecticut hasn't drawn a dollar of its federal housing grants for 2020 to 2026**](findings/96-stamford-home-money.md) $3.3 million is waiting, and what's left of the 2019 grant, $385,243, expires on September 30, 2027.
 - [**$5 billion was set aside in 2021 for people without a home. Five years later, 78 places haven't drawn a dollar of it**](findings/97-homeless-money-unpaid.md) Together they were given $305.9 million. The largest are Philadelphia, Milwaukee and Harris County, Texas.
