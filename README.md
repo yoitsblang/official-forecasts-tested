@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**EPA's file shows a full air check at 21 of New Mexico's 120 big sites. In half of the states it's 95% or more**](findings/126-air-checks.md) And the records of Illinois and Oklahoma stop last summer, which looks like uploads that didn't arrive.
+- [**Connecticut promised $619 million to its underserved towns. Four years on, 15% has been spent**](findings/125-community-investment-fund.md) Five finished projects had drawn nothing. For two of them, with $12.8 million, the state says it's waiting for the town's papers.
 - [**Connecticut's paid batteries ran in the grid's busiest hour every year. The big ones mostly aren't connected yet**](findings/124-battery-hours.md) Homes gave nine tenths of the power in 2026. Of 93 megawatts of business projects, 1 was finished in time for the summer.
 - [**$25 million in small town grants, announced three to six years ago, shows no payment yet**](findings/123-small-town-grants.md) 71 of Connecticut's 240 grants from 2020, 2022 and 2023. The state pays after the town has built, so it isn't lost. But nobody can see from the public list which ones are stuck.
 - [**Every June, Connecticut's agencies pay 2.5 times as much for things that could wait**](findings/122-june-rush.md) Computer hardware is at 12 times. Their money mostly expires on June 30. It doesn't show waste, and we can't prove that the deadline is the cause.
