@@ -27,6 +27,18 @@
 - The end dates may be about to move. Of 309 older grants that have passed the two-year mark, 182 now run longer than two years. All 72 from January still show two years. Federal rules ask for such a request [at least 10 days before the end](https://www.ecfr.gov/current/title-2/section-200.308), which was December 21.
 - After a grant ends there are usually 120 days to send in the last bills. What's left after that goes back to the department.
 
+## Added the same evening: nine loan funds, and a hint at the reason
+
+We looked at the other large programs of the same law for the same break. Of the seven we could judge, one more has it, and it belongs to the same department: money for states to set up **loan funds for saving energy**.
+
+- Nine states signed for it between January 13 and 15, 2025: Virginia ($11.4 million), Louisiana, Arkansas, North Carolina, Wisconsin, Washington, Maryland, Mississippi and Utah. Together $37.5 million. **None of the nine was paid anything by September 30, 2026.** Of the 36 grants signed earlier, 25 had received at least a first payment within the same 20 months.
+- **Two of the nine say why.** These were "conditional" awards. Virginia [wrote in March 2025](https://apps.dlas.virginia.gov/User_db/frmView.aspx?ViewId=6559&s=7) that it still needed the approval of a federal officer. Maryland's [budget office wrote in 2026](https://mgaleg.maryland.gov/pubs/budgetfiscal/2027fy-budget-docs-operating-D13A13-Maryland-Energy-Administration.pdf) that "conditions need to be lifted by DOE before the awards can proceed".
+- The same word is used for the department's home energy rebates from that month, which is [known](https://naseo.org/Data/Sites/1/media/tknaseo/tribal-heehr-faqs_october-2026_final_10.13.2026.pdf). Former staff of the department [reported in April 2026](https://doealumninetwork.substack.com/p/the-does-partial-grant-retention) that most grants for training contractors weren't paid either.
+
+So the block grants above may be conditional too. We haven't seen a paper that says so for them. Who is holding things up, the department or the states, can't be told from the payment data. The loan funds have until the end of 2029, so nothing runs out there this week.
+
+A second counter confirmed the nine states and the amounts from each grant's own record, and found the two papers.
+
 ## How we checked
 
 The questions were written down before we pulled the whole list. A second counter, who got only the rules, started over and fetched the payment record of all 391 grants one by one. Both counts agree to the cent. The second counter also tried to explain the gap away with the age, size, state, type and length of the grants, and couldn't.
