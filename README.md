@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**A Connecticut budget line that ran over runs over again the next year, until a new budget is written**](findings/108-budget-lines.md) 65% repeat inside a two-year budget, about 31% after a new one.
 - [**Companies that pay their insurance broker a lot keep paying a lot. A new broker alone changes nothing**](findings/107-broker-pay.md) Changing broker and insurer together went with 13 to 15% less for the broker.
 - [**Small federal jobs like cleaning, trash and mowing: about half go to a new firm when they come up again**](findings/106-small-federal-jobs.md) A firm with no earlier contract at the place kept 41 of 100.
 - [**The account that pays Connecticut's lawsuits has had no budget since 2017. The bills came to about $457 million**](findings/105-lawsuit-money.md) The November estimate was too low in all eight years that can be checked.
