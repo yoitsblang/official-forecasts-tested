@@ -1,0 +1,367 @@
+{
+ "virginia_insurers": {
+  "2018": {
+   "paid": 1125034289.22,
+   "prescriptions": 10557391.0,
+   "rows_over": 2849.0,
+   "excess": 266244497.71,
+   "per_prescription": 106.56,
+   "per_prescription_without_excess": 81.34
+  },
+  "2019": {
+   "paid": 3473134719.1,
+   "prescriptions": 17449824.0,
+   "rows_over": 7165.0,
+   "excess": 1810315882.29,
+   "per_prescription": 199.04,
+   "per_prescription_without_excess": 95.29
+  },
+  "2020": {
+   "paid": 4839455552.36,
+   "prescriptions": 19591934.0,
+   "rows_over": 8283.0,
+   "excess": 2631652088.71,
+   "per_prescription": 247.01,
+   "per_prescription_without_excess": 112.69
+  },
+  "2021": {
+   "paid": 5316377096.26,
+   "prescriptions": 20201512.0,
+   "rows_over": 9108.0,
+   "excess": 2784021214.03,
+   "per_prescription": 263.17,
+   "per_prescription_without_excess": 125.35
+  },
+  "2022": {
+   "paid": 6241352701.28,
+   "prescriptions": 23473364.0,
+   "rows_over": 9801.0,
+   "excess": 3322445607.95,
+   "per_prescription": 265.89,
+   "per_prescription_without_excess": 124.35
+  },
+  "2023": {
+   "paid": 6246173604.97,
+   "prescriptions": 23970000.0,
+   "rows_over": 9320.0,
+   "excess": 3410492287.88,
+   "per_prescription": 260.58,
+   "per_prescription_without_excess": 118.3
+  },
+  "2024": {
+   "paid": 3603501591.19,
+   "prescriptions": 22156940.0,
+   "rows_over": 4492.0,
+   "excess": 1059245135.37,
+   "per_prescription": 162.64,
+   "per_prescription_without_excess": 114.83
+  },
+  "2025": {
+   "paid": 2470528156.71,
+   "prescriptions": 20833926.0,
+   "rows_over": 484.0,
+   "excess": 18512865.74,
+   "per_prescription": 118.58,
+   "per_prescription_without_excess": 117.69
+  },
+  "2026": {
+   "paid": 1180825290.19,
+   "prescriptions": 10209270.0,
+   "rows_over": 139.0,
+   "excess": 2622043.89,
+   "per_prescription": 115.66,
+   "per_prescription_without_excess": 115.41
+  }
+ },
+ "other_states": {
+  "2018": {
+   "paid": 62303836426.86,
+   "prescriptions": 723857664.0,
+   "rows_over": 27499.0,
+   "excess": 2349288208.9,
+   "per_prescription": 86.07,
+   "per_prescription_without_excess": 82.83
+  },
+  "2019": {
+   "paid": 64753674854.71,
+   "prescriptions": 704961408.0,
+   "rows_over": 27727.0,
+   "excess": 1411017810.55,
+   "per_prescription": 91.85,
+   "per_prescription_without_excess": 89.85
+  },
+  "2020": {
+   "paid": 67631814222.22,
+   "prescriptions": 674047616.0,
+   "rows_over": 23653.0,
+   "excess": 998528659.97,
+   "per_prescription": 100.34,
+   "per_prescription_without_excess": 98.86
+  },
+  "2021": {
+   "paid": 76694081508.59,
+   "prescriptions": 708290112.0,
+   "rows_over": 29891.0,
+   "excess": 1245176271.53,
+   "per_prescription": 108.28,
+   "per_prescription_without_excess": 106.52
+  },
+  "2022": {
+   "paid": 87449239778.94,
+   "prescriptions": 734468864.0,
+   "rows_over": 35495.0,
+   "excess": 1638605687.77,
+   "per_prescription": 119.06,
+   "per_prescription_without_excess": 116.83
+  },
+  "2023": {
+   "paid": 98438282124.89,
+   "prescriptions": 752584192.0,
+   "rows_over": 38250.0,
+   "excess": 2256236973.02,
+   "per_prescription": 130.8,
+   "per_prescription_without_excess": 127.8
+  },
+  "2024": {
+   "paid": 97409409913.62,
+   "prescriptions": 707709184.0,
+   "rows_over": 40227.0,
+   "excess": 1812889295.59,
+   "per_prescription": 137.64,
+   "per_prescription_without_excess": 135.08
+  },
+  "2025": {
+   "paid": 106251385532.0,
+   "prescriptions": 698243264.0,
+   "rows_over": 44541.0,
+   "excess": 1906095123.26,
+   "per_prescription": 152.17,
+   "per_prescription_without_excess": 149.44
+  },
+  "2026": {
+   "paid": 50577997649.18,
+   "prescriptions": 328496256.0,
+   "rows_over": 20125.0,
+   "excess": 762217159.99,
+   "per_prescription": 153.97,
+   "per_prescription_without_excess": 151.65
+  }
+ },
+ "virginia_quarters": {
+  "2018Q1": {
+   "paid": 281157909.95,
+   "excess": 62863187.25
+  },
+  "2018Q2": {
+   "paid": 282528885.69,
+   "excess": 75479189.47
+  },
+  "2018Q3": {
+   "paid": 288952528.25,
+   "excess": 77657003.41
+  },
+  "2018Q4": {
+   "paid": 272394965.33,
+   "excess": 50245117.58
+  },
+  "2019Q1": {
+   "paid": 426267111.39,
+   "excess": 118597825.29
+  },
+  "2019Q2": {
+   "paid": 846653627.67,
+   "excess": 422984702.08
+  },
+  "2019Q3": {
+   "paid": 1086147028.13,
+   "excess": 622963715.81
+  },
+  "2019Q4": {
+   "paid": 1114066951.91,
+   "excess": 645769639.11
+  },
+  "2020Q1": {
+   "paid": 1204435632.31,
+   "excess": 667017388.8
+  },
+  "2020Q2": {
+   "paid": 1053425951.89,
+   "excess": 530686032.67
+  },
+  "2020Q3": {
+   "paid": 1263906815.56,
+   "excess": 703310997.46
+  },
+  "2020Q4": {
+   "paid": 1317687152.6,
+   "excess": 730637669.78
+  },
+  "2021Q1": {
+   "paid": 1394357547.95,
+   "excess": 761647603.58
+  },
+  "2021Q2": {
+   "paid": 1376265466.43,
+   "excess": 729124683.8
+  },
+  "2021Q3": {
+   "paid": 1319780854.95,
+   "excess": 678753716.01
+  },
+  "2021Q4": {
+   "paid": 1225973226.93,
+   "excess": 614495210.64
+  },
+  "2022Q1": {
+   "paid": 1249450432.23,
+   "excess": 600453939.6
+  },
+  "2022Q2": {
+   "paid": 1355705949.3,
+   "excess": 660054999.64
+  },
+  "2022Q3": {
+   "paid": 1894844014.03,
+   "excess": 1103021348.5
+  },
+  "2022Q4": {
+   "paid": 1741352305.72,
+   "excess": 958915320.21
+  },
+  "2023Q1": {
+   "paid": 1626021031.88,
+   "excess": 890864524.9
+  },
+  "2023Q2": {
+   "paid": 1567256449.5,
+   "excess": 858079680.54
+  },
+  "2023Q3": {
+   "paid": 1560138789.81,
+   "excess": 859140827.68
+  },
+  "2023Q4": {
+   "paid": 1492757333.78,
+   "excess": 802407254.76
+  },
+  "2024Q1": {
+   "paid": 1361241899.8,
+   "excess": 680280621.81
+  },
+  "2024Q2": {
+   "paid": 968028899.62,
+   "excess": 338171869.37
+  },
+  "2024Q3": {
+   "paid": 644661344.1,
+   "excess": 22418280.32
+  },
+  "2024Q4": {
+   "paid": 629569447.67,
+   "excess": 18374363.86
+  },
+  "2025Q1": {
+   "paid": 633962236.5,
+   "excess": 9222310.91
+  },
+  "2025Q2": {
+   "paid": 589747568.55,
+   "excess": 6888617.95
+  },
+  "2025Q3": {
+   "paid": 627848675.81,
+   "excess": 1540136.73
+  },
+  "2025Q4": {
+   "paid": 618969675.85,
+   "excess": 861800.14
+  },
+  "2026Q1": {
+   "paid": 600413415.61,
+   "excess": 1512026.09
+  },
+  "2026Q2": {
+   "paid": 580411874.58,
+   "excess": 1110017.8
+  }
+ },
+ "excess_2019_2024": 15018172216.23,
+ "rank_of_virginia": {
+  "2018": 20,
+  "2019": 3,
+  "2020": 3,
+  "2021": 3,
+  "2022": 3,
+  "2023": 3,
+  "2024": 6,
+  "2025": 13
+ },
+ "texas": {
+  "2018": 3478405222.81,
+  "2019": 3379467587.31,
+  "2020": 3328879353.99,
+  "2021": 3553160286.41,
+  "2022": 4050273120.94,
+  "2023": 4143797873.1,
+  "2024": 3562560262.83,
+  "2025": 3723033180.26
+ },
+ "others_2025": {
+  "CA state": {
+   "paid": 17589238119.67,
+   "excess": 216873914.48
+  },
+  "CA insurers": {
+   "paid": 710585900.27,
+   "excess": 233464915.34
+  },
+  "DE insurers": {
+   "paid": 273372085.71,
+   "excess": 42547802.75
+  },
+  "IA insurers": {
+   "paid": 1018027624.05,
+   "excess": 155364833.63
+  },
+  "LA state": {
+   "paid": 106721136.99,
+   "excess": 40876641.31
+  },
+  "MN state": {
+   "paid": 207985544.67,
+   "excess": 25209235.69
+  },
+  "NC insurers": {
+   "paid": 4422897190.89,
+   "excess": 359666348.19
+  },
+  "NM state": {
+   "paid": 105011074.95,
+   "excess": 72816587.8
+  },
+  "NY state": {
+   "paid": 11717174407.68,
+   "excess": 21546787.28
+  },
+  "NY insurers": {
+   "paid": 998583556.38,
+   "excess": 303823116.78
+  },
+  "PR insurers": {
+   "paid": 1418733157.87,
+   "excess": 25249103.89
+  },
+  "SC insurers": {
+   "paid": 783938325.42,
+   "excess": 48368670.46
+  },
+  "SD state": {
+   "paid": 282523812.29,
+   "excess": 58573864.3
+  },
+  "WA state": {
+   "paid": 237378357.69,
+   "excess": 24593000.52
+  }
+ }
+}

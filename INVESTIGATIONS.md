@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Impossible payments in the federal Medicaid drug file, all states, 2018 to June 2026 | **Virginia's insurer rows hold about $15.0 billion of them, 2019 to mid 2024.** The state had admitted the error, its size wasn't known. Smaller amounts in North Carolina, New York, California and Iowa ([finding 100](findings/100-virginia-drug-file.md)) |
+| Whether quantities in Connecticut's own Medicaid drug rows make sense, 2025 | Clean. 178 of 36,733 rows are more than five times off, worth $1.1 million |
 | What Connecticut's Medicaid paid for $6.9 billion of drugs, 2022 to June 2026, against the federal price of each product | **Overall the price rule works. Over-the-counter goods were a gap: one pain gel cost $243 a tube, ten products $4.4 million above the federal price plus fee.** It ended when the state set a $100 cap in June 2025. The state has been asked how it was found ([finding 99](findings/99-pain-gel-243-dollars.md)) |
 | Connecticut's aid to towns: the list by formula against the list of grants paid, 2025 and 2026, four programs | Nothing wrong. The two lists agree in total to within $12,000 of $611 million in 2025 and to the dollar in 2026. Only the names of fire districts are written differently |
 | Connecticut's phone company property tax, which the state divides between the towns, 2005 to 2026 | **Four towns with 1.8% of the homes got a third of the rise since 2022-23. In 2024-25 the split changed: 113 towns lost $2.8 million and 56 gained $3.2 million.** The public files don't say why. The state office has been asked ([finding 98](findings/98-phone-tax-four-towns.md)) |

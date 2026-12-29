@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**About $15 billion of Virginia's drug spending in the federal Medicaid file isn't real**](findings/100-virginia-drug-file.md) The state admitted an error but not its size. Without it, a widely quoted overspend mostly disappears.
 - [**Connecticut's Medicaid paid $243 for a tube of pain gel that other states got for $19**](findings/99-pain-gel-243-dollars.md) Ten over-the-counter products cost $4.4 million more than the federal average price plus fee. A $100 cap ended it in June 2025.
 - [**Four towns got a third of Connecticut's rise in phone company property tax, and nobody has said why**](findings/98-phone-tax-four-towns.md) Beacon Falls went from $8,796 to $785,713 in three years. The split between towns changed in 2024-25.
 - [**Stamford, Connecticut hasn't drawn a dollar of its federal housing grants for 2020 to 2026**](findings/96-stamford-home-money.md) $3.3 million is waiting, and what's left of the 2019 grant, $385,243, expires on September 30, 2027.
