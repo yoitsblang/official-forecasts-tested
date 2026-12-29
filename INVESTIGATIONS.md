@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do small businesses pay more with an outside power seller? | **About even over five years, all of it from 2023.** The other four years cost them $22.5 million extra ([finding 136](findings/136-shop-power.md)) |
+| Rent vouchers: does money for families sit unused at the housing agencies? | **No.** Connecticut's agencies spend about all they get. The rent paid per family rose 39% while the number of families rose 1.4%, January 2022 to December 2025 (counted once) |
 | If an area has no pet shop, dentist or gym, does one come? | **Mostly not.** Where two to three should be there and none is, 28.5% have one five years later ([finding 135](findings/135-missing-shops.md)) |
 | Which towns can't get competitive state grants because their development plan is too old? | **22 by the state's list, but six of them have a new plan already.** 14 more run out in 2027 ([finding 134](findings/134-town-plans.md)) |
 | Which towns could lower their residents' flood insurance? | **Most of Connecticut's:** only 41% of policies get a town discount, 73% in the country. Norwalk, East Haven and four others once had it. Savings start small, and whether new towns are let in now is unclear ([finding 133](findings/133-flood-discounts.md)) |

@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Small businesses that left the utility for another power seller: one good year paid for four others**](findings/136-shop-power.md) Connecticut, 2021 to 2025. About even over five years, and only because of 2023. One seller took twice the utility's rate.
 - [**When an area "lacks" a shop, seven times in ten it still lacks it five years later**](findings/135-missing-shops.md) Every ZIP code, 53 trades. Gaps for funeral homes and dentists fill least, for nail salons and gyms most.
 - [**The state's list says 22 Connecticut towns need a waiver for state grants. Six have already adopted a new plan**](findings/134-town-plans.md) Washington's was adopted in January 2026. 14 more towns run out in 2027.
 - [**A town can cut everyone's flood insurance bill. In Connecticut, most policies get no such discount**](findings/133-flood-discounts.md) 41% of policies have one, against 73% in the country. Six towns that once had it don't any more, Norwalk among them.
