@@ -4,6 +4,12 @@ Started December 27, 2026, with Connecticut.
 
 Every check is listed, also the ones that turned up nothing. "Mismatch" means two public records do not agree, or a file is wrong. It never means fraud.
 
+## December 29, 2026
+
+| Checked | Result |
+|---|---|
+| All contracts on Connecticut's public contract board: which run past their last possible day? | **None of the 564 ordinary contracts of the purchasing office.** But 71 agreements are listed until 2050, most without an end date in the text, and $253 million was paid on them in seven years ([finding 103](findings/103-until-2050.md)) |
+
 ## December 28, 2026
 
 | Checked | Result |

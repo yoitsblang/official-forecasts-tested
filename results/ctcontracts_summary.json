@@ -1,0 +1,26 @@
+{
+ "agreements": 71,
+ "listed_start": {
+  "before_1990": 16,
+  "y1990_1999": 22,
+  "y2000_2009": 29,
+  "later": 4
+ },
+ "paid_2020_2026": 252587098.3,
+ "paid_by_year": {
+  "2020": 35981919.34,
+  "2021": 37257865.77,
+  "2022": 36283983.08,
+  "2023": 33618555.64,
+  "2024": 39692612.29,
+  "2025": 39476090.96,
+  "2026": 30276071.22
+ },
+ "until_ended_both_counts": 49,
+ "paid_on_those": 169709735.06,
+ "no_payment_2025_2026": 22,
+ "software_support_state": 499461692.39,
+ "software_support_on_these": 85497914.88,
+ "ordinary_contracts_checked": 564,
+ "ordinary_contracts_past_their_last_date": 0
+}
