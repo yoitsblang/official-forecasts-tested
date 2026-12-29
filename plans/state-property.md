@@ -31,3 +31,9 @@ Before anything is told to a town or the state: read the law on what is paid for
 **Test of the list.** Value x tax rate of the October 2022 list x 45% (prisons 100%) x 33, 43 or 53% gives the fiscal 2025 payment of 94 of 162 towns within 0.1%.
 
 **Second count** by a fresh counter with only the rules and raw files: garage missing in all three lists, 10 of 10 test rows found, $270,983 a year, the same. It also warned that the list is that of October 2022 and that the rest stops look left out on purpose. Both are in the text.
+
+## Question 4, taken up again (rule written before the count)
+Rows of the list valued at $200,000 or more that match a parcel in the town's 2026 file by deed page and town, or by exact address and town with the same acreage within 5%, where the owner is not the state, a state body, a town, a fire or water district, or the United States. Of those, only parcels whose last sale or deed is dated before October 1, 2022, the date the list stands for. Each one is read by hand. Airports, long leases to the state and shared parcels are not errors by themselves.
+Guess: at least 10 such rows with at least $5 million together.
+
+**Result of question 4 (03:17 AM, December 29, 2026): clean, the guess fails.** 1,313 of 1,976 rows matched a parcel. In 46 no state owner shows: 35 are city airports, tribal trust land, a state authority's buildings and the like, which the law includes. The other 11 are state bodies under their own name, or places sold after the list's date (the former Cedarcrest hospital in 2026) or without a usable sale date. Nothing shows payments for land already sold.

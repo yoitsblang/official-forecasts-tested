@@ -35,7 +35,7 @@ $26,149,490 times 43.45 per thousand is $1,136,195 in tax. 45% of that is $511,2
 
 ## How it went
 
-We expected real double entries worth at least $5 million and found none beyond the doubled file we [reported before](65-doubled-files.md). We expected at least 5% of the state's floor space to be empty and found 4.2% (356 buildings, October 2024). We expected a quarter of the state's rented offices to be past the printed end of the lease. It was 40% in March 2025, but many simply go on month by month at the old rent, so we don't call that a problem.
+We expected real double entries worth at least $5 million and found none beyond the doubled file we [reported before](65-doubled-files.md). We also looked for land on the list that the state had already sold and found nothing that holds. We expected at least 5% of the state's floor space to be empty and found 4.2% (356 buildings, October 2024). We expected a quarter of the state's rented offices to be past the printed end of the lease. It was 40% in March 2025, but many simply go on month by month at the old rent, so we don't call that a problem.
 
 We have asked Bridgeport's finance office and the state office that keeps the list. If there is a reason, it will be added here.
 
