@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**About 680 Connecticut nonprofits look one missed form away from losing their tax exemption**](findings/131-nonprofits-at-risk.md) About 420 of them have until May 17, 2027. For most, a short free online form would do. The same rule a year earlier: six in ten really lost it.
 - [**Connecticut has caught up on late nursing home inspections**](findings/130-nursing-home-inspections.md) Half the homes were overdue in 2023, 15% now. For months the federal files still said 41%, because the state's inspections arrived in one late batch.
 - [**California's water inspections stopped reaching EPA's national file 16 months ago. So did those of Iowa, Oregon and Wisconsin**](findings/129-quiet-files.md) California's own files show the inspections went on. EPA's page of known problems didn't mention it.
 - [**Seven finished school jobs in five Connecticut towns, up to $7.3 million in state money, and no payment on record**](findings/128-school-grants.md) Two of the towns explain in their own minutes how the paperwork got stuck.
