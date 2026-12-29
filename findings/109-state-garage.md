@@ -39,4 +39,6 @@ We expected real double entries worth at least $5 million and found none beyond 
 
 We have asked Bridgeport's finance office and the state office that keeps the list. If there is a reason, it will be added here.
 
+**December 29:** Bridgeport's offices answered. There is a parking agreement with the state, the state runs the garage, and part of the parking income is shared with the city. The finance office is looking into the list. Whether the agreement is the reason that the garage isn't on it, we don't know yet.
+
 The [rules and results](../plans/state-property.md) and the [code](../code/augur/stateland.py). Data: [state property list](https://data.ct.gov/d/meyk-xprb), [town property files 2026](https://data.ct.gov/d/ibe8-9i3q), [tax rates](https://data.ct.gov/d/emyx-j53e), [payments to towns](https://data.ct.gov/d/sdcm-adr4). How the grant works: [legislature's research office](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0095.pdf). If you see a mistake, please open an issue.

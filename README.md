@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Connecticut pays fire districts back for the car tax cap, but those that tax cars at zero seem to get nothing**](findings/119-car-tax-cap.md) 51 of 51 with a car rate were paid, 0 of 20 without one. About $7 million in four years, and about $3 million more next August.
 - [**98 of Connecticut's 169 towns haven't switched on the stop for fake mail in their name**](findings/118-town-mail.md) A free public setting. 64 towns have it fully on. No open town is named.
 - [**Ten of Connecticut's 37 federal water projects have no grant yet**](findings/117-water-projects.md) $18.5 million. The largest one was cancelled by the state, and EPA's rules let its $3.4 million go to another water project.
 - [**Seven in ten of Connecticut's river discharge permits are overdue for renewal**](findings/116-river-permits.md) 53% three years ago, 71% now. Some power plants run on permits from 2001.

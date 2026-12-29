@@ -6,7 +6,7 @@
 
 ## What we found
 
-- Connecticut has 950 such systems. **318 have an open violation for the missing list, and 315 of those have what looks like a hand-in date in another table of the same file.**
+- Connecticut has 950 such systems. **318 have an open violation for the list, and 315 of those have a hand-in date in another table of the same file.** The state has since confirmed what that date means (see below).
 - Half of the lists had come in by February 26, 2025. The file is from the end of September 2026, so most of these cases have been open for well over a year after the list arrived.
 - 8 of the 315 dates are on or before the deadline.
 - 86 of the systems are schools or day cares. All 86 have a date. In EPA's file they carry an open violation marked "health based".
@@ -19,13 +19,21 @@ The state [wrote to all systems in September 2024](https://portal.ct.gov/dph/-/m
 
 The closed cases fit that. 18 Connecticut systems got a federal order, handed in their list between September 2025 and April 2026, and their cases were closed by EPA. Most systems that came in earlier, without an order, are still open. We didn't find one that the state closed because the list had come in. That's what the file shows. We don't know how the two offices split the work.
 
-**Answer from the state (December 28, 2026).** The lead and copper office at Connecticut's health department wrote back the same day. For now EPA sends out these violations and EPA closes them. The state only passes on the dates when a list came in and when it was complete. So the open cases are EPA's to close. The office asked for our dates to check whether we read them correctly. We sent them the same day, and its supervisor will look at the rest next week.
+**Answer from the state (December 28, 2026).** The lead and copper office at Connecticut's health department wrote back the same day. For now EPA sends out these violations and EPA closes them. The state only passes on the dates when a list came in and when it was complete. So the open cases are EPA's to close. The office asked for our dates to check whether we read them correctly. We sent them the same day, which led to the second answer.
+
+**Second answer (December 29, 2026).** The office checked our dates against its own records and wrote:
+
+- The date is the day the state received the list. So our reading was right.
+- This violation isn't only for incomplete lists. A complete list that came in after October 16, 2024 gets it too. So most of these cases are about being late.
+- In a few cases a system was on time and still got the violation, because the state's review was entered only after the check for violations had run. The office has marked those for EPA to delete, because they aren't valid.
+
+We don't know how many were marked. We'll look at EPA's next file to see whether they are gone.
 
 ## What this doesn't show
 
-- **It doesn't show that the violations were wrong.** 307 of the 315 came in after October 16, 2024. Late is a violation. The question is why it's still open.
+- **It doesn't show that most of the violations were wrong.** 307 of the 315 came in after October 16, 2024. Late is a violation, as the state confirmed. Only a few that were on time are being taken back.
 - **It doesn't show that the lists were complete or accepted.** A case can stay open because a list has gaps. The state does send letters about that. Only 3 of the notes in the file mention one, but most cases have no note at all.
-- **The hand-in date is our reading.** The table has two dates per system. One is October 16, 2024 nearly everywhere, so we take it as the due date, and the other one as the hand-in date. In North Carolina, Maryland and New Mexico that other date is the closing date of the violation in almost every closed case, and it fits the dates in Connecticut's own notes. But EPA's short description of the two columns reads more like the other way round.
+- **The hand-in date was our reading, and the state has confirmed it for Connecticut.** For other states it's still a reading.
 - It says nothing about lead in anyone's water.
 - 23 states have no open case. Some of them may simply not report any, so a ranking of states isn't fair.
 
@@ -35,7 +43,7 @@ People look up their school or their water company in this data. "Open, health b
 
 ## What would help
 
-Go through the 315 once: close the ones whose list is fine, and say what's missing in the others.
+The state is already taking back the ones that were on time. For the others, a note that says "list received, late" would tell people much more than an open case does.
 
 ## How we checked
 
