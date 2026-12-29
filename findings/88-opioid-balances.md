@@ -22,6 +22,8 @@ Some towns seem to type what was left from this year's money, not from all of it
 
 The state's form could catch most of this by filling in last year's balance itself.
 
+**What the state's office says (December 29, 2026):** the towns report these numbers themselves. The state doesn't oversee what towns spend, and the money doesn't pass through the state. The office will check the totals and update them as needed. Hamden is listed on page 14 of the 2026 report as not reporting.
+
 ## What this doesn't show
 
 - **It doesn't show that money is gone.** A gap is a mistake in a report until shown otherwise. The towns' own books weren't checked.
