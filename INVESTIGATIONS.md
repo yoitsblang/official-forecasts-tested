@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Are Connecticut's small town grants used? | **Slowly.** 71 of 240 grants from 2020, 2022 and 2023, $25.3 million, show no payment. The state pays after the work, so that isn't lost money, and no town is shown to be late ([finding 123](findings/123-small-town-grants.md)) |
+| Do the batteries that Connecticut pays for run when the grid needs them? | **Yes, in the busiest hour of all four years.** Homes do nearly all of it. Most business batteries are still waiting, and the program says that the grid connection holds them up ([finding 124](findings/124-battery-hours.md)) |
 | Do Connecticut's agencies rush to spend before June 30? | **Yes, for equipment.** Goods that can wait are paid at 2.5 times the normal month in June, in every one of seven years at the top. The extra is $2.8 million a year. No sign by itself of waste, and the comparison with money that doesn't expire isn't clean ([finding 122](findings/122-june-rush.md)) |
 | How much of the $178 million for clean air in Connecticut's schools has been paid? | **$69.9 million by December 4, 2026.** $23.0 million was canceled by Waterbury and Somers, $85.2 million is open. The state pays only after a town has spent, and the files don't show extensions ([finding 121](findings/121-school-air.md)) |
 | Under which program name does USAspending show FEMA's grants for flood projects named by Congress? All 139 since 2022 | **68 of the 76 from 2024 and 2026 carry another program's name**, $274 million. None of the 63 from 2022 and 2023. No money is missing ([finding 120](findings/120-flood-names.md)) |

@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Connecticut's paid batteries ran in the grid's busiest hour every year. The big ones mostly aren't connected yet**](findings/124-battery-hours.md) Homes gave nine tenths of the power in 2026. Of 93 megawatts of business projects, 1 was finished in time for the summer.
+- [**$25 million in small town grants, announced three to six years ago, shows no payment yet**](findings/123-small-town-grants.md) 71 of Connecticut's 240 grants from 2020, 2022 and 2023. The state pays after the town has built, so it isn't lost. But nobody can see from the public list which ones are stuck.
 - [**Every June, Connecticut's agencies pay 2.5 times as much for things that could wait**](findings/122-june-rush.md) Computer hardware is at 12 times. Their money mostly expires on June 30. It doesn't show waste, and we can't prove that the deadline is the cause.
 - [**Connecticut announced $178 million for clean air in schools. $70 million of it has been paid**](findings/121-school-air.md) $23 million was canceled, most of it by Waterbury. 15 towns haven't been paid a dollar yet.
 - [**FEMA's flood grants for named projects are listed under other programs' names: $274 million**](findings/120-flood-names.md) 34 of 36 grants of 2024 and 34 of 40 of 2026. The program's own number shows one grant.
