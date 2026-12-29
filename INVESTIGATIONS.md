@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| How much of the $178 million for clean air in Connecticut's schools has been paid? | **$69.9 million by December 4, 2026.** $23.0 million was canceled by Waterbury and Somers, $85.2 million is open. The state pays only after a town has spent, and the files don't show extensions ([finding 121](findings/121-school-air.md)) |
 | Under which program name does USAspending show FEMA's grants for flood projects named by Congress? All 139 since 2022 | **68 of the 76 from 2024 and 2026 carry another program's name**, $274 million. None of the 63 from 2022 and 2023. No money is missing ([finding 120](findings/120-flood-names.md)) |
 | Does every fire district touched by Connecticut's car tax cap get the state's payment for it? Four years | **51 of 51 that charged cars something were paid; 0 of 20 that charged zero.** The formula divides by the car rate. About $7 million by its own arithmetic, about $3 million more in August 2027. Whether that's meant is an open question ([finding 119](findings/119-car-tax-cap.md)) |
 | Can anybody send mail in a Connecticut town's name? The public setting against it, 169 towns | **98 towns ask for nothing to be stopped.** 58 have no setting, 40 only watch. 64 have it fully on. It stops fakes from the exact address, not look-alikes ([finding 118](findings/118-town-mail.md)) |
