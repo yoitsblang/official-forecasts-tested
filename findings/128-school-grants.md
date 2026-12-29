@@ -17,7 +17,7 @@
 
 **Granby** rebuilt its high school kitchen. In [May 2024](https://granby-ct.gov/AgendaCenter/ViewFile/Minutes/_05212024-1945) its building committee noted that some progress reports and change orders hadn't been sent to the state during the work, and that a new finance director would file them. The state has since paid Granby for a different roof, so papers are moving.
 
-We've asked the other three towns before naming them here.
+We've asked the other three towns before naming them here. **Update, December 29, 2026:** one of them answered the same day. It sent its final requests for two projects to the state on November 16, 2026 and is waiting to hear back. Its two projects are $2.1 million of the $7.3 million.
 
 ## Why it's worth a look
 
