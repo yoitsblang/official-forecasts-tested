@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do Connecticut's agencies rush to spend before June 30? | **Yes, for equipment.** Goods that can wait are paid at 2.5 times the normal month in June, in every one of seven years at the top. The extra is $2.8 million a year. No sign by itself of waste, and the comparison with money that doesn't expire isn't clean ([finding 122](findings/122-june-rush.md)) |
 | How much of the $178 million for clean air in Connecticut's schools has been paid? | **$69.9 million by December 4, 2026.** $23.0 million was canceled by Waterbury and Somers, $85.2 million is open. The state pays only after a town has spent, and the files don't show extensions ([finding 121](findings/121-school-air.md)) |
 | Under which program name does USAspending show FEMA's grants for flood projects named by Congress? All 139 since 2022 | **68 of the 76 from 2024 and 2026 carry another program's name**, $274 million. None of the 63 from 2022 and 2023. No money is missing ([finding 120](findings/120-flood-names.md)) |
 | Does every fire district touched by Connecticut's car tax cap get the state's payment for it? Four years | **51 of 51 that charged cars something were paid; 0 of 20 that charged zero.** The formula divides by the car rate. About $7 million by its own arithmetic, about $3 million more in August 2027. Whether that's meant is an open question ([finding 119](findings/119-car-tax-cap.md)) |

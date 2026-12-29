@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Every June, Connecticut's agencies pay 2.5 times as much for things that could wait**](findings/122-june-rush.md) Computer hardware is at 12 times. Their money mostly expires on June 30. It doesn't show waste, and we can't prove that the deadline is the cause.
 - [**Connecticut announced $178 million for clean air in schools. $70 million of it has been paid**](findings/121-school-air.md) $23 million was canceled, most of it by Waterbury. 15 towns haven't been paid a dollar yet.
 - [**FEMA's flood grants for named projects are listed under other programs' names: $274 million**](findings/120-flood-names.md) 34 of 36 grants of 2024 and 34 of 40 of 2026. The program's own number shows one grant.
 - [**Connecticut pays fire districts back for the car tax cap, but those that tax cars at zero seem to get nothing**](findings/119-car-tax-cap.md) 51 of 51 with a car rate were paid, 0 of 20 without one. About $7 million in four years, and about $3 million more next August.
