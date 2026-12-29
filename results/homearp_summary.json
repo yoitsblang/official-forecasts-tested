@@ -1,0 +1,59 @@
+{
+ "all": {
+  "places": 654,
+  "promised": 4948951522.1,
+  "paid": 1521031780.19,
+  "share": 0.3073,
+  "never": 78,
+  "never_promised": 305868673.0,
+  "at_most_5": 228,
+  "at_most_5_promised": 1215073552.52,
+  "at_most_15": 315
+ },
+ "by_size": {
+  "under 2M": {
+   "places": 186,
+   "promised": 273835955.67,
+   "paid": 85043160.66,
+   "share": 0.3106,
+   "never": 33,
+   "never_promised": 49416391.0,
+   "at_most_5": 69,
+   "at_most_5_promised": 102096743.0,
+   "at_most_15": 96
+  },
+  "2 to 5M": {
+   "places": 274,
+   "promised": 853279321.52,
+   "paid": 242411859.82,
+   "share": 0.2841,
+   "never": 34,
+   "never_promised": 106696656.0,
+   "at_most_5": 108,
+   "at_most_5_promised": 341062213.52,
+   "at_most_15": 139
+  },
+  "over 5M": {
+   "places": 194,
+   "promised": 3821836244.91,
+   "paid": 1193576759.71,
+   "share": 0.3123,
+   "never": 11,
+   "never_promised": 149755626.0,
+   "at_most_5": 51,
+   "at_most_5_promised": 771914596.0,
+   "at_most_15": 80
+  }
+ },
+ "connecticut": {
+  "places": 7,
+  "promised": 58964769.0,
+  "paid": 14564556.39,
+  "share": 0.247,
+  "never": 2,
+  "never_promised": 4846672.0,
+  "at_most_5": 4,
+  "at_most_5_promised": 14384947.0,
+  "at_most_15": 4
+ }
+}
