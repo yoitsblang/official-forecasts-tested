@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**$197 million for road projects missed its deadline. Congress gave it one more year**](findings/113-road-projects.md) Connecticut had committed 35% of its 2023 money, against 86% nationwide. Up to $34 million there has until September 30, 2027.
 - [**Half of the local projects Congress put in HUD's budget haven't had a dollar yet**](findings/112-named-projects.md) 2,586 of 5,037, promised $3.57 billion. 912 of them have no grant on the public record, but the money should still be there.
 - [**Federal land in 18 counties doubled on paper, and the payments went up with it**](findings/111-double-acres.md) Seven were still at double in 2026. For five of them the Army Corps' own maps show about half as much land.
 - [**Five state websites still offer federal energy tax credits that have ended**](findings/110-ended-credits.md) Home solar and electric car credits stopped in 2025. Connecticut's tax department still says 2032.
