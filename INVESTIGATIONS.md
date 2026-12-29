@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Who can't get federal flood prevention money because of an expired plan? | **50 of Connecticut's 169 towns have a plan that ran out,** 16 of them in January 2021. For 34 a new one is close. 19 more run out on January 19, 2027 ([finding 132](findings/132-disaster-plans.md)) |
 | Which nonprofits are about to lose their tax exemption? | **About 680 in Connecticut show no form for the last two years due.** Six in ten such groups lost it the year before; for most a short free form is enough ([finding 131](findings/131-nonprofits-at-risk.md)) |
 | Are nursing homes inspected on time? | **Connecticut has caught up:** half overdue in 2023, 15% now. Alabama is at 91%, which was known. Fresh federal files can badly mislead: they said 41% for Connecticut on the same day ([finding 130](findings/130-nursing-home-inspections.md)) |
 | Do states' pollution inspections still reach EPA's public files? | **Six gaps.** Water inspections of California, Iowa, Oregon and Wisconsin and air checks of Illinois and Oklahoma stop. California's own files show that its inspections went on ([finding 129](findings/129-quiet-files.md)) |
