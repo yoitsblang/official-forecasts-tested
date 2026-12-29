@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**When an area "lacks" a shop, seven times in ten it still lacks it five years later**](findings/135-missing-shops.md) Every ZIP code, 53 trades. Gaps for funeral homes and dentists fill least, for nail salons and gyms most.
 - [**The state's list says 22 Connecticut towns need a waiver for state grants. Six have already adopted a new plan**](findings/134-town-plans.md) Washington's was adopted in January 2026. 14 more towns run out in 2027.
 - [**A town can cut everyone's flood insurance bill. In Connecticut, most policies get no such discount**](findings/133-flood-discounts.md) 41% of policies have one, against 73% in the country. Six towns that once had it don't any more, Norwalk among them.
 - [**In 50 of Connecticut's 169 towns, the disaster plan has run out**](findings/132-disaster-plans.md) Without a valid one, a town can't get most federal money for flood and storm prevention. The northeast has been without since January 2021, Stamford's region since November 2026. Waterbury's region follows on January 19.
