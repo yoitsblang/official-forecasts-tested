@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Connecticut has left more truck safety money unpaid than any other state: $10.2 million**](findings/104-truck-safety-money.md) $6.5 million of it can still be billed until about January 28, 2027.
 - [**Connecticut lists 71 running agreements that end in 2050. It paid $253 million on them in seven years**](findings/103-until-2050.md) The state's auditors first asked for end dates in 2005. The ordinary contracts are fine.
 - [**$22 million of federal housing and neighborhood money was taken back on September 30. $288 million has the same date next year**](findings/102-city-money-stop.md) Every grant with a last day of September 30, 2027, with what is left.
 - [**The head of EPA wrote that Massachusetts had spent "zero" of its lead pipe money. EPA's payment records show $52.9 million**](findings/101-lead-pipe-money-zero.md) With the one reading that would make it true, and the three states that really had no payment on record.

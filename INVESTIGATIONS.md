@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Federal truck safety and commercial license grants to the states, signed since October 2018 | **Connecticut had $10.2 million of $22.4 million not paid out by September 30, 2026, the most dollars of any state.** Four grants with $6.5 million can still be billed until about January 28, 2027 ([finding 104](findings/104-truck-safety-money.md)) |
 | All contracts on Connecticut's public contract board: which run past their last possible day? | **None of the 564 ordinary contracts of the purchasing office.** But 71 agreements are listed until 2050, most without an end date in the text, and $253 million was paid on them in seven years ([finding 103](findings/103-until-2050.md)) |
 
 ## December 28, 2026

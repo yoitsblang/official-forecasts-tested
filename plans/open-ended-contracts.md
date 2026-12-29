@@ -67,3 +67,7 @@ Same 71 records, same split by listed start, same payments to the cent in every 
 **Corrected:** a note of ours put the 71 at 24% of the state's payments for software support. That compared with payments that carry a contract number only. Against all payments of that kind ($499,461,692.39) it is 17.1% ($85,497,914.88).
 
 **Corrected (01:00 AM, December 29, 2026):** the 636 running contracts of part A include the 72 with an end in 2036 or later. Without them there are 564, none past its last possible day.
+
+**Part B, test on the past (01:01 AM, December 29, 2026):** 303 contracts of this office reached their last possible day between July 2023 and December 2025. A new contract with nearly the same title started within a year of that day for 27.1%; in the same window three years earlier it was 8.6%. The guess (at least half) fails. Titles change too much for this to serve as a bid calendar.
+
+**Part E, papers read (01:02 AM, December 29, 2026): no finding.** The paper behind 19PSX0251 calls the listed amount "$3,500,000.00 Estimate", and the newest paper of 18PSX0130 gives $24,875,000 where the board shows $5,000,000. The board's amount is an estimate that isn't always brought up to date, not a ceiling. Payments above it say nothing about overspending.
