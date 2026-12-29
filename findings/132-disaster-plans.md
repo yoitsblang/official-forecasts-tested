@@ -4,6 +4,8 @@
 
 ![Map of Connecticut towns by the state of their plan](img/disaster-plans.png)
 
+**The southwestern region answered the same day.** It confirms that its plan has expired and says it will correct its web page. It also says there is some leeway, and that it has already worked with FEMA and the state's emergency management office so that applications aren't held up. So for these 18 towns the end date alone doesn't mean an application is blocked.
+
 ## Where Connecticut stands
 
 | Region | Towns | Plan ended | What's next, by FEMA's list |
@@ -39,7 +41,7 @@ About 3,800 towns, cities and counties have a plan that has run out, 15% of thos
 - **It isn't about help after a disaster.** The rule covers money for prevention projects.
 - A town can still get money to write a plan, and FEMA can make exceptions.
 - **We know of no Connecticut town that has lost a grant over this.**
-- The southwestern region's [own page](https://westcog.org/hmp/) says its old plan is active through December 2026. [FEMA's approval letter](https://westcog.org/wp-content/uploads/2022/01/HMP-2021-2026-FEMA-Approval.pdf) and list say November 8.
+- The southwestern region's [own page](https://westcog.org/hmp/) said, when we looked on December 29, that its old plan is active through December 2026. The region is correcting that. [FEMA's approval letter](https://westcog.org/wp-content/uploads/2022/01/HMP-2021-2026-FEMA-Approval.pdf) and list say November 8.
 
 ## How we checked
 

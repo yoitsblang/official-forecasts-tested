@@ -6,7 +6,7 @@
 
 ## The first answer (December 29, 2026)
 
-**Orange County, Florida ($807,430) looked into it and found the reason.** The county's comptroller found no record of the money coming in and asked the county's sustainability office, which wrote: "We have not received any funding, but just recently, on 12/16/26, received communication from DOE that they are finally ready to move forward with the next steps to finalize conditional awards."
+**Orange County, Florida ($807,430) looked into it and found the reason.** The county's comptroller found no record of the money coming in and asked the county's sustainability office. That office said no money had come yet, and that on December 16, 2026 the Energy Department told it that it's ready to take the next steps to finalize conditional awards.
 
 So this grant was signed as a conditional award, and it was waiting for the department. That fits the loan funds further down, where Virginia and Maryland said the same. It is one county's answer. We don't know yet whether all 71 were waiting for the same thing, or whether the December 31 end dates will be moved with the final papers. A place that hasn't heard from the department since December 16 may want to ask.
 
