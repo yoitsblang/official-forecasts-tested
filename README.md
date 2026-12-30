@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Your bill died in Hartford. What are the odds it comes back as law next year?**](findings/167-dead-bills.md) One in five if it had passed one chamber, one in twenty if not.
 - [**Did you skip a yearly report? Half of these Connecticut LLCs were closed within the year**](findings/166-skipped-report.md) How to tell half a year ahead whether the state's letter is coming.
 - [**The state has closed 26,700 companies on paper since October. Some still hold a license**](findings/165-closed-on-paper.md) How to look up your own, and why coming back is cheaper by December 31.
 - [**Two days before the ban: who has signed up as a data broker in Connecticut?**](findings/164-data-brokers.md) 60 companies approved, 31 waiting, and how to ask them to delete what they have about you.
