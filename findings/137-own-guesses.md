@@ -36,6 +36,10 @@ We had planned to turn this into a correction: learn the hit rate for each kind 
 
 Our expectations about our own guesses did no better than usual: of five, three held for first guesses, one was wrong and one missed by a hair.
 
+## Added December 30, 2026: the next 135 guesses
+
+Since then every new plan had to carry the chance from this record beside each guess, before the data was opened. 135 of those guesses now have an outcome. **We said 54% on average, and 66% came true.** Guesses given a chance of 25 or 42 in 100 held about half the time, those given 55 to 60 held in 72 of 100. So the order was right, but the chances were a little too low (by 4 to 20 points). Telling the kinds of guesses apart was still hardly better than one flat rate for all (1.6% better). We have mixed the new cases into the table and will count again after the next 100.
+
 ## How it was counted
 
 Two readers who didn't write the studies went through the plans and noted each guess, its kind and its outcome. On a sample read by both, 161 guesses could be matched, and the outcome was the same every time. The kind was the same in 79 of 100.

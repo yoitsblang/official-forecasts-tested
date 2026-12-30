@@ -37,3 +37,18 @@ E. Where a chance was stated, the average chance is at least 8 points above the 
 - **Rule for new plans:** `augur/ownguess.py` gives the chance. For a number never looked at, the truth came in between a fifth and four times the guess (8 of 10 cases); to be right 3 times in 4, write two thirds of what you believe.
 
 **Limits.** Guesses and results have the same author; the readers judged what was written, not the raw data. Eight days of work. 49 rows have no readable guess text and are left out of the rule test.
+
+## The next 135 guesses (1:39 AM, December 30, 2026)
+All guesses with an outcome from the plans F514 to F547. Each carried its chance from this record before its data was opened.
+
+| Chance written | Guesses | Held |
+|---|---|---|
+| 25 | 9 | 4 (44%) |
+| 42 | 22 | 11 (50%) |
+| 55 | 40 | 24 (60%) |
+| 57 | 27 | 21 (78%) |
+| 60 | 26 | 22 (85%) |
+| 65 | 7 | 3 (43%) |
+| 82 (after practice) | 4 | 4 |
+
+Said 53.6% on average, held 65.9%. The gap is 4 to 20 points when whole studies are drawn again. The order is right (low chances held less often), but chance by kind beat one flat 57% by only 1.6% (squared error 0.2288 against 0.2326). So the record made us honest but a little too modest. The table in `augur/ownguess.py` now mixes the old and the new cases. The hint about practice runs can't be judged: only four new guesses were of that sort.

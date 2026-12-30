@@ -1,8 +1,9 @@
 """F512: what our own record says about a new guess. python -m augur.ownguess first size "at least"
 Learned from 1,165 written guesses in 177 plans (December 22 to 29, 2026), coded by readers who aren't the author.
+Updated December 30, 2026 with 135 newer guesses: said 54% on average, 66% held, so most first chances went up a little.
 first = written before any data was seen; exam = fixed after practice, before a final test."""
 import sys
-TAB = {("exam", "*"): 82, ("first", "*"): 57, ("first", "size", "at least"): 25, ("first", "count", "at least"): 42, ("first", "count"): 60, ("first", "share"): 55, ("first", "direction"): 60, ("first", "exists"): 65, ("first", "model"): 57, ("first", "cause"): 50}
+TAB = {("exam", "*"): 82, ("first", "*"): 60, ("first", "size", "at least"): 31, ("first", "count", "at least"): 45, ("first", "count"): 64, ("first", "share"): 57, ("first", "direction"): 67, ("first", "exists"): 62, ("first", "model"): 65, ("first", "cause"): 50}
 SPREAD = (0.22, 0.67, 0.98, 1.90, 4.05)   # found / guessed for first "at least" guesses: 10th, 25th, 50th, 75th, 90th of 100
 
 
