@@ -43,6 +43,7 @@ The [law on the payment](https://www.cga.ct.gov/2026/sup/chap_050.htm) (section 
 ## What this doesn't show
 
 - **It doesn't show that the state broke the law or owes this money.** It shows a pattern, and the question is open.
+- **Bloomfield's two districts know about it.** On December 30, 2026 the town's tax office explained to us that the town takes the full 32.46 and that both districts are aware. Whether the state's payment should follow is a question for the state, it said.
 - **Drivers don't pay more because of it.** The gap is in the fire district's budget, which home and business owners fill.
 - The town's choice is part of it. When a town takes the full limit, it gets more from cars itself. In 2026 two Middletown districts still had 0.76 mills free and set zero.
 - By the second count, about 55 to 80 more associations a year (condominiums, lakes, shopping streets) are over the limit too, but never taxed cars. None was paid. The rule may be meant to keep them out.
