@@ -37,7 +37,17 @@ The final reports are due April 30, 2027. The Treasury needs some months to publ
 
 The first two lines come from a simple method: everybody goes on at their own pace. We lowered them a little because New Jersey had sped up. Tried on 2025, it said $31.2 billion for December where $32.3 billion was true, and $25.3 billion for March where $25.4 billion was true. The lines about the end are our judgement. We found no other public forecast of the total.
 
-## What this doesn't show
+## Added December 30, 2026: Connecticut, one day before the deadline
+
+Washington's figures stop in March. Connecticut's [own checkbook](https://data.ct.gov/d/ajdm-rvz7) is renewed every night, so we set it beside the state's [list of projects](https://data.ct.gov/d/rcur-2uns). 311 of the 588 projects can be followed under their own name, with $1.10 billion of the $2.81 billion.
+
+- By December 29, **231 of the 301 accounts had paid out at least 99% of their budget**.
+- Without eight large projects that were hardly paid at all under their own name, the accounts are **96% paid**, with $32 million open. Those eight hold another $147 million on paper. We think most of it was paid under other names, as the free museum summer was, but we haven't confirmed that.
+- The state was still paying: $7.5 million from these accounts in December, after $3.6 million in November.
+
+This fits our forecast that Connecticut leaves less than 1%. It doesn't prove it. The big blocks for state colleges and the health center move inside the state and can't be followed. Budgets are those of July 2025 and may have been changed since, and wages aren't in the checkbook. An open amount isn't lost money.
+
+
 
 - The numbers are nine months old. A lot has been spent since.
 - Unspent isn't wasted. Most of it was under contract.
