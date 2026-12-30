@@ -1,0 +1,82 @@
+{
+ "who": {
+  "all": {
+   "n": 328684,
+   "said": 148625,
+   "missed": 121208,
+   "auc": 0.805,
+   "hand_auc": 0.727,
+   "top_tenth": 81.5,
+   "hand_top_tenth": 69.9,
+   "low_tenth": 6.3,
+   "average": 36.9
+  },
+  "live": {
+   "n": 300935,
+   "said": 123910,
+   "missed": 98750,
+   "auc": 0.783,
+   "hand_auc": 0.715,
+   "top_tenth": 73.3,
+   "hand_top_tenth": 54.9,
+   "low_tenth": 6.3,
+   "average": 32.8
+  },
+  "kept last March": {
+   "n": 156442,
+   "said": 35862,
+   "missed": 24170,
+   "auc": 0.705,
+   "hand_auc": 0.561,
+   "top_tenth": 38.8,
+   "hand_top_tenth": 25.0,
+   "low_tenth": 5.4,
+   "average": 15.4
+  },
+  "first March": {
+   "n": 50059,
+   "said": 28161,
+   "missed": 23847,
+   "auc": 0.543,
+   "hand_auc": 0.5,
+   "top_tenth": 49.8,
+   "hand_top_tenth": 47.4,
+   "low_tenth": 27.6,
+   "average": 47.6
+  }
+ },
+ "counts": {
+  "open": 328684,
+  "missed": 121208,
+  "share": 36.9,
+  "first March": [
+   50059,
+   47.6
+  ],
+  "older": [
+   278625,
+   34.9
+  ],
+  "kept last March": [
+   156433,
+   15.4
+  ],
+  "missed last March": [
+   122192,
+   59.9
+  ],
+  "filed later that year": 48495,
+  "nothing for 2 years or never": [
+   77775,
+   59.5
+  ],
+  "without these": [
+   250909,
+   29.9
+  ],
+  "Connecticut's own": [
+   293284,
+   39.1
+  ]
+ }
+}

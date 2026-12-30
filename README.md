@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**About half of Connecticut's new companies miss their first yearly report**](findings/174-first-report.md) Those that never file are mostly closed by the state within two years. We expect about 27,000 to miss March 31, 2027.
 - [**We expect about 2,300 tall New York buildings to miss the facade deadline on February 21, 2027**](findings/173-facade-deadline.md) Written down seven weeks ahead. Of those that haven't filed by New Year about half miss it, six times out of six.
 - [**New York's own table shows which cooling towers have gone silent. Inspectors found other faults there almost three times as often, but visited them no more than the rest**](findings/172-cooling-towers.md) A free sign for where to look first against Legionnaires' disease. With a forecast for 2027 written down now.
 - [**New York bans No. 4 heating oil on July 1, 2027. 620 big properties still reported burning it for 2025**](findings/171-no4-oil.md) Half as many as three years earlier. With a forecast for 2026 written down now.
