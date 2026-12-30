@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| When one passage of Connecticut law is changed, does its near-copy elsewhere get changed too? | **In 57% of 324 cases, yes.** In five others we found a real difference and no reason in the official summaries, for example hearing requests that still need certified mail for one kind of contractor. No mistake is proven ([finding 163](findings/163-twin-passages.md)) |
 | Which dollar amounts in Connecticut law changed, and have town websites caught up? | **104 changed, 94 of them upward.** Of 83 towns that name the fee for putting a deed on record, 78 give the new one; five still had the old one on a page ([finding 162](findings/162-dollar-amounts-changed.md)) |
 | Which time limits in Connecticut law changed, and do official pages show the new ones? | **Close to 50 changed, three out of four got longer.** Nine official pages and forms still show an old rule; the three offices were told on December 30, 2026 ([finding 161](findings/161-deadlines-changed.md)) |
 | Why does the MTA's monthly table show far fewer riders at some stations than its hourly one? | **Explained.** The month counts a way of paying only if it has data on every day. That fits all 5,088 station-months we tested; our first suspicion of an error was wrong ([finding 160](findings/160-subway-months.md)) |
