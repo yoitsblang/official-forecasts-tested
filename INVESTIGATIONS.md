@@ -4,6 +4,12 @@ Started December 27, 2026, with Connecticut.
 
 Every check is listed, also the ones that turned up nothing. "Mismatch" means two public records do not agree, or a file is wrong. It never means fraud.
 
+## December 30, 2026
+
+| Checked | Result |
+|---|---|
+| How deep did Connecticut's 169 towns dip into their reserves in the 2008 recession, and what do they hold now? | **82% never drew out more than 5% of a year's spending within three years, nine in ten stayed within 7.4%. The middle town held 19.4% in 2023.** That doesn't show it's too much: towns also raised taxes and cut ([finding 145](findings/145-town-reserves.md)) |
+
 ## December 29, 2026
 
 | Checked | Result |
