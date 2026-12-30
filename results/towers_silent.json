@@ -1,0 +1,130 @@
+{
+ "2026-06-15": {
+  "silent": {
+   "systems": 896,
+   "visited": 189,
+   "visited_share": 21.1,
+   "testing_fault": 78.3,
+   "other_fault": 46.0,
+   "nothing_found": 20.1
+  },
+  "heard": {
+   "systems": 3930,
+   "visited": 796,
+   "visited_share": 20.3,
+   "testing_fault": 49.5,
+   "other_fault": 15.3,
+   "nothing_found": 45.7
+  },
+  "violation at the last visit": {
+   "systems": 796,
+   "visited": 125,
+   "visited_share": 15.7,
+   "testing_fault": 60.8,
+   "other_fault": 36.8,
+   "nothing_found": 32.8
+  },
+  "none at the last visit": {
+   "systems": 4030,
+   "visited": 860,
+   "visited_share": 21.3,
+   "testing_fault": 54.2,
+   "other_fault": 19.0,
+   "nothing_found": 42.0
+  },
+  "silent and violation at the last visit": {
+   "systems": 202,
+   "visited": 36,
+   "visited_share": 17.8,
+   "testing_fault": 86.1,
+   "other_fault": 66.7,
+   "nothing_found": 8.3
+  }
+ },
+ "2026-07-01": {
+  "silent": {
+   "systems": 770,
+   "visited": 130,
+   "visited_share": 16.9,
+   "testing_fault": 83.1,
+   "other_fault": 45.4,
+   "nothing_found": 15.4
+  },
+  "heard": {
+   "systems": 4056,
+   "visited": 716,
+   "visited_share": 17.7,
+   "testing_fault": 48.6,
+   "other_fault": 16.6,
+   "nothing_found": 46.2
+  },
+  "violation at the last visit": {
+   "systems": 877,
+   "visited": 119,
+   "visited_share": 13.6,
+   "testing_fault": 59.7,
+   "other_fault": 36.1,
+   "nothing_found": 33.6
+  },
+  "none at the last visit": {
+   "systems": 3949,
+   "visited": 727,
+   "visited_share": 18.4,
+   "testing_fault": 53.0,
+   "other_fault": 18.6,
+   "nothing_found": 42.8
+  },
+  "silent and violation at the last visit": {
+   "systems": 197,
+   "visited": 28,
+   "visited_share": 14.2,
+   "testing_fault": 85.7,
+   "other_fault": 67.9,
+   "nothing_found": 7.1
+  }
+ },
+ "2026-08-01": {
+  "silent": {
+   "systems": 612,
+   "visited": 80,
+   "visited_share": 13.1,
+   "testing_fault": 85.0,
+   "other_fault": 48.8,
+   "nothing_found": 12.5
+  },
+  "heard": {
+   "systems": 4214,
+   "visited": 560,
+   "visited_share": 13.3,
+   "testing_fault": 48.6,
+   "other_fault": 17.7,
+   "nothing_found": 46.6
+  },
+  "violation at the last visit": {
+   "systems": 986,
+   "visited": 102,
+   "visited_share": 10.3,
+   "testing_fault": 59.8,
+   "other_fault": 40.2,
+   "nothing_found": 31.4
+  },
+  "none at the last visit": {
+   "systems": 3840,
+   "visited": 538,
+   "visited_share": 14.0,
+   "testing_fault": 51.9,
+   "other_fault": 18.0,
+   "nothing_found": 44.4
+  },
+  "silent and violation at the last visit": {
+   "systems": 162,
+   "visited": 17,
+   "visited_share": 10.5,
+   "testing_fault": 88.2,
+   "other_fault": 82.4,
+   "nothing_found": 0.0
+  }
+ },
+ "silent all 12 months, not visited since May 8": 403,
+ "last visit in the table": "2026-10-16"
+}

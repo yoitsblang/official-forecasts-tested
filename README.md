@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**New York's own table shows which cooling towers have gone silent. Inspectors found other faults there almost three times as often, but visited them no more than the rest**](findings/172-cooling-towers.md) A free sign for where to look first against Legionnaires' disease. With a forecast for 2027 written down now.
 - [**New York bans No. 4 heating oil on July 1, 2027. 620 big properties still reported burning it for 2025**](findings/171-no4-oil.md) Half as many as three years earlier. With a forecast for 2026 written down now.
 - [**"Heat complaints fall 62% after a violation." The last winter in that number seems to have been counted before it began**](findings/170-heat-report.md) New York's 2025 heat report, rebuilt: 62%, 63% and 58% become 26%, 30% and 30%. Tested on repair orders we hadn't seen.
 - [**New York has replaced 66 subway elevators since 2024. So far they break down twice as often as the old ones did**](findings/169-replaced-elevators.md) Escalators are the opposite. With a guess written down first and tested on the newest 29.

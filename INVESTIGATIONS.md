@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Are New York's cooling towers tested every month, as the law asks since May 2026? | **Mostly yes, and the city's 81% is right.** Towers that report no tests had other faults in 45% of visits, the rest in 17%, but they were visited no more often. Two guesses and our first comparison were wrong ([finding 172](findings/172-cooling-towers.md)) |
 | Six months before New York bans No. 4 heating oil: who still burns it? | **620 big properties reported it for 2025, down from 1,244 for 2022.** 318 of them have neither a valid No. 4 permit nor one for another fuel. Forecast for 2026: about 435. Two of our guesses failed ([finding 171](findings/171-no4-oil.md)) |
 | Do New York's steps against missing heat work better than before, as the Comptroller's 2025 report says (62% fewer complaints after a violation)? | **The jump seems to come from a last winter counted before it began.** With data to October 2024 we get the report's numbers within two points, with the whole winter 26%, 30% and 30%. Against equal buildings a violation goes with 7% fewer complaints or less ([finding 170](findings/170-heat-report.md)) |
 | Does a replaced subway elevator in New York break down less than the old one? | **Not so far: about twice as often.** 66 replaced since 2024, breakdowns 2.05 times what they were. A guess written down first held for the newest 29. Escalators improved ([finding 169](findings/169-replaced-elevators.md)) |
