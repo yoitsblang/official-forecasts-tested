@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Federal police grants set aside by name**](findings/143-police-grants.md) Every year Washington lists the towns and counties that can have a police grant without competing. One in four shows no award, and half of the amounts under $15,000.
 - [**1,870 public tables, read for typing mistakes**](findings/142-file-doctor.md) 37 mistakes on the open-data sites of Connecticut, New York and the CDC, confirmed by two readers. We also hid mistakes on purpose to measure how many the search misses.
 - [**New and big at once: which Medicare billers end up barred**](findings/141-new-and-big.md) Companies that suddenly take 3% or more of the country's Medicare money for one service end up barred far more often than equally big ones that were there before. It is clear only for medical equipment, and it proves nothing about a single company.
 - [**5,170 state grants to Connecticut's towns, checked against the payments**](findings/140-town-grants.md) $3.0 billion, and the money arrived. One grant was held back on purpose. School aid ($15.5 billion) and road aid ($440 million) fit too. The public table mixes up eight towns that start with "East".

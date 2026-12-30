@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Who doesn't take the federal police grant that is set aside for them? 4,823 listed amounts, 2021 to 2024 | **1,183 show no award on record, $20.5 million.** Half of the amounts under $15,000, 2% of those over $50,000. A place may say no, and some awards come late ([finding 143](findings/143-police-grants.md)) |
 | How many typing mistakes are in the public tables of Connecticut, New York and the CDC? 1,870 tables | **37 that two readers confirm.** About 10 more are probably still hidden in Connecticut's (4 to 17). Four of thirteen guesses failed ([finding 142](findings/142-file-doctor.md)) |
 | Does the government act later against companies that suddenly take over a Medicare service? 2015 to 2024 | **More often, yes, for equipment.** New and big 8% (2019 to 2022) and 24% (2023 and 2024), big but there before about 1%. Most of the gap is the kind of service. Two of seven guesses failed ([finding 141](findings/141-new-and-big.md)) |
 | Did the grants Connecticut lists for its towns reach them? 5,170 amounts, 2020 to 2026 | **Yes, nearly always to the dollar.** One was held back by law. Road aid is exact, and school aid fits within 0.04% in total. 81 rows of the public table show another town's amount ([finding 140](findings/140-town-grants.md)) |
