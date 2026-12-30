@@ -33,7 +33,7 @@ We can't be as sure here.
 - **Wisconsin:** nearly all its water records stop together. Notices for single permits mention visits in 2026, so staff do go out. November 2022 to December 2023 is blank too and was never filled in.
 - **Iowa:** inspections and warning letters stop, formal orders go on. Iowa has told EPA about ["challenges with the transfer of data"](https://echo.epa.gov/node/713) that affect inspections.
 - **Oregon:** only the inspections stop. The state seems to send them once a year, so one or two yearly batches may be missing.
-- **Illinois and Oklahoma:** the gap is only about five months old and may still be filled. We [saw this first](126-air-checks.md) when we counted air checks.
+- **Illinois and Oklahoma:** the gap is only about five months old and may still be filled. EPA says states have about 90 days after each quarter to enter their records, so this may be normal reporting time. We [saw this first](126-air-checks.md) when we counted air checks.
 
 ## Why it matters
 
@@ -50,4 +50,4 @@ Someone who looks up a plant in these states may read "no inspection" and draw t
 
 ## How we checked
 
-We wrote [the rules and guesses](../plans/quiet-files.md) before counting. A second counter who saw only the rules found the same six gaps with the same months. We've asked EPA about all six. If you work for one of these agencies and know the reason, please open an issue and we'll add it.
+We wrote [the rules and guesses](../plans/quiet-files.md) before counting. A second counter who saw only the rules found the same six gaps with the same months. We've asked EPA about all six. An EPA specialist told us on December 30 that states generally have 90 days after the end of a federal budget quarter to enter their records, and that they check the past year's data until March 5, 2027. That wouldn't necessarily explain the longer gaps in the water file, so the specialist is asking EPA's water experts. We'll add what they find, and count again with a file from after March 5. If you work for one of these agencies and know the reason, please open an issue and we'll add it.

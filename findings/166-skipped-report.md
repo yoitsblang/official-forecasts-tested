@@ -11,7 +11,7 @@ Search your company on [business.ct.gov](https://business.ct.gov) and look at it
 1. **Your last yearly report was filed in 2025.** You skipped 2026.
 2. **You founded the company in 2025 and never filed a yearly report.** The first one was due by March 31, 2026, because the first report is due the year after the company is formed.
 
-**What to do.** File the missing report on business.ct.gov. If the business is over, close the company there yourself. In both cases do it before summer: the last two rounds of notices went out between June and September, and the state [gives 90 days](https://portal.ct.gov/sots/business-services/notice-of-intent-to-dissolve-or-revoke) from the date of the notice. Then it closes the company on paper. Coming back costs more than the report did ([finding 165](165-closed-on-paper.md)).
+**What to do.** File the missing report on business.ct.gov. If the business is over, close the company there yourself. The Secretary of the State's office says that costs nothing for a Connecticut company. In both cases do it before summer: the last two rounds of notices went out between June and September, and the state [gives 90 days](https://portal.ct.gov/sots/business-services/notice-of-intent-to-dissolve-or-revoke) from the date of the notice. Then it closes the company on paper. Coming back costs more than the report did ([finding 165](165-closed-on-paper.md)).
 
 If you founded your company in 2026, you owe nothing yet. Your first report is due between January 1 and March 31, 2027.
 
