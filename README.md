@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Do most restaurants close in a year?**](findings/149-new-shops-survival.md) Not in Connecticut: 85 percent of new restaurant permits are still in force after one year and 63 percent after three. Twelve trades compared.
+- [**The state's share of online betting**](findings/148-gaming-share.md) Recomputed for every operator and month since 2021: 581 of 584 payments agree to the dollar, and the new 20 percent rate arrived.
 - [**Towns and .gov**](findings/147-dotgov-towns.md) By July 1, 2027 every Connecticut town needs a .gov website. 119 of 169 have one, and three old town addresses now belong to strangers.
 - [**Law signposts**](findings/146-law-signposts.md) Connecticut's law book sends the reader to another section 71,943 times. 54 of those signposts still name the wrong place, most by one letter or digit.
 - [**Town reserves**](findings/145-town-reserves.md) Around the 2008 recession eight in ten Connecticut towns never drew out more than 5% of a year's spending. In 2023 the middle town held 19%, nearly twice as much as in 2010.
