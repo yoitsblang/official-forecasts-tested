@@ -33,6 +33,8 @@ The law allows something like this. A company whose records don't show what stan
 
 So this isn't a finding that anybody made a mistake or that a town was paid too much. We've asked the state office that works out the bills.
 
+**Answer, December 29, 2026.** The office pointed us to the law and to its overview page, and said it doesn't analyse the data for the public. So the question why the split changed is still open, and nothing here has been confirmed or corrected.
+
 ## Checks
 
 - A second count, done without seeing our numbers, gave the same amounts to the cent.

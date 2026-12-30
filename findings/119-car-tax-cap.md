@@ -59,3 +59,5 @@ The [law on the payment](https://www.cga.ct.gov/2026/sup/chap_050.htm) (section 
 The first look came before the written rules, so a second counter got only the rules, not our numbers. It found the same 51 of 51 and 0 of 20, and the exact formula, which we then confirmed. Sources: Connecticut's open data on [tax rates](https://data.ct.gov/d/emyx-j53e), [tax levies](https://data.ct.gov/d/he33-brru), [car values by town](https://data.ct.gov/d/webp-fgt3) and [state payments](https://data.ct.gov/d/ajdm-rvz7). The [rules](../plans/car-tax-cap.md) and the code (`code/augur/cartaxcap.py`) are here.
 
 We've asked the state's budget office, Middletown and Bloomfield. If you know the reason for the rule, please open an issue and we'll add it.
+
+**Answer, December 29, 2026.** The budget office pointed to the two laws (sections 4-66l and 12-71e): the limit of 32.46 counts town and district together, the grant makes up for the tax lost through it, and it's paid by August 1 after the formula in the law. It doesn't look at single towns or districts for the public. Whether a district needs a car rate above zero, and where that is written, is still open.

@@ -43,4 +43,6 @@ A second counter saw only the rules. It put three towns' payments on a different
 
 Sources: the state's [list of awards](https://data.ct.gov/d/chzq-5cez), its [payment file](https://data.ct.gov/d/ajdm-rvz7) up to December 29, 2026, the rules for [2020](https://portal.ct.gov/-/media/opm/igpp/grants/steap/2020-steap-guidelines-rev-07152020.pdf) and [2022](https://portal.ct.gov/-/media/opm/igpp/grants/steap/2022-steap-program-guidelines.pdf). The code is in `code/augur/smalltown.py`.
 
+**Answer, December 29, 2026.** The budget office says its list shows awards only. Payments and status aren't part of it, and several state agencies run the grants. That's right, and it's how we did it: the payments on this page come from the state's separate payment file, and we joined the two ourselves. The state hasn't checked or confirmed that match.
+
 If you work for a town on this list and know where the project stands, please open an issue. We'll add it.
