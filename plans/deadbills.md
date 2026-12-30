@@ -65,3 +65,5 @@ Score in July 2027, when the acts are numbered: same reader, same rule (half the
 | Runs of 12 | 83 of 1,260, 6.6% | 18.7% | 3.7% |
 
 Other years as a control (bills of 2011 to 2021, against acts of a year further off, not law before): 17.8% and 4.4% one year later, 2.4% and 1.1% three years later, 1.0% and 1.1% four years later. The plan said "pairs shuffled between years"; this is how it was done. A first run of this control showed 0.0% because of a mistake in the program (year against distance), fixed.
+
+Fingerprint note: the sha256 above is of the file with Windows line endings. The same file as GitHub serves it (plain line endings) has sha256 5b69a3e316c759fb7c2e7c33aa890225f1fc890960d179b90debe2a08c0bea84. The content is the same.
