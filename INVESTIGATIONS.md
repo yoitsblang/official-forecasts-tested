@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Which big school districts don't use the federal grant for children in public housing? | **43 of 82** show no payment for fiscal 2023 to 2026. The program office confirms that the eight we named didn't apply. The next deadline is February 1, 2027 ([finding 159](findings/159-impact-aid-housing.md)) |
 | How many of Connecticut's new laws were changed by another law of the same year? | **118 sections of 2,124**, 65 of them before or on the day they began. A rule that hospitals must count food-stamp families as poor enough for help from January 1 was repealed one day after it was signed ([finding 158](findings/158-rewritten-laws.md)) |
 | "The difference divides by 9, so two digits are switched": how often is the bookkeeper's trick right? | **47 times in 100.** A misplaced decimal point divides by 9 as well. If the difference in cents divided by 9 is one digit followed by zeros, it's right 93 times in 100 ([finding 156](findings/156-adding-up-tricks.md)) |
 | When are Connecticut's hotels busy, and did the World Cup summer show? | **Summer has overtaken October** since the pandemic. June and July 2026 grew almost 5 points more than the months around them, the largest such bump of 12 years ([finding 157](findings/157-hotel-months.md)) |

@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**43 large school districts could ask for a federal grant for children in public housing**](findings/159-impact-aid-housing.md) About $50,000 a year for a district with 800 such children. Deadline February 1.
 - [**118 sections of Connecticut's new laws were rewritten by another law of the same year**](findings/158-rewritten-laws.md) Half of them within a day. Four that matter to people outside the Capitol.
 - [**Summer has overtaken October in Connecticut's hotels**](findings/157-hotel-months.md) And the World Cup summer left a small mark.
 - [**"The difference divides by 9, so two digits are switched": right less than half the time**](findings/156-adding-up-tricks.md) Four old bookkeeping tricks, tested on 18,000 lists, and one that works.
