@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**We rebuilt 5,343 Connecticut school ratings, and every one was right**](findings/155-school-ratings-rebuilt.md) And one small rule that costs schools points.
+- [**Which Connecticut licenses lapse before they are renewed**](findings/154-which-licenses-lapse.md) 50 trades compared, and the end dates that come next.
 - [**The gap clock: how long shops last, read from missing license numbers**](findings/153-the-gap-clock.md) A new method, tested where the truth is known, then used on Connecticut's car shops.
 - [**What Connecticut law sets for 2027: 60 dates in plain words**](findings/152-connecticut-law-dates-2027.md) Cash rounding, sick leave from the first worker, ticket prices, .gov websites and more, each with its law.
 - [**Three in ten finished tax-break projects reported the jobs they promised**](findings/151-promised-jobs.md) 663 projects in New York, 54,844 jobs promised, 18,705 reported. The halfway point already shows who will get there.

@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| In which trades do Connecticut licenses lapse before they are renewed? | **Home improvement contractors most often.** 9.7% renewed one to six months late, vaping dealers 8.0%, electricians and plumbers far less. 5,764 of 157,310 holders in 50 kinds were more than 30 days late ([finding 154](findings/154-which-licenses-lapse.md)) |
+| Do Connecticut's school ratings follow from the schools' own numbers? | **Yes, all of them.** 5,343 ratings, 10,982 totals and 146,649 single parts rebuilt without one mistake. Too few students at the fitness test cost schools points 711 times ([finding 155](findings/155-school-ratings-rebuilt.md)) |
 | Can a list of only the valid licenses tell how long shops last? | **Yes, from the numbers that are missing.** Tested on six trades where the truth is known: average miss 4 to 6 points, against 12 for the habit. Car shops: about half of the licenses are still valid after nine years ([finding 153](findings/153-the-gap-clock.md)) |
 | What does Connecticut law set for 2027? | **60 dates in plain words, 32 of them on January 1.** Five dates printed in the law book were already moved or removed by the acts of 2026 ([finding 152](findings/152-connecticut-law-dates-2027.md)) |
 | Do New York projects with a tax break create the jobs they promised? | **By their own last report, 31 percent do: 205 of 663 projects that ended 2021 to 2024.** 36 percent reported zero jobs, and many of those zeros may just be blanks. With the year before instead, it is 41 percent ([finding 151](findings/151-promised-jobs.md)) |
