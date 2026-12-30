@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Summer has overtaken October in Connecticut's hotels**](findings/157-hotel-months.md) And the World Cup summer left a small mark.
+- [**"The difference divides by 9, so two digits are switched": right less than half the time**](findings/156-adding-up-tricks.md) Four old bookkeeping tricks, tested on 18,000 lists, and one that works.
 - [**We rebuilt 5,343 Connecticut school ratings, and every one was right**](findings/155-school-ratings-rebuilt.md) And one small rule that costs schools points.
 - [**Which Connecticut licenses lapse before they are renewed**](findings/154-which-licenses-lapse.md) 50 trades compared, and the end dates that come next.
 - [**The gap clock: how long shops last, read from missing license numbers**](findings/153-the-gap-clock.md) A new method, tested where the truth is known, then used on Connecticut's car shops.
