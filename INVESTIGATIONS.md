@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do New York's tax-break projects pay counties, towns and schools what they agreed? | **As reported, yes: $3.50 billion of $3.52 billion due for 2021 to 2024, 99.5 percent.** But in 97 percent of the rows the two amounts are identical, so the table can't prove payment. The state was asked how it is filled in ([finding 150](findings/150-tax-break-payments.md)) |
 | Do most new restaurants in Connecticut close within a year? | **No. 85 percent of restaurant liquor permits were still in force after one year, 63 percent after three.** A pandemic extension made newer ones look better, which the second count caught ([finding 149](findings/149-new-shops-survival.md)) |
 | Does Connecticut get its share of online casino games and sports bets? | **Yes, on what the operators reported: 581 of 584 monthly payments agree to the dollar, $535.5 million in all.** The higher casino rate of October 2026 arrived. Three small rows went to the agency as questions ([finding 148](findings/148-gaming-share.md)) |
 | Are Connecticut's towns ready for the .gov deadline of July 1, 2027? | **144 of 169 own a .gov address and 119 use it for their website.** No one is late. Three former town addresses belong to strangers today, so an old name is worth keeping ([finding 147](findings/147-dotgov-towns.md)) |
