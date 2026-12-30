@@ -62,12 +62,3 @@ A held (223, at least 150). B failed (33, at least 50). C held (17a-4, 16-50v, 2
 Second reader, blind, 65 cases mixed with 25 good pointers: all 25 good ones passed. Of the 65: 60 confirmed (39 wrong number, 12 moved, 9 shifted paragraph), 3 fine, 1 definition deleted from a living section, 1 unclear. Only the 60 are counted. 16 of them come from the practice half, 44 from the exam half.
 
 2026 acts: five of the 60 were repaired (four to the very number we had named, one to a newer section), a sixth stands in a section that was itself repealed. 54 are open; for five of those the right place is a best guess. One more pointer became stale in 2026: 10-76ooo still sends a report to the office of section 10-15o, which Public Act 26-68 repealed.
-
-## Added after the end: definitions that aren't where the law says
-
-A sharper test: “X” has the same meaning as in section N, but section N never defines X. Six hits, read by hand, four real:
-- 10-156gg takes “minority” from 10-156bb. Public Act 23-167 replaced that definition with “diverse” in 2023, so the word is defined nowhere.
-- 4a-2 takes “security” from 4b-30 (office leases). 4b-130 has the security definitions: a lost digit.
-- 19a-904c takes “hospital” from 19a-490d (needlestick injuries). 19a-490 defines it: a letter too many.
-- 22a-471 takes “customer” from 25-32a, which defines “consumer”.
-The other two (8-169b, 21a-420) were fine. Not sent: kept for the office's answer, so that it gets one letter, not two.
