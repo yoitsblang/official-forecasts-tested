@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do companies that the state has closed still hold active state licenses? | **At least 636.** 279 of these licenses began their present period after the closing. 26,717 companies were closed since October for missing yearly reports. Not a sign that a firm works illegally; the offices were asked ([finding 165](findings/165-closed-on-paper.md)) |
 | Who has registered as a data broker in Connecticut before selling without a registration is banned on January 1? | **60 approved, 31 waiting, none from Connecticut.** California lists 625; about one in seven of them is on Connecticut's list. That doesn't show that anybody breaks a rule. Forecast sealed ([finding 164](findings/164-data-brokers.md)) |
 | When one passage of Connecticut law is changed, does its near-copy elsewhere get changed too? | **In 57% of 324 cases, yes.** In five others we found a real difference and no reason in the official summaries, for example hearing requests that still need certified mail for one kind of contractor. No mistake is proven ([finding 163](findings/163-twin-passages.md)) |
 | Which dollar amounts in Connecticut law changed, and have town websites caught up? | **104 changed, 94 of them upward.** Of 83 towns that name the fee for putting a deed on record, 78 give the new one; five still had the old one on a page ([finding 162](findings/162-dollar-amounts-changed.md)) |
