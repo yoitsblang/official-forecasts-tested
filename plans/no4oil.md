@@ -1,0 +1,28 @@
+# F608. Six months before New York bans No. 4 heating oil: who still has a permit to burn it?
+Plan written 05:27 PM, December 30, 2026. Seen before: the number of rows by main fuel and status (No. 4 as main fuel: 166 current, 552 expired), one sample row, and the law's dates from a web search.
+**The law.** Local Law 32 of 2023: no No. 4 oil in any building from July 1, 2027 (city buildings from July 1, 2025). To be read in the original before anything is written.
+**Data.** The environment department's boiler permits (f4rp-2kvy), with main and second fuel, building, issue and end date, status. City boiler permits (rbx6-tga4) for signs of a change since.
+**Counts.** 1. Buildings with a permit that is current today and names No. 4 as main or as second fuel, and how many end before July 1, 2027. 2. Buildings whose LAST permit named No. 4 and ran out, with no newer permit for another fuel: unknown, may have changed without a paper. 3. Buildings that had No. 4 and got a permit for another fuel afterwards, by year and by new fuel: the speed. 4. At that speed, how many are left on July 1, 2027. 5. By borough.
+**Guesses.** A. At least 200 buildings with a current permit that names No. 4 (62%). B. In the last 12 months fewer than half as many changed as still have to (57%). C. Of those that changed since 2024, at least 60% went to No. 2 oil, not gas or electricity (57%).
+**What it can't show.** What a building burns today: a permit is a permission. No building or owner is named in public.
+
+## First count, December 30, 2026 (permits)
+295 buildings with a current permit naming No. 4 (162 as main fuel, 133 as second fuel behind gas), all ending by June 30, 2027. **A held.** 12 buildings got a newer permit for another fuel in the last 12 months: **B held.** Since 2024 36 of 45 changes went to gas and 9 to No. 2: **C failed.** 526 more buildings had a No. 4 permit that ran out in 2025 or 2026 with nothing newer in the file. The law's text (read in the original): "No work permit, certificate of operation, or registration for a boiler to burn fuel oil grade no. 4 shall be issued or renewed on or after June 30, 2024"; the file has 273 with an issue date after that day, most of them in the half year after it.
+
+## Second part, added 05:29 PM, December 30, 2026, after seeing only four numbers
+Seen: rows of the city's yearly energy reports (5zyy-y8am, Local Law 84, large buildings) with No. 4 oil use above nothing: 1,316 for 2022, 1,186 for 2023, 923 for 2024, 657 for 2025.
+**Counts.** Properties, not rows; how much oil; what became of the 2024 burners in 2025 (stopped, still, no report); what those that stopped use instead; how many of the 2025 burners have a current No. 4 permit; by borough and size.
+**Guesses.** D. Of the 2024 burners that reported again, at least a quarter reported no No. 4 for 2025 (67%). E. Of the 2025 burners, less than half have a current permit that names No. 4 (57%). F. More of those that stopped went to No. 2 oil than to gas alone (57%).
+**Forecast to fix.** The number of properties reporting No. 4 for 2026 (published in late 2027), by the last rates of stopping; and what is left on July 1, 2027.
+**Can't show.** Buildings under 25,000 square feet; a wrong entry by the owner; whether the oil was the last of a tank.
+
+## Second count, 05:34 PM, December 30, 2026
+Properties reporting No. 4 oil: 1,314 for 2022, 1,152, 923, 657 for 2025 (46.3, 32.8, 27.0, 17.6 million gallons, parts of bigger properties left out). Of the 923 burners of 2024, 814 reported again: 269 stopped (33%; the year before 26%, before that 17%), 545 went on; 112 others were new or back. Of the 269 that stopped 197 report No. 2 oil, 65 gas only. **D held, F held.** Of the 657 burners of 2025 only 63 have a current city permit that names No. 4: **E held, by far**; 239 have a permit for another fuel issued since 2025, so some of the 657 have changed since.
+**Forecast, fixed now:** properties reporting No. 4 for 2026 (published late in 2027): 470, range 390 to 550 (657 x 545/923 going on, plus new or back at last year's rate).
+**Open before anything is published:** how good the building numbers match; who the 114 schools are (the ban for city property began July 1, 2025); blind count.
+
+## Blind count G319, 05:40 PM, December 30, 2026
+Agrees on every number. Better rule taken over: a group whose parts report too is left out ("net"): 1,244, 1,093, 880 and 620 properties; 46.3, 32.8, 27.0 and 17.6 million gallons. Forecast for 2026 on the net count: 435, range 360 to 510. It also found that the two files disagree: 220 of the 2025 burners hold a current permit for No. 2 oil.
+**New question, written before it is counted.** Is that only timing? Count the net 2025 burners whose current permit for No. 2 (or gas, without No. 4) was issued BEFORE January 1, 2025, so that it covers the whole year. Guess: at least 60. (45%) For them: did they also report No. 2, and did they report as many gallons of No. 4 as in 2024? If the permits were right and the reports were labelled wrongly, the same owners should also have reported No. 4 in the years before; that can't be told apart from here and must be said.
+
+**Result, 05:41 PM, December 30, 2026: the guess failed.** Of the 620 burners 212 have a current permit for No. 2 oil, but only 22 of these are from before 2025 (guess: at least 60). So most of the difference is timing: they may have changed in 2025 or 2026. "The files disagree" is not claimed. 63 have a current No. 4 permit, 239 one for another fuel, 318 neither (154 had one for No. 4 that ran out, 135 are not in the file under their building number). The file seems to overwrite the old fuel at a renewal, so it can't show who changed when.

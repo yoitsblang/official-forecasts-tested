@@ -1,0 +1,53 @@
+{
+ "properties": {
+  "2022": 1244,
+  "2023": 1093,
+  "2024": 880,
+  "2025": 620
+ },
+ "million gallons": {
+  "2022": 46.3,
+  "2023": 32.8,
+  "2024": 27.0,
+  "2025": 17.6
+ },
+ "2025": {
+  "burners": 620,
+  "current No. 4 permit": 63,
+  "current permit for No. 2 or gas only": 239,
+  "of these No. 2": 212,
+  "No. 2 permit issued before 2025": 22,
+  "of these reported no No. 2 oil at all": 18,
+  "of these one building number": 17,
+  "gallons of No. 4 these reported 2025": 516905,
+  "same ones 2024": 506225,
+  "reported No. 4 in 2024 too": 19,
+  "schools": 0,
+  "had a No. 4 permit before in the file": 0,
+  "No. 2 permits by year issued": {
+   "2024": 22,
+   "2025": 69,
+   "2026": 121
+  },
+  "neither": 318,
+  "neither, No. 4 permit ran out": 154,
+  "neither, building not in the file": 135,
+  "neither, million gallons": 9.3,
+  "neither, schools": 85,
+  "middle gallons": 22719
+ },
+ "2024 burners a year later": {
+  "all": 880,
+  "again": 772,
+  "still": "513",
+  "stopped": "259",
+  "new_or_back": 108
+ },
+ "forecast 2026": 438,
+ "No. 4 permits": {
+  "buildings with a current one": 295,
+  "last end": "2027-06-30",
+  "issue date after June 30, 2024": 273
+ },
+ "rows per building with several requests": 0.157
+}
