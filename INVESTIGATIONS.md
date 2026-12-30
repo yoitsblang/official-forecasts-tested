@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Which dollar amounts in Connecticut law changed, and have town websites caught up? | **104 changed, 94 of them upward.** Of 83 towns that name the fee for putting a deed on record, 78 give the new one; five still had the old one on a page ([finding 162](findings/162-dollar-amounts-changed.md)) |
 | Which time limits in Connecticut law changed, and do official pages show the new ones? | **Close to 50 changed, three out of four got longer.** Nine official pages and forms still show an old rule; the three offices were told on December 30, 2026 ([finding 161](findings/161-deadlines-changed.md)) |
 | Why does the MTA's monthly table show far fewer riders at some stations than its hourly one? | **Explained.** The month counts a way of paying only if it has data on every day. That fits all 5,088 station-months we tested; our first suspicion of an error was wrong ([finding 160](findings/160-subway-months.md)) |
 | Which big school districts don't use the federal grant for children in public housing? | **43 of 82** show no payment for fiscal 2023 to 2026. The program office confirms that the eight we named didn't apply. The next deadline is February 1, 2027 ([finding 159](findings/159-impact-aid-housing.md)) |
