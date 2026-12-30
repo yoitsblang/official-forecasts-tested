@@ -1,4 +1,4 @@
-"""F530: Medicare's renewal dates and what happens to small practices that let them pass.
+"""F530: Medicare's renewal dates and what the monthly lists show afterwards.
 python -m augur.revalidate get 2026-12-01 [more dates]     streams one monthly list, keeps ids, dates, state and specialty only
 Rules: research/revalidate/PLAN.md"""
 import csv, io, os, re, sys, time
