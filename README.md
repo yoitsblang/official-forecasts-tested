@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Two days before the ban: who has signed up as a data broker in Connecticut?**](findings/164-data-brokers.md) 60 companies approved, 31 waiting, and how to ask them to delete what they have about you.
 - [**When Connecticut changes one law, does its near-copy get changed too?**](findings/163-twin-passages.md) In 57% of the cases. One contractor can ask for a hearing by ordinary letter, for another the law still says certified mail.
 - [**What Connecticut charges, fines and pays has changed**](findings/162-dollar-amounts-changed.md) A notary may charge $10 instead of $5, a deed costs $70 to put on record instead of $60, and the tax-free week now covers clothes under $300.
 - [**Connecticut changed these deadlines, and some official pages still show the old ones**](findings/161-deadlines-changed.md) 40 days instead of 60 to protest a wrong unemployment charge, 15 instead of 30 to pay a subcontractor on a state job, and more.

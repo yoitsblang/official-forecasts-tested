@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Who has registered as a data broker in Connecticut before selling without a registration is banned on January 1? | **60 approved, 31 waiting, none from Connecticut.** California lists 625; about one in seven of them is on Connecticut's list. That doesn't show that anybody breaks a rule. Forecast sealed ([finding 164](findings/164-data-brokers.md)) |
 | When one passage of Connecticut law is changed, does its near-copy elsewhere get changed too? | **In 57% of 324 cases, yes.** In five others we found a real difference and no reason in the official summaries, for example hearing requests that still need certified mail for one kind of contractor. No mistake is proven ([finding 163](findings/163-twin-passages.md)) |
 | Which dollar amounts in Connecticut law changed, and have town websites caught up? | **104 changed, 94 of them upward.** Of 83 towns that name the fee for putting a deed on record, 78 give the new one; five still had the old one on a page ([finding 162](findings/162-dollar-amounts-changed.md)) |
 | Which time limits in Connecticut law changed, and do official pages show the new ones? | **Close to 50 changed, three out of four got longer.** Nine official pages and forms still show an old rule; the three offices were told on December 30, 2026 ([finding 161](findings/161-deadlines-changed.md)) |
