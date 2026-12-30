@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do small rural school districts skip a year of the federal grant they could have every year? 39,495 awards, 2017 to 2026 | **Rarely, and less than before.** Of the districts with a grant the year before and after, 8% had none in 2018, 5% in 2022, 1% in 2025. All 45 Connecticut districts have it in 2026. Counted once |
 | What happens after the date on which a practice must renew its Medicare enrollment? 45,919 enrollments | **21% drop off Medicare's list, against 5 to 6% without a date. 4 in 10 of them come back**, with a middle gap of two months. The files give no reason ([finding 144](findings/144-medicare-renewals.md)) |
 | Who doesn't take the federal police grant that is set aside for them? 4,823 listed amounts, 2021 to 2024 | **1,183 show no award on record, $20.5 million.** Half of the amounts under $15,000, 2% of those over $50,000. A place may say no, and some awards come late ([finding 143](findings/143-police-grants.md)) |
 | How many typing mistakes are in the public tables of Connecticut, New York and the CDC? 1,870 tables | **37 that two readers confirm.** About 10 more are probably still hidden in Connecticut's (4 to 17). Four of thirteen guesses failed ([finding 142](findings/142-file-doctor.md)) |
