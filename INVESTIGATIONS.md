@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Does the government act later against companies that suddenly take over a Medicare service? 2015 to 2024 | **More often, yes, for equipment.** New and big 8% (2019 to 2022) and 24% (2023 and 2024), big but there before about 1%. Most of the gap is the kind of service. Two of seven guesses failed ([finding 141](findings/141-new-and-big.md)) |
 | Did the grants Connecticut lists for its towns reach them? 5,170 amounts, 2020 to 2026 | **Yes, nearly always to the dollar.** One was held back by law. Road aid is exact, and school aid fits within 0.04% in total. 81 rows of the public table show another town's amount ([finding 140](findings/140-town-grants.md)) |
 | Does the state pay companies that its own register lists as dissolved? 6,099 companies matched, payments since July 2025 | **Hardly ever.** 31 were paid $1,000 or more over half a year after their listed end, $3.85 million of about $11 billion. An equal name can be another company, so we don't read more into it |
 | Do the websites listed for Connecticut businesses still open? 63,298 addresses | **23% don't, and 826 now show gambling or adult pages.** Many of those firms have closed, so it isn't one in four businesses ([finding 139](findings/139-dead-websites.md)) |
