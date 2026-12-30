@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**The gap clock: how long shops last, read from missing license numbers**](findings/153-the-gap-clock.md) A new method, tested where the truth is known, then used on Connecticut's car shops.
 - [**What Connecticut law sets for 2027: 60 dates in plain words**](findings/152-connecticut-law-dates-2027.md) Cash rounding, sick leave from the first worker, ticket prices, .gov websites and more, each with its law.
 - [**Three in ten finished tax-break projects reported the jobs they promised**](findings/151-promised-jobs.md) 663 projects in New York, 54,844 jobs promised, 18,705 reported. The halfway point already shows who will get there.
 - [**Do New York's tax-break projects pay what they agreed?**](findings/150-tax-break-payments.md) Agencies report 99.5 percent of $3.52 billion as paid. The table can't prove it, and one of our own methods failed on the way.
