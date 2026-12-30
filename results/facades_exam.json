@@ -1,0 +1,150 @@
+{
+ "exam": {
+  "9B": {
+   "n": 3478,
+   "said": 1771,
+   "missed": 1775,
+   "auc": 0.722,
+   "hand_auc": 0.613,
+   "top_fifth": 81.9,
+   "low_fifth": 29.4,
+   "average": 51.0,
+   "top_fifth_hand": 67.3
+  },
+  "9C": {
+   "n": 2946,
+   "said": 1441,
+   "missed": 1418,
+   "auc": 0.696,
+   "hand_auc": 0.624,
+   "top_fifth": 80.8,
+   "low_fifth": 30.4,
+   "average": 48.1,
+   "top_fifth_hand": 70.6
+  }
+ },
+ "rounds": {
+  "8A": {
+   "buildings": 5082,
+   "filed_by_dec30": 1319,
+   "share": 26.0,
+   "left": 3763,
+   "in_time_after": 1936,
+   "missed": 1827,
+   "missed_share_of_left": 48.6,
+   "missed_share_of_all": 36.0,
+   "later_within_year": 610,
+   "no_trace": 62,
+   "missed again / first time": [
+    66.5,
+    1718,
+    33.5,
+    2045
+   ]
+  },
+  "8B": {
+   "buildings": 4155,
+   "filed_by_dec30": 1461,
+   "share": 35.2,
+   "left": 2694,
+   "in_time_after": 1285,
+   "missed": 1409,
+   "missed_share_of_left": 52.3,
+   "missed_share_of_all": 33.9,
+   "later_within_year": 498,
+   "no_trace": 61,
+   "missed again / first time": [
+    72.3,
+    806,
+    43.8,
+    1888
+   ]
+  },
+  "8C": {
+   "buildings": 4158,
+   "filed_by_dec30": 1594,
+   "share": 38.3,
+   "left": 2564,
+   "in_time_after": 1255,
+   "missed": 1309,
+   "missed_share_of_left": 51.1,
+   "missed_share_of_all": 31.5,
+   "later_within_year": 639,
+   "no_trace": 78,
+   "missed again / first time": [
+    73.1,
+    543,
+    45.1,
+    2021
+   ]
+  },
+  "9A": {
+   "buildings": 5791,
+   "filed_by_dec30": 1291,
+   "share": 22.3,
+   "left": 4500,
+   "in_time_after": 2269,
+   "missed": 2231,
+   "missed_share_of_left": 49.6,
+   "missed_share_of_all": 38.5,
+   "later_within_year": 805,
+   "no_trace": 83,
+   "missed again / first time": [
+    64.6,
+    1845,
+    39.2,
+    2655
+   ]
+  },
+  "9B": {
+   "buildings": 4671,
+   "filed_by_dec30": 1193,
+   "share": 25.5,
+   "left": 3478,
+   "in_time_after": 1703,
+   "missed": 1775,
+   "missed_share_of_left": 51.0,
+   "missed_share_of_all": 38.0,
+   "later_within_year": 645,
+   "no_trace": 96,
+   "missed again / first time": [
+    65.2,
+    1253,
+    43.1,
+    2225
+   ]
+  },
+  "9C": {
+   "buildings": 4663,
+   "filed_by_dec30": 1717,
+   "share": 36.8,
+   "left": 2946,
+   "in_time_after": 1528,
+   "missed": 1418,
+   "missed_share_of_left": 48.1,
+   "missed_share_of_all": 30.4,
+   "later_within_year": 487,
+   "no_trace": 93,
+   "missed again / first time": [
+    66.4,
+    893,
+    40.2,
+    2053
+   ]
+  },
+  "10A": {
+   "buildings": 6369,
+   "filed_by_dec30": 1988,
+   "share": 31.2,
+   "left": 4381
+  }
+ },
+ "sealed for February 21, 2027": {
+  "will miss": 2292,
+  "range": [
+   1900,
+   2680
+  ],
+  "not filed by December 30, 2026": 4381
+ }
+}

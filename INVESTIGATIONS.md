@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| How many tall New York buildings will miss the facade deadline on February 21, 2027? | **About 2,290 of the 4,381 that hadn't filed by December 30 (1,900 to 2,680).** Tested on 2023 (said 1,771, came 1,775) and 2024 (1,441, 1,418). Three of five guesses failed ([finding 173](findings/173-facade-deadline.md)) |
 | Are New York's cooling towers tested every month, as the law asks since May 2026? | **Mostly yes, and the city's 81% is right.** Towers that report no tests had other faults in 45% of visits, the rest in 17%, but they were visited no more often. Two guesses and our first comparison were wrong ([finding 172](findings/172-cooling-towers.md)) |
 | Six months before New York bans No. 4 heating oil: who still burns it? | **620 big properties reported it for 2025, down from 1,244 for 2022.** 318 of them have neither a valid No. 4 permit nor one for another fuel. Forecast for 2026: about 435. Two of our guesses failed ([finding 171](findings/171-no4-oil.md)) |
 | Do New York's steps against missing heat work better than before, as the Comptroller's 2025 report says (62% fewer complaints after a violation)? | **The jump seems to come from a last winter counted before it began.** With data to October 2024 we get the report's numbers within two points, with the whole winter 26%, 30% and 30%. Against equal buildings a violation goes with 7% fewer complaints or less ([finding 170](findings/170-heat-report.md)) |
