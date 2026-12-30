@@ -24,7 +24,7 @@
 
 In 97 percent of the rows the two amounts are exactly the same, down to the cent. Fifty-two of 101 agencies never report a difference of more than a dollar. That fits companies that pay their bills. It would also fit an agency that types the bill into both columns. The table can't tell the two apart, because it holds no receipts.
 
-So the fair sentence is: agencies *reported* payments equal to 99.5 percent of what they *reported* as due. We asked the state's Authorities Budget Office on December 30 how the paid amount is filled in, and told it about eight amounts that look mistyped. The answer will be added here.
+So the fair sentence is: agencies *reported* payments equal to 99.5 percent of what they *reported* as due. We asked the state's Authorities Budget Office on December 30 how the paid amount is filled in, and told it about eight amounts that look mistyped. It answered the same day: every figure is reported by the agencies themselves, the office has not checked them, and questions about a figure go to the agency that filed it. So the eight amounts are neither confirmed nor explained, and how the paid column is filled in stays open.
 
 ## An idea that didn't work
 
