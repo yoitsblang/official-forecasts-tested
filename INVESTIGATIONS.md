@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Which time limits in Connecticut law changed, and do official pages show the new ones? | **Close to 50 changed, three out of four got longer.** Nine official pages and forms still show an old rule; the three offices were told on December 30, 2026 ([finding 161](findings/161-deadlines-changed.md)) |
 | Why does the MTA's monthly table show far fewer riders at some stations than its hourly one? | **Explained.** The month counts a way of paying only if it has data on every day. That fits all 5,088 station-months we tested; our first suspicion of an error was wrong ([finding 160](findings/160-subway-months.md)) |
 | Which big school districts don't use the federal grant for children in public housing? | **43 of 82** show no payment for fiscal 2023 to 2026. The program office confirms that the eight we named didn't apply. The next deadline is February 1, 2027 ([finding 159](findings/159-impact-aid-housing.md)) |
 | How many of Connecticut's new laws were changed by another law of the same year? | **118 sections of 2,124**, 65 of them before or on the day they began. A rule that hospitals must count food-stamp families as poor enough for help from January 1 was repealed one day after it was signed ([finding 158](findings/158-rewritten-laws.md)) |
