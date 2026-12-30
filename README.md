@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Towns and .gov**](findings/147-dotgov-towns.md) By July 1, 2027 every Connecticut town needs a .gov website. 119 of 169 have one, and three old town addresses now belong to strangers.
 - [**Law signposts**](findings/146-law-signposts.md) Connecticut's law book sends the reader to another section 71,943 times. 54 of those signposts still name the wrong place, most by one letter or digit.
 - [**Town reserves**](findings/145-town-reserves.md) Around the 2008 recession eight in ten Connecticut towns never drew out more than 5% of a year's spending. In 2023 the middle town held 19%, nearly twice as much as in 2010.
 - [**Medicare renewal dates**](findings/144-medicare-renewals.md) After its renewal date, about one Medicare enrollment in five drops off Medicare's list, against one in twenty without a date. Four in ten of them come back, after a gap of about two months in the middle.

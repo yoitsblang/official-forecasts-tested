@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Are Connecticut's towns ready for the .gov deadline of July 1, 2027? | **144 of 169 own a .gov address and 119 use it for their website.** No one is late. Three former town addresses belong to strangers today, so an old name is worth keeping ([finding 147](findings/147-dotgov-towns.md)) |
 | Do the cross-references in Connecticut's General Statutes lead where they say? | **Almost all of 71,943 do. 60 name the wrong place, six of them already dealt with in 2026, 54 still open.** Editing slips, they don't make a law invalid. The office that edits the book has the list ([finding 146](findings/146-law-signposts.md)) |
 | How deep did Connecticut's 169 towns dip into their reserves in the 2008 recession, and what do they hold now? | **82% never drew out more than 5% of a year's spending within three years, nine in ten stayed within 7.4%. The middle town held 19.4% in 2023.** That doesn't show it's too much: towns also raised taxes and cut ([finding 145](findings/145-town-reserves.md)) |
 
