@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Why does the MTA's monthly table show far fewer riders at some stations than its hourly one? | **Explained.** The month counts a way of paying only if it has data on every day. That fits all 5,088 station-months we tested; our first suspicion of an error was wrong ([finding 160](findings/160-subway-months.md)) |
 | Which big school districts don't use the federal grant for children in public housing? | **43 of 82** show no payment for fiscal 2023 to 2026. The program office confirms that the eight we named didn't apply. The next deadline is February 1, 2027 ([finding 159](findings/159-impact-aid-housing.md)) |
 | How many of Connecticut's new laws were changed by another law of the same year? | **118 sections of 2,124**, 65 of them before or on the day they began. A rule that hospitals must count food-stamp families as poor enough for help from January 1 was repealed one day after it was signed ([finding 158](findings/158-rewritten-laws.md)) |
 | "The difference divides by 9, so two digits are switched": how often is the bookkeeper's trick right? | **47 times in 100.** A misplaced decimal point divides by 9 as well. If the difference in cents divided by 9 is one digit followed by zeros, it's right 93 times in 100 ([finding 156](findings/156-adding-up-tricks.md)) |
@@ -148,7 +149,7 @@ Reported by e-mail the same day: the errors in the state's files to Connecticut'
 | Checked | Result |
 |---|---|
 | Schools, hospitals and big apartment buildings in the state's 9-1-1 address file | **Gap.** 21% of schools and 19% of child care centers aren't there under their own number: [finding 72](findings/72-911-addresses.md) |
-| Metro-North's on-time share against its own list of late trains | **Mismatch.** Substitute buses count as on-time trains; the wrong clock times in the list were corrected by the MTA on December 29, 2026 ([finding 64](findings/64-railroad-buses.md)) |
+| Metro-North's on-time share against its own list of late trains | **Explained and corrected.** Planned substitute buses are part of the scheduled service by the railroad's definition, and the MTA will add a note; the wrong clock times in the list were corrected on December 29, 2026 ([finding 64](findings/64-railroad-buses.md)) |
 | All 643 files on the state's open-data site: whole blocks entered twice | **20 files have them** ([finding 65](findings/65-doubled-files.md)) |
 | The state's payment file, 6 million rows, fiscal 2020 to 2026: is any bill in it twice? | **1,448 bills are**, $110.3 million. Where the Comptroller's printed books can be compared exactly, the money was booked once. The Comptroller's office confirmed it: one payment in two transfers, with the full amount on both rows ([finding 66](findings/66-checkbook-doubles.md)) |
 | Do state agencies keep purchases just under the new $25,000 quote line? | **Not shown.** More orders just below it than before, but not clearly more than at amounts that mean nothing |
