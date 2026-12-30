@@ -8,7 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
-| Did the grants Connecticut lists for its towns reach them? 5,170 amounts, 2020 to 2026 | **Yes, nearly always to the dollar.** One was held back by law. 81 rows of the public table show another town's amount ([finding 140](findings/140-town-grants.md)) |
+| Did the grants Connecticut lists for its towns reach them? 5,170 amounts, 2020 to 2026 | **Yes, nearly always to the dollar.** One was held back by law. Road aid is exact, and school aid fits within 0.04% in total. 81 rows of the public table show another town's amount ([finding 140](findings/140-town-grants.md)) |
 | Does the state pay companies that its own register lists as dissolved? 6,099 companies matched, payments since July 2025 | **Hardly ever.** 31 were paid $1,000 or more over half a year after their listed end, $3.85 million of about $11 billion. An equal name can be another company, so we don't read more into it |
 | Do the websites listed for Connecticut businesses still open? 63,298 addresses | **23% don't, and 826 now show gambling or adult pages.** Many of those firms have closed, so it isn't one in four businesses ([finding 139](findings/139-dead-websites.md)) |
 | Is a missing yearly report a sign that a business is closing? | **A weak one.** Silent firms close about twice as often, but nine in ten don't within a year. 4,220 formerly punctual firms are silent now ([finding 138](findings/138-closing-signs.md)) |

@@ -34,12 +34,27 @@ It matters if you use the table. Eastford, a town of about 1,600 people, appears
 
 We told the state office that publishes the table on the same day and sent it the rows.
 
+## Added the same evening: school aid and road aid
+
+The first check left out the two best-known grants. We did them next, with a [plan of their own](../plans/school-road-aid.md) and a second count.
+
+| Fiscal 2020 to 2026 | Listed | Paid |
+|---|---|---|
+| Road aid | $440.00 million | $440.00 million |
+| School aid (Education Cost Sharing) | $15.516 billion | $15.511 billion |
+
+**Road aid is exact.** Every town got the listed amount in every year, to the cent.
+
+**School aid fits in total, but only 1 in 6 yearly amounts is equal to the dollar.** The reason is April. In towns that get three payments a year, October and January were each exactly a quarter of the listed amount, 946 times out of 946. April is where it differs. [The law](https://www.cga.ct.gov/current/pub/chap_172.htm#sec_10-263) lets the state settle earlier over- and underpayments through a later grant, and the [list](https://portal.ct.gov/SDE/Fiscal-Services/Education-Cost-Sharing-Grant-ECS-MBR/Documents) says that it leaves those settlements out. For most towns the difference is under 1%. A small town with little school aid can notice it: in fiscal 2022 one town got no April payment at all.
+
+So if your town's school aid came out different from the list, look for the settlement of an earlier year. The public files don't show it line by line.
+
 ## How we did it
 
 For each grant we looked for the payment label whose amounts match, then compared town by town. Whatever didn't fit, we searched for in all payments of that office to the same town, in the same and the next year. We wrote down three guesses first: a match for at least 40 grant years (missed by one, it was 39 of 43), at least 97 in 100 amounts equal to the dollar (held), and at least three grant years with something that doesn't fit (held).
 
 A second count was made from scratch by a separate AI agent that saw only the rules. It used the same 5,049 amounts and 121 more that we had left out. It reached the same result, and the table above follows it.
 
-**Limits.** This covers ten grants from one state office. The largest one, for schools, isn't among them, and neither is road money. We checked that the money was sent, not whether each amount was worked out correctly, and not how it was spent.
+**Limits.** The table at the top covers ten grants from one state office. School aid and road aid were added later. Hartford and a few others also got $62 million in fiscal 2025 from a separate school reform account that isn't on the school aid list, and we left it out. We checked that the money was sent, not whether each amount was worked out correctly, and not how it was spent.
 
-Sources: [grants to municipalities](https://data.ct.gov/d/5w85-2euh) and the [state checkbook](https://data.ct.gov/d/ajdm-rvz7), both from Connecticut's open data portal. The plan is in [`plans/town-grants.md`](../plans/town-grants.md).
+Sources: [grants to municipalities](https://data.ct.gov/d/5w85-2euh) and the [state checkbook](https://data.ct.gov/d/ajdm-rvz7), both from Connecticut's open data portal. The plan is in [`plans/town-grants.md`](../plans/town-grants.md). School aid list: [education department](https://portal.ct.gov/SDE/Fiscal-Services/Education-Cost-Sharing-Grant-ECS-MBR/Documents). Road aid lists: [transportation department](https://portal.ct.gov/dot/programs/town-aid-road-grants/archive?archived=true).
