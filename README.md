@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**5,170 state grants to Connecticut's towns, checked against the payments**](findings/140-town-grants.md) $3.0 billion, and the money arrived. One grant was held back on purpose. The public table mixes up eight towns that start with "East".
 - [**Nearly one in four Connecticut business websites on the open map doesn't open**](findings/139-dead-websites.md) 63,298 addresses checked. 826 now show gambling or adult pages, restaurants most often.
 - [**A punctual business stops sending its yearly report. Is it closing?**](findings/138-closing-signs.md) Twice as likely as others, yet nine in ten don't close within a year. 4,220 Connecticut firms are silent right now.
 - [**We counted our own guesses: 57 of 100 come true unseen, 83 after a practice run**](findings/137-own-guesses.md) 940 written guesses with an outcome. Most misses were too bold. The correction we had planned failed its test.
