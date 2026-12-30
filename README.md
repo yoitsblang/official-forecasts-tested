@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Three in ten finished tax-break projects reported the jobs they promised**](findings/151-promised-jobs.md) 663 projects in New York, 54,844 jobs promised, 18,705 reported. The halfway point already shows who will get there.
 - [**Do New York's tax-break projects pay what they agreed?**](findings/150-tax-break-payments.md) Agencies report 99.5 percent of $3.52 billion as paid. The table can't prove it, and one of our own methods failed on the way.
 - [**Do most restaurants close in a year?**](findings/149-new-shops-survival.md) Not in Connecticut: 85 percent of new restaurant permits are still in force after one year and 63 percent after three. Twelve trades compared.
 - [**The state's share of online betting**](findings/148-gaming-share.md) Recomputed for every operator and month since 2021: 581 of 584 payments agree to the dollar, and the new 20 percent rate arrived.
