@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| How many of Connecticut's new laws were changed by another law of the same year? | **118 sections of 2,124**, 65 of them before or on the day they began. A rule that hospitals must count food-stamp families as poor enough for help from January 1 was repealed one day after it was signed ([finding 158](findings/158-rewritten-laws.md)) |
 | "The difference divides by 9, so two digits are switched": how often is the bookkeeper's trick right? | **47 times in 100.** A misplaced decimal point divides by 9 as well. If the difference in cents divided by 9 is one digit followed by zeros, it's right 93 times in 100 ([finding 156](findings/156-adding-up-tricks.md)) |
 | When are Connecticut's hotels busy, and did the World Cup summer show? | **Summer has overtaken October** since the pandemic. June and July 2026 grew almost 5 points more than the months around them, the largest such bump of 12 years ([finding 157](findings/157-hotel-months.md)) |
 | In which trades do Connecticut licenses lapse before they are renewed? | **Home improvement contractors most often.** 9.7% renewed one to six months late, vaping dealers 8.0%, electricians and plumbers far less. 5,764 of 157,310 holders in 50 kinds were more than 30 days late ([finding 154](findings/154-which-licenses-lapse.md)) |
