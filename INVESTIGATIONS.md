@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| What does Connecticut law set for 2027? | **60 dates in plain words, 32 of them on January 1.** Five dates printed in the law book were already moved or removed by the acts of 2026 ([finding 152](findings/152-connecticut-law-dates-2027.md)) |
 | Do New York projects with a tax break create the jobs they promised? | **By their own last report, 31 percent do: 205 of 663 projects that ended 2021 to 2024.** 36 percent reported zero jobs, and many of those zeros may just be blanks. With the year before instead, it is 41 percent ([finding 151](findings/151-promised-jobs.md)) |
 | Do New York's tax-break projects pay counties, towns and schools what they agreed? | **As reported, yes: $3.50 billion of $3.52 billion due for 2021 to 2024, 99.5 percent.** But in 97 percent of the rows the two amounts are identical, so the table can't prove payment. The state was asked how it is filled in ([finding 150](findings/150-tax-break-payments.md)) |
 | Do most new restaurants in Connecticut close within a year? | **No. 85 percent of restaurant liquor permits were still in force after one year, 63 percent after three.** A pandemic extension made newer ones look better, which the second count caught ([finding 149](findings/149-new-shops-survival.md)) |
