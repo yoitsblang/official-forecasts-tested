@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Medicare renewal dates**](findings/144-medicare-renewals.md) After its renewal date, about one Medicare enrollment in five drops off Medicare's list, against one in twenty without a date. Four in ten of them come back, after a gap of about two months in the middle.
 - [**Federal police grants set aside by name**](findings/143-police-grants.md) Every year Washington lists the towns and counties that can have a police grant without competing. One in four shows no award, and half of the amounts under $15,000.
 - [**1,870 public tables, read for typing mistakes**](findings/142-file-doctor.md) 37 mistakes on the open-data sites of Connecticut, New York and the CDC, confirmed by two readers. We also hid mistakes on purpose to measure how many the search misses.
 - [**New and big at once: which Medicare billers end up barred**](findings/141-new-and-big.md) Companies that suddenly take 3% or more of the country's Medicare money for one service end up barred far more often than equally big ones that were there before. It is clear only for medical equipment, and it proves nothing about a single company.
