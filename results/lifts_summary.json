@@ -1,0 +1,186 @@
+{
+ "elevators since 2024: un": {
+  "effect": "n=66 2.051 (1.69 to 2.58)",
+  "per_1000_hours_before": 1.759,
+  "per_1000_hours_after": 3.773,
+  "others_before": 0.88,
+  "others_after": 1.8,
+  "middle": 1.72,
+  "worse": 54,
+  "of": 66,
+  "stations": 25
+ },
+ "elevators since 2024: st": {
+  "effect": "n=66 1.872 (1.33 to 2.56)",
+  "per_1000_hours_before": 0.552,
+  "per_1000_hours_after": 1.1,
+  "others_before": 1.76,
+  "others_after": 3.3,
+  "middle": 1.26,
+  "worse": 34,
+  "of": 63,
+  "stations": 25
+ },
+ "elevators since 2024: sch": {
+  "effect": "n=66 0.706 (0.66 to 0.75)",
+  "per_1000_hours_before": 2.98,
+  "per_1000_hours_after": 1.95,
+  "others_before": 1.36,
+  "others_after": 0.96,
+  "middle": 0.71,
+  "worse": 6,
+  "of": 66,
+  "stations": 25
+ },
+ "elevators since 2024: all": {
+  "effect": "n=66 1.228 (1.08 to 1.44)",
+  "per_1000_hours_before": 4.739,
+  "per_1000_hours_after": 5.723,
+  "others_before": 1.13,
+  "others_after": 1.39,
+  "middle": 1.09,
+  "worse": 38,
+  "of": 66,
+  "stations": 25
+ },
+ "elevators since December 2025, untouched: un": {
+  "effect": "n=29 1.960 (1.37 to 2.66)",
+  "per_1000_hours_before": 1.498,
+  "per_1000_hours_after": 2.951,
+  "others_before": 0.72,
+  "others_after": 1.42,
+  "middle": 1.61,
+  "worse": 21,
+  "of": 29,
+  "stations": 17
+ },
+ "elevators since December 2025, untouched: st": {
+  "effect": "n=29 1.786 (1.07 to 2.90)",
+  "per_1000_hours_before": 0.435,
+  "per_1000_hours_after": 0.84,
+  "others_before": 1.42,
+  "others_after": 2.54,
+  "middle": 1.24,
+  "worse": 14,
+  "of": 27,
+  "stations": 17
+ },
+ "escalators since 2024: un": {
+  "effect": "n=48 0.741 (0.60 to 0.89)",
+  "per_1000_hours_before": 13.35,
+  "per_1000_hours_after": 8.113,
+  "others_before": 1.6,
+  "others_after": 1.19,
+  "middle": 0.69,
+  "worse": 14,
+  "of": 48,
+  "stations": 19
+ },
+ "escalators since December 2025, untouched: un": {
+  "effect": "n=17 0.856 (0.66 to 1.06)",
+  "per_1000_hours_before": 9.943,
+  "per_1000_hours_after": 6.22,
+  "others_before": 1.2,
+  "others_after": 1.02,
+  "middle": 0.68,
+  "worse": 5,
+  "of": 17,
+  "stations": 9
+ },
+ "without the first 3 months: un": {
+  "effect": "n=59 1.955 (1.53 to 2.57)",
+  "per_1000_hours_before": 1.741,
+  "per_1000_hours_after": 3.583,
+  "others_before": 0.87,
+  "others_after": 1.71,
+  "middle": 1.74,
+  "worse": 44,
+  "of": 59,
+  "stations": 22
+ },
+ "before = two years earlier: un": {
+  "effect": "n=66 1.729 (1.46 to 2.06)",
+  "per_1000_hours_before": 1.904,
+  "per_1000_hours_after": 3.773,
+  "others_before": 1.04,
+  "others_after": 1.8,
+  "middle": 1.57,
+  "worse": 49,
+  "of": 66,
+  "stations": 25
+ },
+ "without the 10 worst: un": {
+  "effect": "n=56 1.700 (1.46 to 2.03)",
+  "per_1000_hours_before": 1.626,
+  "per_1000_hours_after": 2.88,
+  "others_before": 0.81,
+  "others_after": 1.37,
+  "middle": 1.53,
+  "worse": 44,
+  "of": 56,
+  "stations": 24
+ },
+ "false dates, never replaced: un": {
+  "effect": "n=198 0.994 (0.86 to 1.15)",
+  "per_1000_hours_before": 2.026,
+  "per_1000_hours_after": 2.104,
+  "others_before": 1.01,
+  "others_after": 1.0,
+  "middle": 0.92,
+  "worse": 70,
+  "of": 155,
+  "stations": 63
+ },
+ "elevators at new places since 2024 against others: un": {
+  "n": 60,
+  "times": 0.96
+ },
+ "without the first 3 months: st": {
+  "effect": "n=59 1.712 (1.20 to 2.41)",
+  "per_1000_hours_before": 0.565,
+  "per_1000_hours_after": 1.039,
+  "others_before": 1.8,
+  "others_after": 3.08,
+  "middle": 1.33,
+  "worse": 31,
+  "of": 56,
+  "stations": 22
+ },
+ "before = two years earlier: st": {
+  "effect": "n=66 2.100 (1.59 to 2.72)",
+  "per_1000_hours_before": 0.55,
+  "per_1000_hours_after": 1.1,
+  "others_before": 1.57,
+  "others_after": 3.3,
+  "middle": 1.52,
+  "worse": 41,
+  "of": 65,
+  "stations": 25
+ },
+ "without the 10 worst: st": {
+  "effect": "n=56 1.257 (0.92 to 1.79)",
+  "per_1000_hours_before": 0.507,
+  "per_1000_hours_after": 0.686,
+  "others_before": 1.63,
+  "others_after": 2.05,
+  "middle": 0.88,
+  "worse": 25,
+  "of": 54,
+  "stations": 25
+ },
+ "false dates, never replaced: st": {
+  "effect": "n=198 0.930 (0.76 to 1.14)",
+  "per_1000_hours_before": 0.311,
+  "per_1000_hours_after": 0.307,
+  "others_before": 0.99,
+  "others_after": 0.92,
+  "middle": 0.71,
+  "worse": 55,
+  "of": 149,
+  "stations": 63
+ },
+ "elevators at new places since 2024 against others: st": {
+  "n": 60,
+  "times": 1.54
+ }
+}

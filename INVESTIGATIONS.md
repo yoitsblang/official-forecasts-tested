@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Does a replaced subway elevator in New York break down less than the old one? | **Not so far: about twice as often.** 66 replaced since 2024, breakdowns 2.05 times what they were. A guess written down first held for the newest 29. Escalators improved ([finding 169](findings/169-replaced-elevators.md)) |
+| Does Connecticut pay companies while its tax office has an open claim against them? | Hardly ever: 5 companies in 12 months. All three of our guesses were wrong, and the rule that stops such payments seems to work |
 | When a Connecticut bill dies, does its text come back as law the next year? | **About one in thirteen does; one in five if it had passed one chamber.** Our model did no better than a simple table. Chances for 278 bills are fixed for 2027 ([finding 167](findings/167-dead-bills.md)) |
 | What happens to an LLC that skips one yearly report? | **52% were closed by the state within the year,** against 0.3% of those that were up to date. A one-minute self-check for owners, and a forecast for summer 2027 ([finding 166](findings/166-skipped-report.md)) |
 | Do companies that the state has closed still hold active state licenses? | **At least 636.** 279 of these licenses began their present period after the closing. 26,717 companies were closed since October for missing yearly reports. Not a sign that a firm works illegally; the offices were asked ([finding 165](findings/165-closed-on-paper.md)) |
