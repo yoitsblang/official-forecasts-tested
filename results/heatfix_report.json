@@ -1,0 +1,148 @@
+{
+ "violations": {
+  "report 2017-2021": 40,
+  "report 2022-2024": 62,
+  "winters 2017-18 to 2020-21": {
+   "building_winters": 11443,
+   "complaints": 166852,
+   "next_winter": 103216,
+   "drop_percent": 38.1
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-01": {
+   "building_winters": 12945,
+   "complaints": 231329,
+   "next_winter": 89450,
+   "drop_percent": 61.3
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-15": {
+   "building_winters": 12945,
+   "complaints": 231329,
+   "next_winter": 91284,
+   "drop_percent": 60.5
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-31": {
+   "building_winters": 12945,
+   "complaints": 231329,
+   "next_winter": 94767,
+   "drop_percent": 59.0
+  },
+  "winters 2021-22 to 2023-24, all data": {
+   "building_winters": 12945,
+   "complaints": 231329,
+   "next_winter": 172439,
+   "drop_percent": 25.5
+  },
+  "each winter, all data": {
+   "2017-18": 39.1,
+   "2018-19": 51.6,
+   "2019-20": 40.9,
+   "2020-21": 19.8,
+   "2021-22": 27.7,
+   "2022-23": 34.2,
+   "2023-24": 17.9,
+   "2024-25": 19.1
+  }
+ },
+ "court cases": {
+  "report 2017-2021": 39,
+  "report 2022-2024": 63,
+  "winters 2017-18 to 2020-21": {
+   "building_winters": 8667,
+   "complaints": 158111,
+   "next_winter": 95683,
+   "drop_percent": 39.5
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-01": {
+   "building_winters": 5339,
+   "complaints": 167247,
+   "next_winter": 62223,
+   "drop_percent": 62.8
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-15": {
+   "building_winters": 5339,
+   "complaints": 167247,
+   "next_winter": 63452,
+   "drop_percent": 62.1
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-31": {
+   "building_winters": 5339,
+   "complaints": 167247,
+   "next_winter": 65806,
+   "drop_percent": 60.7
+  },
+  "winters 2021-22 to 2023-24, all data": {
+   "building_winters": 5339,
+   "complaints": 167247,
+   "next_winter": 117791,
+   "drop_percent": 29.6
+  },
+  "each winter, all data": {
+   "2017-18": 34.1,
+   "2018-19": 51.1,
+   "2019-20": 36.9,
+   "2020-21": 32.9,
+   "2021-22": 36.4,
+   "2022-23": 29.2,
+   "2023-24": 26.7,
+   "2024-25": 24.4
+  }
+ },
+ "city repairs": {
+  "report 2017-2021": 31,
+  "report 2022-2024": 58,
+  "winters 2017-18 to 2020-21": {
+   "building_winters": 4991,
+   "complaints": 60953,
+   "next_winter": 42623,
+   "drop_percent": 30.1
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-01": {
+   "building_winters": 3292,
+   "complaints": 49466,
+   "next_winter": 21408,
+   "drop_percent": 56.7
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-15": {
+   "building_winters": 3292,
+   "complaints": 49466,
+   "next_winter": 21713,
+   "drop_percent": 56.1
+  },
+  "winters 2021-22 to 2023-24, data to 2024-10-31": {
+   "building_winters": 3292,
+   "complaints": 49466,
+   "next_winter": 22241,
+   "drop_percent": 55.0
+  },
+  "winters 2021-22 to 2023-24, all data": {
+   "building_winters": 3292,
+   "complaints": 49466,
+   "next_winter": 34771,
+   "drop_percent": 29.7
+  },
+  "each winter, all data": {
+   "2017-18": 24.6,
+   "2018-19": 49.8,
+   "2019-20": 31.4,
+   "2020-21": 19.1,
+   "2021-22": 35.6,
+   "2022-23": 23.0,
+   "2023-24": 31.1,
+   "2024-25": 31.3
+  }
+ },
+ "complaints but no violation": {
+  "winters 2017-18 to 2020-21": {
+   "building_winters": 111047,
+   "complaints": 598995,
+   "next_winter": 526089,
+   "drop_percent": 12.2
+  },
+  "winters 2021-22 to 2023-24": {
+   "building_winters": 87486,
+   "complaints": 452688,
+   "next_winter": 445464,
+   "drop_percent": 1.6
+  }
+ }
+}

@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do New York's steps against missing heat work better than before, as the Comptroller's 2025 report says (62% fewer complaints after a violation)? | **The jump seems to come from a last winter counted before it began.** With data to October 2024 we get the report's numbers within two points, with the whole winter 26%, 30% and 30%. Against equal buildings a violation goes with 7% fewer complaints or less ([finding 170](findings/170-heat-report.md)) |
 | Does a replaced subway elevator in New York break down less than the old one? | **Not so far: about twice as often.** 66 replaced since 2024, breakdowns 2.05 times what they were. A guess written down first held for the newest 29. Escalators improved ([finding 169](findings/169-replaced-elevators.md)) |
 | Does Connecticut pay companies while its tax office has an open claim against them? | Hardly ever: 5 companies in 12 months. All three of our guesses were wrong, and the rule that stops such payments seems to work |
 | When a Connecticut bill dies, does its text come back as law the next year? | **About one in thirteen does; one in five if it had passed one chamber.** Our model did no better than a simple table. Chances for 278 bills are fixed for 2027 ([finding 167](findings/167-dead-bills.md)) |
