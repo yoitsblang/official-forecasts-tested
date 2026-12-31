@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**If you bill a town, the first month of its budget year is usually the slow one**](findings/204-late-bills.md) 3.8 million bills in eight places. In six of them that month was slower than the one before it, 45 times out of 47.
 - [**$12.7 million of Purdue money for Oklahoma's cities and counties hasn't moved since May 2021**](findings/202-frozen-fund.md) The bankruptcy deal already counts it as theirs. The balance is the same to the cent.
 - [**Two New York State sites put foster care numbers beside the wrong county**](findings/201-saint-counties.md) St. Lawrence filed as "Saint" on one side and as "St." on the other.
 - [**Eighteen Connecticut towns carry each other's tax credit numbers**](findings/200-swapped-towns.md) Two ways to sort a list, laid side by side.
