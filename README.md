@@ -27,6 +27,12 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**The government's list of its own most dangerous dams: at three agencies the newest inspection is over five years old**](findings/197-federal-dams-dates.md) It can mean that nobody looked, or that nobody sent it in.
+- [**Four in ten failed apartment buildings with federal aid weren't inspected again within 15 months**](findings/196-failed-homes-wait.md) The rule says a year. One in five failed again.
+- [**The car counts at most rail crossings are ten years old, and one safety record in six is late**](findings/195-crossing-records-old.md) The rule says every three years.
+- [**3,409 water systems have no full inspection on file in over five years**](findings/194-water-checks-overdue.md) Five years is the longest the rule allows. 97% are on time.
+- [**Mines that still run and still get cited owe $13 million in old safety fines**](findings/193-mine-fines-still-running.md) 22 of them owe two thirds of it.
+- [**Coal dust readings over the legal limit: six in ten were thrown out**](findings/192-dust-thrown-out.md) 8,718 of 14,085 since 2016, against 25% of readings a little under it. A broken monitor can be the reason; nobody checks how often.
 - [**Connecticut's nursing homes were under the state's staffing minimum on one day in six**](findings/191-nursing-home-hours.md) One in four on weekends, by their own payroll.
 - [**Flood insurance has $30,000 to raise a badly damaged house. One in seven got it**](findings/190-flood-extra-money.md) 32% in New Jersey, 4% in Texas.
 - [**The highest injury rates in America's workplace file are mostly bad numbers**](findings/189-injury-rates-bad-numbers.md) The middle one of the top 200 reports 5 hours a worker for the whole year.

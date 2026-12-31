@@ -1,0 +1,150 @@
+{
+ "federal": {
+  "dams": 1041,
+  "behind": 366,
+  "over 5 years": 391,
+  "no date": 17,
+  "no emergency plan": 45,
+  "newest": "2026-11-03",
+  "behind, but record changed in 2026": 138
+ },
+ "by agency": {
+  "Bureau of Indian Affairs": {
+   "dams": 140,
+   "behind": 51,
+   "over 5 years": 66,
+   "no date": 7,
+   "no emergency plan": 12,
+   "newest": "2024-11-08",
+   "behind, but record changed in 2026": 12
+  },
+  "Bureau of Land Management": {
+   "dams": 16,
+   "behind": 16,
+   "over 5 years": 16,
+   "no date": 0,
+   "no emergency plan": 0,
+   "newest": "2020-10-08",
+   "behind, but record changed in 2026": 9
+  },
+  "Bureau of Reclamation": {
+   "dams": 255,
+   "behind": 142,
+   "over 5 years": 142,
+   "no date": 3,
+   "no emergency plan": 0,
+   "newest": "2024-01-09",
+   "behind, but record changed in 2026": 54
+  },
+  "Fish and Wildlife Service": {
+   "dams": 16,
+   "behind": 16,
+   "over 5 years": 16,
+   "no date": 0,
+   "no emergency plan": 0,
+   "newest": "2020-09-28",
+   "behind, but record changed in 2026": 8
+  },
+  "Forest Service": {
+   "dams": 73,
+   "behind": 72,
+   "over 5 years": 73,
+   "no date": 0,
+   "no emergency plan": 25,
+   "newest": "2021-04-25",
+   "behind, but record changed in 2026": 24
+  },
+  "National Park Service": {
+   "dams": 14,
+   "behind": 0,
+   "over 5 years": 0,
+   "no date": 0,
+   "no emergency plan": 0,
+   "newest": "2025-04-03",
+   "behind, but record changed in 2026": 0
+  },
+  "Tennessee Valley Authority": {
+   "dams": 42,
+   "behind": 8,
+   "over 5 years": 0,
+   "no date": 0,
+   "no emergency plan": 0,
+   "newest": "2025-09-16",
+   "behind, but record changed in 2026": 0
+  },
+  "US Army": {
+   "dams": 47,
+   "behind": 42,
+   "over 5 years": 42,
+   "no date": 0,
+   "no emergency plan": 0,
+   "newest": "2023-05-09",
+   "behind, but record changed in 2026": 16
+  },
+  "US Army Corps of Engineers": {
+   "dams": 399,
+   "behind": 7,
+   "over 5 years": 24,
+   "no date": 0,
+   "no emergency plan": 0,
+   "newest": "2026-11-03",
+   "behind, but record changed in 2026": 7
+  }
+ },
+ "by owner": {
+  "Federal": {
+   "dams": 1041,
+   "behind": 366,
+   "over 5 years": 391,
+   "no date": 17,
+   "no emergency plan": 45,
+   "newest": "2026-11-03",
+   "behind, but record changed in 2026": 138
+  },
+  "Local Government": {
+   "dams": 5367,
+   "behind": 1787,
+   "over 5 years": 1339,
+   "no date": 139,
+   "no emergency plan": 530,
+   "newest": "2026-12-10",
+   "behind, but record changed in 2026": 1234
+  },
+  "Not Listed": {
+   "dams": 193,
+   "behind": 16,
+   "over 5 years": 52,
+   "no date": 16,
+   "no emergency plan": 117,
+   "newest": "2026-08-24",
+   "behind, but record changed in 2026": 10
+  },
+  "Private": {
+   "dams": 7469,
+   "behind": 2433,
+   "over 5 years": 1895,
+   "no date": 1152,
+   "no emergency plan": 1618,
+   "newest": "2026-12-08",
+   "behind, but record changed in 2026": 1743
+  },
+  "Public Utility": {
+   "dams": 795,
+   "behind": 198,
+   "over 5 years": 106,
+   "no date": 9,
+   "no emergency plan": 39,
+   "newest": "2026-10-30",
+   "behind, but record changed in 2026": 164
+  },
+  "State": {
+   "dams": 1553,
+   "behind": 853,
+   "over 5 years": 687,
+   "no date": 42,
+   "no emergency plan": 84,
+   "newest": "2026-11-17",
+   "behind, but record changed in 2026": 721
+  }
+ }
+}

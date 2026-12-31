@@ -8,6 +8,15 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Are coal dust readings over the limit thrown out more often than others? | **Yes:** 62% against 25% a little under it. A broken monitor can be the reason ([finding 192](findings/192-dust-thrown-out.md)) |
+| Do coal companies' dust readings drop suddenly just over the limit? | **We can't say.** It depends on how the curve is drawn |
+| Do mines that don't pay their safety fines go on mining? | **Some:** $13.4 million owed by companies cited again in 2026, two thirds of it by 22 mines ([finding 193](findings/193-mine-fines-still-running.md)) |
+| Is every water system fully inspected at least every five years? | **97% are.** 3,409 have nothing on file ([finding 194](findings/194-water-checks-overdue.md)) |
+| Do railroads renew their crossing records every three years? | **At 83% of public crossings.** The car counts are much older ([finding 195](findings/195-crossing-records-old.md)) |
+| Are apartment buildings that failed HUD's inspection seen again after a year? | **59% within 15 months** ([finding 196](findings/196-failed-homes-wait.md)) |
+| Are the federal government's own dangerous dams inspected on time? | **The public list can't say.** At three agencies the newest date is over five years old ([finding 197](findings/197-federal-dams-dates.md)) |
+| Do states stop food stamp errors just under the amount that counts? | **No sign of it.** There are three times as many just under the line as just over it, but the rulebook itself does that: errors over the line get a second test, and the lower amount is used |
+| Do underground mines get their four inspections a year? | **Yes,** 98% in 2026 |
 | Do large workplaces hand in the injury lists they must? | **One in five didn't:** 10,983 of 52,554 in 2024, with about 142,000 injuries on their own summaries ([finding 187](findings/187-missing-injury-lists.md)) |
 | Are amputations reported within 24 hours, as the rule asks? | **About one in four in employers' own lists has no report we can find** ([finding 188](findings/188-unreported-amputations.md)) |
 | Are the workplaces with the highest injury rates really the most dangerous? | **Mostly not:** in 140 of the top 200 the hours and the number of workers don't fit together ([finding 189](findings/189-injury-rates-bad-numbers.md)) |

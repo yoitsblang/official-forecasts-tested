@@ -1,0 +1,62 @@
+{
+ "failed (under 60)": {
+  "inspections": 913,
+  "seen within 12 months": 0.314,
+  "within 15 months": 0.586,
+  "not seen by the end": 100,
+  "middle wait, months": 14.3,
+  "failed again": 0.216
+ },
+ "60 to 79": {
+  "inspections": 1603,
+  "seen within 12 months": 0.18,
+  "within 15 months": 0.472,
+  "not seen by the end": 115,
+  "middle wait, months": 15.4,
+  "failed again": 0.108
+ },
+ "failed, by quarter": {
+  "2023Q4": [
+   54,
+   0.37
+  ],
+  "2024Q1": [
+   81,
+   0.28
+  ],
+  "2024Q2": [
+   197,
+   0.68
+  ],
+  "2024Q3": [
+   165,
+   0.71
+  ],
+  "2024Q4": [
+   80,
+   0.51
+  ],
+  "2025Q1": [
+   145,
+   0.36
+  ],
+  "2025Q2": [
+   152,
+   0.76
+  ],
+  "2025Q3": [
+   39,
+   0.85
+  ]
+ },
+ "failed, with failures only in older copies": {
+  "inspections": 982,
+  "seen within 12 months": 0.297,
+  "within 15 months": 0.558,
+  "not seen by the end": 150,
+  "middle wait, months": 14.5,
+  "failed again": 0.215
+ },
+ "overdue by half a year or more, late October 2026": 1037,
+ "properties": 26739
+}
