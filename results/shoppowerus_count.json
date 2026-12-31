@@ -1,0 +1,22 @@
+{
+ "2024": {
+  "states": 13,
+  "sellers": 184,
+  "accounts": 341571,
+  "dear_sellers": 27,
+  "dear_accounts": 27960,
+  "dear_extra_dollars": 52096655,
+  "at_1_25_accounts": 47881,
+  "at_1_25_extra_dollars": 71826253
+ },
+ "2025": {
+  "states": 13,
+  "sellers": 187,
+  "accounts": 376306,
+  "dear_sellers": 33,
+  "dear_accounts": 29948,
+  "dear_extra_dollars": 58062492,
+  "at_1_25_accounts": 59931,
+  "at_1_25_extra_dollars": 85253428
+ }
+}

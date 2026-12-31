@@ -8,6 +8,14 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Which Connecticut licenses are losing people? | **Sprinkler contractors, appraisers, water operators, septic cleaners: 20 to 33% fewer than in 2016** ([finding 181](findings/181-shrinking-licenses.md)). Many other big drops in the table aren't real |
+| Is Connecticut's list of its AI tools complete? | **No row mentions face matching**, though the DMV's own reports and the maker name it ([finding 182](findings/182-ai-list-no-faces.md)) |
+| Do small businesses overpay outside electricity sellers? | Most don't. **About 30,000 accounts paid at least 1.5 times the middle price of their state** in 2025 ([finding 183](findings/183-shop-electricity.md)) |
+| Do charities earn interest on their cash? | **Almost a third of those with $1 million or more earned under 1%** ([finding 184](findings/184-charity-cash.md)) |
+| Does a day care break the same rule again? | **Hardly more than others.** 22% of rules broken in centers are broken again at the next visit, 16% expected. A list made for each center was worse than the ten most common rules (44% against 48%) |
+| Do complaints about day cares in Connecticut stay open for long? | **No.** The middle one took 47 to 73 days, depending on the year |
+| Cleaned-up polluted sites that the state still lists as open | **44**, not the 500 we had guessed |
+| Do Connecticut's truckers pay the state's highway fee? | **No gap found:** 2,055 filers, against 1,865 local companies with a tractor, a trailer and a fresh federal record |
 | Do Connecticut towns budget more property tax than they collect? | Most don't. **Those that plan above their best year of five came up short 62 of 69 times.** 44 of 170 do it for fiscal 2026 ([finding 180](findings/180-town-tax-share.md)) |
 | Do the budgets towns report to the state balance? | 792 of 848 do. Many of the other 56 look like savings entered in another place |
 | New York shortened the recheck of garages rated "safe with repairs" to two years. Are they done? | **305 of 462 have no accepted new report**, and 111 garages rated unsafe are past their repair date. A missing report doesn't prove a missing repair ([finding 179](findings/179-garage-rechecks.md)) |

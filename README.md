@@ -27,6 +27,10 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Almost a third of US charities with a million dollars in cash earned next to nothing on it**](findings/184-charity-cash.md) About 7,000 charities, $36.7 billion. For the middle one it's about $71,000 a year.
+- [**About 30,000 small-business accounts pay at least half again as much for electricity as the usual price in their state**](findings/183-shop-electricity.md) $58 million more in 2025, and a dear seller usually stays dear.
+- [**Connecticut must list every AI tool its offices use. The list never mentions face matching at the DMV**](findings/182-ai-list-no-faces.md) With a forecast for the list due December 31, 2026.
+- [**The licensed jobs that Connecticut is running out of**](findings/181-shrinking-licenses.md) Sprinkler contractors, appraisers, septic cleaners, water operators: 20 to 33% fewer than in 2016. And which big drops aren't real.
 - [**Connecticut towns that budget more tax than in their best year came up short 9 times out of 10**](findings/180-town-tax-share.md) 44 of 170 do it for fiscal 2026. With a forecast.
 - [**Two in three New York garages due for a safety recheck have no accepted new report**](findings/179-garage-rechecks.md) And 111 garages rated unsafe are past the date for their repair. With a forecast for June 2027.
 - [**Two days before New York's elevator brake deadline, 63% of this year's brake jobs weren't signed off**](findings/178-elevator-brakes.md) Most were filed late in the year. With a forecast for 2027.
