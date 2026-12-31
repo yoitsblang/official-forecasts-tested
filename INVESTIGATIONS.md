@@ -15,6 +15,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 | Does a day care break the same rule again? | **Hardly more than others.** 22% of rules broken in centers are broken again at the next visit, 16% expected. A list made for each center was worse than the ten most common rules (44% against 48%) |
 | Do complaints about day cares in Connecticut stay open for long? | **No.** The middle one took 47 to 73 days, depending on the year |
 | Cleaned-up polluted sites that the state still lists as open | **44**, not the 500 we had guessed |
+| How many groups can bill Medicare for its [diabetes prevention course](https://www.medicare.gov/coverage/medicare-diabetes-prevention-program)? | **About 300** (306 in October 2026), and none in Vermont. The official report says 36% of the recognized groups had signed up by April 2024. It also says that 98 of them had been switched off, so at most 28% could bill |
 | Do Connecticut's truckers pay the state's highway fee? | **No gap found:** 2,055 filers, against 1,865 local companies with a tractor, a trailer and a fresh federal record |
 | Do Connecticut towns budget more property tax than they collect? | Most don't. **Those that plan above their best year of five came up short 62 of 69 times.** 44 of 170 do it for fiscal 2026 ([finding 180](findings/180-town-tax-share.md)) |
 | Do the budgets towns report to the state balance? | 792 of 848 do. Many of the other 56 look like savings entered in another place |
