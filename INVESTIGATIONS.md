@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| New York's elevators need a safer brake by January 1, 2027. How far along is the work? | **63% of the jobs filed in 2026 weren't signed off** two days before, mostly because they were filed late. Nobody publishes how many elevators need the work ([finding 178](findings/178-elevator-brakes.md)) |
 | When a building skips its elevator's yearly test, what happens next? | **About a quarter more broken-elevator complaints** than equal buildings (1.27 times; one of three years shows nothing) ([finding 176](findings/176-skipped-elevator-tests.md)) |
 | Did elevator complaints in New York fall in 2025? | **No.** The department's file has 31% fewer, 311 has 3% more calls. Since September 2019 many calls get no record. Our first explanation, long waits alone, failed on 2010 to 2019 ([finding 177](findings/177-elevator-calls.md)) |
 | Does New York City still write violations for a missing energy audit? | **Its open records show none since June 23, 2024**, after 337 to 2,048 in each year from 2013 to 2024. Two more rounds have come due. Sister rules are up to date in the same table. The reason is unknown; the city hasn't been asked yet ([finding 175](findings/175-energy-audits.md)) |

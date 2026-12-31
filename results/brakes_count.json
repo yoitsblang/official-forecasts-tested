@@ -1,0 +1,77 @@
+{
+ "wide": {
+  "filings": 1933,
+  "buildings": 1607,
+  "done": 990,
+  "share_done": 0.512,
+  "devices": 1398,
+  "filings_2026": 1293,
+  "done_2026": 471,
+  "second_half": 0.66,
+  "by_month": {
+   "1": 33,
+   "2": 31,
+   "3": 65,
+   "4": 91,
+   "5": 101,
+   "6": 118,
+   "7": 106,
+   "8": 114,
+   "9": 111,
+   "10": 187,
+   "11": 135,
+   "12": 201
+  },
+  "status": {
+   "Signed Off": 990,
+   "Permit Entire": 754,
+   "Sign Off Request Initiated": 120,
+   "Objections": 32,
+   "Withdrawn": 17,
+   "Pending Plan Examiner Assignment": 9,
+   "Plan Examiner Review": 7,
+   "Pending Loft Board Submission": 3
+  }
+ },
+ "narrow": {
+  "filings": 1756,
+  "buildings": 1467,
+  "done": 858,
+  "share_done": 0.489,
+  "devices": 1365,
+  "filings_2026": 1260,
+  "done_2026": 461,
+  "second_half": 0.665,
+  "by_month": {
+   "1": 25,
+   "2": 27,
+   "3": 65,
+   "4": 89,
+   "5": 100,
+   "6": 116,
+   "7": 103,
+   "8": 112,
+   "9": 110,
+   "10": 183,
+   "11": 132,
+   "12": 198
+  },
+  "status": {
+   "Signed Off": 858,
+   "Permit Entire": 713,
+   "Sign Off Request Initiated": 118,
+   "Objections": 30,
+   "Withdrawn": 17,
+   "Pending Plan Examiner Assignment": 9,
+   "Plan Examiner Review": 7,
+   "Pending Loft Board Submission": 3
+  }
+ },
+ "lock": {
+  "before": 14082,
+  "after": 13633,
+  "y2020": 8326,
+  "last_quarter_2019": 4806
+ },
+ "guess_A_times": 4.72
+}
