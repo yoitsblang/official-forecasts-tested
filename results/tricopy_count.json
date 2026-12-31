@@ -1,0 +1,102 @@
+{
+ "pairs and repeats before taking out ticked ranges": [
+  144269,
+  4128
+ ],
+ "repeat share by production ratio": {
+  "half to 0.9": 0.0156,
+  "0.9 to 1.1, not 1": 0.0166,
+  "exactly 1": 0.0382,
+  "1.1 to 2": 0.016
+ },
+ "pairs": 132790,
+ "same": 2446,
+ "share": 0.0184,
+ "one step off": 846,
+ "same, production off by over 10%": 976,
+ "over 25%": 437,
+ "not same, share off by over 10%": 0.474,
+ "by year": {
+  "2020": [
+   22210,
+   340,
+   150
+  ],
+  "2021": [
+   21980,
+   375,
+   161
+  ],
+  "2022": [
+   22222,
+   406,
+   148
+  ],
+  "2023": [
+   22445,
+   447,
+   191
+  ],
+  "2024": [
+   22042,
+   440,
+   167
+  ],
+  "2025": [
+   21891,
+   438,
+   159
+  ]
+ },
+ "longest run of repeats, factory and chemical": {
+  "1": 1124,
+  "2": 198,
+  "3": 66,
+  "4": 30,
+  "5": 21,
+  "6": 59
+ },
+ "factories": 1134,
+ "by sector": {
+  "Chemicals": [
+   39409,
+   883
+  ],
+  "Computers and Electronic Products": [
+   1278,
+   67
+  ],
+  "Fabricated Metals": [
+   8641,
+   275
+  ],
+  "Food": [
+   5165,
+   92
+  ],
+  "Machinery": [
+   1151,
+   67
+  ],
+  "Petroleum": [
+   11450,
+   158
+  ],
+  "Petroleum Bulk Terminals": [
+   5212,
+   111
+  ],
+  "Plastics and Rubber": [
+   4939,
+   90
+  ],
+  "Primary Metals": [
+   9115,
+   225
+  ],
+  "Transportation Equipment": [
+   6362,
+   137
+  ]
+ }
+}

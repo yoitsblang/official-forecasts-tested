@@ -8,6 +8,9 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do factories copy last year's number into their toxic release report? | **1.8% repeat it to the last digit,** six times more than chance. In 976 cases production had changed by over a tenth ([finding 198](findings/198-same-toxic-number.md)) |
+| Do old flood maps miss more floods than new ones? | **No sign of it.** 38% of claims came from outside the zone where maps were over 15 years old, 20% where they were new. But inside the same state and year there's no difference. Replaced maps drop out of this test, so it's a weak one |
+| Do big air polluters get their full check every two years? | **About 92% of those with a fresh yearly certificate.** The raw file says 78%, but it holds many closed plants, above all in Texas. EPA shows this by state itself |
 | Are coal dust readings over the limit thrown out more often than others? | **Yes:** 62% against 25% a little under it. A broken monitor can be the reason ([finding 192](findings/192-dust-thrown-out.md)) |
 | Do coal companies' dust readings drop suddenly just over the limit? | **We can't say.** It depends on how the curve is drawn |
 | Do mines that don't pay their safety fines go on mining? | **Some:** $13.4 million owed by companies cited again in 2026, two thirds of it by 22 mines ([finding 193](findings/193-mine-fines-still-running.md)) |
