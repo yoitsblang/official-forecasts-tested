@@ -1,0 +1,906 @@
+{
+ "state_quarters": 9524,
+ "pairs": 102215,
+ "copies": [
+  {
+   "kind": "FFSU",
+   "st": "RI",
+   "quarter": "2012Q2",
+   "of": "2012Q1",
+   "same": 0.9839,
+   "products": 1244
+  },
+  {
+   "kind": "FFSU",
+   "st": "GA",
+   "quarter": "1992Q2",
+   "of": "1992Q1",
+   "same": 0.6604,
+   "products": 7875
+  }
+ ],
+ "georgia_iowa": [
+  {
+   "quarter": "2007Q1",
+   "products_in_both": 3103,
+   "same": 0,
+   "same_usd": 0,
+   "usd": 0,
+   "rx": 0,
+   "georgia_usd": 132068687
+  },
+  {
+   "quarter": "2007Q2",
+   "products_in_both": 3063,
+   "same": 0,
+   "same_usd": 0,
+   "usd": 0,
+   "rx": 0,
+   "georgia_usd": 112338156
+  },
+  {
+   "quarter": "2007Q3",
+   "products_in_both": 2994,
+   "same": 2,
+   "same_usd": 0,
+   "usd": 4156,
+   "rx": 65,
+   "georgia_usd": 110407660
+  },
+  {
+   "quarter": "2007Q4",
+   "products_in_both": 3052,
+   "same": 2,
+   "same_usd": 1,
+   "usd": 47016,
+   "rx": 227,
+   "georgia_usd": 102568291
+  },
+  {
+   "quarter": "2008Q1",
+   "products_in_both": 3105,
+   "same": 21,
+   "same_usd": 21,
+   "usd": 1762883,
+   "rx": 23745,
+   "georgia_usd": 125134190
+  },
+  {
+   "quarter": "2008Q2",
+   "products_in_both": 3201,
+   "same": 209,
+   "same_usd": 207,
+   "usd": 9315680,
+   "rx": 136525,
+   "georgia_usd": 125010910
+  },
+  {
+   "quarter": "2008Q3",
+   "products_in_both": 2402,
+   "same": 116,
+   "same_usd": 115,
+   "usd": 6146025,
+   "rx": 83622,
+   "georgia_usd": 130005473
+  },
+  {
+   "quarter": "2008Q4",
+   "products_in_both": 3350,
+   "same": 127,
+   "same_usd": 125,
+   "usd": 5186001,
+   "rx": 85128,
+   "georgia_usd": 141619751
+  },
+  {
+   "quarter": "2009Q1",
+   "products_in_both": 3696,
+   "same": 895,
+   "same_usd": 891,
+   "usd": 17202971,
+   "rx": 269337,
+   "georgia_usd": 145938346
+  },
+  {
+   "quarter": "2009Q2",
+   "products_in_both": 3706,
+   "same": 976,
+   "same_usd": 964,
+   "usd": 14731585,
+   "rx": 272901,
+   "georgia_usd": 140952996
+  },
+  {
+   "quarter": "2009Q3",
+   "products_in_both": 3755,
+   "same": 1096,
+   "same_usd": 1058,
+   "usd": 11318457,
+   "rx": 276864,
+   "georgia_usd": 150789319
+  },
+  {
+   "quarter": "2009Q4",
+   "products_in_both": 3702,
+   "same": 0,
+   "same_usd": 0,
+   "usd": 0,
+   "rx": 0,
+   "georgia_usd": 140174222
+  },
+  {
+   "quarter": "2010Q1",
+   "products_in_both": 3693,
+   "same": 0,
+   "same_usd": 0,
+   "usd": 0,
+   "rx": 0,
+   "georgia_usd": 140654138
+  },
+  {
+   "quarter": "2010Q2",
+   "products_in_both": 3760,
+   "same": 0,
+   "same_usd": 0,
+   "usd": 0,
+   "rx": 0,
+   "georgia_usd": 145861816
+  },
+  {
+   "quarter": "2010Q3",
+   "products_in_both": 3748,
+   "same": 0,
+   "same_usd": 0,
+   "usd": 0,
+   "rx": 0,
+   "georgia_usd": 140731314
+  },
+  {
+   "quarter": "2010Q4",
+   "products_in_both": 3772,
+   "same": 1,
+   "same_usd": 0,
+   "usd": 9154,
+   "rx": 21,
+   "georgia_usd": 139980104
+  }
+ ],
+ "both_kinds": [
+  {
+   "st": "AZ",
+   "quarter": "2010Q1",
+   "products": 70,
+   "near": 0,
+   "same": 0,
+   "usd": 85896,
+   "near_usd": 0,
+   "same_usd": 0,
+   "managed_usd": 0
+  },
+  {
+   "st": "AZ",
+   "quarter": "2010Q2",
+   "products": 4198,
+   "near": 3313,
+   "same": 1796,
+   "usd": 24269997,
+   "near_usd": 19684261,
+   "same_usd": 10180221,
+   "managed_usd": 88561909
+  },
+  {
+   "st": "AZ",
+   "quarter": "2010Q3",
+   "products": 5097,
+   "near": 4097,
+   "same": 2063,
+   "usd": 44592218,
+   "near_usd": 38542598,
+   "same_usd": 16421584,
+   "managed_usd": 139313900
+  },
+  {
+   "st": "AZ",
+   "quarter": "2010Q4",
+   "products": 5204,
+   "near": 4120,
+   "same": 1095,
+   "usd": 49205554,
+   "near_usd": 42808613,
+   "same_usd": 8187988,
+   "managed_usd": 153133378
+  },
+  {
+   "st": "MD",
+   "quarter": "2010Q1",
+   "products": 4915,
+   "near": 283,
+   "same": 11,
+   "usd": 91007280,
+   "near_usd": 785075,
+   "same_usd": 1798,
+   "managed_usd": 3795767
+  },
+  {
+   "st": "MD",
+   "quarter": "2010Q2",
+   "products": 5813,
+   "near": 1040,
+   "same": 372,
+   "usd": 92689049,
+   "near_usd": 2446524,
+   "same_usd": 663281,
+   "managed_usd": 50019313
+  },
+  {
+   "st": "MD",
+   "quarter": "2010Q3",
+   "products": 5889,
+   "near": 1015,
+   "same": 352,
+   "usd": 81168296,
+   "near_usd": 2545204,
+   "same_usd": 723529,
+   "managed_usd": 48772657
+  },
+  {
+   "st": "MD",
+   "quarter": "2010Q4",
+   "products": 5970,
+   "near": 1033,
+   "same": 543,
+   "usd": 84359103,
+   "near_usd": 2915244,
+   "same_usd": 1440617,
+   "managed_usd": 53244942
+  },
+  {
+   "st": "AZ",
+   "quarter": "2011Q1",
+   "products": 5051,
+   "near": 3089,
+   "same": 697,
+   "usd": 41155701,
+   "near_usd": 29089880,
+   "same_usd": 3646488,
+   "managed_usd": 143241909
+  },
+  {
+   "st": "AZ",
+   "quarter": "2011Q2",
+   "products": 5132,
+   "near": 3251,
+   "same": 690,
+   "usd": 46636194,
+   "near_usd": 31947263,
+   "same_usd": 5029399,
+   "managed_usd": 141037566
+  },
+  {
+   "st": "AZ",
+   "quarter": "2011Q3",
+   "products": 5388,
+   "near": 3718,
+   "same": 835,
+   "usd": 49466445,
+   "near_usd": 37701945,
+   "same_usd": 6006013,
+   "managed_usd": 150729651
+  },
+  {
+   "st": "AZ",
+   "quarter": "2011Q4",
+   "products": 2820,
+   "near": 2244,
+   "same": 547,
+   "usd": 31909275,
+   "near_usd": 29859290,
+   "same_usd": 4689400,
+   "managed_usd": 151749995
+  },
+  {
+   "st": "MD",
+   "quarter": "2011Q1",
+   "products": 6139,
+   "near": 1031,
+   "same": 553,
+   "usd": 89717695,
+   "near_usd": 2567322,
+   "same_usd": 1315157,
+   "managed_usd": 58994474
+  },
+  {
+   "st": "MD",
+   "quarter": "2011Q2",
+   "products": 6118,
+   "near": 1079,
+   "same": 556,
+   "usd": 90396970,
+   "near_usd": 2420922,
+   "same_usd": 1297347,
+   "managed_usd": 56984161
+  },
+  {
+   "st": "MD",
+   "quarter": "2011Q3",
+   "products": 6036,
+   "near": 1067,
+   "same": 523,
+   "usd": 90004861,
+   "near_usd": 3070459,
+   "same_usd": 1405094,
+   "managed_usd": 58056629
+  },
+  {
+   "st": "MD",
+   "quarter": "2011Q4",
+   "products": 6243,
+   "near": 1168,
+   "same": 436,
+   "usd": 94163655,
+   "near_usd": 5345723,
+   "same_usd": 1211154,
+   "managed_usd": 65318411
+  },
+  {
+   "st": "AZ",
+   "quarter": "2012Q1",
+   "products": 5180,
+   "near": 3917,
+   "same": 1088,
+   "usd": 42760202,
+   "near_usd": 38618047,
+   "same_usd": 8556378,
+   "managed_usd": 142593321
+  },
+  {
+   "st": "AZ",
+   "quarter": "2012Q2",
+   "products": 554,
+   "near": 6,
+   "same": 0,
+   "usd": 1695534,
+   "near_usd": 208437,
+   "same_usd": 0,
+   "managed_usd": 140198572
+  },
+  {
+   "st": "AZ",
+   "quarter": "2012Q3",
+   "products": 417,
+   "near": 5,
+   "same": 0,
+   "usd": 1344528,
+   "near_usd": 39632,
+   "same_usd": 0,
+   "managed_usd": 53119742
+  },
+  {
+   "st": "AZ",
+   "quarter": "2012Q4",
+   "products": 263,
+   "near": 1,
+   "same": 0,
+   "usd": 700691,
+   "near_usd": 853,
+   "same_usd": 0,
+   "managed_usd": 124223284
+  },
+  {
+   "st": "MD",
+   "quarter": "2012Q1",
+   "products": 5180,
+   "near": 106,
+   "same": 0,
+   "usd": 97133806,
+   "near_usd": 457383,
+   "same_usd": 0,
+   "managed_usd": 69026562
+  },
+  {
+   "st": "MD",
+   "quarter": "2012Q2",
+   "products": 5337,
+   "near": 123,
+   "same": 1,
+   "usd": 89265556,
+   "near_usd": 1497246,
+   "same_usd": 395,
+   "managed_usd": 63936741
+  },
+  {
+   "st": "MD",
+   "quarter": "2012Q3",
+   "products": 5319,
+   "near": 122,
+   "same": 1,
+   "usd": 85626765,
+   "near_usd": 841585,
+   "same_usd": 295,
+   "managed_usd": 62552127
+  },
+  {
+   "st": "MD",
+   "quarter": "2012Q4",
+   "products": 5381,
+   "near": 95,
+   "same": 0,
+   "usd": 82167440,
+   "near_usd": 621247,
+   "same_usd": 0,
+   "managed_usd": 64928891
+  }
+ ],
+ "missing": [
+  {
+   "kind": "FFSU",
+   "st": "CO",
+   "quarter": "1994Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "CO",
+   "quarter": "1995Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "CO",
+   "quarter": "1995Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "CO",
+   "quarter": "1996Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "CO",
+   "quarter": "1997Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "CO",
+   "quarter": "1997Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "DC",
+   "quarter": "1996Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "DE",
+   "quarter": "1991Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "DE",
+   "quarter": "1998Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "DE",
+   "quarter": "1999Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "DE",
+   "quarter": "1999Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "DE",
+   "quarter": "2000Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "DE",
+   "quarter": "2001Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "HI",
+   "quarter": "1994Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "HI",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "HI",
+   "quarter": "1999Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "HI",
+   "quarter": "2013Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IA",
+   "quarter": "1993Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IA",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IA",
+   "quarter": "1997Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1995Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1995Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1996Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1996Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1997Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1997Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1997Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1998Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1998Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "IN",
+   "quarter": "1998Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "KS",
+   "quarter": "1991Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "KS",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "KS",
+   "quarter": "1995Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "KS",
+   "quarter": "1995Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "KS",
+   "quarter": "1996Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "KS",
+   "quarter": "1996Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "MA",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "MI",
+   "quarter": "2000Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "MS",
+   "quarter": "1999Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "MS",
+   "quarter": "1999Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "MS",
+   "quarter": "1999Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "MS",
+   "quarter": "2000Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NE",
+   "quarter": "2023Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NE",
+   "quarter": "2024Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NE",
+   "quarter": "2024Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NE",
+   "quarter": "2024Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NE",
+   "quarter": "2024Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NE",
+   "quarter": "2025Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NE",
+   "quarter": "2025Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NH",
+   "quarter": "1996Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NH",
+   "quarter": "1996Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NH",
+   "quarter": "1997Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NM",
+   "quarter": "1994Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NM",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NY",
+   "quarter": "1994Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "NY",
+   "quarter": "1994Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "OH",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "OH",
+   "quarter": "1996Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "OH",
+   "quarter": "1997Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "RI",
+   "quarter": "1994Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "RI",
+   "quarter": "1995Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "RI",
+   "quarter": "1996Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1993Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1994Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1994Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1994Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1995Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1995Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1995Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1996Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1996Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1996Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1996Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1997Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1997Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1997Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1997Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1998Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1998Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1998Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "TN",
+   "quarter": "1998Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "UT",
+   "quarter": "1994Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "UT",
+   "quarter": "2000Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "VT",
+   "quarter": "1995Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "VT",
+   "quarter": "1998Q4"
+  },
+  {
+   "kind": "FFSU",
+   "st": "VT",
+   "quarter": "2001Q3"
+  },
+  {
+   "kind": "FFSU",
+   "st": "WA",
+   "quarter": "1992Q2"
+  },
+  {
+   "kind": "FFSU",
+   "st": "WA",
+   "quarter": "1995Q1"
+  },
+  {
+   "kind": "FFSU",
+   "st": "WY",
+   "quarter": "1994Q3"
+  },
+  {
+   "kind": "MCOU",
+   "st": "NC",
+   "quarter": "2020Q2"
+  },
+  {
+   "kind": "MCOU",
+   "st": "NC",
+   "quarter": "2020Q4"
+  },
+  {
+   "kind": "MCOU",
+   "st": "NC",
+   "quarter": "2021Q1"
+  },
+  {
+   "kind": "MCOU",
+   "st": "NC",
+   "quarter": "2021Q2"
+  }
+ ]
+}
