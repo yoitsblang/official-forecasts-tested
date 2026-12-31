@@ -1,0 +1,85 @@
+{
+ "net profit": {
+  "reports": 10266,
+  "companies": 807,
+  "changed": 322,
+  "down": 181,
+  "up": 141,
+  "to_growth": 13,
+  "to_decline": 9,
+  "lower_than_first": 3919,
+  "higher_than_first": 6349,
+  "to_growth_sold": 1,
+  "to_decline_sold": 2,
+  "changed_sold": 74,
+  "near": [
+   689,
+   4,
+   1
+  ]
+ },
+ "operating profit": {
+  "reports": 8101,
+  "companies": 670,
+  "changed": 738,
+  "down": 445,
+  "up": 293,
+  "to_growth": 77,
+  "to_decline": 26,
+  "lower_than_first": 2827,
+  "higher_than_first": 5276,
+  "to_growth_sold": 61,
+  "to_decline_sold": 14,
+  "changed_sold": 422,
+  "near": [
+   660,
+   21,
+   5
+  ]
+ },
+ "sales": {
+  "reports": 8802,
+  "companies": 785,
+  "changed": 552,
+  "down": 476,
+  "up": 76,
+  "to_growth": 168,
+  "to_decline": 8,
+  "lower_than_first": 2143,
+  "higher_than_first": 6659,
+  "to_growth_sold": 153,
+  "to_decline_sold": 3,
+  "changed_sold": 425,
+  "near": [
+   1609,
+   38,
+   0
+  ]
+ },
+ "sales, parts": {
+  "even company numbers": {
+   "lower": 1098,
+   "to_growth": 95,
+   "higher": 3301,
+   "to_decline": 5
+  },
+  "odd company numbers": {
+   "lower": 1045,
+   "to_growth": 73,
+   "higher": 3358,
+   "to_decline": 3
+  },
+  "years to 2017": {
+   "lower": 845,
+   "to_growth": 96,
+   "higher": 2668,
+   "to_decline": 2
+  },
+  "years from 2018": {
+   "lower": 1298,
+   "to_growth": 72,
+   "higher": 3991,
+   "to_decline": 6
+  }
+ }
+}
