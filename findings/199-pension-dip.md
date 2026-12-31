@@ -18,7 +18,7 @@
 **A second slip, smaller.** 21 of the 772 rows in the table, from 8 plans, are in thousands of dollars. All others are in dollars. For the biggest plan among them the table shows a debt of $25.7 million for 2017. Its [own report](https://cdn.mysfers.org/uploads/2022/08/SFERS-Actuarial-Report-2019.pdf) says $25.7 billion. In 2017 this hides $35.9 billion of what the plans owe, 3.4% of the total. Since 2019 it's under half a percent a year. The page doesn't say which unit to use.
 
 **What it's good for**
-- **For the Controller's office:** one number in the trend and 21 rows to repair. Both files were updated on December 29, 2026, and the slips are still there.
+- **For the Controller's office:** one number in the trend and 21 rows to repair. Both files were updated on December 29, 2026, and the slips are still there. **Update, December 31, 2026, 4:39 PM Eastern:** the Controller's office wrote back the same day, thanked us for informing them of the error, and is looking into what caused it. Changes can come next week, when its technicians are back.
 - **For reporters, researchers and voters:** don't use the 2017 total. If you add up the table yourself, first multiply the 21 rows by 1,000. They are in the results file below.
 
 **What this doesn't say**
