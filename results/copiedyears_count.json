@@ -1,0 +1,349 @@
+{
+ "wa": {
+  "table": "data.wa.gov/9bjy-hi93",
+  "pairs": 132,
+  "repeats": [
+   {
+    "column": "beneficiaries_with_part_a_and_part_b",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 1734880.0,
+    "sum_b": 1734880.0
+   },
+   {
+    "column": "ffs_beneficiaries",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 1312642.0,
+    "sum_b": 1312642.0
+   },
+   {
+    "column": "ma_beneficiaries",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 422238.0,
+    "sum_b": 422238.0
+   },
+   {
+    "column": "ma_participation_rate",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 7.3,
+    "sum_b": 7.3
+   },
+   {
+    "column": "percent_female",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 21.2,
+    "sum_b": 21.2
+   },
+   {
+    "column": "percent_male",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 18.8,
+    "sum_b": 18.8
+   },
+   {
+    "column": "percent_non_hispanic_white",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 29,
+    "same": 29,
+    "sum_a": 26.7,
+    "sum_b": 26.7
+   },
+   {
+    "column": "percent_african_american",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 28,
+    "same": 28,
+    "sum_a": 0.3,
+    "sum_b": 0.3
+   },
+   {
+    "column": "percent_hispanic",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 29,
+    "same": 29,
+    "sum_a": 0.8,
+    "sum_b": 0.8
+   },
+   {
+    "column": "percent_other_unknown",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 29,
+    "same": 29,
+    "sum_a": 1.2,
+    "sum_b": 1.2
+   },
+   {
+    "column": "percent_eligible_for_medicaid",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 7.1,
+    "sum_b": 7.1
+   },
+   {
+    "column": "average_hcc_score",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 40,
+    "same": 40,
+    "sum_a": 34.7,
+    "sum_b": 34.7
+   }
+  ],
+  "normal_median": 0.0,
+  "normal_highest": 0.375
+ },
+ "ct": {
+  "table": "data.ct.gov/kf75-36tt",
+  "pairs": 659,
+  "repeats": [
+   {
+    "column": "aenglc_rank",
+    "years": [
+     2001,
+     2002
+    ],
+    "places": 165,
+    "same": 165,
+    "sum_a": 13944.0,
+    "sum_b": 14013.0
+   },
+   {
+    "column": "population_of_service_area",
+    "years": [
+     1999,
+     2000
+    ],
+    "places": 164,
+    "same": 151,
+    "sum_a": 3327295.0,
+    "sum_b": 3311696.0
+   },
+   {
+    "column": "population_of_service_area",
+    "years": [
+     2008,
+     2009
+    ],
+    "places": 166,
+    "same": 166,
+    "sum_a": 3544633.0,
+    "sum_b": 3544633.0
+   },
+   {
+    "column": "population_of_service_area",
+    "years": [
+     2011,
+     2012
+    ],
+    "places": 165,
+    "same": 165,
+    "sum_a": 3589574.0,
+    "sum_b": 3589574.0
+   },
+   {
+    "column": "total_registered_borrowers",
+    "years": [
+     1999,
+     2000
+    ],
+    "places": 170,
+    "same": 170,
+    "sum_a": 1703478.0,
+    "sum_b": 1703273.0
+   },
+   {
+    "column": "percent_of_residents_with_library_cards",
+    "years": [
+     1999,
+     2000
+    ],
+    "places": 170,
+    "same": 170,
+    "sum_a": 93.5,
+    "sum_b": 93.4
+   },
+   {
+    "column": "total_programs_synchronous_prerecorded",
+    "years": [
+     1999,
+     2000
+    ],
+    "places": 171,
+    "same": 171,
+    "sum_a": 43753.0,
+    "sum_b": 43718.0
+   },
+   {
+    "column": "total_program_attendance",
+    "years": [
+     1999,
+     2000
+    ],
+    "places": 167,
+    "same": 167,
+    "sum_a": 1121821.0,
+    "sum_b": 1121804.0
+   },
+   {
+    "column": "collection_size",
+    "years": [
+     1999,
+     2000
+    ],
+    "places": 178,
+    "same": 178,
+    "sum_a": 14385525.0,
+    "sum_b": 14378023.0
+   },
+   {
+    "column": "collection_per_capita",
+    "years": [
+     1999,
+     2000
+    ],
+    "places": 178,
+    "same": 178,
+    "sum_a": 927.1,
+    "sum_b": 926.0
+   }
+  ],
+  "normal_median": 0.023,
+  "normal_highest": 0.521
+ },
+ "pa_schools": {
+  "table": "data.pa.gov/7ir8-hmn5",
+  "pairs": 34,
+  "repeats": [
+   {
+    "column": "secondary_enrollment_count",
+    "years": [
+     2015,
+     2016
+    ],
+    "places": 1752,
+    "same": 1752,
+    "sum_a": 67648.0,
+    "sum_b": 67648.0
+   },
+   {
+    "column": "secondary_enrollment_count",
+    "years": [
+     2020,
+     2021
+    ],
+    "places": 1687,
+    "same": 1687,
+    "sum_a": 67408.0,
+    "sum_b": 68576.0
+   },
+   {
+    "column": "adult_enrollment_count",
+    "years": [
+     2015,
+     2016
+    ],
+    "places": 195,
+    "same": 195,
+    "sum_a": 15034.0,
+    "sum_b": 8383.0
+   },
+   {
+    "column": "postsecondary_enrollment_count",
+    "years": [
+     2015,
+     2016
+    ],
+    "places": 517,
+    "same": 517,
+    "sum_a": 22726.0,
+    "sum_b": 22726.0
+   },
+   {
+    "column": "total_enrollment_count",
+    "years": [
+     2015,
+     2016
+    ],
+    "places": 2464,
+    "same": 2464,
+    "sum_a": 105408.0,
+    "sum_b": 105408.0
+   }
+  ],
+  "normal_median": 0.064,
+  "normal_highest": 0.857
+ },
+ "pa_births": {
+  "table": "data.pa.gov/4y4s-y2hd",
+  "pairs": 9,
+  "repeats": [
+   {
+    "column": "total_number_of_deliveries",
+    "years": [
+     2017,
+     2018
+    ],
+    "places": 67,
+    "same": 67,
+    "sum_a": 128541.0,
+    "sum_b": 128541.0
+   }
+  ],
+  "normal_median": 0.049,
+  "normal_highest": 0.05,
+  "county_sums": {
+   "2016": 130400,
+   "2017": 128541,
+   "2018": 128541,
+   "2019": 124213,
+   "2020": 119886
+  }
+ }
+}

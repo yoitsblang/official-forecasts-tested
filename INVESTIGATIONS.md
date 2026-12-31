@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Is a year in a public table sometimes just another year again? | **Yes, in four tables from three states.** Pennsylvania's career school table shows 2021-22 in place of the pandemic year, in every program. How common this is, we're still checking ([finding 206](findings/206-copied-years.md)) |
 | How often do sales "grow" only because last year's number was changed? | **About 1 in 13 of the reports with lower sales.** 168 of 2,143, against 8 of 6,659 the other way. Mostly sold businesses, as the rules want it, and no warning sign ([finding 205](findings/205-last-year-changed.md)) |
 | When do towns and counties pay their bills late? | **Mostly in the first month of the budget year.** Slower than the month before in 45 of 47 cases in six places. Carson City shows nothing, Los Angeles goes the other way in the one year we have ([finding 204](findings/204-late-bills.md)) |
 | Does a state hold money that nobody has touched for years? | **Oklahoma, mostly in one fund.** $12.7 million of Purdue opioid money for cities and counties shows the same balance to the cent since May 2021. The other 65 funds that stood still for two years hold $2.7 million together ([finding 202](findings/202-frozen-fund.md)) |
