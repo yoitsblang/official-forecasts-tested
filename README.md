@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**In New York's table of homes for older adults, numbers slid to other homes**](findings/207-ny-homes.md) In four recent quarters, columns moved up by one to three lines, so a home shows another home's number. One quarter would give 12,192 residents for the whole state in place of about 38,900.
 - [**Four public tables where one year is just another year again**](findings/206-copied-years.md) Pennsylvania's table of career schools shows 2021-22 twice and leaves out the pandemic year. The same kind of slip sits in tables on births, Medicare and libraries.
 - [**When a company says sales grew, check what happened to last year's number**](findings/205-last-year-changed.md) In about 1 of 13 reports with sales below last year's first number, the report shows growth. The opposite hardly happens.
 - [**If you bill a town, the first month of its budget year is usually the slow one**](findings/204-late-bills.md) 3.8 million bills in eight places. In six of them that month was slower than the one before it, 45 times out of 47.

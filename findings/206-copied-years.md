@@ -29,7 +29,7 @@
 **What this doesn't say**
 - We don't know how it happened, and nobody was trying to hide anything as far as we can see. It looks like a slip when the table was put together.
 - We don't know if anybody relied on these years.
-- We don't say how common it is. We're still checking that.
+- How common it is: we went through 6,076 public tables of states and cities. 887 of them have places and years we could compare, and five have such a year: these four and Connecticut's health plans, above. That's about 1 in 180. Smaller slips, and tables with other layouts, would get past us, and the tables aren't a random pick.
 - "Births" here are deliveries in hospitals, stillbirths included, as the table counts them.
 
 Data: the four tables, downloaded December 31, 2026. A second program, written from the rules alone, found the same repeats. Code: [copiedyears.py](../code/augur/copiedyears.py), rules: [copiedyears.md](../plans/copiedyears.md), numbers: [copiedyears_count.json](../results/copiedyears_count.json).

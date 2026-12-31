@@ -1,0 +1,521 @@
+{
+ "rows": 24555,
+ "quarters": 46,
+ "homes_newest": 525,
+ "normal": {
+  "beginning_census": 0.934,
+  "end_census": 0.936,
+  "alp_end_census": 0.873,
+  "alr_end_census": 0.776,
+  "snalr_end_census": 0.767,
+  "ealr_end_census": 0.685,
+  "of_residents_age_18_55": 0.812,
+  "of_residents_age_56_65": 0.832,
+  "of_residents_age_66_80": 0.718,
+  "of_residents_age_81_plus": 0.837,
+  "total_admissions": 0.317,
+  "total_discharges": 0.3335
+ },
+ "moved": [
+  {
+   "quarter": "2025Q3",
+   "column": "alp_end_census",
+   "rows": 1,
+   "as_printed": [
+    0.226,
+    62
+   ],
+   "moved": [
+    0.967,
+    151
+   ],
+   "next_best": [
+    0.258,
+    2
+   ],
+   "compared_with": "2025Q2"
+  },
+  {
+   "quarter": "2025Q3",
+   "column": "alr_end_census",
+   "rows": 1,
+   "as_printed": [
+    0.224,
+    147
+   ],
+   "moved": [
+    0.883,
+    230
+   ],
+   "next_best": [
+    0.234,
+    -4
+   ],
+   "compared_with": "2025Q2"
+  },
+  {
+   "quarter": "2025Q3",
+   "column": "snalr_end_census",
+   "rows": 1,
+   "as_printed": [
+    0.237,
+    80
+   ],
+   "moved": [
+    0.888,
+    169
+   ],
+   "next_best": [
+    0.237,
+    0
+   ],
+   "compared_with": "2025Q2"
+  },
+  {
+   "quarter": "2025Q4",
+   "column": "of_residents_age_18_55",
+   "rows": 3,
+   "as_printed": [
+    0.105,
+    19
+   ],
+   "moved": [
+    0.711,
+    45
+   ],
+   "next_best": [
+    0.2,
+    -1
+   ],
+   "compared_with": "2025Q2"
+  },
+  {
+   "quarter": "2025Q4",
+   "column": "of_residents_age_56_65",
+   "rows": 3,
+   "as_printed": [
+    0.117,
+    77
+   ],
+   "moved": [
+    0.716,
+    116
+   ],
+   "next_best": [
+    0.133,
+    6
+   ],
+   "compared_with": "2025Q2"
+  },
+  {
+   "quarter": "2025Q4",
+   "column": "of_residents_age_66_80",
+   "rows": 3,
+   "as_printed": [
+    0.095,
+    412
+   ],
+   "moved": [
+    0.621,
+    417
+   ],
+   "next_best": [
+    0.146,
+    -5
+   ],
+   "compared_with": "2025Q2"
+  },
+  {
+   "quarter": "2025Q4",
+   "column": "of_residents_age_81_plus",
+   "rows": 3,
+   "as_printed": [
+    0.147,
+    436
+   ],
+   "moved": [
+    0.772,
+    452
+   ],
+   "next_best": [
+    0.165,
+    5
+   ],
+   "compared_with": "2025Q2"
+  },
+  {
+   "quarter": "2026Q1",
+   "column": "alp_end_census",
+   "rows": 2,
+   "as_printed": [
+    0.134,
+    67
+   ],
+   "moved": [
+    0.941,
+    153
+   ],
+   "next_best": [
+    0.22,
+    11
+   ],
+   "compared_with": "2026Q2"
+  },
+  {
+   "quarter": "2026Q1",
+   "column": "alr_end_census",
+   "rows": 2,
+   "as_printed": [
+    0.163,
+    141
+   ],
+   "moved": [
+    0.854,
+    240
+   ],
+   "next_best": [
+    0.243,
+    8
+   ],
+   "compared_with": "2026Q2"
+  },
+  {
+   "quarter": "2026Q1",
+   "column": "snalr_end_census",
+   "rows": 2,
+   "as_printed": [
+    0.163,
+    80
+   ],
+   "moved": [
+    0.829,
+    170
+   ],
+   "next_best": [
+    0.237,
+    3
+   ],
+   "compared_with": "2026Q2"
+  },
+  {
+   "quarter": "2024Q4",
+   "column": "snalr_end_census",
+   "rows": 2,
+   "as_printed": [
+    0.203,
+    64
+   ],
+   "moved": [
+    0.739,
+    161
+   ],
+   "next_best": [
+    0.284,
+    8
+   ],
+   "compared_with": "2024Q3"
+  }
+ ],
+ "age_sum_fits_2025Q4": {
+  "as_printed": 2,
+  "moved": 248,
+  "homes": 523
+ },
+ "beds_check": {
+  "2024Q4": {
+   "homes": 177,
+   "fits_as_printed": 52,
+   "fits_moved": 162
+  },
+  "2025Q3": {
+   "homes": 176,
+   "fits_as_printed": 62,
+   "fits_moved": 173
+  },
+  "2026Q1": {
+   "homes": 175,
+   "fits_as_printed": 52,
+   "fits_moved": 171
+  }
+ },
+ "sideways_2024Q4": {
+  "end_is_alp": [
+   0.955,
+   156
+  ],
+  "alp_is_alr": [
+   0.91,
+   234
+  ],
+  "end_as_printed": [
+   0.503,
+   157
+  ]
+ },
+ "begin_is_admissions_2026Q1": [
+  496,
+  496
+ ],
+ "end_blank_2025Q3": [
+  0,
+  525
+ ],
+ "repeat_2024Q3_is_Q2": [
+  537,
+  537
+ ],
+ "enhanced": {
+  "2013Q4": {
+   "homes": 54,
+   "people_equal_beds": 54,
+   "sum": 2014,
+   "above_whole_home": 0
+  },
+  "2014Q4": {
+   "homes": 65,
+   "people_equal_beds": 65,
+   "sum": 3006,
+   "above_whole_home": 1
+  },
+  "2015Q4": {
+   "homes": 78,
+   "people_equal_beds": 78,
+   "sum": 3231,
+   "above_whole_home": 0
+  },
+  "2016Q4": {
+   "homes": 84,
+   "people_equal_beds": 84,
+   "sum": 3230,
+   "above_whole_home": 0
+  },
+  "2017Q2": {
+   "homes": 91,
+   "people_equal_beds": 91,
+   "sum": 3283,
+   "above_whole_home": 0
+  },
+  "2017Q3": {
+   "homes": 97,
+   "people_equal_beds": 97,
+   "sum": 3649,
+   "above_whole_home": 0
+  },
+  "2017Q4": {
+   "homes": 96,
+   "people_equal_beds": 96,
+   "sum": 3537,
+   "above_whole_home": 0
+  },
+  "2018Q1": {
+   "homes": 104,
+   "people_equal_beds": 104,
+   "sum": 3723,
+   "above_whole_home": 0
+  },
+  "2018Q2": {
+   "homes": 111,
+   "people_equal_beds": 111,
+   "sum": 3826,
+   "above_whole_home": 0
+  },
+  "2018Q3": {
+   "homes": 110,
+   "people_equal_beds": 110,
+   "sum": 3779,
+   "above_whole_home": 0
+  },
+  "2018Q4": {
+   "homes": 108,
+   "people_equal_beds": 108,
+   "sum": 4076,
+   "above_whole_home": 0
+  },
+  "2019Q1": {
+   "homes": 112,
+   "people_equal_beds": 112,
+   "sum": 3982,
+   "above_whole_home": 0
+  },
+  "2019Q2": {
+   "homes": 118,
+   "people_equal_beds": 118,
+   "sum": 4207,
+   "above_whole_home": 0
+  },
+  "2019Q3": {
+   "homes": 122,
+   "people_equal_beds": 122,
+   "sum": 4351,
+   "above_whole_home": 2
+  },
+  "2019Q4": {
+   "homes": 119,
+   "people_equal_beds": 119,
+   "sum": 4398,
+   "above_whole_home": 0
+  },
+  "2021Q2": {
+   "homes": 123,
+   "people_equal_beds": 123,
+   "sum": 3628,
+   "above_whole_home": 0
+  },
+  "2021Q3": {
+   "homes": 119,
+   "people_equal_beds": 119,
+   "sum": 3700,
+   "above_whole_home": 0
+  },
+  "2021Q4": {
+   "homes": 120,
+   "people_equal_beds": 120,
+   "sum": 3789,
+   "above_whole_home": 0
+  },
+  "2022Q1": {
+   "homes": 121,
+   "people_equal_beds": 121,
+   "sum": 3875,
+   "above_whole_home": 0
+  },
+  "2022Q2": {
+   "homes": 126,
+   "people_equal_beds": 126,
+   "sum": 3889,
+   "above_whole_home": 0
+  },
+  "2022Q3": {
+   "homes": 124,
+   "people_equal_beds": 124,
+   "sum": 3927,
+   "above_whole_home": 0
+  },
+  "2023Q3": {
+   "homes": 203,
+   "people_equal_beds": 203,
+   "sum": 12292,
+   "above_whole_home": 89
+  },
+  "2023Q4": {
+   "homes": 202,
+   "people_equal_beds": 202,
+   "sum": 12162,
+   "above_whole_home": 86
+  },
+  "2024Q1": {
+   "homes": 205,
+   "people_equal_beds": 205,
+   "sum": 12303,
+   "above_whole_home": 87
+  },
+  "2024Q2": {
+   "homes": 211,
+   "people_equal_beds": 211,
+   "sum": 12439,
+   "above_whole_home": 92
+  },
+  "2024Q3": {
+   "homes": 209,
+   "people_equal_beds": 209,
+   "sum": 12430,
+   "above_whole_home": 90
+  },
+  "2024Q4": {
+   "homes": 210,
+   "people_equal_beds": 210,
+   "sum": 12561,
+   "above_whole_home": 11
+  },
+  "2025Q1": {
+   "homes": 213,
+   "people_equal_beds": 213,
+   "sum": 12787,
+   "above_whole_home": 93
+  },
+  "2025Q2": {
+   "homes": 214,
+   "people_equal_beds": 214,
+   "sum": 12867,
+   "above_whole_home": 87
+  },
+  "2025Q3": {
+   "homes": 213,
+   "people_equal_beds": 213,
+   "sum": 12826,
+   "above_whole_home": 0
+  },
+  "2025Q4": {
+   "homes": 213,
+   "people_equal_beds": 213,
+   "sum": 12905,
+   "above_whole_home": 91
+  },
+  "2026Q1": {
+   "homes": 216,
+   "people_equal_beds": 216,
+   "sum": 13126,
+   "above_whole_home": 96
+  },
+  "2026Q2": {
+   "homes": 218,
+   "people_equal_beds": 218,
+   "sum": 13215,
+   "above_whole_home": 96
+  },
+  "2026Q3": {
+   "homes": 219,
+   "people_equal_beds": 219,
+   "sum": 13325,
+   "above_whole_home": 93
+  }
+ },
+ "all_residents_by_quarter": {
+  "2013Q2": 34895,
+  "2013Q3": 34966,
+  "2013Q4": 35590,
+  "2014Q1": 35235,
+  "2014Q2": 35653,
+  "2014Q3": 36094,
+  "2014Q4": 36182,
+  "2015Q1": 35906,
+  "2015Q2": 36252,
+  "2015Q3": 36779,
+  "2015Q4": 36991,
+  "2016Q1": 37051,
+  "2016Q2": 37215,
+  "2016Q3": 37289,
+  "2016Q4": 37123,
+  "2017Q1": 37331,
+  "2017Q2": 37440,
+  "2017Q3": 37686,
+  "2017Q4": 37624,
+  "2018Q1": 37560,
+  "2018Q2": 37756,
+  "2018Q3": 38077,
+  "2018Q4": 38071,
+  "2019Q1": 38102,
+  "2019Q2": 38323,
+  "2019Q3": 38258,
+  "2019Q4": 38320,
+  "2021Q2": 33251,
+  "2021Q3": 33628,
+  "2021Q4": 34143,
+  "2022Q1": 34649,
+  "2022Q2": 35226,
+  "2022Q3": 35883,
+  "2023Q3": 37457,
+  "2023Q4": 37547,
+  "2024Q1": 37839,
+  "2024Q2": 38895,
+  "2024Q3": 38861,
+  "2024Q4": 12192,
+  "2025Q1": 38931,
+  "2025Q2": 39459,
+  "2025Q3": 0,
+  "2025Q4": 40033,
+  "2026Q1": 40255,
+  "2026Q2": 40810,
+  "2026Q3": 41209
+ }
+}
