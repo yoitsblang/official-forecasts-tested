@@ -27,6 +27,11 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Connecticut's nursing homes were under the state's staffing minimum on one day in six**](findings/191-nursing-home-hours.md) One in four on weekends, by their own payroll.
+- [**Flood insurance has $30,000 to raise a badly damaged house. One in seven got it**](findings/190-flood-extra-money.md) 32% in New Jersey, 4% in Texas.
+- [**The highest injury rates in America's workplace file are mostly bad numbers**](findings/189-injury-rates-bad-numbers.md) The middle one of the top 200 reports 5 hours a worker for the whole year.
+- [**About one in four amputations in employers' own lists seems never reported to OSHA**](findings/188-unreported-amputations.md) Employers must report them within 24 hours. Two official files, side by side.
+- [**One in five large workplaces that must hand in every injury handed in none**](findings/187-missing-injury-lists.md) 10,983 of 52,554 in 2024. OSHA has both files and can see which.
 - [**For nine years, city school districts crowded just above the line that halves their internet bill**](findings/186-lunch-line.md) 585 forms just below it, 1,044 just above. The federal school statistics don't show it. In 2026 it was gone.
 - [**Lead in tap water: results just over the limit are missing**](findings/185-lead-limit-gap.md) 1,092 results just at the limit, 452 just over it, and it was already so in the first tests of 1992. The limit falls to 10 in November 2027, and our forecast for that is written down.
 - [**Almost a third of US charities with a million dollars in cash earned next to nothing on it**](findings/184-charity-cash.md) About 7,000 charities, $36.7 billion. For the middle one it's about $71,000 a year.

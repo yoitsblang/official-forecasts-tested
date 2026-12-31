@@ -8,6 +8,15 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do large workplaces hand in the injury lists they must? | **One in five didn't:** 10,983 of 52,554 in 2024, with about 142,000 injuries on their own summaries ([finding 187](findings/187-missing-injury-lists.md)) |
+| Are amputations reported within 24 hours, as the rule asks? | **About one in four in employers' own lists has no report we can find** ([finding 188](findings/188-unreported-amputations.md)) |
+| Are the workplaces with the highest injury rates really the most dangerous? | **Mostly not:** in 140 of the top 200 the hours and the number of workers don't fit together ([finding 189](findings/189-injury-rates-bad-numbers.md)) |
+| Does an employer who reports a severe injury claim zero injuries for the year? | **Hardly ever,** 1.6%. Good news |
+| Do employers copy last year's injury summary, or stay just under 100 workers to skip the list? | **No sign of either** |
+| Who gets the flood policy's extra $30,000 to raise a badly damaged house? | **One in seven,** 32% in New Jersey and 4% in Texas ([finding 190](findings/190-flood-extra-money.md)) |
+| Does flood damage pile up just under half the house's value, where the duty to raise it starts? | **No** |
+| Do Connecticut's nursing homes keep the state's minimum of 3.0 hours of care? | **On five days out of six.** On weekends on three out of four ([finding 191](findings/191-nursing-home-hours.md)) |
+| Does Connecticut's charity register know who lost the federal tax exemption? | **Not always.** At least 618 charities marked active are on the IRS list of lost exemptions, same name and town, and not back. Nearly all have a registration that never runs out, so many may no longer exist. Before you give, check the [IRS search](https://www.irs.gov/charities-non-profits/tax-exempt-organization-search) too |
 | Do lead results pile up around the legal limit? | **Results just over 15 are missing:** 1,092 just at the limit, 452 just over it, about three in ten fewer than expected from 15 to 18 ([finding 185](findings/185-lead-limit-gap.md)) |
 | Do school districts crowd just above the lunch share that raises their internet subsidy? | **City districts did from 2017 to 2025,** 1,044 just above and 585 just below. In 2026 it was gone ([finding 186](findings/186-lunch-line.md)) |
 | Do water systems report fewer people so they can skip germ tests? | **No.** 49,342 systems, no crowding below any of the lines where one more person means one more test |
