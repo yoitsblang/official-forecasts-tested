@@ -1,0 +1,251 @@
+{
+ "newest": "2026-11",
+ "full_months": 98,
+ "missing_since_2021": [
+  "2021-01",
+  "2021-02",
+  "2021-03",
+  "2021-09",
+  "2021-10",
+  "2021-11",
+  "2021-12",
+  "2022-01",
+  "2022-02",
+  "2022-03",
+  "2022-04",
+  "2022-05",
+  "2022-06",
+  "2022-07",
+  "2022-08",
+  "2022-09",
+  "2022-10",
+  "2026-07"
+ ],
+ "funds_now": 1464,
+ "unchanged_24_months": {
+  "funds": 66,
+  "dollars": 15382318.46,
+  "largest": [
+   {
+    "key": "4900/275",
+    "agency": "ATTORNEY GENERAL",
+    "fund": "Purdue Political Subdiv Fund",
+    "balance": 12666761.7,
+    "since": "2021-05",
+    "months": 66
+   },
+   {
+    "key": "36900/200",
+    "agency": "WORKERS COMP COURT OF EXISTING CLAI",
+    "fund": "WCC of Existing Claims Revl Fd",
+    "balance": 905961.15,
+    "since": "2024-06",
+    "months": 29
+   },
+   {
+    "key": "26500/210",
+    "agency": "DEPARTMENT OF EDUCATION",
+    "fund": "Ok Natl Bd Cert Revolving Fund",
+    "balance": 553169.99,
+    "since": "2024-03",
+    "months": 32
+   },
+   {
+    "key": "27000/225",
+    "agency": "STATE ELECTION BOARD",
+    "fund": "State Question Recount Revl Fd",
+    "balance": 250000.0,
+    "since": "2023-03",
+    "months": 44
+   },
+   {
+    "key": "4000/260",
+    "agency": "DEPT OF AGRICULTURE FOOD & FORESTRY",
+    "fund": "Com Pet Brd Anim Shlt Lic Asst",
+    "balance": 158382.66,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "34000/248",
+    "agency": "OKLAHOMA STATE DEPARTMENT OF HEALTH",
+    "fund": "OK Medical Marijuana Authority",
+    "balance": 128207.18,
+    "since": "2024-01",
+    "months": 34
+   },
+   {
+    "key": "4000/250",
+    "agency": "DEPT OF AGRICULTURE FOOD & FORESTRY",
+    "fund": "Rural Fire Equipment Grant Rev",
+    "balance": 101743.6,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "1000/450",
+    "agency": "OKLAHOMA STATE UNIVERSITY",
+    "fund": "Master Lease Purchase Fund",
+    "balance": 89219.98,
+    "since": "2024-05",
+    "months": 30
+   },
+   {
+    "key": "45200/446",
+    "agency": "MENTAL HEALTH AND SUBSTANCE ABUSE S",
+    "fund": "Substance Abuse BG - COVID 19",
+    "balance": 85218.78,
+    "since": "2024-01",
+    "months": 34
+   },
+   {
+    "key": "34000/284",
+    "agency": "OKLAHOMA STATE DEPARTMENT OF HEALTH",
+    "fund": "Dental Loan Repayment Revolvin",
+    "balance": 65154.88,
+    "since": "2022-11",
+    "months": 48
+   }
+  ]
+ },
+ "unchanged_60_months": {
+  "funds": 37,
+  "dollars": 13099564.98,
+  "largest": [
+   {
+    "key": "4900/275",
+    "agency": "ATTORNEY GENERAL",
+    "fund": "Purdue Political Subdiv Fund",
+    "balance": 12666761.7,
+    "since": "2021-05",
+    "months": 66
+   },
+   {
+    "key": "4000/260",
+    "agency": "DEPT OF AGRICULTURE FOOD & FORESTRY",
+    "fund": "Com Pet Brd Anim Shlt Lic Asst",
+    "balance": 158382.66,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "4000/250",
+    "agency": "DEPT OF AGRICULTURE FOOD & FORESTRY",
+    "fund": "Rural Fire Equipment Grant Rev",
+    "balance": 101743.6,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "16000/443",
+    "agency": "DEPARTMENT OF COMMERCE",
+    "fund": "Interag Reimbursement Fund",
+    "balance": 38636.12,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "34000/207",
+    "agency": "OKLAHOMA STATE DEPARTMENT OF HEALTH",
+    "fund": "Alternatives to Abortion Servi",
+    "balance": 22951.94,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "80500/205",
+    "agency": "DEPARTMENT OF REHABILITATION SERVIC",
+    "fund": "Sch for Blind/Deaf Rev Fund",
+    "balance": 21661.17,
+    "since": "2011-11",
+    "months": 180
+   },
+   {
+    "key": "26500/285",
+    "agency": "DEPARTMENT OF EDUCATION",
+    "fund": "Income Tax Checkoff Revolv Fnd",
+    "balance": 20515.0,
+    "since": "2012-03",
+    "months": 176
+   },
+   {
+    "key": "4000/202",
+    "agency": "DEPT OF AGRICULTURE FOOD & FORESTRY",
+    "fund": "Professional Foresters Revl Fd",
+    "balance": 17603.94,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "4000/213",
+    "agency": "DEPT OF AGRICULTURE FOOD & FORESTRY",
+    "fund": "Eastern Redcedar Revolving Fd",
+    "balance": 7891.17,
+    "since": "2021-04",
+    "months": 67
+   },
+   {
+    "key": "26500/200",
+    "agency": "DEPARTMENT OF EDUCATION",
+    "fund": "Transportation Revolving Fund",
+    "balance": 6034.94,
+    "since": "2011-09",
+    "months": 182
+   }
+  ]
+ },
+ "largest_fund": {
+  "key": "4900/275",
+  "first": "2021-05",
+  "months_shown": 52,
+  "different_balances": 1
+ },
+ "main_opioid_fund": {
+  "2023-01": 10220000.0,
+  "2023-02": 10220000.0,
+  "2023-03": 10220000.0,
+  "2023-04": 10220000.0,
+  "2023-05": 12263919.73,
+  "2023-06": 12263919.73,
+  "2023-07": 12263919.73,
+  "2023-08": 12263919.73,
+  "2023-09": 12263919.73,
+  "2023-10": 12263919.73,
+  "2023-11": 12263919.73,
+  "2023-12": 12263919.73,
+  "2024-01": 12263919.73,
+  "2024-02": 12263919.73,
+  "2024-03": 14681306.24,
+  "2024-04": 14681306.24,
+  "2024-05": 14681306.24,
+  "2024-06": 14681306.24,
+  "2024-07": 40471957.24,
+  "2024-08": 40239417.24,
+  "2024-09": 38972826.38,
+  "2024-10": 33868249.29,
+  "2024-11": 33222128.83,
+  "2024-12": 29699205.54,
+  "2025-01": 22848174.15,
+  "2025-02": 22543357.49,
+  "2025-03": 20608342.35,
+  "2025-04": 20608342.35,
+  "2025-05": 20366025.69,
+  "2025-06": 39293905.4,
+  "2025-07": 39285231.31,
+  "2025-08": 39100463.4,
+  "2025-09": 39082477.15,
+  "2025-10": 39059373.29,
+  "2025-11": 34907286.72,
+  "2025-12": 32489721.65,
+  "2026-01": 32056275.52,
+  "2026-02": 30339674.43,
+  "2026-03": 30336731.72,
+  "2026-04": 29085512.57,
+  "2026-05": 29812419.17,
+  "2026-06": 28548449.02,
+  "2026-08": 49368442.75,
+  "2026-09": 47853646.99,
+  "2026-10": 48149339.71,
+  "2026-11": 48008524.71
+ }
+}

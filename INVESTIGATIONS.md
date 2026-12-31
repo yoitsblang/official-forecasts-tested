@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Does a state hold money that nobody has touched for years? | **Oklahoma, mostly in one fund.** $12.7 million of Purdue opioid money for cities and counties shows the same balance to the cent since May 2021. The other 65 funds that stood still for two years hold $2.7 million together ([finding 202](findings/202-frozen-fund.md)) |
 | Do New York's two state sites agree on foster care by county? | **Not in 2015 and 2016.** Six counties carry each other's numbers, on one site for 2016 and on the other for 2015. The 2005 admissions are shifted by one county from Hamilton on ([finding 201](findings/201-saint-counties.md)) |
 | Do Connecticut's open tables agree with the offices' own reports and with each other? | **Three don't.** 18 towns carry each other's tax credit numbers, one year of HUSKY is a copy of another, and the school vaccination tables have eight clear slips ([finding 200](findings/200-swapped-towns.md)) |
 | How many US public tables that promise monthly or faster updates have gone quiet? | **About one in five, but only half of those are really behind.** 602 of 2,872 tables hadn't changed for more than three times as long as promised. Of 40 we opened, 17 were behind, 18 were finished anyway and 5 we couldn't tell. So roughly 1 in 10. [Toronto](https://github.com/darylmonte/OpenDataTO) and others had looked at single cities before |
