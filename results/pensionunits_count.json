@@ -1,0 +1,234 @@
+{
+ "rows": 772,
+ "plans": 91,
+ "rows_thousands": 21,
+ "plans_thousands": 8,
+ "years": {
+  "2017": {
+   "plans": 84.0,
+   "wrong": 4.0,
+   "liability_shown": 1031.7,
+   "liability_right": 1067.64,
+   "gap_shown": 304.84,
+   "gap_right": 310.66
+  },
+  "2018": {
+   "plans": 85.0,
+   "wrong": 2.0,
+   "liability_shown": 1107.83,
+   "liability_right": 1135.81,
+   "gap_shown": 318.2,
+   "gap_right": 322.01
+  },
+  "2019": {
+   "plans": 86.0,
+   "wrong": 0.0,
+   "liability_shown": 1209.88,
+   "liability_right": 1209.88,
+   "gap_shown": 342.78,
+   "gap_right": 342.78
+  },
+  "2020": {
+   "plans": 86.0,
+   "wrong": 1.0,
+   "liability_shown": 1272.26,
+   "liability_right": 1272.88,
+   "gap_shown": 357.79,
+   "gap_right": 358.06
+  },
+  "2021": {
+   "plans": 86.0,
+   "wrong": 4.0,
+   "liability_shown": 1321.47,
+   "liability_right": 1326.49,
+   "gap_shown": 356.15,
+   "gap_right": 357.53
+  },
+  "2022": {
+   "plans": 87.0,
+   "wrong": 3.0,
+   "liability_shown": 1387.74,
+   "liability_right": 1392.82,
+   "gap_shown": 278.97,
+   "gap_right": 279.62
+  },
+  "2023": {
+   "plans": 87.0,
+   "wrong": 2.0,
+   "liability_shown": 1463.28,
+   "liability_right": 1463.88,
+   "gap_shown": 351.72,
+   "gap_right": 351.88
+  },
+  "2024": {
+   "plans": 86.0,
+   "wrong": 2.0,
+   "liability_shown": 1534.42,
+   "liability_right": 1535.79,
+   "gap_shown": 358.04,
+   "gap_right": 358.17
+  },
+  "2025": {
+   "plans": 85.0,
+   "wrong": 3.0,
+   "liability_shown": 1614.38,
+   "liability_right": 1616.3,
+   "gap_shown": 347.68,
+   "gap_right": 347.85
+  }
+ },
+ "trend": {
+  "2017": {
+   "trend": 207637261825,
+   "table": 304835191062,
+   "short": 97197929237
+  },
+  "2018": {
+   "trend": 318199370302,
+   "table": 318199370302,
+   "short": 0
+  },
+  "2019": {
+   "trend": 342783917450,
+   "table": 342783917450,
+   "short": 0
+  },
+  "2020": {
+   "trend": 357794576162,
+   "table": 357794576162,
+   "short": 0
+  },
+  "2021": {
+   "trend": 356145051263,
+   "table": 356145051263,
+   "short": 0
+  },
+  "2022": {
+   "trend": 278970797550,
+   "table": 278970797550,
+   "short": 0
+  },
+  "2023": {
+   "trend": 351724991360,
+   "table": 351724991360,
+   "short": 0
+  },
+  "2024": {
+   "trend": 358040838435,
+   "table": 358040838435,
+   "short": 0
+  },
+  "2025": {
+   "trend": 347681396878,
+   "table": 347681396878,
+   "short": 0
+  }
+ },
+ "rows in thousands": [
+  {
+   "plan": "Alameda County Employees' Retirement Association",
+   "fiscal_year": 2017,
+   "liability": 8237715.0
+  },
+  {
+   "plan": "City of Concord Retirement System",
+   "fiscal_year": 2021,
+   "liability": 53154.0
+  },
+  {
+   "plan": "City of Concord Retirement System",
+   "fiscal_year": 2022,
+   "liability": 53154.0
+  },
+  {
+   "plan": "City of Concord Retirement System",
+   "fiscal_year": 2023,
+   "liability": 53104.0
+  },
+  {
+   "plan": "City of Concord Retirement System",
+   "fiscal_year": 2024,
+   "liability": 53104.0
+  },
+  {
+   "plan": "City of Concord Retirement System",
+   "fiscal_year": 2025,
+   "liability": 46665.0
+  },
+  {
+   "plan": "City of Oakland Fire and Police Retirement System",
+   "fiscal_year": 2017,
+   "liability": 672916.0
+  },
+  {
+   "plan": "City of Oakland Fire and Police Retirement System",
+   "fiscal_year": 2018,
+   "liability": 673441.0
+  },
+  {
+   "plan": "City of Oakland Fire and Police Retirement System",
+   "fiscal_year": 2020,
+   "liability": 622836.0
+  },
+  {
+   "plan": "City of Oakland Fire and Police Retirement System",
+   "fiscal_year": 2021,
+   "liability": 597014.0
+  },
+  {
+   "plan": "City of Oakland Fire and Police Retirement System",
+   "fiscal_year": 2022,
+   "liability": 571942.0
+  },
+  {
+   "plan": "City of Oakland Fire and Police Retirement System",
+   "fiscal_year": 2023,
+   "liability": 552966.0
+  },
+  {
+   "plan": "City of Oakland Fire and Police Retirement System",
+   "fiscal_year": 2025,
+   "liability": 496690.0
+  },
+  {
+   "plan": "Imperial County Employees' Retirement System",
+   "fiscal_year": 2024,
+   "liability": 1309119.0
+  },
+  {
+   "plan": "Imperial County Employees' Retirement System",
+   "fiscal_year": 2025,
+   "liability": 1378997.0
+  },
+  {
+   "plan": "San Francisco City and County Employees' Retirement System",
+   "fiscal_year": 2017,
+   "liability": 25706090.0
+  },
+  {
+   "plan": "San Francisco City and County Employees' Retirement System",
+   "fiscal_year": 2018,
+   "liability": 27335417.0
+  },
+  {
+   "plan": "San Joaquin Regional Transit District Contract Employees' Retirement Plan",
+   "fiscal_year": 2021,
+   "liability": 75332.0
+  },
+  {
+   "plan": "Santa Barbara County Employees' Retirement System",
+   "fiscal_year": 2021,
+   "liability": 4297728.0
+  },
+  {
+   "plan": "Santa Barbara County Employees' Retirement System",
+   "fiscal_year": 2022,
+   "liability": 4460991.0
+  },
+  {
+   "plan": "Tulare County Employees' Retirement Association",
+   "fiscal_year": 2017,
+   "liability": 1358435.0
+  }
+ ]
+}

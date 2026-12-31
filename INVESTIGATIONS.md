@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Does California's published pension trend agree with the state's own table? | **In every year but 2017.** There it's $97 billion lower, about the size of the teachers' system. And 21 rows of the table are in thousands of dollars ([finding 199](findings/199-pension-dip.md)) |
+| California city spending per resident | **Two cities have each other's population in six years,** so one seems to spend $126,000 a resident. Others had seen this before us: the [ca-money project](https://github.com/kogason2010/ca-money/pull/4) wrote about it in December 2026 |
 | Do factories copy last year's number into their toxic release report? | **1.8% repeat it to the last digit,** six times more than chance. In 976 cases production had changed by over a tenth ([finding 198](findings/198-same-toxic-number.md)) |
 | Do old flood maps miss more floods than new ones? | **No sign of it.** 38% of claims came from outside the zone where maps were over 15 years old, 20% where they were new. But inside the same state and year there's no difference. Replaced maps drop out of this test, so it's a weak one |
 | Do big air polluters get their full check every two years? | **About 92% of those with a fresh yearly certificate.** The raw file says 78%, but it holds many closed plants, above all in Texas. EPA shows this by state itself |

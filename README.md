@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**California's pension chart shows a $47 billion drop in 2017 that didn't happen**](findings/199-pension-dip.md) The state's own table grows that year.
 - [**976 times, a factory reported exactly the same toxic release as the year before and said its production had changed**](findings/198-same-toxic-number.md) 98 of 100 numbers do change.
 - [**The government's list of its own most dangerous dams: at three agencies the newest inspection is over five years old**](findings/197-federal-dams-dates.md) It can mean that nobody looked, or that nobody sent it in.
 - [**Four in ten failed apartment buildings with federal aid weren't inspected again within 15 months**](findings/196-failed-homes-wait.md) The rule says a year. One in five failed again.
