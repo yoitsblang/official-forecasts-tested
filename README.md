@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**New York's file shows 31% fewer elevator complaints in 2025. But more people called**](findings/177-elevator-calls.md) Since September 2019 many calls get no record; in 2025 it was more than half. Count the calls, not the records.
+- [**Buildings that skip their elevator's yearly test get about a quarter more broken-elevator complaints the year after**](findings/176-skipped-elevator-tests.md) New York City, against buildings with the same homes, elevators and past complaints. Anyone can look up their building.
 - [**New York City's records show no violation for a missing energy audit since June 2024**](findings/175-energy-audits.md) Before that there were hundreds to thousands every year. Two rounds have come due since.
 - [**About half of Connecticut's new companies miss their first yearly report**](findings/174-first-report.md) Those that never file are mostly closed by the state within two years. We expect about 27,000 to miss March 31, 2027.
 - [**We expect about 2,300 tall New York buildings to miss the facade deadline on February 21, 2027**](findings/173-facade-deadline.md) Written down seven weeks ahead. Of those that haven't filed by New Year about half miss it, six times out of six.

@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| When a building skips its elevator's yearly test, what happens next? | **About a quarter more broken-elevator complaints** than equal buildings (1.27 times; one of three years shows nothing) ([finding 176](findings/176-skipped-elevator-tests.md)) |
+| Did elevator complaints in New York fall in 2025? | **No.** The department's file has 31% fewer, 311 has 3% more calls. Since September 2019 many calls get no record. Our first explanation, long waits alone, failed on 2010 to 2019 ([finding 177](findings/177-elevator-calls.md)) |
 | Does New York City still write violations for a missing energy audit? | **Its open records show none since June 23, 2024**, after 337 to 2,048 in each year from 2013 to 2024. Two more rounds have come due. Sister rules are up to date in the same table. The reason is unknown; the city hasn't been asked yet ([finding 175](findings/175-energy-audits.md)) |
 | How many new Connecticut LLCs miss their first yearly report? | **48 to 60% in each of five years.** Of those that filed nothing that year the state closed about two thirds by the end of the next; of those that filed late, none. About 27,000 will miss March 31, 2027 (forecast). Our model's total for 2026 was a fifth too high ([finding 174](findings/174-first-report.md)) |
 | How many tall New York buildings will miss the facade deadline on February 21, 2027? | **About 2,290 of the 4,381 that hadn't filed by December 30 (1,900 to 2,680).** Tested on 2023 (said 1,771, came 1,775) and 2024 (1,441, 1,418). Three of five guesses failed ([finding 173](findings/173-facade-deadline.md)) |
