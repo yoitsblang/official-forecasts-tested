@@ -1,0 +1,37 @@
+# F694. Can cold and allergy medicine show how late a state pays its pharmacies?
+Written December 31, 2026, 16:37, before any lag was estimated.
+**Idea.** In the federal Medicaid drug file a fee-for-service prescription counts in the quarter the state PAID it (field guide). Many medicines have a strong season. If a state pays late, its seasons come late in the file. So the file holds a clock for how late each state paid, back to 1991, without any payment dates.
+**Seen before.** The clue: in count G356, Illinois' second quarter of 2012 followed the season less than any other state's (0.03 against a middle of 0.65). News read before the plan: Illinois paid drugstores about 50 days late in early 2003, 17 days in July 2003; a drugstore owner in September 2009 was waiting for March; big backlogs 2010 to 2012 and 2015 to 2017. No lag was computed.
+**Data.** State Drug Utilization Data 1991 to 2026, fee-for-service, as in F693. Products are joined to the first nine digits (company and product).
+**Rules**
+1. National season of a product: prescriptions summed over the other states (fee-for-service). For a state and a window of 6 quarters in a row: products with 50 or more prescriptions in the state in every quarter and 3,000 or more in the others in each of the 7 quarters needed, and a season: the highest of the middle 4-quarter shares at least 1.25 times the lowest.
+2. A state that pays with lag b (in quarters, against the other states) shows (1-b) x this quarter + b x the quarter before. For b from -0.4 to 1.2: take the log of the state's number over that mix, take out each product's middle and each quarter's middle (over all products), and add up the absolute rest. The b with the least rest is the lag. 91 days are one quarter.
+3. Spread: draw the products again 100 times.
+4. States with the first quarter of a copy (F693) are left out for those windows. At least 60 products.
+**Exam, before looking at the answers.** Take 40 state windows with a lag near 0 (within 0.1), make them late by 0.25, 0.5 and 1.0 quarters, and see what comes back. Passed if the middle error is under 0.08 quarters (about a week).
+**Checks from outside.** Illinois: late in 2002 to early 2003, less by late 2003, late in 2009, 2010 and 2012. A state with a published payment delay found later counts too, whichever way it goes.
+**Guesses.** A (75%): the exam is passed. B (65%): Illinois is the latest state in the average of 2009 to 2012. C (55%): Illinois is later in windows of 2002/2003 than of 2004/2005. D (75%): four of five states stay within 15 days of the middle in most years. E (40%): at least one more state shows a stretch of 30 days or more that we did not know about. F (35%): Illinois is 30 days or more late in 2016 or 2017.
+**What would make it empty.** Colder or warmer states have other seasons (checked with managed care in the same state, and with the state's own other years); a change in which patients are in fee-for-service; big corrections put in one quarter; a state that reports by the day of the prescription shows no lag however late it pays.
+**Before going public.** Blind second count, outside records of real payment days, search for earlier work.
+
+## Exam and first look, added 16:40
+Exam passed: 37 windows, middle error 0.07 quarters (6.4 days); long delays come back too short (a delay of 91 days reads as about 75), so the clock does not exaggerate. Guess A right.
+Clock run on 2,903 windows; windows across the start of the federal drug plan for older people (January 2006) and the first year of the pandemic are left out: 2,549. File of the estimates: clock_all.pq, sha256 1ca2aaacde97d129. Lag = days later than the middle state in the same window. Illinois: 28 days in 2001 to 2005, 28 in 2006 to 2008, 35 in 2009 to 2012, minus 8 in 2013 to 2019.
+**Outside check, rule written before the state tables were opened.** Two national surveys of drugstores (Grant Thornton 2007, MPI Group about 2012) asked how many days it takes until a state's Medicaid pays, by state. Known from a search summary only: in the first, Illinois is highest (50.6 days) and Texas lowest (9.9); in the second, New Hampshire highest (45.5) and District of Columbia lowest (15.8).
+Comparison: the clock's mean over the windows that start within two years of the survey's middle month, against the survey's average days, all states with both and with 60 or more products. Number to report: the rank correlation with its p-value from shuffling states 10,000 times, with Illinois and without it.
+**Guesses.** G (80%): rank correlation above 0.25 in the first survey. H (50%): still above 0.25 without Illinois. I (45%): above 0.25 in the second survey. A miss in H or I means: the clock sees big delays, not small differences between states, and that is what will be said.
+
+## Outside check and control, added 16:43
+First survey (March to August 2006, 44 states): rank correlation 0.59, shuffled p below 0.0001; without Illinois 0.56. The survey's three slowest states (Illinois, Pennsylvania, New York) are the clock's first, second and sixth among these 44. G and H right. Second survey (2013, 41 states): 0.33, p 0.02; with the survey's middle values instead of its averages nothing (-0.02). I right, but weak.
+Control: in windows from the third quarter of 2017, managed care (filed by the day of the prescription) shows no link with the same state's fee-for-service delay (28 states, rank -0.03). So climate does not make the late states.
+Illinois' auditor: in fiscal 2007 drugstores' bills were held 50 days before payment. The clock says 23 days later than the middle state in the window from early 2007 and 49 from early 2008.
+C wrong (2002/2003 about the same as 2004). E right (Hawaii about 30 days in 1995 to 2004, Alaska in 1998). F wrong: in 2016 and 2017 Illinois reads 16 days EARLIER than the middle state. D right (92%). Blind second count: G357.
+
+## Results (December 31, 2026, 17:31)
+**The file was broken.** The second count found impossible lines (finding 210). Both counts were made again: ours with the lines repaired, theirs with the bad states taken out. clock_all.pq of the repaired run: sha256 e193fe5e4fb07f9e, 2,538 windows, 92% within 15 days of the middle state. 155 windows moved by more than 5 days, most of them in 2006.
+**Exam again:** 66 windows, middle error 4.6 days; a delay of 91 days reads as about 83 (second count: 77).
+**Illinois, days later than the middle state:** 1992 to 1993 17, 1995 to 1999 0, 2001 to 2004 28, 2008 to 2011 41, 2012 18, 2013 to 2014 3, 2015 to 2018 minus 12, 2021 to 2025 0. Hawaii 37 in the later 1990s.
+**Surveys:** 2006 rank 0.59 (44 states, shuffled p below 0.001), without Illinois 0.56; 2013 rank 0.35 (p 0.01) with averages, 0.00 with middle values. Managed care against fee-for-service in the same state: rank -0.01 (28 states).
+**Second count (G357), from the rules alone:** the same late states; 25 days or more: Hawaii 1995 to 2000, Illinois 2001 to 2012, District of Columbia and Arizona 2021 to 2025 (few windows, not claimed). 2006 survey 0.54. Its warning, kept on the page: managed care, where no payment date plays a role, has steady gaps between states of up to about 30 days, so small gaps are not payment time.
+**Guesses:** A right, B right, C wrong, D right, E right (Hawaii), F wrong, G right, H right, I right but weak.
+**Not claimed:** days to payment, gaps under about 25 days, that a state pays faster than others, District of Columbia and Arizona now.

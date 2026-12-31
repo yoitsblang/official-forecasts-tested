@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Cold medicine shows which state paid its drugstores late**](findings/212-pay-clock.md) A new way to read how far behind a state is on its bills: its winter comes late. Illinois ran about 40 days behind the middle state from 2008 to 2011.
 - [**We went through California's local books. The money adds up, the tables have slips**](findings/211-california-books.md) $10.42 billion of fuel money by the formula, $10.40 billion in the books of 482 cities. But two cities have each other's population, and the number of cities that hand their books in late went from 80 to 199.
 - [**The federal Medicaid drug file shows $190 billion too much, and it can be put back**](findings/210-drug-billions.md) 21,400 lines from Washington, South Dakota and Tennessee were cut three digits too early. Undo the cut and 2006 goes from $148 billion to $23 billion, close to the government's own total.
 - [**Virginia's table of hospital infections shows 2020 three times**](findings/209-virginia-hospitals.md) The lines for 2021 and 2022 are the lines for 2020 again, all 939. The state's other tables have the real numbers: 396 bloodstream infections in 2021, not 308.
