@@ -1,0 +1,73 @@
+{
+ "same": {
+  "cityexp": {
+   "compared": 10998,
+   "differ": 0,
+   "dollars": 0.0
+  },
+  "cityrev": {
+   "compared": 10998,
+   "differ": 0,
+   "dollars": 0.0
+  },
+  "couexp": {
+   "compared": 1308,
+   "differ": 21,
+   "dollars": 27157737.0
+  },
+  "courev": {
+   "compared": 1308,
+   "differ": 0,
+   "dollars": 0.0
+  },
+  "Transient": {
+   "compared": 3761,
+   "differ": 1
+  },
+  "Utility User": {
+   "compared": 1408,
+   "differ": 0
+  }
+ },
+ "fuel": {
+  "cities": 482,
+  "received": 10397094106.0,
+  "formula": 10418524212.900229,
+  "within15": 474,
+  "within5": 451,
+  "outside": {
+   "crescent city": 1.16,
+   "isleton": 1.2,
+   "mountain house": 0.7,
+   "mountain view": 2.4,
+   "mt. shasta": 0.06,
+   "paradise": 1.62,
+   "susanville": 1.29,
+   "taft": 1.28
+  }
+ },
+ "late": {
+  "cities": {
+   "2019": 80,
+   "2020": 83,
+   "2021": 112,
+   "2022": 114,
+   "2023": 170,
+   "2024": 157,
+   "2025": 199
+  },
+  "all_seven": 21,
+  "districts_failed": {
+   "2019": 27,
+   "2020": 18,
+   "2021": 44,
+   "2022": 45,
+   "2023": 60,
+   "2024": 51,
+   "2025": 59
+  },
+  "failed_three_or_more": 36
+ },
+ "levy_2009_share": 0.36400772573587287,
+ "relief_line_2026": 740135353.0
+}

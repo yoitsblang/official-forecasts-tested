@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Is something wrong with California's local books? | **Not with the money, as far as we can see.** 102 tables: totals fit to the dollar, fuel money arrives. The tables have slips, and more cities file late ([finding 211](findings/211-california-books.md)) |
 | Did Medicaid pay $148 billion for drugs directly in 2006? | **No, about $23 billion.** 21,400 lines were cut three digits too early. We found the cut and undid it ([finding 210](findings/210-drug-billions.md)) |
 | Are 2021 and 2022 really in Virginia's table of hospital infections? | **No.** Both are 2020 again, all 939 lines. The right numbers are in the state's other tables ([finding 209](findings/209-virginia-hospitals.md)) |
 | Are there copied numbers in 36 years of the federal Medicaid drug file? | **Few, but big ones.** 3,440 of Georgia's lines from 2008 and 2009 hold Iowa's numbers, $62.7 million stands twice in Arizona, and one Rhode Island quarter is a copy ([finding 208](findings/208-drug-quarters.md)) |
