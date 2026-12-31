@@ -28,7 +28,8 @@ Over eight years the formula gives $10.42 billion. The cities say they got $10.4
 
 **What this can't show**
 - The cities, counties and districts fill in these reports themselves. If somebody writes the same wrong number everywhere, it adds up and we don't see it. This is not an audit.
-- We also found 72 numbers over $10 million that jump by about ten times or more from the years around them. We didn't check each one against the place's own report. Many jumps like that are normal, like a big loan paid off or a sale.
+- We also found 72 numbers over $10 million that jump by about ten times or more from the years around them. A jump can be normal, like a big loan paid off or a sale. For 8 of them the books show the matching move on another line. The other 64 are open: we didn't check them against the places' own reports.
+- We also tested if people often type one digit too many. If they did, jumps of exactly ten times would pile up. They don't: 56, where 75 would be normal by chance. So single slips happen, but we see no pattern of them.
 - Late isn't the same as dishonest. A district that filed nothing may have closed.
 - The tables don't show money moved between a city's own funds, so we couldn't test that.
 - Not that the Controller hid anything. We can only see these mistakes because the office puts everything out in the open.
