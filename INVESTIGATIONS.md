@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do Connecticut's open tables agree with the offices' own reports and with each other? | **Three don't.** 18 towns carry each other's tax credit numbers, one year of HUSKY is a copy of another, and the school vaccination tables have eight clear slips ([finding 200](findings/200-swapped-towns.md)) |
+| How many US public tables that promise monthly or faster updates have gone quiet? | **About one in five, but only half of those are really behind.** 602 of 2,872 tables hadn't changed for more than three times as long as promised. Of 40 we opened, 17 were behind, 18 were finished anyway and 5 we couldn't tell. So roughly 1 in 10. [Toronto](https://github.com/darylmonte/OpenDataTO) and others had looked at single cities before |
 | Does California's published pension trend agree with the state's own table? | **In every year but 2017.** There it's $97 billion lower, about the size of the teachers' system. And 21 rows of the table are in thousands of dollars ([finding 199](findings/199-pension-dip.md)) |
 | California city spending per resident | **Two cities have each other's population in six years,** so one seems to spend $126,000 a resident. Others had seen this before us: the [ca-money project](https://github.com/kogason2010/ca-money/pull/4) wrote about it in December 2026 |
 | Do factories copy last year's number into their toxic release report? | **1.8% repeat it to the last digit,** six times more than chance. In 976 cases production had changed by over a tenth ([finding 198](findings/198-same-toxic-number.md)) |

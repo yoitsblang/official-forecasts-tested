@@ -1,0 +1,696 @@
+{
+ "tax_credits": {
+  "towns": 169,
+  "by_rule": 18,
+  "2011_equal_to_original": 151,
+  "2011_equal_to_the_town_the_rule_names": 18,
+  "2011": {
+   "EASTFORD": {
+    "shown_is_from": "EAST GRANBY",
+    "credits_shown": 133,
+    "credits_in_original": 55,
+    "federal_dollars_shown": 221047,
+    "federal_dollars_in_original": 98549
+   },
+   "EAST GRANBY": {
+    "shown_is_from": "EAST HADDAM",
+    "credits_shown": 227,
+    "credits_in_original": 133,
+    "federal_dollars_shown": 396188,
+    "federal_dollars_in_original": 221047
+   },
+   "EAST HADDAM": {
+    "shown_is_from": "EAST HAMPTON",
+    "credits_shown": 355,
+    "credits_in_original": 227,
+    "federal_dollars_shown": 549991,
+    "federal_dollars_in_original": 396188
+   },
+   "EAST HAMPTON": {
+    "shown_is_from": "EAST HARTFORD",
+    "credits_shown": 4905,
+    "credits_in_original": 355,
+    "federal_dollars_shown": 10299513,
+    "federal_dollars_in_original": 549991
+   },
+   "EAST HARTFORD": {
+    "shown_is_from": "EAST HAVEN",
+    "credits_shown": 1421,
+    "credits_in_original": 4905,
+    "federal_dollars_shown": 2652203,
+    "federal_dollars_in_original": 10299513
+   },
+   "EAST HAVEN": {
+    "shown_is_from": "EAST LYME",
+    "credits_shown": 522,
+    "credits_in_original": 1421,
+    "federal_dollars_shown": 850906,
+    "federal_dollars_in_original": 2652203
+   },
+   "EAST LYME": {
+    "shown_is_from": "EAST WINDSOR",
+    "credits_shown": 553,
+    "credits_in_original": 522,
+    "federal_dollars_shown": 959799,
+    "federal_dollars_in_original": 850906
+   },
+   "EASTON": {
+    "shown_is_from": "EASTFORD",
+    "credits_shown": 55,
+    "credits_in_original": 80,
+    "federal_dollars_shown": 98549,
+    "federal_dollars_in_original": 86624
+   },
+   "EAST WINDSOR": {
+    "shown_is_from": "EASTON",
+    "credits_shown": 80,
+    "credits_in_original": 553,
+    "federal_dollars_shown": 86624,
+    "federal_dollars_in_original": 959799
+   },
+   "NEWINGTON": {
+    "shown_is_from": "NEW LONDON",
+    "credits_shown": 2730,
+    "credits_in_original": 979,
+    "federal_dollars_shown": 6044722,
+    "federal_dollars_in_original": 1578949
+   },
+   "NEW LONDON": {
+    "shown_is_from": "NEW MILFORD",
+    "credits_shown": 933,
+    "credits_in_original": 2730,
+    "federal_dollars_shown": 1604383,
+    "federal_dollars_in_original": 6044722
+   },
+   "NEW MILFORD": {
+    "shown_is_from": "NEWINGTON",
+    "credits_shown": 979,
+    "credits_in_original": 933,
+    "federal_dollars_shown": 1578949,
+    "federal_dollars_in_original": 1604383
+   },
+   "SOUTHBURY": {
+    "shown_is_from": "SOUTH WINDSOR",
+    "credits_shown": 559,
+    "credits_in_original": 324,
+    "federal_dollars_shown": 995714,
+    "federal_dollars_in_original": 444795
+   },
+   "SOUTHINGTON": {
+    "shown_is_from": "SOUTHBURY",
+    "credits_shown": 324,
+    "credits_in_original": 1273,
+    "federal_dollars_shown": 444795,
+    "federal_dollars_in_original": 2025751
+   },
+   "SOUTH WINDSOR": {
+    "shown_is_from": "SOUTHINGTON",
+    "credits_shown": 1273,
+    "credits_in_original": 559,
+    "federal_dollars_shown": 2025751,
+    "federal_dollars_in_original": 995714
+   },
+   "WESTBROOK": {
+    "shown_is_from": "WEST HARTFORD",
+    "credits_shown": 2010,
+    "credits_in_original": 218,
+    "federal_dollars_shown": 3611129,
+    "federal_dollars_in_original": 314497
+   },
+   "WEST HARTFORD": {
+    "shown_is_from": "WEST HAVEN",
+    "credits_shown": 3916,
+    "credits_in_original": 2010,
+    "federal_dollars_shown": 8038885,
+    "federal_dollars_in_original": 3611129
+   },
+   "WEST HAVEN": {
+    "shown_is_from": "WESTBROOK",
+    "credits_shown": 218,
+    "credits_in_original": 3916,
+    "federal_dollars_shown": 314497,
+    "federal_dollars_in_original": 8038885
+   }
+  },
+  "middle_gap_to_the_town's_other_years": {
+   "2011": [
+    1.069,
+    0.128
+   ],
+   "2012": [
+    0.063,
+    0.951
+   ],
+   "2013": [
+    1.149,
+    0.039
+   ],
+   "2014": [
+    0.025,
+    0.955
+   ],
+   "2015": [
+    0.021,
+    0.993
+   ],
+   "2016": [
+    0.017,
+    1.099
+   ],
+   "2017": [
+    0.02,
+    1.153
+   ],
+   "2018": [
+    0.021,
+    1.147
+   ],
+   "2019": [
+    0.031,
+    1.119
+   ],
+   "2020": [
+    0.077,
+    1.059
+   ]
+  }
+ },
+ "medical_plans": {
+  "medicare_savings_equal_to_the_program_table": {
+   "2016": [
+    170,
+    170
+   ],
+   "2017": [
+    171,
+    171
+   ],
+   "2018": [
+    4,
+    171
+   ],
+   "2019": [
+    171,
+    171
+   ],
+   "2020": [
+    171,
+    171
+   ]
+  },
+  "same_number_as_the_year_before": {
+   "2015/2016": [
+    4,
+    620
+   ],
+   "2016/2017": [
+    5,
+    682
+   ],
+   "2017/2018": [
+    8,
+    712
+   ],
+   "2018/2019": [
+    695,
+    695
+   ],
+   "2019/2020": [
+    4,
+    695
+   ],
+   "2020/2021": [
+    6,
+    729
+   ],
+   "2021/2022": [
+    9,
+    797
+   ],
+   "2022/2023": [
+    8,
+    820
+   ],
+   "2023/2024": [
+    13,
+    809
+   ],
+   "2024/2025": [
+    6,
+    725
+   ]
+  },
+  "rows_2018_and_2019": 1177,
+  "equal": 1177,
+  "towns_over_state": {
+   "2017": {
+    "HUSKY A": 1.088,
+    "HUSKY B": 1.017,
+    "HUSKY C": 1.059,
+    "HUSKY D": 1.104,
+    "HUSKY Limited Benefit": 1.004,
+    "MSP": 1.043,
+    "Other Medical": 1.036
+   },
+   "2018": {
+    "HUSKY A": 1.051,
+    "HUSKY B": 1.028,
+    "HUSKY C": 1.046,
+    "HUSKY D": 1.122,
+    "HUSKY Limited Benefit": 1.132,
+    "MSP": 1.084,
+    "Other Medical": 0.76
+   },
+   "2019": {
+    "HUSKY A": 1.058,
+    "HUSKY B": 1.023,
+    "HUSKY C": 1.063,
+    "HUSKY D": 1.063,
+    "HUSKY Limited Benefit": 1.034,
+    "MSP": 1.045,
+    "Other Medical": 1.023
+   },
+   "2020": {
+    "HUSKY A": 1.1,
+    "HUSKY B": 1.052,
+    "HUSKY C": 1.075,
+    "HUSKY D": 1.102,
+    "HUSKY Limited Benefit": 1.015,
+    "MSP": 1.062,
+    "Other Medical": 1.038
+   }
+  },
+  "statewide": {
+   "2018": {
+    "HUSKY A": 566026,
+    "HUSKY B": 31671,
+    "HUSKY C": 112555,
+    "HUSKY D": 311007,
+    "HUSKY Limited Benefit": 2865,
+    "MSP": 193686,
+    "Other Medical": 7674
+   },
+   "2019": {
+    "HUSKY A": 562656,
+    "HUSKY B": 31835,
+    "HUSKY C": 110726,
+    "HUSKY D": 328257,
+    "HUSKY Limited Benefit": 3136,
+    "MSP": 200815,
+    "Other Medical": 5701
+   }
+  }
+ },
+ "school_shots": {
+  "compared": 219,
+  "places_where_the_sums_differ": [
+   {
+    "what": "number_of_schools",
+    "school_year": "2012-2013",
+    "grade": "7th",
+    "counties": 492,
+    "state_row": 492,
+    "statewide_table": 492,
+    "public_and_private": 494,
+    "vaccine_series": [
+     "DTaP",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "number_of_schools",
+    "school_year": "2012-2013",
+    "grade": "Pre-K",
+    "counties": 884,
+    "state_row": 452,
+    "statewide_table": 452,
+    "public_and_private": 452,
+    "vaccine_series": [
+     "Flu"
+    ]
+   },
+   {
+    "what": "number_of_schools",
+    "school_year": "2023-2024",
+    "grade": "7th",
+    "counties": 540,
+    "state_row": 540,
+    "statewide_table": 456,
+    "public_and_private": 456,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "number_of_schools",
+    "school_year": "2024-2025",
+    "grade": "7th",
+    "counties": 383,
+    "state_row": 288,
+    "statewide_table": 392,
+    "public_and_private": 392,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "number_of_schools",
+    "school_year": "2024-2025",
+    "grade": "K",
+    "counties": 602,
+    "state_row": 608,
+    "statewide_table": 608,
+    "public_and_private": 608,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MMR",
+     "Polio",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "number_of_schools",
+    "school_year": "2024-2025",
+    "grade": "Pre-K",
+    "counties": 324,
+    "state_row": 324,
+    "statewide_table": 325,
+    "public_and_private": 325,
+    "vaccine_series": [
+     "Flu"
+    ]
+   },
+   {
+    "what": "total_enrollment_count",
+    "school_year": "2012-2013",
+    "grade": "Pre-K",
+    "counties": 40026,
+    "state_row": 20397,
+    "statewide_table": 20397,
+    "public_and_private": 20397,
+    "vaccine_series": [
+     "Flu"
+    ]
+   },
+   {
+    "what": "total_enrollment_count",
+    "school_year": "2017-2018",
+    "grade": "7th",
+    "counties": 44334,
+    "state_row": 44334,
+    "statewide_table": 43334,
+    "public_and_private": 44334,
+    "vaccine_series": [
+     "DTaP",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "total_enrollment_count",
+    "school_year": "2024-2025",
+    "grade": "7th",
+    "counties": 36679,
+    "state_row": 26635,
+    "statewide_table": 36687,
+    "public_and_private": 36687,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "total_enrollment_count",
+    "school_year": "2024-2025",
+    "grade": "K",
+    "counties": 30042,
+    "state_row": 30112,
+    "statewide_table": 30112,
+    "public_and_private": 30112,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MMR",
+     "Polio",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "total_enrollment_count",
+    "school_year": "2025-2026",
+    "grade": "K",
+    "counties": 33118,
+    "state_row": 33118,
+    "statewide_table": 32945,
+    "public_and_private": 33118,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MMR",
+     "Polio",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "religious_exemption_count",
+    "school_year": "2012-2013",
+    "grade": "Pre-K",
+    "counties": 544,
+    "state_row": 279,
+    "statewide_table": 279,
+    "public_and_private": 279,
+    "vaccine_series": [
+     "Flu"
+    ]
+   },
+   {
+    "what": "religious_exemption_count",
+    "school_year": "2024-2025",
+    "grade": "7th",
+    "counties": 760,
+    "state_row": 532,
+    "statewide_table": 694,
+    "public_and_private": 694,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "religious_exemption_count",
+    "school_year": "2024-2025",
+    "grade": "K",
+    "counties": 4,
+    "state_row": 6,
+    "statewide_table": 6,
+    "public_and_private": 6,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MMR",
+     "Polio",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "religious_exemption_count",
+    "school_year": "2025-2026",
+    "grade": "7th",
+    "counties": 891,
+    "state_row": 891,
+    "statewide_table": 891,
+    "public_and_private": 893,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "medical_exemption_count",
+    "school_year": "2012-2013",
+    "grade": "Pre-K",
+    "counties": 399,
+    "state_row": 205,
+    "statewide_table": 205,
+    "public_and_private": 205,
+    "vaccine_series": [
+     "Flu"
+    ]
+   },
+   {
+    "what": "medical_exemption_count",
+    "school_year": "2024-2025",
+    "grade": "7th",
+    "counties": 85,
+    "state_row": 59,
+    "statewide_table": 83,
+    "public_and_private": 83,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MCV",
+     "MMR",
+     "Polio",
+     "Tdap",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "medical_exemption_count",
+    "school_year": "2024-2025",
+    "grade": "K",
+    "counties": 119,
+    "state_row": 120,
+    "statewide_table": 120,
+    "public_and_private": 120,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MMR",
+     "Polio",
+     "Varicella"
+    ]
+   },
+   {
+    "what": "medical_exemption_count",
+    "school_year": "2025-2026",
+    "grade": "7th",
+    "counties": 94,
+    "state_row": 80,
+    "statewide_table": 80,
+    "public_and_private": 80,
+    "vaccine_series": [
+     "HepA"
+    ]
+   },
+   {
+    "what": "medical_exemption_count",
+    "school_year": "2025-2026",
+    "grade": "K",
+    "counties": 170,
+    "state_row": 169,
+    "statewide_table": 169,
+    "public_and_private": 169,
+    "vaccine_series": [
+     "All",
+     "DTaP",
+     "HepA",
+     "HepB",
+     "MMR",
+     "Polio",
+     "Varicella"
+    ]
+   }
+  ],
+  "compliance_over_100_percent": [
+   {
+    "school_year": "2015-2016",
+    "grade": "7th",
+    "vaccine_series": "MMR",
+    "county_equivalent": "Litchfield",
+    "percentage_compliant": 100.9
+   },
+   {
+    "school_year": "2015-2016",
+    "grade": "7th",
+    "vaccine_series": "HepB",
+    "county_equivalent": "Litchfield",
+    "percentage_compliant": 101.0
+   },
+   {
+    "school_year": "2015-2016",
+    "grade": "Pre-K",
+    "vaccine_series": "Flu",
+    "county_equivalent": "Middlesex",
+    "percentage_compliant": 100.9
+   },
+   {
+    "school_year": "2016-2017",
+    "grade": "7th",
+    "vaccine_series": "MMR",
+    "county_equivalent": "Litchfield",
+    "percentage_compliant": 101.6
+   },
+   {
+    "school_year": "2016-2017",
+    "grade": "7th",
+    "vaccine_series": "HepB",
+    "county_equivalent": "Litchfield",
+    "percentage_compliant": 101.6
+   },
+   {
+    "school_year": "2016-2017",
+    "grade": "7th",
+    "vaccine_series": "Varicella",
+    "county_equivalent": "Litchfield",
+    "percentage_compliant": 100.7
+   },
+   {
+    "school_year": "2025-2026",
+    "grade": "7th",
+    "vaccine_series": "HepA",
+    "county_equivalent": "Northwest Hills",
+    "percentage_compliant": 993.0
+   }
+  ]
+ }
+}
