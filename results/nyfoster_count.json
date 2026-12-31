@@ -1,0 +1,887 @@
+{
+ "rows_open_table": 1887,
+ "numbers_other_site": 3533,
+ "open_table_against_other_site": [
+  {
+   "what": "admissions",
+   "year": 2000,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2004,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2005,
+   "compared": 57,
+   "differ": 47,
+   "largest_gap": 708,
+   "over_15": 26
+  },
+  {
+   "what": "admissions",
+   "year": 2006,
+   "compared": 57,
+   "differ": 36,
+   "largest_gap": 5,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2007,
+   "compared": 57,
+   "differ": 39,
+   "largest_gap": 5,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2008,
+   "compared": 57,
+   "differ": 37,
+   "largest_gap": 11,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2009,
+   "compared": 57,
+   "differ": 31,
+   "largest_gap": 6,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2010,
+   "compared": 57,
+   "differ": 8,
+   "largest_gap": 6,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2011,
+   "compared": 56,
+   "differ": 15,
+   "largest_gap": 13,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2012,
+   "compared": 57,
+   "differ": 15,
+   "largest_gap": 8,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2013,
+   "compared": 57,
+   "differ": 15,
+   "largest_gap": 4,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2014,
+   "compared": 57,
+   "differ": 18,
+   "largest_gap": 8,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2015,
+   "compared": 57,
+   "differ": 6,
+   "largest_gap": 154,
+   "over_15": {
+    "ST. LAWRENCE": [
+     102,
+     29
+    ],
+    "SARATOGA": [
+     27,
+     102
+    ],
+    "SCHENECTADY": [
+     167,
+     27
+    ],
+    "SCHOHARIE": [
+     13,
+     167
+    ]
+   }
+  },
+  {
+   "what": "admissions",
+   "year": 2016,
+   "compared": 57,
+   "differ": 6,
+   "largest_gap": 125,
+   "over_15": {
+    "ST. LAWRENCE": [
+     12,
+     91
+    ],
+    "SARATOGA": [
+     91,
+     26
+    ],
+    "SCHENECTADY": [
+     3,
+     128
+    ],
+    "SCHUYLER": [
+     128,
+     12
+    ]
+   }
+  },
+  {
+   "what": "admissions",
+   "year": 2017,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2018,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2019,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2020,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2021,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2022,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "admissions",
+   "year": 2023,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2000,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2004,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2005,
+   "compared": 57,
+   "differ": 18,
+   "largest_gap": 6,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2006,
+   "compared": 57,
+   "differ": 35,
+   "largest_gap": 25,
+   "over_15": {
+    "ONEIDA": [
+     402,
+     427
+    ]
+   }
+  },
+  {
+   "what": "children_in_care",
+   "year": 2007,
+   "compared": 57,
+   "differ": 34,
+   "largest_gap": 40,
+   "over_15": {
+    "ONEIDA": [
+     439,
+     479
+    ]
+   }
+  },
+  {
+   "what": "children_in_care",
+   "year": 2008,
+   "compared": 57,
+   "differ": 46,
+   "largest_gap": 137,
+   "over_15": {
+    "DUTCHESS": [
+     274,
+     291
+    ],
+    "NASSAU": [
+     418,
+     448
+    ],
+    "ONEIDA": [
+     378,
+     515
+    ],
+    "WESTCHESTER": [
+     779,
+     840
+    ]
+   }
+  },
+  {
+   "what": "children_in_care",
+   "year": 2009,
+   "compared": 57,
+   "differ": 37,
+   "largest_gap": 15,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2010,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2011,
+   "compared": 56,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2012,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2013,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2014,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2016,
+   "compared": 57,
+   "differ": 6,
+   "largest_gap": 218,
+   "over_15": {
+    "ST. LAWRENCE": [
+     23,
+     171
+    ],
+    "SARATOGA": [
+     171,
+     50
+    ],
+    "SCHENECTADY": [
+     10,
+     228
+    ],
+    "SCHUYLER": [
+     228,
+     23
+    ]
+   }
+  },
+  {
+   "what": "children_in_care",
+   "year": 2017,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2018,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2019,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2020,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2021,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2022,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "children_in_care",
+   "year": 2023,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2000,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2004,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2005,
+   "compared": 57,
+   "differ": 30,
+   "largest_gap": 3,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2006,
+   "compared": 57,
+   "differ": 33,
+   "largest_gap": 24,
+   "over_15": {
+    "ONEIDA": [
+     282,
+     258
+    ]
+   }
+  },
+  {
+   "what": "discharges",
+   "year": 2007,
+   "compared": 57,
+   "differ": 34,
+   "largest_gap": 17,
+   "over_15": {
+    "ONEIDA": [
+     280,
+     263
+    ]
+   }
+  },
+  {
+   "what": "discharges",
+   "year": 2008,
+   "compared": 57,
+   "differ": 45,
+   "largest_gap": 114,
+   "over_15": {
+    "DUTCHESS": [
+     149,
+     128
+    ],
+    "NASSAU": [
+     410,
+     388
+    ],
+    "ONEIDA": [
+     400,
+     286
+    ],
+    "WESTCHESTER": [
+     335,
+     295
+    ]
+   }
+  },
+  {
+   "what": "discharges",
+   "year": 2009,
+   "compared": 57,
+   "differ": 39,
+   "largest_gap": 16,
+   "over_15": {
+    "DUTCHESS": [
+     132,
+     116
+    ]
+   }
+  },
+  {
+   "what": "discharges",
+   "year": 2010,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2011,
+   "compared": 56,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2012,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2013,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2014,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2015,
+   "compared": 57,
+   "differ": 5,
+   "largest_gap": 153,
+   "over_15": {
+    "SARATOGA": [
+     43,
+     95
+    ],
+    "SCHENECTADY": [
+     159,
+     43
+    ],
+    "SCHOHARIE": [
+     6,
+     159
+    ],
+    "SENECA": [
+     26,
+     6
+    ]
+   }
+  },
+  {
+   "what": "discharges",
+   "year": 2016,
+   "compared": 57,
+   "differ": 6,
+   "largest_gap": 102,
+   "over_15": {
+    "ST. LAWRENCE": [
+     7,
+     89
+    ],
+    "SARATOGA": [
+     89,
+     29
+    ],
+    "SCHENECTADY": [
+     10,
+     109
+    ],
+    "SCHUYLER": [
+     109,
+     7
+    ]
+   }
+  },
+  {
+   "what": "discharges",
+   "year": 2017,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2018,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2019,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2020,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2021,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2022,
+   "compared": 57,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  },
+  {
+   "what": "discharges",
+   "year": 2023,
+   "compared": 56,
+   "differ": 0,
+   "largest_gap": 0,
+   "over_15": {}
+  }
+ ],
+ "rule_2016": {
+  "SARATOGA": "ST. LAWRENCE",
+  "SCHENECTADY": "ST. REGIS MOHAWK",
+  "SCHOHARIE": "SARATOGA",
+  "SCHUYLER": "SCHENECTADY",
+  "SENECA": "SCHOHARIE",
+  "ST. LAWRENCE": "SCHUYLER",
+  "ST. REGIS MOHAWK": "SENECA"
+ },
+ "rule_2015": {
+  "SARATOGA": "ST. LAWRENCE",
+  "SCHENECTADY": "SARATOGA",
+  "SCHOHARIE": "SCHENECTADY",
+  "SCHUYLER": "SCHOHARIE",
+  "SENECA": "SCHUYLER",
+  "ST. LAWRENCE": "SENECA"
+ },
+ "open_table_2016_equal_after_and_before_moving": {
+  "admissions": [
+   6,
+   0
+  ],
+  "discharges": [
+   6,
+   0
+  ],
+  "children_in_care": [
+   6,
+   0
+  ]
+ },
+ "other_site_2015_equal_after_and_before_moving": {
+  "admissions": [
+   6,
+   0
+  ],
+  "discharges": [
+   6,
+   1
+  ]
+ },
+ "all_orders_2016": {
+  "orders": 5040,
+  "numbers_equal_best": 18,
+  "orders_with_the_best": 1,
+  "second": 15
+ },
+ "balance_2016": [
+  {
+   "county": "ST. LAWRENCE",
+   "as_shown": 136,
+   "moved_back": -15
+  },
+  {
+   "county": "SARATOGA",
+   "as_shown": -117,
+   "moved_back": -1
+  },
+  {
+   "county": "SCHENECTADY",
+   "as_shown": 201,
+   "moved_back": 9
+  },
+  {
+   "county": "SCHOHARIE",
+   "as_shown": -10,
+   "moved_back": -3
+  },
+  {
+   "county": "SCHUYLER",
+   "as_shown": -186,
+   "moved_back": 5
+  },
+  {
+   "county": "SENECA",
+   "as_shown": 0,
+   "moved_back": 4
+  },
+  {
+   "county": "ST. REGIS MOHAWK",
+   "as_shown": -21,
+   "moved_back": 4
+  }
+ ],
+ "discharges_2015": {
+  "ST. LAWRENCE": {
+   "in_care_2014": 148,
+   "admissions": 102,
+   "discharges": 11,
+   "in_care_2015": 154
+  },
+  "ST. REGIS MOHAWK": {
+   "in_care_2014": 31,
+   "admissions": 2,
+   "discharges": 95,
+   "in_care_2015": 21
+  }
+ },
+ "admissions_2005": {
+  "from_hamilton": 37,
+  "equal_to_the_next_county": 27,
+  "within_4_of_the_next": 37,
+  "equal_to_their_own": 0,
+  "before_hamilton_within_3": [
+   19,
+   19
+  ],
+  "examples": {
+   "MONROE": [
+    52,
+    760
+   ],
+   "MADISON": [
+    759,
+    70
+   ],
+   "WESTCHESTER": [
+    24,
+    316
+   ],
+   "HAMILTON": [
+    72,
+    1
+   ]
+  },
+  "open_table_new_york_city": 6337,
+  "open_table_mohawk": 4713,
+  "last": [
+   "YATES",
+   3
+  ],
+  "column_sum": 17386,
+  "the_37_plus_the_first_ones_plus_1": 6337
+ },
+ "children_served_2016": {
+  "column": "number_of_children_served",
+  "others_equal_to_2017": [
+   52,
+   52
+  ],
+  "seven_after_moving": [
+   7,
+   7
+  ],
+  "how_the_other_years_are_built": [
+   9,
+   59
+  ]
+ },
+ "children_in_abuse_reports_other_site": {
+  "2015": {
+   "shown": {
+    "SARATOGA": 381,
+    "SCHENECTADY": 555,
+    "SCHOHARIE": 987,
+    "SCHUYLER": 162,
+    "SENECA": 180,
+    "ST. LAWRENCE": 272
+   },
+   "usual": {
+    "SARATOGA": 648,
+    "SCHENECTADY": 1065,
+    "SCHOHARIE": 193,
+    "SCHUYLER": 170,
+    "SENECA": 258,
+    "ST. LAWRENCE": 426
+   },
+   "usual_of_the_county_the_rule_names": {
+    "SARATOGA": 426,
+    "SCHENECTADY": 648,
+    "SCHOHARIE": 1065,
+    "SCHUYLER": 193,
+    "SENECA": 170,
+    "ST. LAWRENCE": 258
+   },
+   "young_people_by_number_and_rate": {
+    "SARATOGA": 24600,
+    "SCHENECTADY": 51400,
+    "SCHOHARIE": 35900,
+    "SCHUYLER": 6400,
+    "SENECA": 3600,
+    "ST. LAWRENCE": 7400
+   },
+   "young_people_other_years": {
+    "SARATOGA": 51600,
+    "SCHENECTADY": 36200,
+    "SCHOHARIE": 6500,
+    "SCHUYLER": 3500,
+    "SENECA": 7500,
+    "ST. LAWRENCE": 25000
+   },
+   "average_distance_as_shown": 0.612,
+   "after_moving": 0.105,
+   "place_of_the_rule_among_720": 2
+  },
+  "2016": {
+   "shown": {
+    "SARATOGA": 326,
+    "SCHENECTADY": 578,
+    "SCHOHARIE": 852,
+    "SCHUYLER": 154,
+    "SENECA": 157,
+    "ST. LAWRENCE": 232
+   },
+   "usual": {
+    "SARATOGA": 648,
+    "SCHENECTADY": 1065,
+    "SCHOHARIE": 193,
+    "SCHUYLER": 170,
+    "SENECA": 258,
+    "ST. LAWRENCE": 426
+   },
+   "usual_of_the_county_the_rule_names": {
+    "SARATOGA": 426,
+    "SCHENECTADY": 648,
+    "SCHOHARIE": 1065,
+    "SCHUYLER": 193,
+    "SENECA": 170,
+    "ST. LAWRENCE": 258
+   },
+   "young_people_by_number_and_rate": {
+    "SARATOGA": 24900,
+    "SCHENECTADY": 52100,
+    "SCHOHARIE": 36100,
+    "SCHUYLER": 6400,
+    "SENECA": 3500,
+    "ST. LAWRENCE": 7400
+   },
+   "young_people_other_years": {
+    "SARATOGA": 51600,
+    "SCHENECTADY": 36200,
+    "SCHOHARIE": 6500,
+    "SCHUYLER": 3500,
+    "SENECA": 7500,
+    "ST. LAWRENCE": 25000
+   },
+   "average_distance_as_shown": 0.664,
+   "after_moving": 0.169,
+   "place_of_the_rule_among_720": 1
+  }
+ }
+}

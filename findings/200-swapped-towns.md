@@ -31,6 +31,8 @@
 - For most kinds of coverage the copied 2018 numbers are only a few percent off, because 2018 and 2019 were alike.
 - We don't know who made the slips or when.
 
+**It isn't only Connecticut.** We found the same kind of slip in [New York's foster care numbers](201-saint-counties.md). There "St." was filed as "Saint" on one side.
+
 **What we couldn't explain.** In 2013 four small towns (Lisbon, Lyme, Union and Warren) are far too low in the open table, and the alphabet has nothing to do with it.
 
 Data: [data.ct.gov](https://data.ct.gov) and the Department of Revenue Services, read December 31, 2026. A second program, written without knowing the answer, found the same 18 towns, the same copied year and more of the slips in the vaccination tables than we had. We found no earlier report of these slips. There may be one. Code: [cttables.py](../code/augur/cttables.py), plan: [cttables.md](../plans/cttables.md), numbers: [cttables_count.json](../results/cttables_count.json).
