@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| New York shortened the recheck of garages rated "safe with repairs" to two years. Are they done? | **305 of 462 have no accepted new report**, and 111 garages rated unsafe are past their repair date. A missing report doesn't prove a missing repair ([finding 179](findings/179-garage-rechecks.md)) |
 | New York's elevators need a safer brake by January 1, 2027. How far along is the work? | **63% of the jobs filed in 2026 weren't signed off** two days before, mostly because they were filed late. Nobody publishes how many elevators need the work ([finding 178](findings/178-elevator-brakes.md)) |
 | When a building skips its elevator's yearly test, what happens next? | **About a quarter more broken-elevator complaints** than equal buildings (1.27 times; one of three years shows nothing) ([finding 176](findings/176-skipped-elevator-tests.md)) |
 | Did elevator complaints in New York fall in 2025? | **No.** The department's file has 31% fewer, 311 has 3% more calls. Since September 2019 many calls get no record. Our first explanation, long waits alone, failed on 2010 to 2019 ([finding 177](findings/177-elevator-calls.md)) |

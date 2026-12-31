@@ -1,0 +1,79 @@
+{
+ "main": {
+  "due": 462,
+  "rechecked": 157,
+  "none": 305,
+  "nothing_filed": 247,
+  "share_none": 66.0
+ },
+ "margin0": {
+  "due": 500,
+  "rechecked": 160,
+  "none": 340,
+  "nothing_filed": 276,
+  "share_none": 68.0
+ },
+ "margin180": {
+  "due": 363,
+  "rechecked": 135,
+  "none": 228,
+  "nothing_filed": 178,
+  "share_none": 62.8
+ },
+ "three_years": {
+  "due": 295,
+  "rechecked": 119,
+  "none": 176,
+  "nothing_filed": 130,
+  "share_none": 59.7
+ },
+ "three_years_90": {
+  "due": 68,
+  "rechecked": 40,
+  "none": 28,
+  "nothing_filed": 19,
+  "share_none": 41.2
+ },
+ "by_boro": {
+  "Brooklyn": [
+   83,
+   62
+  ],
+  "Manhattan": [
+   379,
+   243
+  ]
+ },
+ "repair_date_passed_too": 181,
+ "back": {
+  "2025-12-30 to 2026-06-30": {
+   "due": 68,
+   "none": 30,
+   "got_one": 1
+  },
+  "2026-06-30 to 2026-12-30": {
+   "due": 321,
+   "none": 206,
+   "got_one": 8
+  },
+  "2025-12-30 to 2026-12-30": {
+   "due": 68,
+   "none": 30,
+   "got_one": 2
+  }
+ },
+ "due_during_2027": 423,
+ "unsafe": {
+  "now": 204,
+  "overdue": 111,
+  "on_its_way": 25,
+  "only_rejected": 27,
+  "nothing": 59,
+  "past": {
+   "2024-12-30": 34,
+   "2025-06-30": 58,
+   "2025-12-30": 62,
+   "2026-06-30": 83
+  }
+ }
+}

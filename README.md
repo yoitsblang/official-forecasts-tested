@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Two in three New York garages due for a safety recheck have no accepted new report**](findings/179-garage-rechecks.md) And 111 garages rated unsafe are past the date for their repair. With a forecast for June 2027.
 - [**Two days before New York's elevator brake deadline, 63% of this year's brake jobs weren't signed off**](findings/178-elevator-brakes.md) Most were filed late in the year. With a forecast for 2027.
 - [**New York's file shows 31% fewer elevator complaints in 2025. But more people called**](findings/177-elevator-calls.md) Since September 2019 many calls get no record; in 2025 it was more than half. Count the calls, not the records.
 - [**Buildings that skip their elevator's yearly test get about a quarter more broken-elevator complaints the year after**](findings/176-skipped-elevator-tests.md) New York City, against buildings with the same homes, elevators and past complaints. Anyone can look up their building.
