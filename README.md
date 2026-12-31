@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**The federal Medicaid drug file shows $190 billion too much, and it can be put back**](findings/210-drug-billions.md) 21,400 lines from Washington, South Dakota and Tennessee were cut three digits too early. Undo the cut and 2006 goes from $148 billion to $23 billion, close to the government's own total.
 - [**Virginia's table of hospital infections shows 2020 three times**](findings/209-virginia-hospitals.md) The lines for 2021 and 2022 are the lines for 2020 again, all 939. The state's other tables have the real numbers: 396 bloodstream infections in 2021, not 308.
 - [**In the federal Medicaid drug file, Iowa's numbers stand in Georgia's rows**](findings/208-drug-quarters.md) In 2008 and 2009, 3,440 of Georgia's lines ($65.7 million) hold Iowa's numbers. Arizona has $62.7 million in there twice, and one Rhode Island quarter is a copy.
 - [**In New York's table of homes for older adults, numbers slid to other homes**](findings/207-ny-homes.md) In four recent quarters, columns moved up by one to three lines, so a home shows another home's number. One quarter would give 12,192 residents for the whole state in place of about 38,900.
