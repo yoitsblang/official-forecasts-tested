@@ -8,6 +8,8 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do Connecticut towns budget more property tax than they collect? | Most don't. **Those that plan above their best year of five came up short 62 of 69 times.** 44 of 170 do it for fiscal 2026 ([finding 180](findings/180-town-tax-share.md)) |
+| Do the budgets towns report to the state balance? | 792 of 848 do. Many of the other 56 look like savings entered in another place |
 | New York shortened the recheck of garages rated "safe with repairs" to two years. Are they done? | **305 of 462 have no accepted new report**, and 111 garages rated unsafe are past their repair date. A missing report doesn't prove a missing repair ([finding 179](findings/179-garage-rechecks.md)) |
 | New York's elevators need a safer brake by January 1, 2027. How far along is the work? | **63% of the jobs filed in 2026 weren't signed off** two days before, mostly because they were filed late. Nobody publishes how many elevators need the work ([finding 178](findings/178-elevator-brakes.md)) |
 | When a building skips its elevator's yearly test, what happens next? | **About a quarter more broken-elevator complaints** than equal buildings (1.27 times; one of three years shows nothing) ([finding 176](findings/176-skipped-elevator-tests.md)) |
