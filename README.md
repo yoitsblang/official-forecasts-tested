@@ -27,6 +27,8 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**For nine years, city school districts crowded just above the line that halves their internet bill**](findings/186-lunch-line.md) 585 forms just below it, 1,044 just above. The federal school statistics don't show it. In 2026 it was gone.
+- [**Lead in tap water: results just over the limit are missing**](findings/185-lead-limit-gap.md) 1,092 results just at the limit, 452 just over it, and it was already so in the first tests of 1992. The limit falls to 10 in November 2027, and our forecast for that is written down.
 - [**Almost a third of US charities with a million dollars in cash earned next to nothing on it**](findings/184-charity-cash.md) About 7,000 charities, $36.7 billion. For the middle one it's about $71,000 a year.
 - [**About 30,000 small-business accounts pay at least half again as much for electricity as the usual price in their state**](findings/183-shop-electricity.md) $58 million more in 2025, and a dear seller usually stays dear.
 - [**Connecticut must list every AI tool its offices use. The list never mentions face matching at the DMV**](findings/182-ai-list-no-faces.md) With a forecast for the list due December 31, 2026.

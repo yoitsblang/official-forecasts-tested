@@ -4,6 +4,17 @@ Started December 27, 2026, with Connecticut.
 
 Every check is listed, also the ones that turned up nothing. "Mismatch" means two public records do not agree, or a file is wrong. It never means fraud.
 
+## December 31, 2026
+
+| Checked | Result |
+|---|---|
+| Do lead results pile up around the legal limit? | **Results just over 15 are missing:** 1,092 just at the limit, 452 just over it, about three in ten fewer than expected from 15 to 18 ([finding 185](findings/185-lead-limit-gap.md)) |
+| Do school districts crowd just above the lunch share that raises their internet subsidy? | **City districts did from 2017 to 2025,** 1,044 just above and 585 just below. In 2026 it was gone ([finding 186](findings/186-lunch-line.md)) |
+| Do water systems report fewer people so they can skip germ tests? | **No.** 49,342 systems, no crowding below any of the lines where one more person means one more test |
+| Do poor schools get dearer internet for the same line? | **On average yes, for the typical school hardly.** Same speed, state, year and product, before the subsidy: 13 to 16% dearer on average for the poorest against the best-off, 5 to 7% for the middle pair, nothing for the middle pair with the same company. Whether the subsidy raises prices can't be settled with these data |
+| Do schools with a consultant pay more for internet? | **Not for the same line.** They look 29% dearer at first, but that's because they buy faster lines in dearer states |
+| Do schools save when they change internet company? | **About 12%** (7 to 17), against similar schools that stayed and also asked for new bids. Most of that goes to the federal fund |
+
 ## December 30, 2026
 
 | Checked | Result |
