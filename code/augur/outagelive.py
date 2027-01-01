@@ -36,6 +36,11 @@ def outlook(day, F):
     return A, None
 
 
+def ref(day):
+    """The year whose "years before" are on file. (2027-01-01) Oak Ridge publishes a finished year months later: until then the newest finished year on file stands for last year."""
+    return min(day.year, max(int(f.stem[4:] if f.stem.startswith("agg_") else f.stem) for f in (D / "truth").glob("*") if f.suffix in (".npz", ".parquet")) + 1)
+
+
 def inputs(day):
     """One row a county, the columns of the tested table that a live version can know."""
     from scipy.spatial import cKDTree
@@ -43,7 +48,7 @@ def inputs(day):
     from .officialmiss import xyz
     from .outage import LEV, more
     from .outagetab import around, customers, usual
-    F = fips(); f = F.fips.values; N = customers(F); y = day.year; Z = W.pixels()
+    F = fips(); f = F.fips.values; N = customers(F); y = ref(day); Z = W.pixels()
     with ThreadPoolExecutor(12) as ex: X, _ = W.one(day, Z, ex); S = hrrr.one(day, hrrr.cells(), ex) if X is not None else None
     if X is None: return None, None
     Q = X.set_index("fips").loc[f].drop(columns="day").astype({"hrs": "float32"}); near = around(F, 100); lo = lambda p: np.log(np.clip(p, 1e-6, .9) / (1 - np.clip(p, 1e-6, .9)))
@@ -98,7 +103,7 @@ def call(day=None, seal="yes"):
     if T is None: print("nothing yet: the 00Z run is not complete"); return
     from .outagetab import counts
     if pd.Timestamp.now("UTC").tz_localize(None) >= day + pd.Timedelta(hours=5): print("the day has begun: nothing sealed"); return
-    F = fips().set_index("fips"); C = chances(T); C = C[(counts(day.year - 1)[0].sum(1) > 0)]; C["place"] = C.fips.map(F.county) + ", " + C.fips.map(F.state); r = C.drop(columns="place").round(5)
+    F = fips().set_index("fips"); C = chances(T); C = C[(counts(ref(day) - 1)[0].sum(1) > 0)]; C["place"] = C.fips.map(F.county) + ", " + C.fips.map(F.state); r = C.drop(columns="place").round(5)
     J = dict(day=str(day.date()), sealed_utc=time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()), what="chance that at some moment of the day (midnight to midnight, local standard time) at least 5% / 20% of the county's customers are without power; second highest 15-minute reading of Oak Ridge's EAGLE-I records", model="augur.outage weather-only, trained 2018-2023, frozen 2026-12-22", storm_model=f"HRRR {day:%Y-%m-%d} 00Z", outlook_issue=hh, not_scorable="Connecticut (its county codes changed in 2025)", columns=list(r.columns), rows=[[int(v[0])] + [float(x) for x in v[1:]] for v in r.values.tolist()], expected={k: round(float(C[k].sum()), 1) for k in C.columns if k not in ("fips", "place")})
     J["sha256"] = digest(J); BOOK.mkdir(exist_ok=True)
     if seal == "yes": o.write_text(json.dumps(J), encoding="utf-8", newline="\n")

@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| How long does a New York liquor license take? | **Half of the restaurants are off the waiting list after 130 to 190 days,** which fits the state's own 22 to 26 weeks. 140 of 1,142 have waited more than 41 weeks. Half of all who wait hold a temporary permit ([finding 222](findings/222-new-york-liquor-license.md)) |
 | What does Connecticut's law say must be online every year, and is it there? | **45 things. 26 are there in the newest edition, 5 only in an older one, 4 we didn't find,** 10 can't be judged. With links ([finding 221](findings/221-must-be-online.md)) |
 | Connecticut hotels, motels and inns have to register from today. How many have? | **Nine, of at least 600 expected.** It's the first day, and small inns may not know yet ([finding 219](findings/219-hotel-register.md)) |
 | After a first job for the State of Connecticut, does a second one follow? | **For one company in three.** 34% got a new order 6 to 18 months later, 6% were still paid for the first job, 60% weren't paid at all ([finding 218](findings/218-second-job.md)) |

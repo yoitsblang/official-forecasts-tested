@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**How long does a New York liquor license take?**](findings/222-new-york-liquor-license.md) Plan for six months and have a plan for nine. And ask about the temporary permit.
 - [**45 things Connecticut's law says must be online every year, with links**](findings/221-must-be-online.md) School spending, hospital infections, sewage spills, who pays the taxes. Most of it is there.
 - [**Connecticut hotels, motels and inns have to register from today. Nine are on the list**](findings/219-hotel-register.md) Who has to register, what it costs, and where.
 - [**After a first job for the State of Connecticut, does a second one follow?**](findings/218-second-job.md) For one company in three. A state contract keeps the money coming, but brings less new work than it seems.
