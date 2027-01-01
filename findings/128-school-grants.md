@@ -23,6 +23,12 @@ We've asked the other three towns before naming them here. **Update, December 29
 
 A town that has finished has already spent the money. [State law](https://www.cga.ct.gov/current/pub/chap_173.htm) (section 10-287) gives it one year after completion to send the final application. If it's late, the state may hold back 10%. We found no date after which the money is gone. So for a town with a finished school job, the check is simple: was the final application sent, and did the state accept it?
 
+## Update, January 1, 2027: the last 5% of older jobs
+
+The state also keeps back 5% of every payment until a project has been audited ([how it works](https://portal.ct.gov/das/grants/priority-list/priority-list-grant-process)). Its [public project list](https://data.ct.gov/d/cdnr-dk6j) shows where each one stands. Of 157 small jobs (roofs, code repairs, air systems) approved from July 2019 to June 2022, 80 are audited and done, 18 are being audited, and **59 are still at the first step, "estimated payments"**. Three of those are in Hartford, where big renovations were paused. The other 56 are in 31 towns and districts, with up to $38.1 million in grants, so up to $1.9 million would be held back.
+
+Some of these jobs may not be built, or may have cost less, and the list (October 2026) may be behind. But if your town finished a school roof or boiler years ago, it's worth asking whether the final request went in. Our own guess was that half of the 157 would still be at that step. It's 38%.
+
 ## What this doesn't show
 
 - **"No payment on record" isn't "never asked", and it isn't "refused".** Cheshire asked years ago. Granby says its own papers were late.
