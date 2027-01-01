@@ -24,3 +24,6 @@ D. More than half of the approvals dated up to January 31 will be dated December
 - **B held:** 84 of 91 (92%).
 - **C and D** are open until the end of January 2027. Sealed as forecasts on December 30, 2026: 150 active on January 31 (100 to 225, 76%), at least 100 (88%), 215 on June 30, 2027 (140 to 340, 74%), fewer than half of California's 625 by June 30 (88%).
 The program alone finds 82 pairs. One of these is only a sister company; three more were found by reading addresses and near misses. A second reader who saw only the rules also got 84.
+
+## January 1, 2027, 2:04 PM
+171 rows: 128 active, 43 waiting (39 companies; two firms filed more than once). 67 of 128 approvals dated December 31 or January 1. Program: 155 rows match 153 California rows; by hand three more (a holding company, a short name, a trade name) and one false pair, so about 155 of 625 (25%). Claim D leads: count at the end of January. Claim A (fewer than 25%) was judged on December 30 and held then; today it stands at the border. One address in Connecticut.

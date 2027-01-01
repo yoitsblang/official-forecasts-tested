@@ -4,6 +4,18 @@
 
 **In plain words.** Data brokers collect facts about people, such as names, addresses and phone locations, and sell them to other companies. From January 1, 2027 nobody may sell personal data about people in Connecticut without being registered with the state, unless an exemption applies. Registration costs $2,500 a year. On December 30, 2026, two days before that rule starts, the state's license table showed 60 approved companies and 31 still waiting for an answer. California, which has had such a list for years, shows 625.
 
+## Update, January 1, 2027: the list doubled in two days
+
+![Data brokers on January 1, 2027](img/data-brokers-jan1.png)
+
+The rule has started. At 2:04 PM on January 1 the state's table showed **128 approved companies, up from 60**, and 43 open applications from 39 companies, up from 31. 67 of the 128 approvals are dated December 31 or January 1.
+
+- About nine in ten are still on California's list too. The other way around it's now about one in four (about 155 of 625), up from one in seven.
+- One company, still waiting, gives an address in Connecticut. Two days earlier there was none.
+- These matches come from the program and one reading by hand. No second reader has checked the new count. The comparison with California's answers below still covers only the 84 companies of December 30.
+
+Everything below describes December 30, 2026.
+
 ## What the list shows
 
 - **60 approved, 31 waiting.** The first approval is dated December 16, 2026. Most of the 60 count from January 1.

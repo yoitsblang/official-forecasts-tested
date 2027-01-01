@@ -17,3 +17,4 @@ for c in ("reg", "newjob", "newcon"): print(c, "all", round(R[c].mean(), 3), "| 
 print("two payment days", R.groupby(R.days > 1)[["reg", "newjob"]].mean().round(3).to_dict()); print(R.groupby([b, "contract"], observed=True).newjob.agg(["size", "mean"]).unstack().round(2))
 k = R.groupby("kind").newjob.agg(["size", "mean"]); print(k[k["size"] >= 40].sort_values("mean").round(2)); i = np.random.default_rng(1).integers(0, len(R), (2000, len(R))); v, c = R.newjob.values, R.contract.values; q = [v[x][c[x]].mean() - v[x][~c[x]].mean() for x in i]; print("difference range", np.round(np.quantile(q, [.025, .975]), 3))
 print("half years", R.groupby(R.t0.dt.to_period("Q").map(lambda p: f"{p.year}H{1 + (p.quarter > 2)}")).newjob.mean().round(3).to_dict())
+R.reset_index()[["vendor_id", "t0", "kind", "contract", "reg", "newjob"]].to_parquet("AUGUR_DATA/secondjob_orders.parquet")
