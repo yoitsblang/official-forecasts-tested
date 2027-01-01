@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Washington State certified thirteen times as many dietitians in 2026**](findings/225-washington-dietitians.md) A rule that cut the paperwork came just before.
 - [**Connecticut licensed 3,015 new nurse practitioners in 2026. Four in five don't live here**](findings/224-nurse-practitioners-from-far.md) Counting licenses doesn't count care.
 - [**Started toward a Connecticut real estate license and never got it**](findings/223-connecticut-license-never-taken.md) 499 people have passed and not taken it yet. There is a two-year limit.
 - [**How long does a New York liquor license take?**](findings/222-new-york-liquor-license.md) Plan for six months and have a plan for nine. And ask about the temporary permit.
