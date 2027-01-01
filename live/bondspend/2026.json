@@ -1,0 +1,3933 @@
+{
+"study": "F699",
+"sealed": "2027-01-01 12:11",
+"what": "project money of general obligation bonds of California K-12 and community college districts spent July 2025 to June 2026, out of the balance reported for June 30, 2025",
+"total": 8823108392.0,
+"total_low": 7432520599.408391,
+"total_high": 9656035139.12951,
+"past_truth_over_forecast": [
+1.004,
+0.842,
+0.883,
+1.059,
+1.094
+],
+"on_hand": 22510155645.0,
+"districts": [
+{
+"d": "Los Angeles Unified School District",
+"project": 1290525099.0,
+"model": 862519482.0,
+"lo": 568769730.0,
+"hi": 1280621703.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Diego Unified School District",
+"project": 1380563995.0,
+"model": 701053417.0,
+"lo": 386808981.0,
+"hi": 1148326293.0,
+"loans": 10,
+"group": "K-12 School Districts"
+},
+{
+"d": "Los Angeles Community College District",
+"project": 1152348033.0,
+"model": 487180098.0,
+"lo": 224882255.0,
+"hi": 860515938.0,
+"loans": 7,
+"group": "Community College Districts"
+},
+{
+"d": "San Diego Community College District",
+"project": 833394810.0,
+"model": 280236686.0,
+"lo": 90539082.0,
+"hi": 550238580.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Long Beach Unified School District",
+"project": 271405711.0,
+"model": 185978469.0,
+"lo": 124201011.0,
+"hi": 271405711.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Monica-Malibu Unified School District",
+"project": 447096626.0,
+"model": 138628032.0,
+"lo": 36859749.0,
+"hi": 283477669.0,
+"loans": 5,
+"group": "K-12 School Districts"
+},
+{
+"d": "West Contra Costa Unified School District",
+"project": 310819649.0,
+"model": 105678451.0,
+"lo": 34929579.0,
+"hi": 206377295.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Chabot-Las Positas Community College District",
+"project": 189041861.0,
+"model": 93382826.0,
+"lo": 50353055.0,
+"hi": 154628301.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Sweetwater Union High School District",
+"project": 211559981.0,
+"model": 93082750.0,
+"lo": 44927397.0,
+"hi": 161623609.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sacramento City Unified School District",
+"project": 169142622.0,
+"model": 91092700.0,
+"lo": 52592400.0,
+"hi": 145891251.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Francisco Community College District",
+"project": 255446709.0,
+"model": 89579019.0,
+"lo": 31434155.0,
+"hi": 172338228.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "San Bernardino Community College District",
+"project": 175378712.0,
+"model": 78526460.0,
+"lo": 38606700.0,
+"hi": 135345370.0,
+"loans": 3,
+"group": "Community College Districts"
+},
+{
+"d": "Fremont Unified School District",
+"project": 305532445.0,
+"model": 76694512.0,
+"lo": 7149115.0,
+"hi": 175680416.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "East Side Union High School District",
+"project": 148995225.0,
+"model": 76480019.0,
+"lo": 42565676.0,
+"hi": 124751249.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Stockton Unified School District",
+"project": 234989943.0,
+"model": 70867391.0,
+"lo": 17378902.0,
+"hi": 146999051.0,
+"loans": 5,
+"group": "K-12 School Districts"
+},
+{
+"d": "Dublin Unified School District",
+"project": 108224143.0,
+"model": 69800909.0,
+"lo": 45166893.0,
+"hi": 104863191.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Oakland Unified School District",
+"project": 194386169.0,
+"model": 61055272.0,
+"lo": 16809028.0,
+"hi": 124032187.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Southwestern Community College District",
+"project": 129029497.0,
+"model": 60160860.0,
+"lo": 30791123.0,
+"hi": 101963626.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Palm Springs Unified School District",
+"project": 147132163.0,
+"model": 59410582.0,
+"lo": 25920310.0,
+"hi": 107078220.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Clara Unified School District",
+"project": 180916102.0,
+"model": 58857173.0,
+"lo": 17676989.0,
+"hi": 117470077.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "West Valley-Mission Community College District",
+"project": 114255326.0,
+"model": 58805826.0,
+"lo": 32798991.0,
+"hi": 95822080.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Riverside Community College District",
+"project": 182237476.0,
+"model": 56319518.0,
+"lo": 14838563.0,
+"hi": 115360519.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Rio Hondo Community College District",
+"project": 243961487.0,
+"model": 52207048.0,
+"lo": 0.0,
+"hi": 131245293.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Pleasanton Unified School District",
+"project": 272373597.0,
+"model": 51711926.0,
+"lo": 0.0,
+"hi": 139955081.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pomona Unified School District",
+"project": 102197381.0,
+"model": 47571895.0,
+"lo": 24309693.0,
+"hi": 80681636.0,
+"loans": 5,
+"group": "K-12 School Districts"
+},
+{
+"d": "Anaheim Union High School District",
+"project": 166964909.0,
+"model": 46922996.0,
+"lo": 8918388.0,
+"hi": 101016016.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Downey Unified School District",
+"project": 92843098.0,
+"model": 45582709.0,
+"lo": 24449732.0,
+"hi": 75661865.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Jose-Evergreen Community College District",
+"project": 231675732.0,
+"model": 45577430.0,
+"lo": 0.0,
+"hi": 120635356.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Modesto City Schools",
+"project": 98229952.0,
+"model": 45408283.0,
+"lo": 23049149.0,
+"hi": 77232663.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "North Orange County Community College District",
+"project": 128272767.0,
+"model": 45308739.0,
+"lo": 16111249.0,
+"hi": 86866341.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Tamalpais Union High School District",
+"project": 164066625.0,
+"model": 44633569.0,
+"lo": 7288670.0,
+"hi": 97787608.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Desert Community College District",
+"project": 199063896.0,
+"model": 44442465.0,
+"lo": 0.0,
+"hi": 108934862.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Riverside Unified School District",
+"project": 169353494.0,
+"model": 43841511.0,
+"lo": 5293212.0,
+"hi": 98708380.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Anaheim Elementary School District",
+"project": 96257901.0,
+"model": 43577673.0,
+"lo": 21667418.0,
+"hi": 74763151.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Chaffey Joint Union High School District",
+"project": 168742754.0,
+"model": 42683859.0,
+"lo": 4274577.0,
+"hi": 97352861.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Monica Community College District",
+"project": 142871638.0,
+"model": 42304281.0,
+"lo": 9783792.0,
+"hi": 88591602.0,
+"loans": 3,
+"group": "Community College Districts"
+},
+{
+"d": "Inglewood Unified School District",
+"project": 223366643.0,
+"model": 42247352.0,
+"lo": 0.0,
+"hi": 114613314.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Redlands Unified School District",
+"project": 87097565.0,
+"model": 41594972.0,
+"lo": 21769796.0,
+"hi": 69812700.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Chula Vista Elementary School District",
+"project": 98210704.0,
+"model": 39475643.0,
+"lo": 17120890.0,
+"hi": 71293787.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Cruz City High School District",
+"project": 108461756.0,
+"model": 39043321.0,
+"lo": 14355220.0,
+"hi": 74182584.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Napa Valley Unified School District",
+"project": 73620937.0,
+"model": 38903484.0,
+"lo": 22145862.0,
+"hi": 62755075.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Foothill-De Anza Community College District",
+"project": 109332483.0,
+"model": 37904302.0,
+"lo": 13018006.0,
+"hi": 73325662.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "South San Francisco Unified School District",
+"project": 135478878.0,
+"model": 37743715.0,
+"lo": 6905968.0,
+"hi": 81635941.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Mateo Union High School District",
+"project": 73570601.0,
+"model": 36902955.0,
+"lo": 20156790.0,
+"hi": 60738238.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Rosa High School District",
+"project": 46169119.0,
+"model": 36695033.0,
+"lo": 24811086.0,
+"hi": 46169119.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Simi Valley Unified School District",
+"project": 75705118.0,
+"model": 35975093.0,
+"lo": 18743069.0,
+"hi": 60501914.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Imperial Community College District",
+"project": 125947683.0,
+"model": 35481000.0,
+"lo": 6812747.0,
+"hi": 76285325.0,
+"loans": 5,
+"group": "Community College Districts"
+},
+{
+"d": "Moreno Valley Unified School District",
+"project": 169321462.0,
+"model": 34877918.0,
+"lo": 0.0,
+"hi": 89734409.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Desert Sands Unified School District",
+"project": 149048971.0,
+"model": 34712553.0,
+"lo": 785976.0,
+"hi": 83001196.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pittsburg Unified School District",
+"project": 81882017.0,
+"model": 34501404.0,
+"lo": 15863392.0,
+"hi": 61029406.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lodi Unified School District",
+"project": 90716590.0,
+"model": 34023607.0,
+"lo": 13374667.0,
+"hi": 63413821.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Ventura Unified School District",
+"project": 139839443.0,
+"model": 33458346.0,
+"lo": 1628046.0,
+"hi": 78763301.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Redondo Beach Unified School District",
+"project": 67510591.0,
+"model": 32889682.0,
+"lo": 17522898.0,
+"hi": 54761653.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Berkeley Unified School District",
+"project": 157667486.0,
+"model": 32773586.0,
+"lo": 0.0,
+"hi": 83854441.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Manteca Unified School District",
+"project": 146167057.0,
+"model": 32589391.0,
+"lo": 0.0,
+"hi": 79944357.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Luis Coastal Unified School District",
+"project": 107379353.0,
+"model": 32414929.0,
+"lo": 7973205.0,
+"hi": 67203517.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Redwood City School District",
+"project": 65338265.0,
+"model": 32112028.0,
+"lo": 17239710.0,
+"hi": 53280213.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Kern Community College District",
+"project": 105362754.0,
+"model": 32065483.0,
+"lo": 8082778.0,
+"hi": 66200736.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Burbank Unified School District",
+"project": 51163129.0,
+"model": 32043604.0,
+"lo": 18874197.0,
+"hi": 49251726.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Monterey Peninsula Community College District",
+"project": 61091009.0,
+"model": 31708887.0,
+"lo": 17803331.0,
+"hi": 51501053.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Washington Unified School District",
+"project": 82301679.0,
+"model": 31617182.0,
+"lo": 12883646.0,
+"hi": 58281146.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Antelope Valley Community College District",
+"project": 63792967.0,
+"model": 30835225.0,
+"lo": 16314649.0,
+"hi": 51502767.0,
+"loans": 4,
+"group": "Community College Districts"
+},
+{
+"d": "Rialto Unified School District",
+"project": 71357684.0,
+"model": 30643355.0,
+"lo": 14400895.0,
+"hi": 53761701.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Kern High School District",
+"project": 63411028.0,
+"model": 30584327.0,
+"lo": 16150688.0,
+"hi": 51128129.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Marcos Unified School District",
+"project": 147477901.0,
+"model": 30498774.0,
+"lo": 0.0,
+"hi": 78278424.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mt Diablo Unified School District",
+"project": 101431670.0,
+"model": 30296927.0,
+"lo": 7209017.0,
+"hi": 63158595.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Alameda Unified School District",
+"project": 86539743.0,
+"model": 30085969.0,
+"lo": 10387764.0,
+"hi": 58122974.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Luis Obispo County Community College District",
+"project": 51394182.0,
+"model": 29927656.0,
+"lo": 16698776.0,
+"hi": 47213491.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "College of the Sequoias Community College District",
+"project": 87476328.0,
+"model": 29739316.0,
+"lo": 9827925.0,
+"hi": 58079754.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Walnut Creek School District",
+"project": 64433503.0,
+"model": 29688457.0,
+"lo": 15022081.0,
+"hi": 50563518.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cerritos Community College District",
+"project": 45203892.0,
+"model": 29625084.0,
+"lo": 17989586.0,
+"hi": 44828887.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Chino Valley Unified School District",
+"project": 94035306.0,
+"model": 29116914.0,
+"lo": 7712566.0,
+"hi": 59582319.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Montebello Unified School District",
+"project": 65723423.0,
+"model": 28998100.0,
+"lo": 14038112.0,
+"hi": 50291067.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fullerton Joint Union High School District",
+"project": 117532193.0,
+"model": 28922591.0,
+"lo": 2169874.0,
+"hi": 67000479.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Chico Unified School District",
+"project": 122972518.0,
+"model": 28097640.0,
+"lo": 106594.0,
+"hi": 67938076.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fontana Unified School District",
+"project": 161654487.0,
+"model": 27205534.0,
+"lo": 0.0,
+"hi": 79578092.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Alum Rock Union Elementary School District",
+"project": 58715277.0,
+"model": 27168463.0,
+"lo": 12055131.0,
+"hi": 46916663.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Miracosta Community College District",
+"project": 59434382.0,
+"model": 27088908.0,
+"lo": 11790477.0,
+"hi": 47078970.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Jefferson Union High School District",
+"project": 121197322.0,
+"model": 27005795.0,
+"lo": 0.0,
+"hi": 66271107.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Marin Community College District",
+"project": 35681504.0,
+"model": 26949154.0,
+"lo": 17764723.0,
+"hi": 35681504.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Las Virgenes Unified School District",
+"project": 89340901.0,
+"model": 26351495.0,
+"lo": 6015690.0,
+"hi": 55296015.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "El Monte Union High School District",
+"project": 46666112.0,
+"model": 26321794.0,
+"lo": 14309920.0,
+"hi": 42017397.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Gavilan Joint Community College District",
+"project": 76126111.0,
+"model": 25925490.0,
+"lo": 8597639.0,
+"hi": 50588704.0,
+"loans": 3,
+"group": "Community College Districts"
+},
+{
+"d": "Sequoia Union High School District",
+"project": 73360555.0,
+"model": 24786567.0,
+"lo": 8088213.0,
+"hi": 48553801.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Vallejo City Unified School District",
+"project": 66082649.0,
+"model": 24603697.0,
+"lo": 9561942.0,
+"hi": 46013046.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Folsom-Cordova Unified School District",
+"project": 75813336.0,
+"model": 24218118.0,
+"lo": 6961461.0,
+"hi": 48779999.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Oak Grove School District",
+"project": 33197260.0,
+"model": 24135002.0,
+"lo": 15590016.0,
+"hi": 33197260.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Salinas City Elementary School District",
+"project": 67680288.0,
+"model": 24028670.0,
+"lo": 8623260.0,
+"hi": 45955620.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Oceanside Unified School District",
+"project": 74809161.0,
+"model": 24000623.0,
+"lo": 6972537.0,
+"hi": 48237174.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hayward Unified School District",
+"project": 79870559.0,
+"model": 23965305.0,
+"lo": 5785142.0,
+"hi": 49841639.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Culver City Unified School District",
+"project": 74746447.0,
+"model": 23961439.0,
+"lo": 6947628.0,
+"hi": 48177671.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hacienda La Puente Unified School District",
+"project": 72935544.0,
+"model": 23958214.0,
+"lo": 7356601.0,
+"hi": 47587753.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Beverly Hills Unified School District",
+"project": 109760000.0,
+"model": 23759879.0,
+"lo": 0.0,
+"hi": 59319745.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Rafael City High School District",
+"project": 87670794.0,
+"model": 23759545.0,
+"lo": 3803889.0,
+"hi": 52162986.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Arcadia Unified School District",
+"project": 78663286.0,
+"model": 23638846.0,
+"lo": 5733482.0,
+"hi": 49124049.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mill Valley School District",
+"project": 85668972.0,
+"model": 23593839.0,
+"lo": 4093839.0,
+"hi": 51348733.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mountain View-Whisman School District",
+"project": 67343957.0,
+"model": 23495419.0,
+"lo": 8166565.0,
+"hi": 45313405.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fresno Unified School District",
+"project": 52820842.0,
+"model": 23327309.0,
+"lo": 9731206.0,
+"hi": 41092985.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Oxnard School District",
+"project": 61794445.0,
+"model": 23086778.0,
+"lo": 9021106.0,
+"hi": 43106842.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sierra Joint Community College District",
+"project": 71939063.0,
+"model": 22854884.0,
+"lo": 6480091.0,
+"hi": 46161585.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Berryessa Union School District",
+"project": 50128095.0,
+"model": 22736376.0,
+"lo": 9833387.0,
+"hi": 39596377.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Palomar Community College District",
+"project": 79617967.0,
+"model": 22718316.0,
+"lo": 4595648.0,
+"hi": 48512815.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Pasadena Unified School District",
+"project": 29938947.0,
+"model": 22668900.0,
+"lo": 14962604.0,
+"hi": 29938947.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "La Mesa-Spring Valley School District",
+"project": 31450159.0,
+"model": 22519584.0,
+"lo": 14424302.0,
+"hi": 31450159.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Milpitas Unified School District",
+"project": 36881312.0,
+"model": 22287287.0,
+"lo": 12794024.0,
+"hi": 34691887.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Tustin Unified School District",
+"project": 88715063.0,
+"model": 21920250.0,
+"lo": 1726898.0,
+"hi": 50662012.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Campbell Union School District",
+"project": 34247430.0,
+"model": 21893871.0,
+"lo": 13078571.0,
+"hi": 33412595.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Madera Unified School District",
+"project": 40068408.0,
+"model": 21874692.0,
+"lo": 11561070.0,
+"hi": 35351235.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Ysidro School District",
+"project": 60408253.0,
+"model": 21809685.0,
+"lo": 8059539.0,
+"hi": 41380653.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Goleta Union School District",
+"project": 59684220.0,
+"model": 21784361.0,
+"lo": 6421622.0,
+"hi": 41858454.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fullerton School District",
+"project": 37489688.0,
+"model": 21388578.0,
+"lo": 11738720.0,
+"hi": 33997798.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "State Center Community College District",
+"project": 33155153.0,
+"model": 21060881.0,
+"lo": 12526734.0,
+"hi": 32212231.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Redwoods Community College District",
+"project": 78345822.0,
+"model": 21011406.0,
+"lo": 3178304.0,
+"hi": 46393758.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "El Camino Community College District",
+"project": 65559917.0,
+"model": 20945606.0,
+"lo": 6022836.0,
+"hi": 42185601.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Santa Clarita Community College District",
+"project": 59411963.0,
+"model": 20888585.0,
+"lo": 5595925.0,
+"hi": 40871107.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Hillsborough City School District",
+"project": 47255692.0,
+"model": 20500328.0,
+"lo": 8336697.0,
+"hi": 36394230.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "New Haven Unified School District",
+"project": 113016725.0,
+"model": 20207854.0,
+"lo": 0.0,
+"hi": 56822829.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Benicia Unified School District",
+"project": 36960217.0,
+"model": 20068731.0,
+"lo": 10555158.0,
+"hi": 32499869.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Palos Verdes Peninsula Unified School District",
+"project": 74524519.0,
+"model": 19626081.0,
+"lo": 2662785.0,
+"hi": 43770413.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Tracy Unified School District",
+"project": 59685557.0,
+"model": 19623667.0,
+"lo": 4260584.0,
+"hi": 39698209.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Carlos School District",
+"project": 44180233.0,
+"model": 19495395.0,
+"lo": 8123388.0,
+"hi": 34354902.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Dieguito Union High School District",
+"project": 33686729.0,
+"model": 19483976.0,
+"lo": 10813001.0,
+"hi": 30814116.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Jurupa Unified School District",
+"project": 63445225.0,
+"model": 19477809.0,
+"lo": 5036386.0,
+"hi": 40032690.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Carlsbad Unified School District",
+"project": 85363257.0,
+"model": 19397842.0,
+"lo": 0.0,
+"hi": 47053691.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pleasant Valley School District",
+"project": 52677074.0,
+"model": 18786443.0,
+"lo": 5227346.0,
+"hi": 36503763.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Union Elementary School District",
+"project": 34832647.0,
+"model": 18655133.0,
+"lo": 9689197.0,
+"hi": 30370688.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Visalia Unified School District",
+"project": 75019350.0,
+"model": 18600700.0,
+"lo": 1524771.0,
+"hi": 42905347.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Bernardino City Unified School District",
+"project": 66432897.0,
+"model": 18566530.0,
+"lo": 3445052.0,
+"hi": 40089352.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Salinas Union High School District",
+"project": 23287273.0,
+"model": 18523791.0,
+"lo": 12529639.0,
+"hi": 23287273.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Val Verde Unified School District",
+"project": 22575473.0,
+"model": 18502155.0,
+"lo": 12691220.0,
+"hi": 22575473.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "El Rancho Unified School District",
+"project": 25133977.0,
+"model": 18494573.0,
+"lo": 12025079.0,
+"hi": 25133977.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sunnyvale School District",
+"project": 87606377.0,
+"model": 18469495.0,
+"lo": 0.0,
+"hi": 46852066.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Encinitas Union School District",
+"project": 56776411.0,
+"model": 18396367.0,
+"lo": 3782099.0,
+"hi": 37492452.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Colton Joint Unified School District",
+"project": 39084862.0,
+"model": 18260650.0,
+"lo": 8200193.0,
+"hi": 31406388.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Ana Unified School District",
+"project": 39547199.0,
+"model": 18246023.0,
+"lo": 8066560.0,
+"hi": 31547263.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Alvord Unified School District",
+"project": 26741167.0,
+"model": 17771037.0,
+"lo": 10887851.0,
+"hi": 26741167.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Contra Costa Community College District",
+"project": 64829946.0,
+"model": 17686647.0,
+"lo": 2930033.0,
+"hi": 38690148.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Sonoma County Junior College District",
+"project": 23739252.0,
+"model": 17368952.0,
+"lo": 11258460.0,
+"hi": 23739252.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "San Rafael City Elementary School District",
+"project": 39716040.0,
+"model": 17295406.0,
+"lo": 7072483.0,
+"hi": 30653433.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Orinda Union School District",
+"project": 25639210.0,
+"model": 17242595.0,
+"lo": 10643053.0,
+"hi": 25639210.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Twin Rivers Unified School District",
+"project": 20639757.0,
+"model": 16976125.0,
+"lo": 11663445.0,
+"hi": 20639757.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Cruz City Elementary School District",
+"project": 47124140.0,
+"model": 16716522.0,
+"lo": 4586752.0,
+"hi": 32566178.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Burlingame Elementary School District",
+"project": 25022576.0,
+"model": 16698086.0,
+"lo": 10257266.0,
+"hi": 25022576.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Vista Unified School District",
+"project": 22568810.0,
+"model": 16562586.0,
+"lo": 10753366.0,
+"hi": 22568810.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Los Rios Community College District",
+"project": 25608195.0,
+"model": 16450340.0,
+"lo": 9858781.0,
+"hi": 25063358.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Irvine Unified School District",
+"project": 57494974.0,
+"model": 16314142.0,
+"lo": 1514916.0,
+"hi": 35651907.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Orange Unified School District",
+"project": 22580892.0,
+"model": 16165209.0,
+"lo": 10352879.0,
+"hi": 22580892.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Evergreen Elementary School District-Evergreen School District",
+"project": 40489629.0,
+"model": 16110428.0,
+"lo": 5688383.0,
+"hi": 29728643.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "River Delta Unified School District",
+"project": 22995921.0,
+"model": 16038286.0,
+"lo": 10119128.0,
+"hi": 22995921.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Antelope Valley Joint Union High School District",
+"project": 73072747.0,
+"model": 15826657.0,
+"lo": 0.0,
+"hi": 39500646.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lancaster School District",
+"project": 45265990.0,
+"model": 15557481.0,
+"lo": 3906000.0,
+"hi": 30782170.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Los Gatos Union School District",
+"project": 64440519.0,
+"model": 15493498.0,
+"lo": 825526.0,
+"hi": 36370833.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Palmdale School District",
+"project": 24376849.0,
+"model": 15443320.0,
+"lo": 9168711.0,
+"hi": 23642189.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Rowland Unified School District",
+"project": 24146775.0,
+"model": 15218944.0,
+"lo": 9003556.0,
+"hi": 23340430.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Menlo Park City School District",
+"project": 63868066.0,
+"model": 15208965.0,
+"lo": 671295.0,
+"hi": 35900837.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Solano Community College District",
+"project": 25342944.0,
+"model": 15131120.0,
+"lo": 8607837.0,
+"hi": 23654924.0,
+"loans": 3,
+"group": "Community College Districts"
+},
+{
+"d": "Mountain View School District",
+"project": 41891290.0,
+"model": 15001979.0,
+"lo": 4219147.0,
+"hi": 29091627.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Whittier Union High School District",
+"project": 42482130.0,
+"model": 15001436.0,
+"lo": 4066521.0,
+"hi": 29289806.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Grossmont-Cuyamaca Community College District",
+"project": 25914702.0,
+"model": 14988735.0,
+"lo": 8318281.0,
+"hi": 23704843.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Santa Rosa City Schools District",
+"project": 129610000.0,
+"model": 14984364.0,
+"lo": 0.0,
+"hi": 56975201.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Norwalk-La Mirada Unified School District",
+"project": 21696265.0,
+"model": 14580705.0,
+"lo": 8996079.0,
+"hi": 21696265.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Lorenzo Unified School District",
+"project": 42537918.0,
+"model": 14531725.0,
+"lo": 3582450.0,
+"hi": 28838858.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fillmore Unified School District",
+"project": 39494789.0,
+"model": 14289345.0,
+"lo": 4123373.0,
+"hi": 27572958.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hemet Unified School District",
+"project": 33634675.0,
+"model": 14221740.0,
+"lo": 5564163.0,
+"hi": 25534372.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Barbara Unified School District",
+"project": 23673842.0,
+"model": 13819840.0,
+"lo": 7726185.0,
+"hi": 21782261.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Petaluma Joint Union High School District",
+"project": 71864178.0,
+"model": 13295859.0,
+"lo": 0.0,
+"hi": 36578299.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cupertino Union School District",
+"project": 74369650.0,
+"model": 13285209.0,
+"lo": 0.0,
+"hi": 37379367.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "West Sonoma County Union High School District",
+"project": 45876464.0,
+"model": 13166274.0,
+"lo": 1357657.0,
+"hi": 28596289.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Compton Community College District",
+"project": 35007686.0,
+"model": 13159586.0,
+"lo": 4148595.0,
+"hi": 24934013.0,
+"loans": 3,
+"group": "Community College Districts"
+},
+{
+"d": "Bassett Unified School District",
+"project": 25386335.0,
+"model": 13096221.0,
+"lo": 6561770.0,
+"hi": 21634619.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Moreland School District",
+"project": 23219557.0,
+"model": 12981503.0,
+"lo": 7004781.0,
+"hi": 20791130.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sausalito Marin City School District",
+"project": 21109181.0,
+"model": 12938285.0,
+"lo": 7504774.0,
+"hi": 20038112.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Mateo-Foster City School District",
+"project": 23732405.0,
+"model": 12910013.0,
+"lo": 6801283.0,
+"hi": 20892131.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Manhattan Beach Unified School District",
+"project": 49633840.0,
+"model": 12758751.0,
+"lo": 0.0,
+"hi": 29452515.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Victor Valley Union High School District",
+"project": 62514506.0,
+"model": 12430638.0,
+"lo": 0.0,
+"hi": 32683986.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Elk Grove Unified School District",
+"project": 14328803.0,
+"model": 12420639.0,
+"lo": 7780526.0,
+"hi": 14328803.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Buena Park School District",
+"project": 31675272.0,
+"model": 12366120.0,
+"lo": 4212894.0,
+"hi": 23019729.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Livermore Valley Joint Unified School District",
+"project": 19247863.0,
+"model": 12127986.0,
+"lo": 5894928.0,
+"hi": 19247863.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lake Elsinore Unified School District",
+"project": 38550730.0,
+"model": 12065723.0,
+"lo": 2142752.0,
+"hi": 25031812.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cabrillo Unified School District",
+"project": 37548901.0,
+"model": 12011927.0,
+"lo": 2346827.0,
+"hi": 24641063.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Walnut Valley Unified School District",
+"project": 16280332.0,
+"model": 11984088.0,
+"lo": 6712010.0,
+"hi": 16280332.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "West Covina Unified School District",
+"project": 15561984.0,
+"model": 11969262.0,
+"lo": 6929807.0,
+"hi": 15561984.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mammoth Unified School District",
+"project": 29068453.0,
+"model": 11952059.0,
+"lo": 4469830.0,
+"hi": 21728895.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Menifee Union School District",
+"project": 34623253.0,
+"model": 11839966.0,
+"lo": 2927929.0,
+"hi": 23485095.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Calexico Unified School District",
+"project": 36596204.0,
+"model": 11710107.0,
+"lo": 2290231.0,
+"hi": 24018814.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lucia Mar Unified School District",
+"project": 15815837.0,
+"model": 11703665.0,
+"lo": 6582004.0,
+"hi": 15815837.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Belmont-Redwood Shores School District",
+"project": 55922048.0,
+"model": 11594384.0,
+"lo": 0.0,
+"hi": 30403114.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Rosa Elementary School District",
+"project": 20128013.0,
+"model": 11546732.0,
+"lo": 6365774.0,
+"hi": 18316555.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Palo Alto Unified School District",
+"project": 13238926.0,
+"model": 11524489.0,
+"lo": 7237312.0,
+"hi": 13238926.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "South Pasadena Unified School District",
+"project": 14488371.0,
+"model": 11459453.0,
+"lo": 6767668.0,
+"hi": 14488371.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Merced City School District",
+"project": 34241469.0,
+"model": 11314626.0,
+"lo": 2500860.0,
+"hi": 22831346.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Rincon Valley Union School District",
+"project": 32633888.0,
+"model": 11265489.0,
+"lo": 2865515.0,
+"hi": 22241517.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Perris Union High School District",
+"project": 14186547.0,
+"model": 11188225.0,
+"lo": 6594179.0,
+"hi": 14186547.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Central Unified School District",
+"project": 36647000.0,
+"model": 11079743.0,
+"lo": 1646793.0,
+"hi": 23405535.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "East Whittier City School District",
+"project": 26519567.0,
+"model": 11028850.0,
+"lo": 4202704.0,
+"hi": 19948398.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "El Monte City School District",
+"project": 25386676.0,
+"model": 10963344.0,
+"lo": 4428805.0,
+"hi": 19501857.0,
+"loans": 5,
+"group": "K-12 School Districts"
+},
+{
+"d": "Ontario-Montclair School District",
+"project": 19108128.0,
+"model": 10961659.0,
+"lo": 4773852.0,
+"hi": 19108128.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fowler Unified School District",
+"project": 31564081.0,
+"model": 10769697.0,
+"lo": 2645092.0,
+"hi": 21385909.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lompoc Unified School District",
+"project": 27666808.0,
+"model": 10716148.0,
+"lo": 3594702.0,
+"hi": 20021557.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hartnell Community College District",
+"project": 28519367.0,
+"model": 10387855.0,
+"lo": 3046960.0,
+"hi": 19980012.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Morgan Hill Unified School District",
+"project": 13503623.0,
+"model": 10190621.0,
+"lo": 5817727.0,
+"hi": 13503623.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Stanislaus Union School District",
+"project": 26646720.0,
+"model": 10072734.0,
+"lo": 3213859.0,
+"hi": 19035048.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mountain View-Los Altos Union High School District",
+"project": 17440720.0,
+"model": 9795977.0,
+"lo": 4148129.0,
+"hi": 17440720.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lynwood Unified School District",
+"project": 25802666.0,
+"model": 9520818.0,
+"lo": 2879203.0,
+"hi": 18199244.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Bakersfield City School District",
+"project": 28875680.0,
+"model": 9428784.0,
+"lo": 1996174.0,
+"hi": 19140783.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lake Tahoe Unified School District",
+"project": 34044473.0,
+"model": 9247996.0,
+"lo": 484936.0,
+"hi": 20698458.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Lorenzo Valley Unified School District",
+"project": 27849979.0,
+"model": 9244224.0,
+"lo": 2075629.0,
+"hi": 18611240.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Paso Robles Joint Unified School District",
+"project": 14041020.0,
+"model": 9228909.0,
+"lo": 4681989.0,
+"hi": 14041020.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "El Segundo Unified School District",
+"project": 14608863.0,
+"model": 9158267.0,
+"lo": 4427463.0,
+"hi": 14608863.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cambrian School District",
+"project": 12728003.0,
+"model": 9152847.0,
+"lo": 5031123.0,
+"hi": 12728003.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Panama-Buena Vista Union School District",
+"project": 12628221.0,
+"model": 9135686.0,
+"lo": 5046274.0,
+"hi": 12628221.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Compton Unified School District",
+"project": 22501195.0,
+"model": 9102241.0,
+"lo": 3310425.0,
+"hi": 16670256.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Saugus Union School District",
+"project": 20457188.0,
+"model": 9071429.0,
+"lo": 3805742.0,
+"hi": 15951966.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Woodland Joint Unified School District",
+"project": 24623537.0,
+"model": 9003700.0,
+"lo": 2665593.0,
+"hi": 17285540.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Etiwanda School District",
+"project": 14745958.0,
+"model": 8988969.0,
+"lo": 4213768.0,
+"hi": 14745958.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "La Habra City School District",
+"project": 16945867.0,
+"model": 8954203.0,
+"lo": 3466604.0,
+"hi": 16411064.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Kentfield School District",
+"project": 34652512.0,
+"model": 8885797.0,
+"lo": 0.0,
+"hi": 20540766.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Atascadero Unified School District",
+"project": 39589686.0,
+"model": 8776199.0,
+"lo": 0.0,
+"hi": 22091729.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Modesto City Elementary School District",
+"project": 29286305.0,
+"model": 8675111.0,
+"lo": 1136806.0,
+"hi": 18525219.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cotati-Rohnert Park Unified School District",
+"project": 22945926.0,
+"model": 8647552.0,
+"lo": 2741262.0,
+"hi": 16365147.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Perris Elementary School District",
+"project": 30392115.0,
+"model": 8635266.0,
+"lo": 812325.0,
+"hi": 18857300.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Los Banos Unified School District",
+"project": 13265238.0,
+"model": 8629309.0,
+"lo": 4333611.0,
+"hi": 13265238.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Aromas-San Juan Unified School District",
+"project": 13800861.0,
+"model": 8492059.0,
+"lo": 4022910.0,
+"hi": 13800861.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Wasco Union High School District",
+"project": 35770488.0,
+"model": 8311026.0,
+"lo": 0.0,
+"hi": 20342013.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Calistoga Joint Unified School District",
+"project": 21116234.0,
+"model": 8195503.0,
+"lo": 2760177.0,
+"hi": 15297702.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Bruno Park School District",
+"project": 26961770.0,
+"model": 8128527.0,
+"lo": 1188558.0,
+"hi": 17196804.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Morongo Unified School District",
+"project": 31499829.0,
+"model": 7945107.0,
+"lo": 0.0,
+"hi": 18539708.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Snowline Joint Unified School District",
+"project": 29815000.0,
+"model": 7832076.0,
+"lo": 157685.0,
+"hi": 17860005.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "National School District",
+"project": 13600630.0,
+"model": 7817854.0,
+"lo": 3413546.0,
+"hi": 13600630.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Oakdale Joint Unified School District",
+"project": 34618750.0,
+"model": 7674247.0,
+"lo": 0.0,
+"hi": 19317861.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Ukiah Unified School District",
+"project": 9700805.0,
+"model": 7587767.0,
+"lo": 4446345.0,
+"hi": 9700805.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Del Mar Union School District",
+"project": 10859629.0,
+"model": 7442416.0,
+"lo": 3925730.0,
+"hi": 10859629.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Travis Unified School District",
+"project": 19120826.0,
+"model": 7285406.0,
+"lo": 1093487.0,
+"hi": 15699337.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Southern Kern Unified School District",
+"project": 27589464.0,
+"model": 7247452.0,
+"lo": 145915.0,
+"hi": 16526847.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Woodside Elementary School District",
+"project": 17237345.0,
+"model": 7125211.0,
+"lo": 1543221.0,
+"hi": 14710334.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mt Pleasant Elementary School District",
+"project": 10302688.0,
+"model": 7125053.0,
+"lo": 3788721.0,
+"hi": 10302688.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "El Centro Elementary School District",
+"project": 18750553.0,
+"model": 7096899.0,
+"lo": 1024886.0,
+"hi": 15347894.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Franklin-McKinley School District",
+"project": 23188076.0,
+"model": 7024482.0,
+"lo": 1055863.0,
+"hi": 14823521.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lawndale Elementary School District",
+"project": 23469045.0,
+"model": 6967754.0,
+"lo": 926814.0,
+"hi": 14861294.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pacifica School District",
+"project": 23060977.0,
+"model": 6964733.0,
+"lo": 1028830.0,
+"hi": 14721024.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Chowchilla Union High School District",
+"project": 11531643.0,
+"model": 6922371.0,
+"lo": 3188066.0,
+"hi": 11531643.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Martinez Unified School District",
+"project": 29703774.0,
+"model": 6901467.0,
+"lo": 0.0,
+"hi": 16891986.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Petaluma City Elementary School District",
+"project": 24281423.0,
+"model": 6889817.0,
+"lo": 639770.0,
+"hi": 15056591.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Scotts Valley Unified School District",
+"project": 22209003.0,
+"model": 6880782.0,
+"lo": 1164177.0,
+"hi": 14350522.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Shasta-Tehama-Trinity Joint Community College District",
+"project": 10769380.0,
+"model": 6728963.0,
+"lo": 3241502.0,
+"hi": 10769380.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Fort Bragg Unified School District",
+"project": 14863721.0,
+"model": 6621005.0,
+"lo": 1807669.0,
+"hi": 13161638.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Garden Grove Unified School District",
+"project": 13488596.0,
+"model": 6554558.0,
+"lo": 2186531.0,
+"hi": 12490081.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Davis Joint Unified School District",
+"project": 8229148.0,
+"model": 6399766.0,
+"lo": 3734912.0,
+"hi": 8229148.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Soquel Union Elementary School District",
+"project": 18665281.0,
+"model": 6349763.0,
+"lo": 305363.0,
+"hi": 14563235.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Middletown Unified School District",
+"project": 15762791.0,
+"model": 6299483.0,
+"lo": 1195001.0,
+"hi": 13235744.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hueneme Elementary School District",
+"project": 10463041.0,
+"model": 6097169.0,
+"lo": 2708911.0,
+"hi": 10463041.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Old Adobe Union School District",
+"project": 15119988.0,
+"model": 6061604.0,
+"lo": 1165280.0,
+"hi": 12715005.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sierra Sands Unified School District",
+"project": 20836907.0,
+"model": 6051078.0,
+"lo": 687651.0,
+"hi": 13059329.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Piner-Olivet Union School District",
+"project": 10533102.0,
+"model": 6028414.0,
+"lo": 2617467.0,
+"hi": 10533102.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Riverdale Joint Unified School District",
+"project": 10904474.0,
+"model": 5983791.0,
+"lo": 2452582.0,
+"hi": 10782197.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Novato Unified School District",
+"project": 15681096.0,
+"model": 5910271.0,
+"lo": 832243.0,
+"hi": 12810582.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Long Beach Community College District",
+"project": 7000846.0,
+"model": 5859179.0,
+"lo": 3592087.0,
+"hi": 7000846.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Gateway Unified School District",
+"project": 21742500.0,
+"model": 5801850.0,
+"lo": 205323.0,
+"hi": 13114687.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Winters Joint Unified School District",
+"project": 14845000.0,
+"model": 5742699.0,
+"lo": 935426.0,
+"hi": 12275095.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Garvey School District",
+"project": 8443268.0,
+"model": 5717489.0,
+"lo": 2983296.0,
+"hi": 8443268.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "South Whittier School District",
+"project": 9881237.0,
+"model": 5599994.0,
+"lo": 2400141.0,
+"hi": 9881237.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Templeton Unified School District",
+"project": 23731394.0,
+"model": 5531816.0,
+"lo": 0.0,
+"hi": 13513594.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Moraga Elementary School District",
+"project": 17113072.0,
+"model": 5489819.0,
+"lo": 0.0,
+"hi": 13020257.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Soledad Unified School District",
+"project": 11764207.0,
+"model": 5362662.0,
+"lo": 1553045.0,
+"hi": 10539385.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Healdsburg Unified School District",
+"project": 14229789.0,
+"model": 5343557.0,
+"lo": 735508.0,
+"hi": 11605234.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Ojai Unified School District",
+"project": 8179940.0,
+"model": 5319751.0,
+"lo": 2670832.0,
+"hi": 8179940.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "John Swett Unified School District",
+"project": 15859405.0,
+"model": 5302928.0,
+"lo": 167159.0,
+"hi": 12281703.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Eastside Union School District",
+"project": 9003815.0,
+"model": 5102029.0,
+"lo": 2186313.0,
+"hi": 9003815.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Rio Elementary School District",
+"project": 7354972.0,
+"model": 5068991.0,
+"lo": 2687222.0,
+"hi": 7354972.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Escondido Union School District",
+"project": 9035212.0,
+"model": 4992851.0,
+"lo": 2066968.0,
+"hi": 8968707.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Little Lake City School District",
+"project": 12878884.0,
+"model": 4859397.0,
+"lo": 688814.0,
+"hi": 10526623.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Jefferson Elementary School District",
+"project": 7226450.0,
+"model": 4724318.0,
+"lo": 2384168.0,
+"hi": 7226450.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Mateo County Community College District",
+"project": 5261386.0,
+"model": 4685593.0,
+"lo": 2981792.0,
+"hi": 5261386.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Murrieta Valley Unified School District",
+"project": 7813338.0,
+"model": 4587733.0,
+"lo": 2057531.0,
+"hi": 7813338.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Live Oak School District",
+"project": 14480139.0,
+"model": 4460878.0,
+"lo": 0.0,
+"hi": 10832720.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Denair Unified School District",
+"project": 11199351.0,
+"model": 4380789.0,
+"lo": 754090.0,
+"hi": 9308953.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Beaumont Unified School District",
+"project": 5465804.0,
+"model": 4235464.0,
+"lo": 2465466.0,
+"hi": 5465804.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "South Bay Union School District",
+"project": 7467270.0,
+"model": 4234758.0,
+"lo": 1816624.0,
+"hi": 7467270.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sierra Unified School District",
+"project": 14776127.0,
+"model": 4208270.0,
+"lo": 0.0,
+"hi": 10710358.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sonoma Valley Unified School District",
+"project": 7997484.0,
+"model": 4085572.0,
+"lo": 1495738.0,
+"hi": 7604786.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Paramount Unified School District",
+"project": 4734137.0,
+"model": 4083905.0,
+"lo": 2237371.0,
+"hi": 4734137.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Durham Unified School District",
+"project": 10400448.0,
+"model": 4057626.0,
+"lo": 689637.0,
+"hi": 8634240.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Coalinga-Huron Joint Unified School District",
+"project": 9969464.0,
+"model": 4049589.0,
+"lo": 821166.0,
+"hi": 8436553.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cajon Valley Union School District",
+"project": 5034152.0,
+"model": 4037037.0,
+"lo": 2406822.0,
+"hi": 5034152.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Galt Joint Union Elementary School District",
+"project": 13305227.0,
+"model": 3886189.0,
+"lo": 0.0,
+"hi": 9741023.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Muroc Joint Unified School District",
+"project": 10822544.0,
+"model": 3848475.0,
+"lo": 343798.0,
+"hi": 8610829.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hope Elementary School District",
+"project": 10536267.0,
+"model": 3775724.0,
+"lo": 363753.0,
+"hi": 8412104.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pacific Grove Unified School District",
+"project": 5127957.0,
+"model": 3651089.0,
+"lo": 1990497.0,
+"hi": 5127957.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Leandro Unified School District",
+"project": 4270665.0,
+"model": 3588928.0,
+"lo": 1923170.0,
+"hi": 4270665.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "King City Union School District",
+"project": 4843293.0,
+"model": 3519380.0,
+"lo": 1630270.0,
+"hi": 4843293.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Patterson Joint Unified School District",
+"project": 5986639.0,
+"model": 3478043.0,
+"lo": 1539383.0,
+"hi": 5986639.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hughson Unified School District",
+"project": 8067275.0,
+"model": 3361294.0,
+"lo": 748859.0,
+"hi": 6911219.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Butte-Glenn Community College District",
+"project": 3963682.0,
+"model": 3279321.0,
+"lo": 1733301.0,
+"hi": 3963682.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Pajaro Valley Unified School District",
+"project": 7120534.0,
+"model": 3254233.0,
+"lo": 948382.0,
+"hi": 6387553.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Orchard School District",
+"project": 5649711.0,
+"model": 3175439.0,
+"lo": 1345886.0,
+"hi": 5649711.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Castaic Union School District",
+"project": 5577827.0,
+"model": 3121810.0,
+"lo": 1315536.0,
+"hi": 5576277.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "West Hills Community College District",
+"project": 10470592.0,
+"model": 3103955.0,
+"lo": 0.0,
+"hi": 7711435.0,
+"loans": 2,
+"group": "Community College Districts"
+},
+{
+"d": "Los Altos School District",
+"project": 6395956.0,
+"model": 3080517.0,
+"lo": 1009307.0,
+"hi": 5894994.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Kenwood Elementary School District",
+"project": 5526042.0,
+"model": 3057208.0,
+"lo": 1267703.0,
+"hi": 5488887.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Oak Park Unified School District",
+"project": 5826159.0,
+"model": 3051382.0,
+"lo": 1164690.0,
+"hi": 5615126.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Victor Valley Community College District",
+"project": 5143622.0,
+"model": 3051030.0,
+"lo": 1385365.0,
+"hi": 5143622.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Byron Union School District",
+"project": 10699442.0,
+"model": 3013153.0,
+"lo": 0.0,
+"hi": 7721336.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Williams Unified School District",
+"project": 6755748.0,
+"model": 3002355.0,
+"lo": 814633.0,
+"hi": 5975155.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Selma Unified School District",
+"project": 3859394.0,
+"model": 2984965.0,
+"lo": 1479622.0,
+"hi": 3859394.0,
+"loans": 4,
+"group": "K-12 School Districts"
+},
+{
+"d": "Ravenswood City School District",
+"project": 3501876.0,
+"model": 2932874.0,
+"lo": 1566979.0,
+"hi": 3501876.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Gonzales Unified School District",
+"project": 3932896.0,
+"model": 2922701.0,
+"lo": 1388688.0,
+"hi": 3932896.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Taft City School District",
+"project": 3670118.0,
+"model": 2791614.0,
+"lo": 1360097.0,
+"hi": 3670118.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Black Oak Mine Unified School District",
+"project": 4986547.0,
+"model": 2733721.0,
+"lo": 788735.0,
+"hi": 4986547.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sebastopol Union School District",
+"project": 4902398.0,
+"model": 2686517.0,
+"lo": 774353.0,
+"hi": 4902398.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Luther Burbank School District",
+"project": 7467210.0,
+"model": 2684677.0,
+"lo": 266562.0,
+"hi": 5970549.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Coast Community College District",
+"project": 19813870.0,
+"model": 2668390.0,
+"lo": 0.0,
+"hi": 11387287.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Fairfax Elementary School District",
+"project": 5236407.0,
+"model": 2629225.0,
+"lo": 933513.0,
+"hi": 4933454.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Acalanes Union High School District",
+"project": 3497559.0,
+"model": 2606439.0,
+"lo": 1242228.0,
+"hi": 3497559.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Wright Elementary School District",
+"project": 9340000.0,
+"model": 2599757.0,
+"lo": 0.0,
+"hi": 6709731.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Natomas Unified School District",
+"project": 4208396.0,
+"model": 2580232.0,
+"lo": 938761.0,
+"hi": 4208396.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Delhi Unified School District",
+"project": 5636201.0,
+"model": 2567305.0,
+"lo": 742127.0,
+"hi": 5047459.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Guadalupe Union School District",
+"project": 3398057.0,
+"model": 2525240.0,
+"lo": 1199839.0,
+"hi": 3398057.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Geyserville Unified School District",
+"project": 6326692.0,
+"model": 2458870.0,
+"lo": 410090.0,
+"hi": 5242868.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Northern Humboldt Union High School District",
+"project": 4405579.0,
+"model": 2232318.0,
+"lo": 513936.0,
+"hi": 4391203.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Waterford Unified School District",
+"project": 4363133.0,
+"model": 2193395.0,
+"lo": 491569.0,
+"hi": 4331479.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cutler-Orosi Joint Unified School District",
+"project": 8236592.0,
+"model": 2176033.0,
+"lo": 0.0,
+"hi": 5800464.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hanford Elementary School District",
+"project": 7271292.0,
+"model": 2158136.0,
+"lo": 0.0,
+"hi": 5357796.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Sunol Glen Unified School District",
+"project": 4543888.0,
+"model": 2130371.0,
+"lo": 358043.0,
+"hi": 4357032.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "West Side Union Elementary School District",
+"project": 6011925.0,
+"model": 2122780.0,
+"lo": 175931.0,
+"hi": 4768268.0,
+"loans": 3,
+"group": "K-12 School Districts"
+},
+{
+"d": "Brawley Union High School District",
+"project": 4628375.0,
+"model": 2028398.0,
+"lo": 223116.0,
+"hi": 4296460.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Monrovia Unified School District",
+"project": 2414614.0,
+"model": 2002652.0,
+"lo": 1060840.0,
+"hi": 2414614.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Harmony Union Elementary School District",
+"project": 3972331.0,
+"model": 1985354.0,
+"lo": 435960.0,
+"hi": 3931933.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Nuview Union School District",
+"project": 6418443.0,
+"model": 1914242.0,
+"lo": 0.0,
+"hi": 4738614.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Roseland Elementary School District",
+"project": 2928392.0,
+"model": 1882107.0,
+"lo": 739898.0,
+"hi": 2928392.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Weaver Union School District",
+"project": 5749396.0,
+"model": 1848293.0,
+"lo": 0.0,
+"hi": 4378258.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Gridley Unified School District",
+"project": 2845396.0,
+"model": 1815211.0,
+"lo": 705374.0,
+"hi": 2845396.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Brawley Elementary School District",
+"project": 2845000.0,
+"model": 1807958.0,
+"lo": 698275.0,
+"hi": 2845000.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Horicon Elementary School District",
+"project": 4655733.0,
+"model": 1795567.0,
+"lo": 0.0,
+"hi": 4077036.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Juan Unified School District",
+"project": 2000000.0,
+"model": 1768163.0,
+"lo": 988070.0,
+"hi": 2000000.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Hamilton Unified School District",
+"project": 4419927.0,
+"model": 1718907.0,
+"lo": 0.0,
+"hi": 3884823.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Allan Hancock Joint Community College District",
+"project": 3534239.0,
+"model": 1660777.0,
+"lo": 282258.0,
+"hi": 3392675.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Thermalito Union Elementary School District",
+"project": 4880116.0,
+"model": 1657793.0,
+"lo": 0.0,
+"hi": 4049217.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Holtville Unified School District",
+"project": 3778871.0,
+"model": 1635209.0,
+"lo": 161273.0,
+"hi": 3486986.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Bellevue Union School District",
+"project": 1843080.0,
+"model": 1601940.0,
+"lo": 883052.0,
+"hi": 1843080.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Centralia Elementary School District",
+"project": 2116944.0,
+"model": 1590522.0,
+"lo": 764815.0,
+"hi": 2116944.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lemoore Union Elementary School District",
+"project": 2470072.0,
+"model": 1582888.0,
+"lo": 619445.0,
+"hi": 2470072.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Nevada Joint Union High School District",
+"project": 3464501.0,
+"model": 1544503.0,
+"lo": 193186.0,
+"hi": 3242228.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Emery Unified School District",
+"project": 7884726.0,
+"model": 1541141.0,
+"lo": 0.0,
+"hi": 5010737.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Enterprise Elementary School District",
+"project": 4344079.0,
+"model": 1539722.0,
+"lo": 0.0,
+"hi": 3668470.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Loma Prieta Joint Union Elementary School District",
+"project": 3747433.0,
+"model": 1527241.0,
+"lo": 65567.0,
+"hi": 3363612.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Arcata Elementary School District",
+"project": 3928488.0,
+"model": 1512521.0,
+"lo": 0.0,
+"hi": 3437615.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lakeside Union School District",
+"project": 2746645.0,
+"model": 1504799.0,
+"lo": 433479.0,
+"hi": 2746645.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Wheatland Union High School District",
+"project": 3795459.0,
+"model": 1500887.0,
+"lo": 20481.0,
+"hi": 3360792.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Rosemead School District",
+"project": 2008281.0,
+"model": 1479283.0,
+"lo": 695959.0,
+"hi": 2008281.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Kerman Unified School District",
+"project": 6223993.0,
+"model": 1477968.0,
+"lo": 0.0,
+"hi": 4216775.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Earlimart Elementary School District",
+"project": 4227969.0,
+"model": 1457524.0,
+"lo": 0.0,
+"hi": 3529374.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "McKinleyville Union School District",
+"project": 3961696.0,
+"model": 1443067.0,
+"lo": 0.0,
+"hi": 3384434.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lone Pine Unified School District",
+"project": 3635000.0,
+"model": 1428764.0,
+"lo": 10944.0,
+"hi": 3210039.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pollock Pines Elementary School District",
+"project": 3994733.0,
+"model": 1411878.0,
+"lo": 0.0,
+"hi": 3369434.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Chualar Union School District",
+"project": 2596378.0,
+"model": 1409446.0,
+"lo": 396737.0,
+"hi": 2596378.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Salida Union School District",
+"project": 4788230.0,
+"model": 1406395.0,
+"lo": 0.0,
+"hi": 3752792.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Buttonwillow Union School District",
+"project": 3845000.0,
+"model": 1398792.0,
+"lo": 0.0,
+"hi": 3282974.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fortuna Elementary School District",
+"project": 3313792.0,
+"model": 1391419.0,
+"lo": 98886.0,
+"hi": 3015291.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Armona Union Elementary School District",
+"project": 4500000.0,
+"model": 1378767.0,
+"lo": 0.0,
+"hi": 3583922.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Temecula Valley Unified School District",
+"project": 1628250.0,
+"model": 1372448.0,
+"lo": 737355.0,
+"hi": 1628250.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Corning Union Elementary School District",
+"project": 4059932.0,
+"model": 1364291.0,
+"lo": 0.0,
+"hi": 3353797.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Bonny Doon Union Elementary School District",
+"project": 3137276.0,
+"model": 1358329.0,
+"lo": 134645.0,
+"hi": 2895702.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Orange Center School District",
+"project": 1638069.0,
+"model": 1268784.0,
+"lo": 629861.0,
+"hi": 1638069.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "La Honda-Pescadero Unified School District",
+"project": 4395327.0,
+"model": 1264699.0,
+"lo": 0.0,
+"hi": 3418560.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Keyes Union School District",
+"project": 3851000.0,
+"model": 1255921.0,
+"lo": 0.0,
+"hi": 3143044.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Westmorland Union Elementary School District",
+"project": 3031013.0,
+"model": 1238179.0,
+"lo": 55943.0,
+"hi": 2723479.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mojave Unified School District",
+"project": 5086933.0,
+"model": 1225754.0,
+"lo": 0.0,
+"hi": 3464209.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Ceres Unified School District",
+"project": 1833293.0,
+"model": 1222750.0,
+"lo": 507681.0,
+"hi": 1833293.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Palo Verde Unified School District",
+"project": 1563100.0,
+"model": 1214344.0,
+"lo": 604663.0,
+"hi": 1563100.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Willits Unified School District",
+"project": 1759503.0,
+"model": 1209725.0,
+"lo": 523436.0,
+"hi": 1759503.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Center Joint Unified School District",
+"project": 1425180.0,
+"model": 1179147.0,
+"lo": 623260.0,
+"hi": 1425180.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Brentwood Union School District",
+"project": 1439626.0,
+"model": 1148003.0,
+"lo": 586482.0,
+"hi": 1439626.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pacheco Union School District",
+"project": 1489006.0,
+"model": 1120563.0,
+"lo": 539781.0,
+"hi": 1489006.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Anderson Valley Unified School District",
+"project": 1472932.0,
+"model": 1116060.0,
+"lo": 541547.0,
+"hi": 1472932.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Burton School District",
+"project": 1523275.0,
+"model": 1113262.0,
+"lo": 519114.0,
+"hi": 1523275.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mt San Jacinto Community College District",
+"project": 1425905.0,
+"model": 1088698.0,
+"lo": 532529.0,
+"hi": 1425905.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Owens Valley Unified School District",
+"project": 2188625.0,
+"model": 1071347.0,
+"lo": 217681.0,
+"hi": 2143848.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Farmersville Unified School District",
+"project": 2835000.0,
+"model": 1003185.0,
+"lo": 0.0,
+"hi": 2392432.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cascade Union Elementary School District",
+"project": 2374737.0,
+"model": 996019.0,
+"lo": 69761.0,
+"hi": 2159721.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Los Nietos School District",
+"project": 1642862.0,
+"model": 994943.0,
+"lo": 354150.0,
+"hi": 1642862.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Planada Elementary School District",
+"project": 2580641.0,
+"model": 987740.0,
+"lo": 0.0,
+"hi": 2252342.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Laton Joint Unified School District",
+"project": 2840000.0,
+"model": 979887.0,
+"lo": 0.0,
+"hi": 2371585.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Santa Paula Unified School District",
+"project": 1268995.0,
+"model": 965555.0,
+"lo": 470588.0,
+"hi": 1268995.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Miguel Joint Union School District",
+"project": 1558468.0,
+"model": 938591.0,
+"lo": 330716.0,
+"hi": 1558468.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Somis Union School District",
+"project": 1508835.0,
+"model": 913532.0,
+"lo": 325016.0,
+"hi": 1508835.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Briggs School District",
+"project": 1590237.0,
+"model": 906033.0,
+"lo": 285766.0,
+"hi": 1590237.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Forestville Union School District",
+"project": 1461887.0,
+"model": 897810.0,
+"lo": 327606.0,
+"hi": 1461887.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Dinuba Unified School District",
+"project": 1056985.0,
+"model": 873343.0,
+"lo": 461070.0,
+"hi": 1056985.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Bella Vista Elementary School District",
+"project": 2206207.0,
+"model": 871381.0,
+"lo": 10858.0,
+"hi": 1952498.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Edison Elementary School District",
+"project": 2219206.0,
+"model": 863262.0,
+"lo": 0.0,
+"hi": 1950749.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Riverbank Unified School District",
+"project": 1714080.0,
+"model": 855131.0,
+"lo": 186560.0,
+"hi": 1695089.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Newman-Crows Landing Unified School District",
+"project": 1017495.0,
+"model": 839208.0,
+"lo": 442337.0,
+"hi": 1017495.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cutten School District",
+"project": 2256894.0,
+"model": 803971.0,
+"lo": 0.0,
+"hi": 1909927.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Twin Ridges Elementary School District",
+"project": 2463250.0,
+"model": 762040.0,
+"lo": 0.0,
+"hi": 1969117.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Torrance Unified School District",
+"project": 924196.0,
+"model": 751694.0,
+"lo": 391215.0,
+"hi": 924196.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "South Monterey County Joint Union High School District",
+"project": 936569.0,
+"model": 733142.0,
+"lo": 367837.0,
+"hi": 936569.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Greenfield Union School District",
+"project": 1835905.0,
+"model": 702246.0,
+"lo": 0.0,
+"hi": 1601903.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Shaffer Union School District",
+"project": 1907192.0,
+"model": 693900.0,
+"lo": 0.0,
+"hi": 1628490.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Jefferson School District",
+"project": 1405280.0,
+"model": 689076.0,
+"lo": 140951.0,
+"hi": 1377712.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mesa Union School District",
+"project": 1334638.0,
+"model": 677596.0,
+"lo": 157025.0,
+"hi": 1331614.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Bayshore Elementary School District",
+"project": 1027267.0,
+"model": 635401.0,
+"lo": 234718.0,
+"hi": 1027267.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Lucas Union Elementary School District",
+"project": 1705742.0,
+"model": 629401.0,
+"lo": 0.0,
+"hi": 1465274.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Placer Union High School District",
+"project": 835859.0,
+"model": 621035.0,
+"lo": 295011.0,
+"hi": 835859.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mission Union Elementary School District",
+"project": 1262676.0,
+"model": 604678.0,
+"lo": 112176.0,
+"hi": 1223433.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "El Nido Elementary School District",
+"project": 2771135.0,
+"model": 601825.0,
+"lo": 0.0,
+"hi": 1959776.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Shoreline Unified School District",
+"project": 985757.0,
+"model": 596832.0,
+"lo": 212340.0,
+"hi": 985757.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fort Ross Elementary School District",
+"project": 1966198.0,
+"model": 580614.0,
+"lo": 0.0,
+"hi": 1544119.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Shandon Joint Unified School District",
+"project": 1082162.0,
+"model": 552826.0,
+"lo": 130732.0,
+"hi": 1082162.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mariposa County Unified School District",
+"project": 642585.0,
+"model": 523103.0,
+"lo": 272464.0,
+"hi": 642585.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Vallecito Union School District",
+"project": 1549859.0,
+"model": 487999.0,
+"lo": 0.0,
+"hi": 1247483.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Mendocino Unified School District",
+"project": 672083.0,
+"model": 481084.0,
+"lo": 218940.0,
+"hi": 672083.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Oak Grove Union Elementary School District",
+"project": 570279.0,
+"model": 456800.0,
+"lo": 234365.0,
+"hi": 570279.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "El Tejon Unified School District",
+"project": 493470.0,
+"model": 383453.0,
+"lo": 190976.0,
+"hi": 493470.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Arvin Union School District",
+"project": 658351.0,
+"model": 376450.0,
+"lo": 119662.0,
+"hi": 658351.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lake Tahoe Community College District",
+"project": 477626.0,
+"model": 357659.0,
+"lo": 171363.0,
+"hi": 477626.0,
+"loans": 1,
+"group": "Community College Districts"
+},
+{
+"d": "Santa Rita Union School District",
+"project": 402555.0,
+"model": 351204.0,
+"lo": 194189.0,
+"hi": 402555.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Monte Rio Union School District",
+"project": 834337.0,
+"model": 320970.0,
+"lo": 0.0,
+"hi": 729824.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "La Canada Unified School District",
+"project": 367258.0,
+"model": 308518.0,
+"lo": 165270.0,
+"hi": 367258.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Heber Elementary School District",
+"project": 390599.0,
+"model": 298687.0,
+"lo": 146335.0,
+"hi": 390599.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Los Olivos School District",
+"project": 940372.0,
+"model": 269468.0,
+"lo": 0.0,
+"hi": 730282.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Alpine County Unified School District",
+"project": 458424.0,
+"model": 266649.0,
+"lo": 87843.0,
+"hi": 458424.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Wilsona School District",
+"project": 308017.0,
+"model": 254533.0,
+"lo": 134392.0,
+"hi": 308017.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Cuyama Joint Unified School District",
+"project": 1092015.0,
+"model": 248864.0,
+"lo": 0.0,
+"hi": 783989.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Red Bluff Union Elementary School District",
+"project": 516085.0,
+"model": 223210.0,
+"lo": 21912.0,
+"hi": 476109.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Pacific Elementary School District",
+"project": 370847.0,
+"model": 219941.0,
+"lo": 75293.0,
+"hi": 370847.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Lakeport Unified School District",
+"project": 265636.0,
+"model": 203876.0,
+"lo": 100265.0,
+"hi": 265636.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Central School District",
+"project": 205175.0,
+"model": 176238.0,
+"lo": 96210.0,
+"hi": 205175.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Bridgeville Elementary School District",
+"project": 208770.0,
+"model": 157197.0,
+"lo": 75767.0,
+"hi": 208770.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Summerville Union High School District",
+"project": 413842.0,
+"model": 151871.0,
+"lo": 0.0,
+"hi": 354668.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Stone Corral Elementary School District",
+"project": 626122.0,
+"model": 149600.0,
+"lo": 0.0,
+"hi": 456421.0,
+"loans": 2,
+"group": "K-12 School Districts"
+},
+{
+"d": "Fruitvale School District",
+"project": 175169.0,
+"model": 148954.0,
+"lo": 80630.0,
+"hi": 175169.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Banning Unified School District",
+"project": 384590.0,
+"model": 139295.0,
+"lo": 0.0,
+"hi": 327758.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "San Ardo Union Elementary School District",
+"project": 152092.0,
+"model": 113511.0,
+"lo": 54188.0,
+"hi": 152092.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Azusa Unified School District",
+"project": 136050.0,
+"model": 113110.0,
+"lo": 60044.0,
+"hi": 136050.0,
+"loans": 1,
+"group": "K-12 School Districts"
+},
+{
+"d": "Placerville Union School District",
+"project": 240532.0,
+"model": 85588.0,
+"lo": 0.0,
+"hi": 203457.0,
+"loans": 1,
+"group": "K-12 School Districts"
+}
+]
+}

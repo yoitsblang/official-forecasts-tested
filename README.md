@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**How fast schools spend a building loan, and who should spend most next**](findings/214-bond-spending.md) Nine years of reports from California, and a sealed forecast for 435 districts.
 - [**19 California school districts report more bond money left than their books hold**](findings/213-bond-money-left.md) Two state offices get two reports about the same money. We compared them.
 - [**Cold medicine shows which state paid its drugstores late**](findings/212-pay-clock.md) A new way to read how far behind a state is on its bills: its winter comes late. Illinois ran about 40 days behind the middle state from 2008 to 2011.
 - [**We went through California's local books. The money adds up, the tables have slips**](findings/211-california-books.md) $10.42 billion of fuel money by the formula, $10.40 billion in the books of 482 cities. But two cities have each other's population, and the number of cities that hand their books in late went from 80 to 199.

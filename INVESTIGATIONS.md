@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| How fast is a school building loan spent in California? | **Half after two years, three quarters after three.** Forecast for 2025-26 by district is sealed, score in March 2027 ([finding 214](findings/214-bond-spending.md)) |
 | Is the bond money that California school districts call unspent really in their books? | **In most, yes. In 19 the reports claim more than the fund holds, $481 million together.** In the two we could follow, the report was behind, not the books ([finding 213](findings/213-bond-money-left.md)) |
 | Do California's public bodies sit on old loans they never spend? | Little. Of loans five years or older about 2% is left, $1.9 billion. Our guess of $3 billion or more was wrong ([finding 213](findings/213-bond-money-left.md)) |
 
