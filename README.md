@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**What a school bond costs to sell in California, and a question worth asking first**](findings/215-school-bond-fees.md) A price table by size from 739 sales, and auctions against negotiated sales.
 - [**How fast schools spend a building loan, and who should spend most next**](findings/214-bond-spending.md) Nine years of reports from California, and a sealed forecast for 435 districts.
 - [**19 California school districts report more bond money left than their books hold**](findings/213-bond-money-left.md) Two state offices get two reports about the same money. We compared them.
 - [**Cold medicine shows which state paid its drugstores late**](findings/212-pay-clock.md) A new way to read how far behind a state is on its bills: its winter comes late. Illinois ran about 40 days behind the middle state from 2008 to 2011.
