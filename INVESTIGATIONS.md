@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Connecticut hotels, motels and inns have to register from today. How many have? | **Nine, of at least 600 expected.** It's the first day, and small inns may not know yet ([finding 219](findings/219-hotel-register.md)) |
 | After a first job for the State of Connecticut, does a second one follow? | **For one company in three.** 34% got a new order 6 to 18 months later, 6% were still paid for the first job, 60% weren't paid at all ([finding 218](findings/218-second-job.md)) |
 | After voters say yes to a school building loan in California, when does the money come? | **Borrowed: 29% after two years, 62% after five. Spent: 9% and 38%.** For the votes of 2024 the forecast said 26.4%, real 25.7% ([finding 217](findings/217-vote-to-work.md)) |
 | Which California public loans can be refinanced in 2027, and would it pay? | **$25 billion opens up, August is the big month.** At today's rates 74 of 480 loans would save 3% or more after fees, but only 4% of the small ones. List is sealed ([finding 216](findings/216-refinance-2027.md)) |
