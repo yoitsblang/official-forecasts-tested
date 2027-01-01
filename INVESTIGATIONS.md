@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| What does Connecticut's law say must be online every year, and is it there? | **45 things. 26 are there in the newest edition, 5 only in an older one, 4 we didn't find,** 10 can't be judged. With links ([finding 221](findings/221-must-be-online.md)) |
 | Connecticut hotels, motels and inns have to register from today. How many have? | **Nine, of at least 600 expected.** It's the first day, and small inns may not know yet ([finding 219](findings/219-hotel-register.md)) |
 | After a first job for the State of Connecticut, does a second one follow? | **For one company in three.** 34% got a new order 6 to 18 months later, 6% were still paid for the first job, 60% weren't paid at all ([finding 218](findings/218-second-job.md)) |
 | After voters say yes to a school building loan in California, when does the money come? | **Borrowed: 29% after two years, 62% after five. Spent: 9% and 38%.** For the votes of 2024 the forecast said 26.4%, real 25.7% ([finding 217](findings/217-vote-to-work.md)) |
