@@ -14,7 +14,7 @@ The register shows it. **Until September 2025, practically every new nurse pract
 
 ## Why it matters
 
-- **Counting licenses doesn't count care.** 13,299 nurse practitioner licenses are in force, 7,456 of them with a Connecticut address. So 44 in 100 belong to people who live somewhere else.
+- **Counting licenses doesn't count care.** 12,974 nurse practitioner licenses are in force, 7,387 of them with a Connecticut address. So 43 in 100 belong to people who live somewhere else.
 - **Many leave again.** Of those licensed in 2022, about 4 in 10 from outside are no longer in force, against fewer than 1 in 10 living here.
 - **It isn't bad news.** A license from Florida can mean a video visit for someone here who would otherwise wait for weeks. The register doesn't say who treats patients, how many, or how.
 
@@ -27,6 +27,7 @@ It isn't only nurse practitioners. In 2026 more than half of the new licenses we
 - **The address is today's,** not the one on the day of the license. Someone who got the license here and moved away counts as outside. That makes older years look a little more "outside" than they were, so the real change is rather larger.
 - We match nurse licenses by full name. A new married name hides a match. That can't explain a fall from 99.7 to 28 in one month.
 - **Another state didn't show the same jump.** Washington joined the compact in July 2023, and new licenses there rose by 11% in the next twelve months. We had guessed 30% or more. So don't expect this everywhere.
+- Corrected on January 1, 2027, 4:28 PM: the first version said 13,299 and 7,456. The register's "active" mark also covers some licenses whose last day has passed. Now only those valid on January 1 count.
 - We've asked the state's nursing team if our explanation is right, and will put their answer here.
 
 We wrote five guesses down first. Two held (most go outside; those leave more often) and three didn't: the number living here grew more than we thought, physicians are at 54 and not above 60, and Washington.

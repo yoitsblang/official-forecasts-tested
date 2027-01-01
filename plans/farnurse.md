@@ -30,3 +30,5 @@ Guesses: A held. B missed (people living here +53%, not under 25%). C missed (54
 ## Second count G370 (blind, one helper with the rules only), January 1, 2027
 Same numbers: shares per year, 82.3 to 200.1, 52.5 to 50.2, 99.7% to 28.4%, 41.5% and 8.6%, the same eight states. It put the step in October 2025 on its own. Its cautions: addresses are today's, matching by name, newest months may lag.
 Mail sent 16:14 to the state's nursing team: does a multistate license count now, and could the requirements page say so.
+
+Corrected 16:28: in force by date 12,974, of them 7,387 with a Connecticut address (43% elsewhere). "Active" in the register also marks licenses whose last day has passed (found through F717's second count).
