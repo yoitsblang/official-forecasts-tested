@@ -37,3 +37,18 @@ Nothing here says whether the reports themselves are right.
 
 **Second count (blind, from the rules alone, December 30, 2026):** 581 of 584, the same three rows. It asked from which day the 20% counts: the law says after five years from the first license,
 the table says from October 2026. That question went to the agency as well.
+
+## Result (1:05 PM, January 01, 2027)
+Code `augur/betshare.py`. 584 operator-months, October 2021 to November 2026: casino 239, sports 186, shops 101, fantasy 58. State's share in all $535.5 million.
+- **A held:** 581 of 584 (99.5%) agree to the dollar.
+- **B held:** October and November 2026 are paid at 20%. That was $2.59 million more in two months than 18% would have been; on the last twelve months' revenue
+  ($689.9 million) two points are about $13.8 million a year.
+- **C held, narrowly:** one row is off by more than $1,000. Lottery's online sports, May 2024: the free-bet cell says $46,466, and the excise tax in the same row
+  is $46,465. Every neighboring month has $460,000 to $890,000 of free bets, and the deduction equals the 15% limit exactly. So most likely the
+  free-bet cell holds a copy of the tax, and the payment is right. January and February 2024, same operator: the deduction is 15.5% instead of 15% of the revenue; the share
+  would be $749 and $741 higher at 15%.
+- **D held for the total and for every operator but fantasy contests:** those were corrected later (a note says so, $163,768 more), and the yearly transfers table still
+  shows the old sums (2025: $283,045 against $433,793). Not a loss: one table is newer than the other.
+- Free bets: over the last twelve months operators took $155 million of free bets off their revenue, worth about $26.9 million of state share. The law allows it, up to 15% a month.
+
+Good news, then: on what the operators reported, the state got its share. Nothing here says whether the reports themselves are right.

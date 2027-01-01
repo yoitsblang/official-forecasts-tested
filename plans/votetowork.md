@@ -29,5 +29,5 @@ Sealed: 14 votes of June 2026, $1.06 billion, $0.41 billion expected after two y
 Side find for the state's list: 17 votes marked passed below their own threshold, 8 marked failed above it, one measure (June 2016) listed once as passed and once as failed, 12 exact doubles. Votes without any loan under their name aren't named in public, because some are such slips.
 
 
-## Blind second count G365 (1:05 PM): holds
+## Blind second count G365 (12:57 PM): holds
 From the rules alone: 1,057 / 248 / 216 votes. First loan within 12 months 87 / 79 / 79%; borrowed after two years 31.7 / 23.3 / 26.5% (ours 30 / 23 / 25.7), after five 62.4 / 61.6%. Forecast for 2024 26.3% against 26.5%; miss 0.174 against 0.227 (ours 0.180 against 0.234). Differences come from matching names and splitting loans that name several votes.
