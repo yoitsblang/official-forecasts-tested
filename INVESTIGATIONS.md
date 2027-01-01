@@ -4,6 +4,13 @@ Started December 27, 2026, with Connecticut.
 
 Every check is listed, also the ones that turned up nothing. "Mismatch" means two public records do not agree, or a file is wrong. It never means fraud.
 
+## January 1, 2027
+
+| Checked | Result |
+|---|---|
+| Is the bond money that California school districts call unspent really in their books? | **In most, yes. In 19 the reports claim more than the fund holds, $481 million together.** In the two we could follow, the report was behind, not the books ([finding 213](findings/213-bond-money-left.md)) |
+| Do California's public bodies sit on old loans they never spend? | Little. Of loans five years or older about 2% is left, $1.9 billion. Our guess of $3 billion or more was wrong ([finding 213](findings/213-bond-money-left.md)) |
+
 ## December 31, 2026
 
 | Checked | Result |
