@@ -13,9 +13,9 @@
 
 ![The gap as the state's trend shows it, and as the state's own table adds up](img/pension-dip.png)
 
-**What's probably missing.** The trend is $97.2 billion short of the table. The teachers' pension system alone had a gap of [$96.7 billion](https://www.bondbuyer.com/news/calstrs-funding-gap-grows) that year. It's in the table, and seems to have been left out of the total. In every other year from 2018 to 2025 the two agree to the dollar.
+**What's probably missing.** The trend is $97.2 billion short of the table. The teachers' pension system alone has a gap of $96.7 billion in the 2017 table. That's its gap as of June 2016, as the [state's Legislative Analyst](https://lao.ca.gov/Publications/Report/3873) shows it: plans report the newest count they have, often a year old. It's in the table, and seems to have been left out of the total. In every other year from 2018 to 2025 the two agree to the dollar.
 
-**A second slip, smaller.** 21 of the 772 rows in the table, from 8 plans, are in thousands of dollars. All others are in dollars. For the biggest plan among them the table shows a debt of $25.7 million for 2017. Its [own report](https://cdn.mysfers.org/uploads/2022/08/SFERS-Actuarial-Report-2019.pdf) says $25.7 billion. In 2017 this hides $35.9 billion of what the plans owe, 3.4% of the total. Since 2019 it's under half a percent a year. The page doesn't say which unit to use.
+**A second slip, smaller.** 21 of the 772 rows in the table, from 8 plans, are in thousands of dollars. All others are in dollars. For the biggest plan among them the table shows $25.7 million in promised pensions for 2017. Its [own report](https://cdn.mysfers.org/uploads/2022/08/SFERS-Actuarial-Report-2019.pdf) says $25.7 billion. In 2017 this hides $35.9 billion of all promised pensions, 3.4% of the total. Most of that is covered by savings, so the gap itself is only $5.8 billion too low. Since 2019 the slip hides under half a percent of the promises a year. The page doesn't say which unit to use.
 
 **What it's good for**
 - **For the Controller's office:** one number in the trend and 21 rows to repair. Both files were updated on December 29, 2026, and the slips are still there. **Update, December 31, 2026, 4:39 PM Eastern:** the Controller's office wrote back the same day, thanked us for informing them of the error, and is looking into what caused it. Changes can come next week, when its technicians are back.
@@ -28,6 +28,6 @@
 - The dip in 2022 is different: there the total and the table agree.
 - Fifteen of the 21 rows we couldn't match with the plan's own report. For twelve of those another state table shows the full size.
 
-**What didn't work.** We had guessed that more than 10% of a year's total would be missing through the unit slip. It was 3.4%.
+**What didn't work.** We had guessed that more than 10% of a year's promised pensions would be missing through the unit slip. It was 3.4%.
 
 Data: California State Controller, [trend](https://bythenumbers.sco.ca.gov/d/ph46-hvim), [2017 to 2025](https://bythenumbers.sco.ca.gov/d/yp57-bgvx) and [2003 to 2016](https://bythenumbers.sco.ca.gov/d/xd4u-ydgs), read December 31, 2026. A second program, written from the rules alone, found the same 21 rows and the same totals, and it was the one that noticed the 2017 trend. We found no earlier report of either slip. There may be one. Code: [pensionunits.py](../code/augur/pensionunits.py), plan: [pensionunits.md](../plans/pensionunits.md), numbers: [pensionunits_count.json](../results/pensionunits_count.json).
