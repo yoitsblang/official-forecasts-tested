@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Are Connecticut's new nurse practitioners in Connecticut? | **Four in five aren't.** 3,015 new licenses in 2026, 79 of 100 to people outside the state, against 37 in 2019. It jumped in October 2025, the month Connecticut joined the nurse compact ([finding 224](findings/224-nurse-practitioners-from-far.md)) |
 | How many people start toward a Connecticut real estate license and never get it? | **More than half.** Of those whose application ended in 2024 to 2026, 46 of 100 got the license. 499 have passed and not taken it yet, and 24 of them have 90 days or less left ([finding 223](findings/223-connecticut-license-never-taken.md)) |
 | How long does a New York liquor license take? | **Half of the restaurants are off the waiting list after 130 to 190 days,** which fits the state's own 22 to 26 weeks. 140 of 1,142 have waited more than 41 weeks. Half of all who wait hold a temporary permit ([finding 222](findings/222-new-york-liquor-license.md)) |
 | What does Connecticut's law say must be online every year, and is it there? | **45 things. 26 are there in the newest edition, 5 only in an older one, 4 we didn't find,** 10 can't be judged. With links ([finding 221](findings/221-must-be-online.md)) |
