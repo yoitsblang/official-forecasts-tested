@@ -1,5 +1,7 @@
 # Connecticut stores sell about four times as much vape liquid as the state taxes
 
+*Added the same day: we ran the same count for Washington and Rhode Island, and didn't find this gap in Washington. Rhode Island probably doesn't have it either. See [finding 229](229-vape-states.md).*
+
 **In plain words.** Connecticut taxes sealed vapes by the liquid inside, [40 cents a milliliter](https://www.cga.ct.gov/current/pub/chap_214b.htm). When the tax was new, the liquid sold in stores and the liquid taxed were close. Since then sales have more than quadrupled and the taxed amount has hardly moved. **We estimate that $7.5 million to $13 million of tax a year isn't showing up. The whole vape tax brings in about $4.7 million.**
 
 ![Liquid sold in stores and liquid taxed, early 2020 and September 2026](img/vape-tax.png)

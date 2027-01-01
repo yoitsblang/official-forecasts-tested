@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Does the vape count come out too high everywhere, or only in Connecticut? | **Of three states, Connecticut stands out.** Stores there sell 4.2 milliliters for each one taxed. In Washington it's 0.7, in Rhode Island about 0.5 or more. So the method alone doesn't explain the gap. Why it's there, we don't know ([finding 229](findings/229-vape-states.md)) |
 | Is all the vape liquid sold in Connecticut taxed? | **Stores sell about four times as much as gets taxed.** The two were close when the tax began in 2019. Our estimate of what isn't showing up: $7.5 to $13 million a year. We see totals only, and don't know why ([finding 228](findings/228-vape-tax.md)) |
 | Is Connecticut's weekly count of active licenses right? | **It counts lapsed ones too.** 869,449 counted, 50,253 past their last valid day, 17,804 by more than a year. Part of it is renewals in progress. Honeybee registrations: 3,150 of 3,853 past their day ([finding 227](findings/227-weekly-license-count.md)) |
 | Is Connecticut running out of electricians, plumbers and heating contractors? | **The decline has stopped.** 10,802 people in 2018, 10,517 in 2023, 10,633 now. Plumbing is still down 9%. At least a quarter have held the license for 30 years ([finding 226](findings/226-trade-contractors.md)) |

@@ -1,4 +1,4 @@
-# F724. How much vape liquid sold in Connecticut is never taxed? (planned January 1, 2027, 5:30 PM)
+# F724. How much vape liquid sold in Connecticut is never taxed? (planned January 1, 2027, 5:20 PM)
 
 Why: the state taxes sealed or prefilled vape liquid at $0.40 a milliliter and everything else at 10% of the wholesale price (chapter 214b; exact wording still to be read).
 Two records that nobody seems to have put side by side: the tax table (data.ct.gov gn2v-ut6b, monthly milliliters) and register scans (CDC Foundation, monthly units and nicotine, state page).
