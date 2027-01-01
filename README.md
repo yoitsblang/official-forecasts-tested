@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Connecticut stores sell about four times as much vape liquid as the state taxes: $7.5 to $13 million a year**](findings/228-vape-tax.md)
 - [**Connecticut counts 869,449 active licenses. About 17,800 are more than a year past their last day**](findings/227-weekly-license-count.md)
 - [**Connecticut's electrical, plumbing and heating contractors have stopped shrinking**](findings/226-trade-contractors.md) A quarter have held the license for 30 years.
 - [**Washington State certified thirteen times as many dietitians in 2026**](findings/225-washington-dietitians.md) A rule that cut the paperwork came just before.
