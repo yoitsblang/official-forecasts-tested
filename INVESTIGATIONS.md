@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Is Connecticut's weekly count of active licenses right? | **It counts lapsed ones too.** 869,449 counted, 50,253 past their last valid day, 17,804 by more than a year. Part of it is renewals in progress. Honeybee registrations: 3,150 of 3,853 past their day ([finding 227](findings/227-weekly-license-count.md)) |
 | Is Connecticut running out of electricians, plumbers and heating contractors? | **The decline has stopped.** 10,802 people in 2018, 10,517 in 2023, 10,633 now. Plumbing is still down 9%. At least a quarter have held the license for 30 years ([finding 226](findings/226-trade-contractors.md)) |
 | What happens when a state cuts the paperwork for one job? | **Washington certified 3,951 dietitians in 2026, against about 300 a year before.** The rule came five months before the climb. The register can't prove it's the reason ([finding 225](findings/225-washington-dietitians.md)) |
 | Are Connecticut's new nurse practitioners in Connecticut? | **Four in five aren't.** 3,015 new licenses in 2026, 79 of 100 to people outside the state, against 37 in 2019. It jumped in October 2025, the month Connecticut joined the nurse compact ([finding 224](findings/224-nurse-practitioners-from-far.md)) |
