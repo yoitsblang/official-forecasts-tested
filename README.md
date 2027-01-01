@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**In 2027 about $25 billion of California's public loans can be paid off early for the first time**](findings/216-refinance-2027.md) Where refinancing would pay, where not, and the rate to beat for each of 480 loans.
 - [**What a school bond costs to sell in California, and a question worth asking first**](findings/215-school-bond-fees.md) A price table by size from 739 sales, and auctions against negotiated sales.
 - [**How fast schools spend a building loan, and who should spend most next**](findings/214-bond-spending.md) Nine years of reports from California, and a sealed forecast for 435 districts.
 - [**19 California school districts report more bond money left than their books hold**](findings/213-bond-money-left.md) Two state offices get two reports about the same money. We compared them.

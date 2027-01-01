@@ -1,0 +1,481 @@
+state_number,borrower,loan,first_payoff_date,last_payment,owed_june_2025,estimated_coupon_pct,estimated_new_rate_pct,worth_it_below_rate_pct,flag_dec_31_2026
+2017-0108,Los Angeles Department of Water and Power,2017 RBs,2027-01-01,2039-07-01,326840000,4.97,3.69,4.44,yes
+2017-0387,Los Angeles Department of Water and Power,2017 RBs,2027-01-01,2047-07-01,509340000,4.91,4.31,4.55,yes
+2016-3741,El Cerrito,2017 COPs,2027-01-15,2036-01-15,4920000,4.87,3.61,3.42,no
+2017-1852,Oakland,2017 GOBs,2027-01-15,2047-01-15,62735000,3.66,4.43,3.31,no
+2017-1853,Oakland,2017 GOBs,2027-01-15,2035-01-15,31220000,3.2,5.03,2.29,no
+2017-0453,Berryessa Union School District,2014  Election 2017 GOBs,2027-02-01,2044-08-01,31145000,4.48,4.29,3.99,no
+2016-3759,Campbell Union High School District,2016 Election 2016 GOBs,2027-02-01,2032-08-01,34930000,4.19,3.1,3.03,no
+2017-0196,Chowchilla Elementary School District,2016 Election 2017 GOBs,2027-02-01,2046-08-01,2975000,4.73,4.59,3.83,no
+2017-0982,Newhall School District,2011 Election 2017 GOBs,2027-02-01,2038-08-01,52475000,4.09,3.74,3.51,no
+2016-3488,Rancho Cordova,Refunding Certificates of Participation (City Hall and City Operations Facility Refunding) Series 2017A,2027-02-01,2035-02-01,10525000,4.49,3.45,3.36,no
+2016-3876,Redwood City Public Financing Authority,2017 Ref RBs,2027-02-01,2035-02-01,4085000,3.97,3.48,2.36,no
+2016-3428,Roseville Finance Authority,2017 Ref RBs,2027-02-01,2037-02-01,48495000,4.23,3.54,3.53,no
+2017-0065,Roseville Joint Union High School District,2016 Election 2017 GOBs,2027-02-01,2045-08-01,42140000,4.3,4.35,3.85,no
+2017-0066,Roseville Joint Union High School District,2007 Election 2017 GOBs,2027-02-01,2046-08-01,9660000,4.26,4.51,3.74,no
+2016-3856,San Antonio Union School District,2016 Election 2017 GOBs,2027-02-01,2044-08-01,2045000,4.38,4.48,3.38,no
+2017-0503,San Juan Water District,Water Revenue Refunding Bonds Series 2017,2027-02-01,2039-02-01,20750000,3.95,3.79,3.23,no
+2017-0296,Successor Agency to the Carson Redevelopment Agency,2017 Ref TABs (Property Tax Trust Fund Secured),2027-02-01,2036-02-01,7985000,4.07,5.18,2.64,no
+2017-1762,Successor Agency to the Highland Redevelopment Agency,2017 Sub Ref TABs,2027-02-01,2038-02-01,24780000,3.5,5.32,2.66,no
+2016-3535,Orange County Water District,2017 Refunding Revenue Bonds,2027-02-15,2041-08-15,86395000,4.83,3.94,4.35,yes
+2016-3536,Orange County Water District,2017 Refunding Revenue Bonds,2027-02-15,2041-08-15,16855000,3.39,5.67,2.72,no
+2017-0384,Desert Hot Springs Public Financing Authority,2017 Lease RBs,2027-03-01,2047-03-01,12545000,4.06,4.51,3.5,no
+2017-2013,Encinitas,2017 Loan Agreement,2027-03-01,2047-03-01,9647500,4.1,4.53,3.48,no
+2017-1385,San Francisco Municipal Transportation Agency,2017 RBs17,2027-03-01,2047-03-01,148350000,3.93,4.34,3.54,no
+2017-0303,San Jose,2017 Ref RBs,2027-03-01,2047-03-01,394655000,4.99,4.3,4.6,yes
+2017-0304,San Jose,2017 Ref RBs,2027-03-01,2047-03-01,125565000,5.01,4.34,4.59,yes
+2017-1850,Solana Beach,2017 Wastewater Revenue Refunding Bonds,2027-03-01,2036-03-01,4565000,3.54,3.59,2.13,no
+2018-0464,Turlock,2017 Installment Purchase Agreement,2027-03-01,2038-03-01,16105000,2.95,3.75,2.13,no
+2016-3945,Bay Area Toll Authority,2017 RBs,2027-04-01,2056-04-01,300000000,4.86,4.73,4.59,no
+2017-2101,Bay Area Toll Authority,2017 San Francisco Sub RBs,2027-04-01,2049-04-01,1243465000,4.0,4.39,3.67,no
+2017-0013,California Infrastructure & Economic Development Bank,2017 Clean Water State Revolving Fund RBs,2027-04-01,2036-10-01,221495000,4.93,3.43,4.16,yes
+2017-0105,Encinitas Public Financing Authority,2017 Lease Revenue Refunding Bonds,2027-04-01,2031-04-01,6105000,4.18,3.03,1.75,no
+2016-3115,Fairfield,2017 Ref RBs,2027-04-01,2042-04-01,24500000,4.96,4.06,4.25,yes
+2016-3424,Folsom-Cordova Unified School District,2017 Ref GOBs ,2027-04-01,2033-10-01,19095000,4.31,3.28,3.29,yes
+2016-3423,Folsom-Cordova Unified School District,2017 Ref GOBs,2027-04-01,2034-10-01,3015000,4.7,3.52,2.74,no
+2020-0210,Fresno,2017 Master Lease,2027-04-01,2039-04-01,63830000,3.28,3.78,2.57,no
+2020-0211,Fresno,2017 Master Lease,2027-04-01,2039-04-01,12350000,3.28,5.51,2.35,no
+2017-0834,Fresno Joint Powers Financing Authority,2017 Lease Ref RBs,2027-04-01,2039-04-01,63830000,4.96,3.78,4.21,yes
+2017-0835,Fresno Joint Powers Financing Authority,2017 Lease Ref RBs,2027-04-01,2031-04-01,12350000,3.82,4.62,1.88,no
+2017-3638,Las Gallinas Valley Sanitary District,2017 Lease Agreement,2027-04-01,2042-04-01,29905000,4.08,4.09,3.48,no
+2017-1311,Pomona,2017 Lease Agreement,2027-04-01,2045-04-01,43170000,4.12,5.94,3.65,no
+2017-1587,San Francisco City & County,2017 COPs (Federally Taxable),2027-04-01,2047-04-01,23270000,3.89,6.11,3.39,no
+2016-3827,Successor Agency to the Palm Desert Redevelopment Agency,2017 Ref TABs,2027-04-01,2031-10-01,4095000,4.45,3.08,1.48,no
+2016-3828,Successor Agency to the Palm Desert Redevelopment Agency,2017 Ref TABs,2027-04-01,2030-10-01,29060000,4.9,2.83,3.01,yes
+2016-3829,Successor Agency to the Palm Desert Redevelopment Agency,2017 Ref TABs,2027-04-01,2041-10-01,79085000,3.72,5.6,3.07,no
+2017-2124,Atwater,2017 Ref RBs,2027-05-01,2045-05-01,48000000,4.54,4.27,4.06,no
+2017-0378,Buena Park Public Financing Authority,2017 Lease RBs,2027-05-01,2037-05-01,7290000,3.82,3.72,2.7,no
+2017-2761,Carlsbad Unified School District,2017 Ref GOBs,2027-05-01,2034-05-01,49990000,4.21,3.29,3.37,yes
+2016-3693,Chino Basin Regional Financing Authority,2017 Ref RBs,2027-05-01,2033-11-01,39265000,4.92,3.19,3.85,yes
+2017-1134,Fillmore,2017 Ref RBs,2027-05-01,2047-05-01,34435000,4.59,4.42,4.17,no
+2017-1053,Petaluma,2017 Wastewater Revenue Refunding Bonds,2027-05-01,2036-05-01,23365000,3.47,3.5,2.7,no
+2017-0802,Pomona,2017 Refunding Revenue Bonds (Tax-Exempt) Series BE,2027-05-01,2047-05-01,32355000,4.51,4.42,4.09,no
+2017-0803,Pomona,2017 Refunding Revenue Bonds (Taxable) Series BF,2027-05-01,2047-05-01,40100000,3.78,6.05,3.3,no
+2017-3520,Riverside County,2017 Lease Agreement ,2027-05-01,2036-05-01,8265000,4.64,3.6,3.45,no
+2018-2113,Riverside County,2017 Lease Agreement,2027-05-01,2047-05-01,9040000,4.31,4.54,3.67,no
+2017-3461,Riverside County Infrastructure Financing Authority,2017 Lease RBs,2027-05-01,2038-05-01,8265000,3.91,3.81,2.89,no
+2017-3462,Riverside County Infrastructure Financing Authority,2017 Lease RBs,2027-05-01,2047-05-01,9040000,3.78,4.54,3.16,no
+2017-2817,San Francisco City & County Airport Commission,2017 RBs & 2017 & 2018 Ref RBs,2027-05-01,2047-05-01,359370000,5.76,4.31,5.26,yes
+2017-2818,San Francisco City & County Airport Commission,2017 RBs,2027-05-01,2047-05-01,231985000,5.16,4.33,4.79,yes
+2016-3875,Successor Agency to the Inglewood Redevelopment Agency,2017 Sub Lien  Ref TABs,2027-05-01,2038-05-01,38470000,5.12,3.68,4.22,yes
+2017-0100,Trustees of the California State University,2017 RBs,2027-05-01,2047-11-01,674190000,4.91,4.32,4.53,yes
+2017-0215,Trustees of the California State University,2017 RBs,2027-05-01,2037-11-01,36170000,4.62,3.63,3.88,yes
+2017-1318,Long Beach,Harbor Revenue Bonds,2027-05-15,2047-05-15,42660000,4.9,4.41,4.48,yes
+2017-1317,Long Beach,2017 Harbor RBs,2027-05-15,2043-05-15,127595000,5.02,4.07,4.58,yes
+2017-1611,Los Angeles Department of Airports,2017 Sub RBs,2027-05-15,2042-05-15,72490000,5.43,4.02,4.88,yes
+2017-1610,Los Angeles Department of Airports,2017 Sub RBs,2027-05-15,2047-05-15,237520000,4.93,4.33,4.55,yes
+2017-0701,The Regents of the University of California,2017 General RBs,2027-05-15,2049-05-15,419885000,4.83,4.43,4.49,yes
+2017-2521,The Regents of the University of California,2017 RBs,2027-05-15,2030-05-15,55075000,2.92,4.38,1.06,no
+2017-2522,The Regents of the University of California,2017 RBs,2027-05-15,2052-05-15,713055000,4.79,4.56,4.49,no
+2017-3420,The Regents of the University of California,2017 General RBs,2027-05-15,2041-05-15,543835000,4.49,3.85,4.02,yes
+2017-1147,California Municipal Finance Authority,2017 Lease Revenue Bonds,2027-06-01,2047-06-01,136905000,4.65,4.4,4.25,no
+2017-2976,Chowchilla,2017 Installment Sales Agreement,2027-06-01,2047-06-01,2910000,4.56,6.27,3.66,no
+2017-2977,Chowchilla,2017 Installment Sales Agreement NCREBs,2027-06-01,2047-06-01,2515000,4.37,6.28,3.41,no
+2017-2979,Chowchilla,2017 Installment Sales Agreement,2027-06-01,2045-06-01,5520000,4.69,4.45,3.93,no
+2017-1026,East Bay Municipal Utility District,2017 Wastewater System Revenue/Refunding Bonds,2027-06-01,2045-06-01,37880000,4.44,4.29,3.82,no
+2017-1037,East Bay Municipal Utility District,2017 Ref RBs,2027-06-01,2037-06-01,296160000,4.82,3.49,4.21,yes
+2017-1036,East Bay Municipal Utility District,2017 RBs,2027-06-01,2045-06-01,185355000,4.85,4.21,4.46,yes
+2018-1287,Larkspur,2018 Lease Agreement ,2027-06-01,2042-06-01,20305000,3.78,4.13,3.15,no
+2018-1113,Larkspur Public Financing Authority,2018 Lease RBs,2027-06-01,2042-06-01,20305000,3.3,4.13,2.69,no
+2017-1009,Los Angeles,2017 Sub RBs,2027-06-01,2039-06-01,89890000,3.75,5.38,3.16,no
+2017-1008,Los Angeles,2017 Sub RBs,2027-06-01,2039-06-01,90185000,4.84,3.74,4.24,yes
+2017-1007,Los Angeles,2017 Sub RBs,2027-06-01,2047-06-01,227540000,4.76,4.34,4.4,yes
+2017-2176,Lynwood,2017 Enterprise Rev Bonds,2027-06-01,2047-06-01,17330000,3.49,4.51,3.02,no
+2018-0302,Marin Community College District,2018 Lease/Purchase Agreement,2027-06-01,2037-06-01,5340000,3.64,3.75,2.38,no
+2016-3756,Mojave Water Agency,2017 Ref RBs,2027-06-01,2039-06-01,23235000,4.95,3.81,4.19,yes
+2017-1325,Pismo Beach,2017 Lease Agreement,2027-06-01,2047-12-01,6365000,3.59,4.6,2.9,no
+2017-2265,Pittsburg Unified School District,2017 COPs,2027-06-01,2035-06-01,13045000,3.76,3.47,2.64,no
+2016-3283,Redding,2017 Ref RBs,2027-06-01,2030-06-01,28020000,5.15,2.78,3.07,yes
+2017-1842,Rohnert Park,2017 Ref RBs,2027-06-01,2036-06-01,6245000,4.02,3.59,2.75,no
+2017-0932,Sanger Unified School District,2017 COPs,2027-06-01,2047-06-01,10075000,3.32,4.54,2.71,no
+2017-3568,Santa Cruz County,2017  New Clean Renewable Energy Bonds Lease RBs,2027-06-01,2035-06-01,4755000,3.3,5.18,1.75,no
+2016-3955,Yuba City Public Financing Authority,2017 WASTEWATER REVENUE BONDS (Federally Taxable - New Clean Renewable Energy Bonds),2027-06-01,2042-06-01,5285000,1.05,5.81,0.27,no
+2017-3406,Adelanto Public Utility Authority,2017 Ref RBs,2027-07-01,2039-07-01,25925000,5.36,3.81,4.66,yes
+2017-3407,Adelanto Public Utility Authority,2017 Ref RBs,2027-07-01,2039-07-01,30035000,4.86,3.81,4.13,yes
+2017-1017,Eastern Municipal Water District,2017 Installment Purchase Agreement,2027-07-01,2047-07-01,102500000,5.2,4.41,4.8,yes
+2017-2512,Las Lomitas Elementary School District,2013 Election 2017 GOBs,2027-07-01,2040-07-01,26165000,3.72,3.96,3.16,no
+2017-0943,Los Angeles Department of Water and Power,2017 RBs,2027-07-01,2047-07-01,358585000,5.0,4.32,4.63,yes
+2017-2395,Marin Municipal Water District,2017 Installment Sale Financing,2027-07-01,2047-07-01,31340000,4.81,4.48,4.32,no
+2017-2696,Millbrae Elementary School District,2017 Ref GOBs,2027-07-01,2041-07-01,6665000,3.78,4.14,3.04,no
+2017-3208,Redlands Unified School District,2017 Ref GOBs,2027-07-01,2033-07-01,41995000,4.24,3.2,3.1,no
+2017-3566,San Bruno,2017 Installment Sale Agreement ,2027-07-01,2047-07-01,21345000,4.1,4.5,3.6,no
+2017-3565,San Bruno,2017 Installment Sale Agreement,2027-07-01,2047-07-01,10130000,4.1,4.54,3.49,no
+2017-2481,San Diego Association of Governments,2017 First Senior Lien Bonds,2027-07-01,2042-07-01,161645000,4.94,3.99,4.44,yes
+2017-1877,San Diego County Regional Airport Authority,2017 Sub RBs,2027-07-01,2047-07-01,128110000,4.98,4.37,4.57,yes
+2017-1878,San Diego County Regional Airport Authority,2017 Sub RBs,2027-07-01,2047-07-01,127035000,4.99,4.37,4.58,yes
+2017-2518,San Diego Unified School District,2012 Election 2017 GOBs,2027-07-01,2047-07-01,395610000,4.42,4.38,4.03,no
+2017-2714,Santa Monica,2017 Lease Agreement,2027-07-01,2047-07-01,64095000,4.28,4.44,3.87,no
+2018-0780,Santa Monica,2018 Lease Agreement,2027-07-01,2048-07-01,31665000,4.4,4.54,3.98,no
+2017-1148,Santa Monica-Malibu Unified School District,2012 Election 2017 GOBs,2027-07-01,2042-07-01,34050000,3.98,4.12,3.34,no
+2018-1167,Valley County Water District,2018 Installment Purchase Agreement,2027-07-01,2048-01-01,20060000,3.71,4.53,3.23,no
+2018-0311,Alameda Unified School District,2014 Election 2018 GOBs,2027-08-01,2042-08-01,17970000,5.08,4.17,4.4,yes
+2017-2784,Allan Hancock Joint Community College District,2017 Ref GOBs,2027-08-01,2034-08-01,23690000,4.02,3.36,3.2,no
+2017-2783,Allan Hancock Joint Community College District,2017 Ref GOBs,2027-08-01,2038-08-01,13515000,3.98,3.82,3.32,no
+2017-0836,Alta Loma School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,14855000,4.68,4.18,4.04,no
+2018-1731,Anaheim Elementary School District,2016 Election 2018 GOBs,2027-08-01,2048-08-01,77900000,4.04,4.51,3.65,no
+2018-0327,Anaheim Union High School District,2014 Election 2018 GOBs,2027-08-01,2043-08-01,63335000,4.0,4.18,3.52,no
+2017-0038,Antelope Valley Community College District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,116385000,4.6,4.37,4.25,no
+2017-0324,Arcata Elementary School District,2016 Election 2017 GOBs,2027-08-01,2043-08-01,3125000,4.18,4.37,3.29,no
+2017-1374,Armona Union Elementary School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,3200000,4.21,4.58,3.44,no
+2017-0899,Atascadero Unified School District,2014 Election 2017 GOBs,2027-08-01,2042-08-01,17785000,4.15,4.17,3.6,no
+2017-0342,Banning Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,23505000,4.6,4.45,4.14,no
+2017-2248,Barstow Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,14735000,3.91,4.54,3.47,no
+2017-0411,Berkeley Unified School District,2017 General Obligation Refunding Bonds,2027-08-01,2035-08-01,19835000,3.64,3.48,2.82,no
+2016-3982,Brawley Elementary School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,5270000,4.03,4.55,3.36,no
+2017-0894,Buena Park School District,2014 Election 2017 GOBs,2027-08-01,2046-08-01,10855000,3.55,4.5,3.03,no
+2018-0408,Buena Park School District,2014 Election 2018 GOBs,2027-08-01,2047-08-01,9645000,4.82,4.57,4.29,no
+2017-0452,Burlingame Elementary School District,Election of 2016 General Obligation Bonds,2027-08-01,2042-08-01,23985000,4.43,4.15,3.89,no
+2017-0568,Butte-Glenn Community College District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,33230000,4.79,4.43,4.31,no
+2017-3063,Butte-Glenn Community College District,2017 Ref GOBs,2027-08-01,2030-08-01,15800000,4.99,2.9,3.39,yes
+2017-2223,Cajon Valley Union School District,2012 Election 2017 GOBs,2027-08-01,2038-08-01,14565000,3.68,3.82,2.97,no
+2016-3964,Calexico Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,22520000,4.07,4.45,3.65,no
+2016-4016,Calexico Unified School District,2017 Ref GOBs,2027-08-01,2033-08-01,5825000,3.84,3.33,2.43,no
+2017-1441,Calistoga Joint Unified School District,2010 Election 2017 GOBs,2027-08-01,2046-08-01,6410000,3.67,4.53,3.12,no
+2017-3468,Calistoga Joint Unified School District,2017 Ref GOBs,2027-08-01,2041-08-01,8090000,3.28,4.13,2.67,no
+2016-4049,Campbell Union School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,20000000,3.83,4.52,3.43,no
+2016-4056,Campbell Union School District,2010 Election 2017 GOBs,2027-08-01,2047-08-01,4400000,4.26,4.63,3.33,no
+2017-0380,Cascade Union Elementary School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,3785000,4.14,4.57,3.41,no
+2017-2016,Castaic Lake Water Agency,2017 Installment Purchase Agreement,2027-08-01,2040-08-01,25210000,1.96,3.96,1.25,no
+2019-0086,Castro Valley Unified School District,2016  Election 2019 GOBs,2027-08-01,2046-08-01,30455000,4.25,4.43,3.77,no
+2016-3977,Central Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,20750000,4.16,4.52,3.69,no
+2017-0591,Centralia Elementary School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,18650000,3.54,4.53,3.07,no
+2017-3124,Ceres Unified School District,2008 Election 2017 GOBs,2027-08-01,2051-08-01,15000000,5.16,4.76,4.73,no
+2017-3692,Cerritos Community College District,2012 Election 2018 GOBs,2027-08-01,2043-08-01,50705000,4.35,4.19,3.8,no
+2017-0483,Chabot-Las Positas Community College District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,77955000,4.08,4.45,3.54,no
+2017-1299,Charter Oak Unified School District,2012 Election 2017 GOBs,2027-08-01,2045-08-01,8225000,4.76,4.45,4.12,no
+2017-0535,Chico Unified School District,2016 Election 2017 GOBs,2027-08-01,2040-08-01,21275000,3.87,3.98,3.28,no
+2017-0554,Chino Valley Unified School District,2017 Ref GOBs,2027-08-01,2031-08-01,48590000,4.76,2.96,3.59,yes
+2017-0553,Chino Valley Unified School District,2016 Election 2017 GOBs,2027-08-01,2055-08-01,179735000,4.41,4.79,4.1,no
+2017-0962,Claremont Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,24000000,4.48,4.51,4.0,no
+2017-0370,Coalinga-Huron Joint Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,8540000,4.21,4.51,3.63,no
+2017-0582,Coalinga-Huron Recreation and Park District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,3690000,3.96,4.57,3.22,no
+2017-0401,Coast Community College District,2012 Election 2017 GOBs,2027-08-01,2042-08-01,114705000,5.39,4.07,4.73,yes
+2017-1227,College of the Sequoias Community College District,2017 Ref GOBs,2027-08-01,2032-08-01,10040000,4.31,3.18,3.01,no
+2017-1229,College of the Sequoias Community College District,2017 Ref GOBs,2027-08-01,2032-08-01,13410000,4.07,3.16,2.9,no
+2017-1228,College of the Sequoias Community College District,2017 Ref GOBs,2027-08-01,2036-08-01,18915000,3.72,3.59,3.0,no
+2017-0383,Corning Union High School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,2580000,4.41,4.6,3.47,no
+2018-2226,Corning Union High School District,2016 Election 2018 GOBs,2027-08-01,2048-08-01,2510000,4.78,4.73,3.9,no
+2017-3031,Cotati-Rohnert Park Unified School District,2014 Election 2017 GOBs ,2027-08-01,2043-08-01,31530000,3.74,4.21,3.29,no
+2017-0808,Covina-Valley Unified School District,2012 Election 2017 GOBs,2027-08-01,2046-08-01,28515000,3.65,4.44,3.24,no
+2017-1055,Delhi Unified School District,2012 Election 2017 GOBs,2027-08-01,2043-08-01,5035000,4.18,4.33,3.46,no
+2017-0372,Desert Community College District (Riverside & Imperial Co),2017 Ref GOBs,2027-08-01,2039-08-01,114490000,4.48,3.8,3.97,yes
+2017-3346,Dixie School District,2014 Election 2018 GOBs,2027-08-01,2043-08-01,13915000,3.51,4.26,2.98,no
+2017-0363,Dixon Unified School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,16700000,4.16,4.17,3.6,no
+2017-2875,Dublin San Ramon Services District,2017 Ref RBs,2027-08-01,2041-08-01,30370000,4.24,3.99,3.7,no
+2017-2745,Dublin Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,88215000,3.93,4.44,3.56,no
+2017-0673,East Whittier City School District,2016 Election 2017 GOBs,2027-08-01,2037-08-01,4255000,3.63,3.8,2.5,no
+2017-0672,East Whittier City School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,14530000,4.81,4.48,4.24,no
+2017-1666,El Centro Elementary School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,6985000,4.2,4.53,3.59,no
+2016-3353,El Monte City School District,2017 Ref GOBs,2027-08-01,2034-08-01,17505000,4.61,3.38,3.71,yes
+2017-0315,El Rancho Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,12950000,4.54,4.49,3.96,no
+2018-1644,El Tejon Unified School District,2018 Election 2018 GOBs,2027-08-01,2048-08-01,5140000,4.3,4.68,3.68,no
+2017-2041,Elsinore Valley Municipal Water District,2017 Funding Agreement,2027-08-01,2034-08-01,7975688,2.96,3.41,1.78,no
+2017-2042,Elsinore Valley Municipal Water District,2017 Funding Agreement,2027-08-01,2031-08-01,5890253,2.96,4.71,0.95,no
+2017-1178,Emery Unified School District,2017 Ref GOBs,2027-08-01,2035-08-01,25935000,4.05,3.47,3.3,no
+2017-2879,Escondido Union School District,2014 Election 2018 GOBs,2027-08-01,2047-08-01,51170000,4.03,4.47,3.65,no
+2017-0695,Exeter Unified School District ,2016 Election 2017 GOBs,2027-08-01,2047-08-01,7890000,4.73,4.58,4.18,no
+2017-2853,Fallbrook Union High School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,6995000,3.71,4.23,2.98,no
+2016-4018,Firebaugh-Las Deltas Unified School District,2016 Election 2017 GOBs,2027-08-01,2045-08-01,14500000,4.27,4.41,3.78,no
+2017-2689,Forestville Union School District,2017 Ref GOBs,2027-08-01,2036-08-01,2815000,4.33,3.73,2.85,no
+2016-4059,Fowler Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,9475000,4.83,4.51,4.21,no
+2017-2003,Fremont,2002 Election 2017 Ref GOBs,2027-08-01,2038-08-01,9300000,3.83,3.85,3.02,no
+2017-3067,Fruitvale School District,2016 Election 2018 GOBs,2027-08-01,2047-08-01,6650000,3.57,4.6,2.92,no
+2017-0552,Fullerton Joint Union High School District,2014 Election 2017 GOBs,2027-08-01,2041-08-01,31435000,3.9,4.05,3.36,no
+2017-0731,Galt Joint Union High School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,14900000,3.71,4.48,3.25,no
+2017-0087,Garden Grove Unified School District (Orange Co),2016 Election 2017 GOBs,2027-08-01,2046-08-01,64870000,4.03,4.39,3.58,no
+2017-0829,Garvey School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,8700000,3.93,4.51,3.36,no
+2017-3113,Gavilan Joint Community College District,2017 Ref GOBs,2027-08-01,2035-08-01,22670000,4.06,3.48,3.25,no
+2017-0907,Golden Plains Unified School District,2014 Election 2017 GOBs,2027-08-01,2033-08-01,3315000,3.74,3.38,1.94,no
+2017-0936,Guerneville School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,2035000,4.58,4.62,3.36,no
+2017-1333,Hacienda La Puente Unified School District,"2016 Election, 2017 GOBs",2027-08-01,2047-08-01,56925000,4.42,4.47,4.0,no
+2017-0884,Hanford Elementary School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,8015000,4.06,4.52,3.49,no
+2017-1616,Hartnell Community College District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,57045000,3.92,4.47,3.51,no
+2017-0867,Hayward Area Recreation & Park District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,100010000,4.3,4.37,3.89,no
+2017-0551,Healdsburg Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,20995000,3.76,4.46,3.3,no
+2017-3064,Healdsburg Unified School District,2018 Ref GOBs,2027-08-01,2032-08-01,7250000,3.93,3.2,2.55,no
+2017-0198,Hughson Unified School District School Facilities Improvement District No 1,2016 Election 2017 GOBs,2027-08-01,2041-08-01,2790000,3.94,4.21,2.91,no
+2017-0373,Huntington Beach City School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,41070000,3.93,4.42,3.5,no
+2017-3053,Imperial Community College District,2017 Ref GOBs,2027-08-01,2040-08-01,13330000,4.03,4.01,3.37,no
+2016-3765,Imperial Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,26000000,4.48,4.51,4.07,no
+2017-0671,Jacoby Creek School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,2550000,4.63,4.6,3.73,no
+2017-1538,Jefferson Union High School District,2014 Election 2017 GOBs,2027-08-01,2045-08-01,28925000,3.9,4.37,3.48,no
+2017-0933,John Swett Unified School District,2016 Election 2017 GOBs,2027-08-01,2044-08-01,18365000,3.54,4.32,3.06,no
+2017-0934,John Swett Unified School District,2016 Election 2017 GOBs,2027-08-01,2045-08-01,21140000,3.72,4.39,3.29,no
+2017-0693,Kerman Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,10640000,4.31,4.5,3.77,no
+2018-0810,Kern High School District,2016 Election 2018 GOBs,2027-08-01,2034-08-01,38410000,3.85,3.33,2.94,no
+2017-1143,Konocti Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,7400000,3.86,4.52,3.16,no
+2017-1626,La Canada Unified School District,2017 Ref GOBs,2027-08-01,2032-08-01,4135000,4.31,3.24,2.5,no
+2017-0279,La Habra City School District,2012 Election 2017 GOBs,2027-08-01,2036-08-01,2530000,4.14,3.73,2.59,no
+2017-0167,Lake Elsinore Unified School District,2016 Election 2017 GOBs,2027-08-01,2041-08-01,26870000,3.87,4.06,3.33,no
+2017-1431,Lakeport Unified School District,2014 Election 2017 GOBs,2027-08-01,2047-08-01,6350000,4.5,4.6,3.89,no
+2018-1948,Laton Joint Unified School District,2018 Election 2018 GOBs,2027-08-01,2048-08-01,3460000,4.81,4.7,4.05,no
+2017-0963,Lemoore Union High School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,10325000,4.02,4.5,3.5,no
+2017-1807,Liberty Union High School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,49450000,3.93,4.47,3.53,no
+2017-1370,Lindsay Unified School District,2012 Election 2017 GOBs,2027-08-01,2045-08-01,2000000,4.08,4.55,3.11,no
+2017-1018,Livingston Union School District,2005 Election 2017 GOBs,2027-08-01,2036-08-01,4680000,4.75,3.69,3.66,no
+2017-1364,Local Public Schools Funding Authority SFID No 2016-1,2016 Election 2017 GOBs,2027-08-01,2052-08-01,52565000,4.17,4.74,3.84,no
+2017-1000,Lodi Unified School District,2016 Election 2017 GOBs,2027-08-01,2041-08-01,55160000,4.32,4.02,3.77,no
+2017-2984,Long Beach Community College District,2017 Ref GOBs ,2027-08-01,2034-08-01,53160000,4.3,3.32,3.43,yes
+2017-2677,Los Angeles Community College District,2008 Election 2017 GOBs,2027-08-01,2041-08-01,215050000,3.92,3.96,3.44,no
+2017-3204,Los Rios Community College District,2017 Ref GOBs,2027-08-01,2035-08-01,104070000,4.23,3.4,3.57,yes
+2017-0431,Lucia Mar Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,24320000,4.56,4.45,4.02,no
+2017-1858,Lynwood Unified School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,12190000,3.82,4.19,3.2,no
+2017-0792,Madera Unified School District,2014 Election 2017 GOBs,2027-08-01,2046-08-01,58900000,4.33,4.4,3.94,no
+2017-1806,Manteca Unified School District,2014 Election 2017 GOBs,2027-08-01,2042-08-01,49290000,3.98,4.11,3.48,no
+2017-2959,Marin Community College District,2017 Ref GOBs,2027-08-01,2034-08-01,46145000,4.09,3.32,3.31,no
+2017-2398,Marin Healthcare District,2013 Election 2017 GOBs,2027-08-01,2047-08-01,211305000,4.2,4.41,3.87,no
+2017-2735,Martinez,2008 Election General Obligation Bonds,2027-08-01,2042-08-01,4120000,3.62,4.27,2.77,no
+2017-2736,Martinez,2017 Ref GOBs,2027-08-01,2038-08-01,10180000,3.62,3.84,2.87,no
+2017-0875,Martinez Unified School District,2016 Election 2017 GOBs,2027-08-01,2044-08-01,20940000,3.85,4.31,3.29,no
+2017-2343,Mendota Unified School District,2017 Ref GOBs,2027-08-01,2048-08-01,7350000,3.47,4.65,2.96,no
+2017-0700,Menifee Union School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,15775000,4.53,4.17,3.87,no
+2018-2121,Menifee Union School District,2016 Election 2018 GOBs,2027-08-01,2043-08-01,35060000,4.31,4.21,3.86,no
+2017-2224,Mill Valley School District,2017 Ref GOBs,2027-08-01,2034-08-01,26450000,3.02,3.35,2.2,no
+2017-1617,Miracosta Community College District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,55260000,4.02,4.1,3.43,no
+2017-2664,Morgan Hill Unified School District,2012 Election 2017 GOBs,2027-08-01,2047-08-01,64480000,4.13,4.46,3.72,no
+2017-0003,Muroc Joint Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,5140000,4.44,4.55,3.74,no
+2017-0838,Nevada Joint Union High School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,8940000,3.85,4.21,3.1,no
+2017-2515,New Haven Unified School District,2014 Election 2017 GOBs,2027-08-01,2047-08-01,37245000,3.78,4.49,3.4,no
+2017-0339,Newman-Crows Landing Unified School District,2016 Election 2017 GOBs,2027-08-01,2039-08-01,5320000,4.86,3.98,3.99,yes
+2017-1903,Newport-Mesa Unified School District,2005 Election 2017 GOBs,2027-08-01,2039-08-01,27070000,3.43,3.88,2.89,no
+2017-1613,Norwalk-La Mirada Unified School District,2014 Election 2017 GOBs,2027-08-01,2047-08-01,49055000,4.19,4.47,3.77,no
+2017-0034,Oak Park Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,11560000,4.15,4.49,3.57,no
+2017-1034,Oakland Unified School District,2017 Ref GOBs,2027-08-01,2038-08-01,112350000,4.99,3.71,4.3,yes
+2017-1033,Oakland Unified School District,2017 Ref GOBs,2027-08-01,2034-08-01,75420000,3.4,4.94,2.7,no
+2017-2203,Oakley Union Elementary School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,24805000,3.46,4.51,3.07,no
+2017-0923,Ocean View School District (Orange Co),2016 Election 2017 GOBs,2027-08-01,2046-08-01,31980000,3.86,4.43,3.38,no
+2017-0526,Ontario-Montclair School District,2017 Election of 2016 GOBs,2027-08-01,2046-08-01,25405000,4.62,4.45,4.1,no
+2017-3205,Oxnard Union High School District,2017 Ref GOBs,2027-08-01,2040-08-01,38855000,3.53,3.95,3.02,no
+2017-3161,Pacific Grove Unified School District,2017 Ref GOBs,2027-08-01,2037-08-01,7780000,3.5,3.76,2.6,no
+2017-3028,Pajaro Valley Unified School District,2012 Election 2017 GOBs,2027-08-01,2046-08-01,28800000,4.51,4.44,4.09,no
+2017-0972,Palmdale Elementary School District CFD No 90-1,2017 Special Tax Bonds,2027-08-01,2041-08-01,16185000,5.11,4.56,4.38,no
+2017-0967,Palmdale School District,2012 Election 2017 GOBs,2027-08-01,2046-08-01,22290000,4.29,4.45,3.83,no
+2017-0966,Palmdale School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,24420000,4.4,4.45,3.94,no
+2017-0340,Palomar Community College District,2006 Election 2017 GOBs,2027-08-01,2046-08-01,132290000,4.55,4.36,4.19,no
+2017-0341,Palomar Community College District,2017 Ref GOBs,2027-08-01,2045-08-01,101770000,4.35,4.3,3.98,no
+2017-0512,Panama-Buena Vista Union School District,2012 Election 2017 GOBs,2027-08-01,2046-08-01,19590000,4.61,4.46,4.16,no
+2017-1399,Paramount Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,18015000,4.73,4.47,4.16,no
+2017-0509,Perris Elementary School District,2006 Election 2017 GOBs,2027-08-01,2046-08-01,2380000,4.09,4.61,3.2,no
+2017-0511,Perris Elementary School District,2017 Ref GOBs,2027-08-01,2030-08-01,3410000,4.78,3.0,2.15,no
+2017-0510,Perris Elementary School District,2014 Election 2017 GOBs,2027-08-01,2046-08-01,4240000,4.09,4.56,3.4,no
+2017-0437,Piedmont Unified School District,2017 Ref GOBs,2027-08-01,2034-08-01,16775000,3.95,3.38,3.08,no
+2017-0436,Piedmont Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,21050000,4.48,4.46,3.98,no
+2017-0696,Pioneer Union Elementary School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,2975000,4.47,4.59,3.59,no
+2017-1397,Pittsburg Unified School District,2017 Ref GOBs,2027-08-01,2034-08-01,14720000,3.91,3.39,2.92,no
+2017-1398,Pittsburg Unified School District,2014 Election 2017 GOBs,2027-08-01,2046-08-01,15205000,3.65,4.48,3.15,no
+2017-2392,Pleasant Hill Recreation & Park District,2017 Ref GOBs,2027-08-01,2040-08-01,13690000,4.18,4.01,3.5,no
+2017-2311,Pleasanton Unified School District,2016 Election 2017 GOBs ,2027-08-01,2042-08-01,40865000,3.98,4.12,3.4,no
+2016-4064,Plumas Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,5975000,3.46,4.6,2.7,no
+2018-3071,Plumas Unified School District,2016 Election 2019 GOBs,2027-08-01,2048-08-01,21200000,4.08,4.58,3.63,no
+2017-2460,Pollock Pines Elementary School District,2012 Election 2017 GOBs,2027-08-01,2047-08-01,2325000,4.29,4.67,3.39,no
+2018-3051,Pomona Unified School District,2016 Election 2019 GOBs,2027-08-01,2048-08-01,37090000,4.08,4.55,3.56,no
+2017-2024,Rancho California Water District,2017 Funding Agreement,2027-08-01,2031-08-01,5752047,2.96,4.71,0.93,no
+2017-2023,Rancho California Water District,2017 Funding Agreement,2027-08-01,2034-08-01,8012327,2.96,3.41,1.78,no
+2017-3010,Rancho California Water District,2017 Installment Purchase Agreement,2027-08-01,2034-08-01,33635000,2.51,3.32,1.69,no
+2017-3177,Rancho Santiago Community College District,2012 Election 2017 GOBs,2027-08-01,2041-08-01,49555000,3.83,4.02,3.28,no
+2017-2157,Redondo Beach Unified School District,2008 Election 2017 Ref GOBs,2027-08-01,2040-08-01,22735000,3.48,3.98,2.95,no
+2018-0774,Reef-Sunset Unified School District,2016 Election 2018 GOBs,2027-08-01,2048-08-01,6000000,5.08,4.66,4.49,no
+2017-1880,Richmond,2017 RBs,2027-08-01,2047-08-01,26955000,5.42,4.45,4.9,yes
+2017-3215,Rim of the World Unified School District,2017 Ref GOBs,2027-08-01,2038-08-01,10355000,4.03,3.84,3.23,no
+2017-2001,Rincon Valley Union School District,2014 Election 2018 GOBs,2027-08-01,2039-08-01,14015000,3.65,3.92,2.98,no
+2017-2217,Ripon Unified School District,2017 Ref GOBs ,2027-08-01,2042-08-01,16305000,3.37,4.17,2.88,no
+2017-0462,Riverside Unified School District,2016 Election 2017 GOBs,2027-08-01,2041-08-01,56200000,4.41,4.02,3.8,no
+2017-2860,Rosemead School District,2014 Election 2017 GOBs,2027-08-01,2047-08-01,7155000,3.7,4.59,3.18,no
+2017-0589,Sacramento City Unified School District,2012 Election 2017 GOBs,2027-08-01,2047-08-01,83735000,4.12,4.45,3.7,no
+2017-0590,Sacramento City Unified School District,2012 Election 2017 GOBs,2027-08-01,2047-08-01,8790000,4.12,4.58,3.57,no
+2017-0454,San Benito High School District,2014 Election 2017 GOBs,2027-08-01,2046-08-01,10745000,3.95,4.5,3.41,no
+2017-0455,San Benito High School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,13575000,4.79,4.48,4.23,no
+2017-2747,San Bernardino City Unified School District,2012 Election 2017 GOBs,2027-08-01,2042-08-01,15910000,4.27,5.81,3.66,no
+2017-2746,San Bernardino City Unified School District,2012 Election 2017 GOBs,2027-08-01,2042-08-01,26815000,3.87,4.14,3.35,no
+2017-3239,San Bernardino Community College District,2017 Ref GOBs,2027-08-01,2034-08-01,32070000,4.32,3.34,3.53,yes
+2017-3238,San Bernardino Community College District,2017 Ref GOBs ,2027-08-01,2033-08-01,14145000,4.22,3.28,3.22,no
+2017-0747,San Francisco Bay Area Rapid Transit District,2017 Ref GOBs Green Bonds,2027-08-01,2037-08-01,68935000,4.63,3.63,4.0,yes
+2017-0748,San Francisco Bay Area Rapid Transit District,2016 Election 2020 GOBs Green Bonds,2027-08-01,2047-08-01,235490000,4.55,4.4,4.19,no
+2016-3824,San Jacinto Unified School District,2016 Election 2017 GOBs,2027-08-01,2041-08-01,24165000,4.22,4.06,3.69,no
+2017-3115,San Jose Unified School District,2012 Election 2018 GOBs,2027-08-01,2042-08-01,49510000,4.09,4.11,3.59,no
+2017-0501,San Leandro Unified School District,2016 Election 2016 GOBds,2027-08-01,2046-08-01,39085000,4.72,4.42,4.26,no
+2017-0793,San Luis Coastal Unified School District,2014 Election 2017 GOBs,2027-08-01,2042-08-01,38930000,3.65,4.12,3.14,no
+2017-2419,San Marcos Unified School District,2017 Ref GOBs,2027-08-01,2038-08-01,61485000,5.58,3.73,4.87,yes
+2016-3755,San Pasqual Valley Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,5105000,4.5,4.55,3.83,no
+2016-3987,Sanger Unified School District,2016 Election 2017 GOBs,2027-08-01,2045-08-01,38790000,4.13,4.35,3.72,no
+2017-0180,Santa Barbara Unified School District,2016 Election 2017 GOBs,2027-08-01,2041-08-01,38095000,4.38,4.04,3.82,no
+2017-0181,Santa Barbara Unified School District,2016 Election 2017 GOBs,2027-08-01,2041-08-01,16705000,4.28,4.09,3.68,no
+2017-2871,Santa Barbara Unified School District,2017 Ref GOBs,2027-08-01,2031-08-01,15150000,4.25,3.03,2.85,no
+2017-2872,Santa Barbara Unified School District,2017 Ref GOBs,2027-08-01,2031-08-01,7520000,3.9,3.07,2.22,no
+2017-2432,Santa Clara County,2016 Election 2017 GOBS,2027-08-01,2047-08-01,87005000,3.24,6.08,2.63,no
+2017-2431,Santa Clara County,2008  Election Ref GOBs,2027-08-01,2039-08-01,259835000,4.06,3.77,3.57,no
+2017-0788,Santa Clarita Community College District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,36835000,4.22,4.49,3.76,no
+2017-0787,Santa Clarita Community College District,2017 Ref COPs,2027-08-01,2031-08-01,4055000,4.3,3.1,1.85,no
+2016-3953,Santa Cruz City Elementary School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,19010000,3.95,4.16,3.34,no
+2016-3954,Santa Cruz City High School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,38545000,4.01,4.12,3.46,no
+2017-1949,Santa Maria Joint Union High School District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,37080000,3.85,4.12,3.34,no
+2017-0349,Santa Monica Community College District,2008 Election 2017 GOBs,2027-08-01,2037-08-01,45000000,4.69,3.65,4.09,yes
+2017-1332,Santee School District,2017 Ref GOBs,2027-08-01,2048-08-01,8875000,4.68,4.64,4.1,no
+2016-3980,Selma Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,8445000,4.59,4.51,3.98,no
+2017-0576,Shandon Joint Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,2730000,5.0,4.6,4.06,no
+2017-0216,Shasta Union High School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,12480000,4.05,4.49,3.51,no
+2018-1954,Shasta Union High School District,2016 Election 2018 GOBs,2027-08-01,2048-08-01,18695000,4.39,4.59,3.95,no
+2017-2019,Shasta-Tehama-Trinity Joint Community College District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,39610000,4.02,4.12,3.51,no
+2017-3114,Shoreline Unified School District,2017 Ref GOBs,2027-08-01,2035-08-01,5340000,3.19,3.57,2.03,no
+2017-0721,Simi Valley Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,58330000,4.13,4.4,3.71,no
+2017-0507,Solana Beach School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,36615000,4.14,4.42,3.66,no
+2017-0585,Solano Community College District,2012 Election 2017 GOBs,2027-08-01,2046-08-01,80535000,4.67,4.38,4.27,no
+2017-0364,South Pasadena Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,18615000,4.38,4.46,3.84,no
+2017-2758,Southwestern Community College District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,103265000,4.01,4.44,3.6,no
+2017-0195,Standard School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,3680000,4.05,4.57,3.07,no
+2017-2723,State Center Community College District,2016 Election 2017 GOBs,2027-08-01,2042-08-01,31600000,3.97,4.13,3.27,no
+2017-2724,State Center Community College District,2017 Ref GOBs,2027-08-01,2033-08-01,9130000,4.06,3.3,2.95,no
+2017-1238,State of California,April 2017 GO,2027-08-01,2030-08-01,572720000,4.64,2.73,3.43,yes
+2017-3443,State of California,October 2017 GO,2027-08-01,2037-08-01,619410000,4.51,3.54,3.92,yes
+2017-2410,Successor Agency to the Brea Redevelopment Agency,2017 Ref TABs,2027-08-01,2036-08-01,8360000,3.3,5.23,2.03,no
+2017-2033,Successor Agency to the Contra Costa County Redevelopment Agency,"Tax Allocation Refunding Bonds, Series 2017A",2027-08-01,2036-08-01,49530000,4.94,3.49,4.19,yes
+2017-3051,Successor Agency to the Healdsburg Redevelopment Agency,2017 Ref TABs,2027-08-01,2034-08-01,12655000,4.61,3.34,3.3,no
+2017-1589,Successor Agency to the Moreno Valley Community Redevelopment Agency,2017 Ref Sub TABs,2027-08-01,2038-08-01,38045000,3.79,3.71,3.14,no
+2017-2051,Successor Agency to the Murrieta Redevelopment Agency,2017 Ref TABs,2027-08-01,2035-08-01,9350000,3.86,3.48,2.5,no
+2017-2052,Successor Agency to the Murrieta Redevelopment Agency,2017 Ref TABs ,2027-08-01,2037-08-01,18990000,3.68,5.28,2.79,no
+2017-0493,Successor Agency to the San Francisco City & County Redevelopment Agency,2017 Taxable Sub TABs,2027-08-01,2043-08-01,26755000,3.94,5.81,3.24,no
+2017-0508,Successor Agency to the San Francisco City & County Redevelopment Agency,2017 Series B Third Lien TABs,2027-08-01,2046-08-01,19850000,5.23,4.4,4.66,yes
+2017-0166,Successor Agency to the San Francisco City & County Redevelopment Agency,2017 Series A Taxable Third Lien TABs,2027-08-01,2044-08-01,24500000,3.86,5.89,2.85,no
+2017-2462,Successor Agency to the San Francisco City & County Redevelopment Agency,2017 Sub Ref TABs,2027-08-01,2041-08-01,16070000,3.75,4.03,3.0,no
+2017-0494,Successor Agency to the San Francisco City & County Redevelopment Agency,2017 Sub Ref TABs,2027-08-01,2041-08-01,45890000,3.17,5.61,2.38,no
+2018-0483,Successor Agency to the San Jose Redevelopment Agency,2017 Sr Ref TABs,2027-08-01,2034-08-01,798630000,3.12,4.79,2.34,no
+2017-3117,Successor Agency to the San Jose Redevelopment Agency,2017 Sr Ref TABs,2027-08-01,2035-08-01,79825000,5.08,3.35,4.32,yes
+2017-2665,Tahoe-Truckee Unified School District,2014 Election 2017 GOBs,2027-08-01,2034-08-01,29350000,3.54,3.35,2.67,no
+2017-2666,Tahoe-Truckee Unified School District,2014 Election 2017 GOBs,2027-08-01,2036-08-01,9375000,3.58,3.64,2.66,no
+2017-2475,Tustin Unified School District,2017 Ref GOBs,2027-08-01,2034-08-01,9345000,4.28,3.42,3.28,no
+2017-2497,Tustin Unified School District,2017 Ref GOBs,2027-08-01,2034-08-01,11870000,4.31,3.4,3.37,no
+2017-2165,Upland Unified School District,2017 Ref GOBs,2027-08-01,2041-08-01,7910000,3.03,4.13,2.42,no
+2016-3274,Vacaville Unified School District,2014 Election 2017 GOBs,2027-08-01,2042-08-01,29100000,3.93,4.14,3.39,no
+2017-2773,Washington Union School District,2017 Ref GOBs,2027-08-01,2041-08-01,4900000,3.45,4.17,2.61,no
+2016-4027,Waugh School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,2000000,4.79,4.62,3.81,no
+2017-2511,West Contra Costa Unified School District,2017 Ref GOBs,2027-08-01,2034-08-01,55800000,3.47,4.95,2.75,no
+2017-2498,West Covina Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,63135000,3.75,4.46,3.36,no
+2016-3180,West Valley-Mission Community College District,2017 Ref GOBs,2027-08-01,2030-08-01,6310000,4.33,2.96,2.22,no
+2016-3181,West Valley-Mission Community College District,2017 Ref GOBs,2027-08-01,2035-08-01,100560000,4.51,3.4,3.82,yes
+2017-2044,Western Municipal Water District,2017 Funding Agreement,2027-08-01,2031-08-01,2632700,2.96,4.77,0.19,no
+2017-2043,Western Municipal Water District,2017 Funding Agreement,2027-08-01,2034-08-01,3376985,2.96,3.47,1.34,no
+2017-1199,Western Placer Unified School District,2014 Election 2017 GOBs,2027-08-01,2047-08-01,21620000,3.91,4.52,3.47,no
+2017-1181,Western Placer Unified School District,2016 Election 2017 General Obligation Bonds,2027-08-01,2047-08-01,25885000,4.21,4.51,3.77,no
+2017-2491,Western Placer Unified School District,2017 COPs,2027-08-01,2049-08-01,47095000,3.92,4.58,3.54,no
+2017-2777,Westminster School District,2017 Ref GOBs,2027-08-01,2053-08-01,4925000,3.64,4.92,3.14,no
+2017-2476,Westminster School District,2017 Ref GOBs,2027-08-01,2053-08-01,29740000,3.89,6.45,3.58,no
+2018-0117,Whittier City School District,2012 Election 2018 GOBs,2027-08-01,2046-08-01,13080000,4.4,4.49,3.91,no
+2017-2205,Williams Unified School District,2016 Election 2017 GOBs,2027-08-01,2047-08-01,2940000,4.75,4.66,3.78,no
+2018-0711,Williams Unified School District,2016 Election 2018 GOBs,2027-08-01,2047-08-01,3950000,4.52,4.63,3.83,no
+2017-0586,Windsor Unified School District,2016 Election 2017 GOBs,2027-08-01,2046-08-01,18730000,3.67,4.46,3.2,no
+2017-3146,Yuba Community College District,2017 Ref GOBs,2027-08-01,2047-08-01,25065000,3.91,4.51,3.47,no
+2017-0338,Oxnard School District,2016 Election 2017 GOBs,2027-08-08,2046-08-01,80910000,4.92,4.38,4.55,yes
+2017-1259,San Marcos Schools Financing Authority,2017 Lease RBs,2027-08-15,2040-08-15,59270000,5.51,3.91,4.94,yes
+2017-2923,California Statewide Communities Development Authority CFD No 2015-01,2017 Special Tax Bonds,2027-09-01,2047-09-01,13130000,5.14,5.03,4.47,no
+2017-1268,California Statewide Communities Development Authority CFD No 2016-01,2017 Special Tax Bonds,2027-09-01,2046-09-01,19060000,7.68,6.58,6.98,yes
+2017-0901,Casitas Municipal Water District CFD No 2013-1,2017 Special Tax Bonds,2027-09-01,2047-09-01,37765000,4.88,4.96,4.39,no
+2016-3691,City of Sacramento,"Water Revenue Bonds, Series 2017",2027-09-01,2047-09-01,46185000,4.99,4.43,4.55,yes
+2016-3458,Corning,2017 Ref RBs,2027-09-01,2045-09-01,3985000,3.93,4.45,3.03,no
+2016-3457,Corning,2017 Ref RBs,2027-09-01,2041-09-01,2200000,4.04,4.18,2.55,no
+2017-1805,Del Mar Union School District CFD No 95-1,2017 Special Tax Refunding Bonds,2027-09-01,2036-08-01,10345000,3.76,4.1,2.57,no
+2017-2306,Dublin CFD No 2015-1,2017 Special Tax Bonds,2027-09-01,2047-09-01,31555000,5.1,4.97,4.6,no
+2017-2963,East Bay Regional Park District,2008 Election 2017 GOBs & 2017 Green GOBs,2027-09-01,2037-09-01,38845000,3.66,3.67,2.89,no
+2017-1835,Folsom CFD No 19,2017 Special Tax Bonds,2027-09-01,2047-09-01,27160000,5.05,4.98,4.52,no
+2017-1615,Fontana CFD No 80,2017 Special Tax Bonds,2027-09-01,2046-09-01,9480000,4.46,4.98,3.69,no
+2017-2874,Grover Beach,2017 GOBs,2027-09-01,2034-09-01,12715000,3.68,3.41,2.71,no
+2017-1040,Irvine Unified School District CFD No 09-1,2017 Special Tax Ref Bonds,2027-09-01,2057-03-01,174120000,4.81,5.31,4.46,no
+2018-0827,Irvine Unified School District CFD No 09-1,2018 Special Tax Bonds,2027-09-01,2056-09-01,38260000,5.17,5.37,4.78,no
+2017-1867,Jefferson Elementary School District,2012 Election 2017 GOBs,2027-09-01,2035-09-01,10900000,3.66,3.53,2.69,no
+2017-3278,Lake Elsinore Unified School District CFD No 2004-4,2017 Special Tax Refunding Bonds,2027-09-01,2044-09-01,6720000,3.58,4.86,2.72,no
+2017-3280,Lake Elsinore Unified School District CFD No 2005-6,2017 Special Tax Refunding Bonds,2027-09-01,2037-09-01,3130000,3.72,4.3,1.94,no
+2017-3281,Lake Elsinore Unified School District CFD No 2005-7,2017 Special Tax Ref Bonds,2027-09-01,2040-09-01,3430000,3.69,4.58,2.21,no
+2017-3282,Lake Elsinore Unified School District CFD No 2006-3,2017 Special Tax Refunding Bonds,2027-09-01,2040-09-01,5015000,3.72,4.56,2.48,no
+2017-3283,Lake Elsinore Unified School District CFD No 2006-4,2017 Special Tax Refunding Bonds,2027-09-01,2040-09-01,3805000,3.63,4.58,2.29,no
+2017-1122,Lammersville Joint Unified School District CFD No 2002,2017 Special Tax Bonds,2027-09-01,2035-09-01,20115000,4.49,3.96,3.44,no
+2017-1123,Lammersville Joint Unified School District CFD No 2014-1,2017 Special Tax Bonds,2027-09-01,2047-09-01,32335000,4.73,4.97,4.23,no
+2017-1315,Los Angeles,2017 GOBs,2027-09-01,2037-09-01,56130000,3.14,5.28,2.48,no
+2017-0368,Murrieta CFD No 2005-5,2017 Special Tax Bonds,2027-09-01,2046-09-01,7450000,4.69,5.0,3.81,no
+2017-2870,Norco CFD No 2001-1,2017 Special Tax Refunding Bonds,2027-09-01,2033-09-01,18595000,4.94,3.74,3.6,no
+2017-0362,Ontario CFD No 28,2017 Special Tax Bonds,2027-09-01,2047-09-01,7740000,4.71,5.06,3.89,no
+2017-1597,Ontario CFD No 31,2017 Special Tax Bonds,2027-09-01,2047-09-01,4340000,4.51,5.1,3.47,no
+2017-0484,Orinda,2014 Election 2017 GOBs,2027-09-01,2037-09-01,8410000,3.74,3.76,2.89,no
+2017-0485,Orinda,2016 Election 2017 GOBs,2027-09-01,2037-09-01,18920000,4.02,3.71,3.28,no
+2017-2406,Perris CFD No 2001-1,2017 Special Tax Ref Bonds,2027-09-01,2037-09-01,5495000,4.65,4.26,3.2,no
+2017-2405,Perris CFD No 2001-1,2017 Special Tax Ref Bonds,2027-09-01,2037-09-01,8490000,4.48,4.23,3.23,no
+2017-1798,Rancho Cordova CFD No 2004-1,2017 Special Tax Ref Bonds,2027-09-01,2037-09-01,8350000,4.05,4.23,2.83,no
+2017-3214,Redlands Unified School District CFD No 2001-1,2017 Special Tax Ref Bonds,2027-09-01,2037-09-01,10905000,3.6,4.21,2.55,no
+2016-3689,Reedley,2017 Ref RBs,2027-09-01,2037-09-01,8945000,3.75,3.7,2.8,no
+2017-3065,Rio Bravo-Greeley Union Elementary School District,2017 Ref GOBs,2027-09-01,2033-03-01,5370000,2.76,3.29,1.29,no
+2017-1855,Romoland School District CFD No 2006-1,2017 Special Tax Ref Bonds,2027-09-01,2044-09-01,15745000,4.09,4.81,3.44,no
+2017-1854,Romoland School District CFD No 91-1,2017 Special Tax Ref Bonds,2027-09-01,2041-09-01,17200000,4.72,4.56,3.97,no
+2017-1948,Roseville CFD No 5,2017 Special Tax Ref Bonds,2027-09-01,2036-09-01,3340000,3.84,4.19,1.91,no
+2016-1740,Roseville Fiddyment Ranch CFD No 1 ,2017 Special Tax Ref Bonds,2027-09-01,2036-09-01,35365000,4.88,4.04,4.0,no
+2017-3098,Sacramento County CFD No 2004-1,2017 Special Tax Bonds,2027-09-01,2040-09-01,25260000,5.01,4.45,4.28,no
+2017-0778,San Francisco City & County CFD No 2014-1,2017 Special Tax Bonds,2027-09-01,2048-09-01,33815000,3.92,6.67,3.47,no
+2017-0779,San Francisco City & County CFD No 2014-1,2017 Special Tax Bonds Green Bonds,2027-09-01,2048-09-01,160625000,3.92,6.59,3.56,no
+2017-1964,San Jacinto Unified School District,2017 COPs,2027-09-01,2037-09-01,3640000,3.79,3.8,2.44,no
+2017-2941,San Mateo Union High School District,2017 Ref GOBs,2027-09-01,2042-09-01,40000000,3.43,5.76,2.99,no
+2018-1604,Santa Clarita,2018 Installment Purchase Agreement,2027-09-01,2047-09-01,11295000,4.16,4.55,3.65,no
+2017-0896,Santa Cruz Libraries Facilities Financing Authority CFD No 2016-1,2017 Special Tax Bonds,2027-09-01,2045-09-01,18005000,3.72,4.87,3.1,no
+2017-2025,Santa Margarita Water District CFD No 99-1,2017 Special Tax Refunding Bonds,2027-09-01,2030-09-01,21335000,4.72,3.36,2.74,no
+2017-0385,Successor Agency to the Desert Hot Springs Redevelopment Agency,2017 Subordinate Tax Allocation Refunding Bonds,2027-09-01,2039-09-01,14670000,4.22,3.87,3.32,no
+2017-0794,Successor Agency to the El Monte Community Redevelopment Agency,2017 Ref TABs,2027-09-01,2047-09-01,23790000,3.87,6.1,3.28,no
+2017-2390,Successor Agency to the Palm Springs Community Redevelopment Agency,2017 Ref TABs,2027-09-01,2034-09-01,9390000,4.09,3.37,2.72,no
+2017-2391,Successor Agency to the Palm Springs Community Redevelopment Agency,2017 Ref Parity TABs,2027-09-01,2034-09-01,3635000,3.32,5.08,1.25,no
+2017-1420,Successor Agency to the Santa Cruz County Redevelopment Agency,2017 Ref TABs,2027-09-01,2036-09-01,23375000,3.76,5.17,2.81,no
+2016-3621,Successor Agency to the Winters Community Development Agency,2017 Ref TABs,2027-09-01,2038-09-01,11185000,3.74,3.79,2.74,no
+2017-1905,Successor Agency to the Yorba Linda Redevelopment Agency,2017 Ref TABs,2027-09-01,2032-09-01,2885000,5.2,3.22,1.6,no
+2017-1906,Successor Agency to the Yorba Linda Redevelopment Agency,2017 Ref TABs,2027-09-01,2032-09-01,10115000,3.42,4.77,1.81,no
+2017-0944,Sulphur Springs Union School District,2012 Election 2017 GOBs,2027-09-01,2046-09-01,5695000,5.08,4.55,4.44,no
+2016-1902,Temecula Public Financing Authority CFD No 16-01,2017 Special Tax Bonds,2027-09-01,2047-09-01,37770000,6.3,4.96,5.74,yes
+2017-0669,Union Elementary School District,2014 Election 2017 GOBs,2027-09-01,2046-09-01,29275000,4.16,4.44,3.76,no
+2017-1990,West Sacramento CFD No 27,2017 Special Tax Bonds,2027-09-01,2047-09-01,13305000,4.9,5.03,4.25,no
+2018-2357,Belvedere,2018 Ltd Oblig Imp Bonds,2027-09-02,2048-09-02,2177415,4.48,4.73,3.29,no
+2018-2356,Belvedere Public Financing Authority,2018 Ltd Oblig Imp Bonds,2027-09-02,2048-09-02,2245000,4.23,5.21,2.71,no
+2017-3093,Red Bluff Joint Union High School District,2016 Election 2017 QZABs & 2017 GOBs,2027-09-15,2046-09-15,11150000,1.67,6.14,1.22,no
+2017-2464,Costa Mesa,2017 Lease Agreement,2027-10-01,2042-10-01,17345000,2.76,4.16,2.08,no
+2017-2465,Costa Mesa Financing Authority,2017 Lease RBs,2027-10-01,2042-10-01,17345000,4.13,4.16,3.4,no
+2017-2478,Fortuna,2017 Ref RBs,2027-10-01,2036-10-01,3890000,3.91,3.66,2.55,no
+2017-2555,Fortuna,2017 Ref RBs,2027-10-01,2036-10-01,6305000,4.73,3.63,3.56,no
+2017-1915,Fremont,2017 Lease Agreement,2027-10-01,2038-10-01,15090000,3.79,3.81,3.01,no
+2017-1672,Merced Irrigation District,2017 Installment Purchase Agreement,2027-10-01,2047-10-01,15325000,3.21,4.53,2.68,no
+2017-2082,Monterey County,2017 COPs,2027-10-01,2036-10-01,48865000,4.65,3.54,3.85,yes
+2017-1415,Padre Dam Municipal Water District,2017 COPs,2027-10-01,2039-10-01,37880000,3.84,3.86,3.19,no
+2017-2097,Rescue Union School District,2017 COPs,2027-10-01,2037-10-01,3760000,2.92,3.81,1.61,no
+2018-0268,Successor Agency to the Carson Redevelopment Agency,2018 Ref TABs,2027-10-01,2041-10-01,17790000,3.84,4.04,3.09,no
+2017-1925,Successor Agency to the Clearlake Redevelopment Agency,2017 Ref TABs,2027-10-01,2036-10-01,9180000,3.74,3.6,2.49,no
+2017-0388,Successor Agency to the Riverside County Redevelopment Agency,2017 Housing Ref TABs,2027-10-01,2039-10-01,17420000,4.11,3.86,3.35,no
+2017-0414,Successor Agency to the Riverside County Redevelopment Agency,2017 Tax Allocation Refunding Bonds,2027-10-01,2040-10-01,4985000,4.28,4.04,3.08,no
+2017-0375,Successor Agency to the Riverside County Redevelopment Agency,2017 Ref TABs,2027-10-01,2040-10-01,21920000,4.48,3.94,3.69,no
+2017-0377,Successor Agency to the Riverside County Redevelopment Agency,2017 Ref TABs,2027-10-01,2040-10-01,41050000,4.33,3.91,3.68,no
+2017-0413,Successor Agency to the Riverside County Redevelopment Agency,2017 Tax Allocation Refunding Bonds,2027-10-01,2035-10-01,45125000,4.34,3.4,3.43,yes
+2017-3496,Successor Agency to the Riverside County Redevelopment Agency,2017 Ref TABs,2027-10-01,2037-10-01,36215000,3.52,5.26,2.72,no
+2017-3459,Successor Agency to the San Marcos Redevelopment Agency,2017 Ref TABs,2027-10-01,2030-10-01,23300000,3.13,4.48,1.25,no
+2017-1474,Successor Agency to the Union City Community Redevelopment Agency,2017 Ref TABs,2027-10-01,2033-10-01,32580000,4.66,3.19,3.48,yes
+2017-2936,West Sacramento,2017 Installment Purchase,2027-10-01,2047-10-01,7690000,3.49,4.58,2.87,no
+2017-2935,West Sacramento,2017 Installment Purchase Contract,2027-10-01,2047-10-01,12710000,3.56,4.55,3.03,no
+2017-1154,Woodside Elementary School District,2017 General Obligation Refunding Bonds,2027-10-01,2037-10-01,9560000,4.11,3.76,3.2,no
+2017-1928,Yorba Linda Water District,2017  Installment Purchase Agreement,2027-10-01,2038-10-01,21730000,3.21,3.79,2.49,no
+2017-2386,Palmdale,2017 Lease Agreement Financing ,2027-10-25,2032-10-25,8555000,4.14,3.2,2.48,no
+2017-1041,Lost Hills Union School District,2016 Election 2017 GOBs,2027-11-01,2031-11-01,3910000,3.94,3.15,1.82,no
+2017-1285,Ontario,2017 Lease Agreement,2027-11-01,2042-11-01,22835000,3.43,4.16,2.88,no
+2017-1059,Ontario Public Financing Authority,2017 Lease Ref RBs,2027-11-01,2042-11-01,22835000,4.44,4.16,3.86,no
+2017-2848,Placer County,2017 Funding Agreement,2027-11-01,2037-11-01,6842448,4.97,3.77,3.84,yes
+2017-2846,Roseville,2017 Funding Agreement,2027-11-01,2037-11-01,32775732,4.97,3.68,4.19,yes
+2017-3553,San Francisco City & County Public Utilities Commission,2017 Ref RBs,2027-11-01,2031-11-01,6500000,4.84,3.06,2.98,no
+2017-3552,San Francisco City & County Public Utilities Commission,2017 Ref RBs,2027-11-01,2031-11-01,46495000,4.52,2.94,3.34,yes
+2017-3551,San Francisco City & County Public Utilities Commission,2017 Ref RBs Green Bonds,2027-11-01,2035-11-01,183375000,5.85,3.34,5.02,yes
+2017-2067,Solano County,2017 Ref COPs,2027-11-01,2030-11-01,33320000,4.68,2.87,3.02,yes
+2017-2847,South Placer Municipal Utility District,2017 Funding Agreement,2027-11-01,2037-11-01,11141820,4.97,3.74,3.99,yes
+2017-2568,State of California,August 2017 GO,2027-11-01,2037-11-01,1118575000,4.86,3.55,4.25,yes
+2017-2611,State of California,August 2017 GO,2027-11-01,2047-11-01,263275000,4.39,4.41,4.04,no
+2017-2616,State of California,August 2017 GO,2027-11-01,2047-11-01,38675000,3.46,4.5,2.98,no
+2017-2614,State of California,August 2017 GO,2027-11-01,2047-11-01,10830000,3.46,4.58,2.85,no
+2017-2615,State of California,August 2017 GO,2027-11-01,2047-11-01,277800000,3.46,4.41,3.05,no
+2017-1271,Successor Agency to the Petaluma Community Development Commission,2017 Ref TABs,2027-11-01,2039-11-01,26850000,3.44,3.85,2.69,no
+2018-1383,Los Angeles Department of Airports,2018 Sub RBs,2027-11-15,2044-05-15,364790000,5.0,4.11,4.56,yes
+2018-0230,California Municipal Finance Authority,2018 Lease RBs,2027-12-01,2047-12-01,16995000,3.61,4.54,3.06,no
+2017-3143,Capistrano Unified School District,2017 New CREBs COPs,2027-12-01,2043-12-01,17130000,3.81,5.9,3.23,no
+2017-3263,Chula Vista,2017 Lease Agreement New CREBs,2027-12-01,2048-12-01,11785000,1.35,6.26,0.96,no
+2017-0519,State of California,2017 Veterans GOBs,2027-12-01,2047-12-01,74960000,3.69,4.47,3.26,no
+2017-2484,Successor Agency to the Burbank Redevelopment Agency,2017 Ref TABS,2027-12-01,2043-12-01,19935000,3.72,4.21,2.95,no
+2018-0237,Truckee,2017 Lease Agreement,2027-12-01,2039-12-01,3385000,3.33,4.03,2.14,no
+2017-2930,Tulare,2017 RBs,2027-12-01,2047-12-01,15650000,4.58,4.5,4.05,no
+2017-2136,Yolo County,2017 Facilities Lease,2027-12-01,2036-12-01,12380000,2.78,3.64,1.87,no
+2017-1612,Yolo County Public Agencies Financing Authority,2017 Lease RBs,2027-12-01,2036-12-01,12380000,3.65,3.64,2.7,no
+2017-3078,California Department of Water Resources,2017 RBs,2027-12-27,2035-12-01,168795000,4.97,3.35,4.15,yes
