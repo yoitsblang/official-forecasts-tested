@@ -1,5 +1,7 @@
 # One in 600 to 700 working Connecticut business websites carries planted links to casinos or pills, and most of those links are invisible
 
+*Added the same evening: we ran the same check on schools, treatment centers, housing advisers and banks across the country. See [finding 231](231-hidden-links-schools-clinics.md). Looking again also turned up at least two more Connecticut businesses with planted casino text that our filter had missed, because it has no link to another casino site. They aren't in this count.*
+
 **In plain words.** Somebody gets into the website of a deli, a law office or a church and adds links to online casinos or pill shops. The page looks the same as before, because the links are made invisible. They're there for search engines: a link from a real business makes the casino look more trustworthy. We read 34,579 front pages in Connecticut and found 49 to 58 that carry such links. **On three out of four we could check, a visitor can't see a single one.**
 
 ![The same page, read by a visitor and by a search engine](img/hidden-links.png)

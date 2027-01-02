@@ -27,6 +27,7 @@ Can the forecasts that institutions publish every day be made better using only 
 ![Perfect scores jump at 7 am and 7 pm and fade in between; low scores drop at 7 am; breathing machine use follows a smooth curve](findings/img/shift-change.png)
 
 Then:
+- [**Planted casino and pill links sit on about one in 500 treatment centers' websites and one in 1,600 schools'**](findings/231-hidden-links-schools-clinics.md)
 - [**One in 600 to 700 working Connecticut business websites carries planted casino or pill links, mostly invisible**](findings/230-hidden-links.md)
 - [**Same count, three states: Connecticut stands out with far more vape liquid sold than taxed**](findings/229-vape-states.md)
 - [**Connecticut stores sell about four times as much vape liquid as the state taxes: $7.5 to $13 million a year**](findings/228-vape-tax.md)

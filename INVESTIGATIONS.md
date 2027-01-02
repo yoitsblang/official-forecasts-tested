@@ -8,6 +8,7 @@ Every check is listed, also the ones that turned up nothing. "Mismatch" means tw
 
 | Checked | Result |
 |---|---|
+| Do schools, treatment centers, housing advisers and banks carry planted casino or pill links too? | **Treatment centers about one in 500, schools one in 1,600, banks none of 3,120.** The public and nonprofit ones were told. [Finding 231](findings/231-hidden-links-schools-clinics.md). |
 | How many working Connecticut business websites carry somebody else's hidden casino or pill links? | **49 to 58 of 34,579, about one in 600 to 700.** On three of four we could check, a visitor can't see any of them. Front pages only, so the real number is higher. [Finding 230](findings/230-hidden-links.md). |
 | Does the vape count come out too high everywhere, or only in Connecticut? | **Of three states, Connecticut stands out.** Stores there sell 4.2 milliliters for each one taxed. In Washington it's 0.7, in Rhode Island about 0.5 or more. So the method alone doesn't explain the gap. Why it's there, we don't know ([finding 229](findings/229-vape-states.md)) |
 | Is all the vape liquid sold in Connecticut taxed? | **Stores sell about four times as much as gets taxed.** The two were close when the tax began in 2019. Our estimate of what isn't showing up: $7.5 to $13 million a year. We see totals only, and don't know why ([finding 228](findings/228-vape-tax.md)) |
